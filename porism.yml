@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: veblen-young-projective-geometry-1910
+scan: {provider: internet-archive, provider_id: "projectivegeomet01vebluoft", sha256: 3ea57dd4a61ba5758eb820a5cec9d34ecbe610f1fb49ff5003bb20dff980b2e6}
