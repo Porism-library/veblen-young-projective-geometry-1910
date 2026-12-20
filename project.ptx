@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Project manifest for the PreTeXt-CLI: "pretext build web" and "pretext build print".  Version 2   -->
+<!-- defaults: source/main.ptx, publication/publication.ptx, output in output/<target>.                -->
+<project ptx-version="2">
+    <targets>
+        <target name="web" format="html"/>
+        <target name="print" format="pdf" xsl="porism-latex.xsl"/>
+    </targets>
+</project>
