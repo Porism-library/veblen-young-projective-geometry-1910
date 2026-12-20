@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Oswald Veblen, John Wesley Young, Projective Geometry, Volume I, Boston, Ginn, 1910. -->
+<!-- Catalog record: books/veblen-young-projective-geometry-1910.yml.  Scan: internet-archive projectivegeomet01vebluoft. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-veblen-young-projective-geometry-1910">
+        <title>Projective Geometry, Volume I</title>
+
+        <frontmatter>
+            <bibinfo>
+                <author><personname>Oswald Veblen</personname></author>
+                <author><personname>John Wesley Young</personname></author>
+            </bibinfo>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <!-- Original: Preface, printed pages iii-vi -->
+            <xi:include href="entries/preface.ptx"/>
+        </frontmatter>
+
+        <!-- Original: Introduction, printed pages 1-14 -->
+        <xi:include href="entries/introduction.ptx"/>
+        <!-- Original: I. Theorems of Alignment and the Principle of Duality, printed pages 15-33 -->
+        <xi:include href="entries/ch1.ptx"/>
+        <!-- Original: II. Projection, section, perspectivity. Elementary configurations, printed pages 34-54 -->
+        <xi:include href="entries/ch2.ptx"/>
+        <!-- Original: III. Projectivities of the primitive geometric forms of one, two, and three dimensions, printed pages 55-78 -->
+        <xi:include href="entries/ch3.ptx"/>
+        <!-- Original: IV. Harmonic constructions and the fundamental theorem of projective geometry, printed pages 79-108 -->
+        <xi:include href="entries/ch4.ptx"/>
+        <!-- Original: V. Conic sections, printed pages 109-140 -->
+        <xi:include href="entries/ch5.ptx"/>
+        <!-- Original: VI. Algebra of points and one-dimensional coördinate systems, printed pages 141-168 -->
+        <xi:include href="entries/ch6.ptx"/>
+        <!-- Original: VII. Coördinate systems in two- and three-dimensional forms, printed pages 169-204 -->
+        <xi:include href="entries/ch7.ptx"/>
+        <!-- Original: VIII. Projectivities in one-dimensional forms, printed pages 205-235 -->
+        <xi:include href="entries/ch8.ptx"/>
+        <!-- Original: IX. Geometric constructions. Invariants, printed pages 236-261 -->
+        <xi:include href="entries/ch9.ptx"/>
+        <!-- Original: X. Projective transformations of two-dimensional forms, printed pages 262-297 -->
+        <xi:include href="entries/ch10.ptx"/>
+        <!-- Original: XI. Families of lines, printed pages 298-334 -->
+        <xi:include href="entries/ch11.ptx"/>
+
+        <backmatter>
+            <!-- Original: Index, printed pages 335-342 -->
+            <xi:include href="entries/index.ptx"/>
+            <!-- Original: Notes and corrections, printed pages 343-345 -->
+            <xi:include href="entries/notes-and-corrections.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
