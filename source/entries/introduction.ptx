@@ -1,7 +1,560 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="introduction" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Introduction</title>
-    <p>
-        Not yet transcribed (printed pages 1-14).
-    </p>
+    <!-- page 1 (PDF 15) -->
+    <!-- The page prints the book's title, PROJECTIVE GEOMETRY, above the heading INTRODUCTION: a half-title, left out. -->
+
+    <!-- Original: § 1 -->
+    <section xml:id="introduction-sec-1">
+        <title>Undefined elements and unproved propositions</title>
+
+        <p>
+            Geometry deals with the properties of figures in space.
+            Every such figure is made up of various elements (points, lines, curves, planes, surfaces, etc.), and these elements bear certain relations to each other (a point lies on a line, a line passes through a point, two planes intersect, etc.).
+            The propositions stating these properties are logically interdependent, and it is the object of geometry to discover such propositions and to exhibit their logical interdependence.
+        </p>
+
+        <p>
+            Some of the elements and relations, by virtue of their greater simplicity, are chosen as fundamental, and all other elements and relations are defined in terms of them.
+            Since any defined element or relation must be defined in terms of other elements and relations, it is necessary that one or more of the elements and one or more of the relations between them remain entirely <em>undefined</em>; otherwise a vicious circle is unavoidable.
+            Likewise certain of the propositions are regarded as fundamental, in the sense that all other propositions are derivable, as logical consequences, from these fundamental ones.
+            But here again it is a logical necessity that one or more of the propositions remain entirely <em>unproved</em>; otherwise a vicious circle is again inevitable.
+        </p>
+
+        <p>
+            <em>The starting point of any strictly logical treatment of geometry (and indeed of any branch of mathematics) must then be a set of undefined elements and relations, and a set of unproved propositions involving them; and from these all other propositions (theorems) are to be derived by the methods of formal logic.</em>
+            Moreover, since we assumed the point of view of formal (i.e. symbolic) logic, the undefined elements are to be regarded as mere symbols devoid of content, except as implied by the fundamental propositions.
+            Since it is manifestly absurd to speak of a proposition involving these symbols as
+            <!-- page 2 (PDF 16) -->
+            self-evident, the unproved propositions referred to above must be regarded as mere <em>assumptions</em>.
+            It is customary to refer to these fundamental propositions as axioms or postulates, but we prefer to retain the term <em>assumption</em> as more expressive of their real logical character.
+        </p>
+
+        <p>
+            We understand the term <em>a mathematical science</em> to mean <em>any set of propositions arranged according to a sequence of logical deduction</em>.
+            From the point of view developed above such a science is purely <em>abstract</em>.
+            If any concrete system of things may be regarded as satisfying the fundamental assumptions, this system is a <em>concrete application</em> or <em>representation</em> of the abstract science.
+            The practical importance or triviality of such a science depends simply on the importance or triviality of its possible applications.
+            These ideas will be illustrated and further discussed in the next section, where it will appear that an abstract treatment has many advantages quite apart from that of logical rigor.
+        </p>
+    </section>
+
+    <!-- Original: § 2 -->
+    <section xml:id="introduction-sec-2">
+        <title>Consistency, categoricalness, independence. Example of a mathematical science</title>
+
+        <p>
+            The notion of a <em>class</em><!-- Original: footnote * -->
+            <fn>Synonyms for <em>class</em> are <em>set</em>, <em>aggregate</em>, <em>assemblage</em>, <em>totality</em>; in German, <em>Menge</em>; in French, <em>ensemble</em>.</fn>
+            of objects is fundamental in logic and therefore in any mathematical science.
+            The objects which make up the class are called the <em>elements</em> of the class.
+            The notion of a class, moreover, and the relation of <em>belonging to a class</em> (being included in a class, being an element of a class, etc.) are primitive notions of logic, the meaning of which is not here called in question.<!-- Original: footnote † --><fn>Cf. B. Russell, <pubtitle>The Principles of Mathematics</pubtitle>, Cambridge, 1903; and L. Couturat, <pubtitle>Les principes des mathématiques</pubtitle>, Paris, 1905.</fn>
+        </p>
+
+        <p>
+            The developments of the preceding section may now be illustrated and other important conceptions introduced by considering a simple example of a mathematical science.
+            To this end let <m>\mathsf{S}</m> be a class, the elements of which we will denote by <m>A, B, C, \ldots</m>
+            Further, let there be certain undefined subclasses<!-- Original: footnote ‡ --><fn>A class <m>\mathsf{S}'</m> is said to be a <em>subclass</em> of another class <m>\mathsf{S}</m>, if every element of <m>\mathsf{S}'</m> is an element of <m>\mathsf{S}</m>.</fn> of <m>\mathsf{S}</m>, any one of which we will call an <em><m>m</m>-class</em>.
+            Concerning the elements of <m>\mathsf{S}</m> and the <m>m</m>-classes we now make the following
+        </p>
+
+        <!-- The heading "Assumptions:" is printed in small capitals. -->
+        <p>
+            Assumptions:
+            <dl width="narrow">
+                <li xml:id="introduction-assumption-1">
+                    <title>I</title>
+                    <p>
+                        <em>If <m>A</m> and <m>B</m> are distinct elements of <m>\mathsf{S}</m>, there is at least one <m>m</m>-class containing both <m>A</m> and <m>B</m>.</em>
+                    </p>
+                </li>
+                <!-- page 3 (PDF 17) -->
+                <li xml:id="introduction-assumption-2">
+                    <title>II</title>
+                    <p>
+                        <em>If <m>A</m> and <m>B</m> are distinct elements of <m>\mathsf{S}</m>, there is not more than one <m>m</m>-class containing both <m>A</m> and <m>B</m>.</em>
+                    </p>
+                </li>
+                <li xml:id="introduction-assumption-3">
+                    <title>III</title>
+                    <p>
+                        <em>Any two <m>m</m>-classes have at least one element of <m>\mathsf{S}</m> in common.</em>
+                    </p>
+                </li>
+                <li xml:id="introduction-assumption-4">
+                    <title>IV</title>
+                    <p>
+                        <em>There exists at least one <m>m</m>-class.</em>
+                    </p>
+                </li>
+                <li xml:id="introduction-assumption-5">
+                    <title>V</title>
+                    <p>
+                        <em>Every <m>m</m>-class contains at least three elements of <m>\mathsf{S}</m>.</em>
+                    </p>
+                </li>
+                <li xml:id="introduction-assumption-6">
+                    <title>VI</title>
+                    <p>
+                        <em>All the elements of <m>\mathsf{S}</m> do not belong to the same <m>m</m>-class.</em>
+                    </p>
+                </li>
+                <li xml:id="introduction-assumption-7">
+                    <title>VII</title>
+                    <p>
+                        <em>No <m>m</m>-class contains more than three elements of <m>\mathsf{S}</m>.</em>
+                    </p>
+                </li>
+            </dl>
+        </p>
+
+        <p>
+            The reader will observe that in this set of assumptions we have just two undefined terms, viz., <em>element of</em> <m>\mathsf{S}</m> and <em><m>m</m>-class</em>, and one undefined relation, <em>belonging to a class</em>.
+            The undefined terms, moreover, are entirely devoid of content except such as is implied in the assumptions.
+        </p>
+
+        <p>
+            Now the first question to ask regarding a set of assumptions is: <em>Are they logically consistent?</em>
+            In the example above, of a set of assumptions, the reader will find that the assumptions are all true statements, if the class <m>\mathsf{S}</m> is interpreted to mean the digits 0, 1, 2, 3, 4, 5, 6 and the <m>m</m>-classes to mean the columns in the following table:
+            <!-- Original: (1) -->
+            <md xml:id="introduction-table-1" number="yes">
+                \begin{array}{ccccccc} 0 \amp 1 \amp 2 \amp 3 \amp 4 \amp 5 \amp 6 \\ 1 \amp 2 \amp 3 \amp 4 \amp 5 \amp 6 \amp 0 \\ 3 \amp 4 \amp 5 \amp 6 \amp 0 \amp 1 \amp 2 \end{array}
+            </md>
+        </p>
+
+        <p>
+            This interpretation is a concrete representation of our assumptions.
+            Every proposition derived from the assumptions must be true of this system of triples.
+            Hence none of the assumptions can be logically inconsistent with the rest; otherwise contradictory statements would be true of this system of triples.
+        </p>
+
+        <p>
+            Thus, in general, <em>a set of assumptions is said to be consistent if a single concrete representation of the assumptions can be given</em>.<!-- Original: footnote * --><fn>It will be noted that this test for the consistency of a set of assumptions merely shifts the difficulty from one domain to another. It is, however, at present the only test known. On the question as to the possibility of an absolute test of consistency, cf. Hilbert, <pubtitle>Grundlagen der Geometrie</pubtitle>, 2d ed., Leipzig (1903), p. 18, and <pubtitle>Verhandlungen d. III. intern. math. Kongresses zu Heidelberg</pubtitle>, Leipzig (1904), p. 174; Padoa, <pubtitle>L'Enseignement mathématique</pubtitle>, Vol. V (1903), p. 85.</fn>
+        </p>
+
+        <p>
+            Knowing our assumptions to be consistent, we may proceed to derive some of the <em>theorems</em> of the mathematical science of which they are the basis:
+        </p>
+
+        <!-- Original: unnumbered italic theorem, page 3 (PDF 17); the parenthesis naming the assumptions is printed upright. -->
+        <theorem xml:id="introduction-theorem-two-elements">
+            <statement>
+                <p>
+                    Any two distinct elements of <m>\mathsf{S}</m> determine one and only one <m>m</m>-class containing both these elements (Assumptions <xref ref="introduction-assumption-1" text="title"/>, <xref ref="introduction-assumption-2" text="title"/>).
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- page 4 (PDF 18) -->
+        <p>
+            The <m>m</m>-class containing the elements <m>A</m> and <m>B</m> may conveniently be denoted by the symbol <m>AB</m>.
+        </p>
+
+        <!-- Original: unnumbered italic theorem, page 4 (PDF 18) -->
+        <theorem xml:id="introduction-theorem-two-classes">
+            <statement>
+                <p>
+                    Any two <m>m</m>-classes have one and only one element of <m>\mathsf{S}</m> in common (Assumptions <xref ref="introduction-assumption-2" text="title"/>, <xref ref="introduction-assumption-3" text="title"/>).
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: unnumbered italic theorem, page 4 (PDF 18) -->
+        <theorem xml:id="introduction-theorem-three-elements">
+            <statement>
+                <p>
+                    There exist three elements of <m>\mathsf{S}</m> which are not all in the same <m>m</m>-class (Assumptions <xref ref="introduction-assumption-4" text="title"/>, <xref ref="introduction-assumption-5" text="title"/>, <xref ref="introduction-assumption-6" text="title"/>).
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            In accordance with the last theorem, let <m>A, B, C</m> be three elements of <m>\mathsf{S}</m> not in the same <m>m</m>-class.
+            By Assumption <xref ref="introduction-assumption-5" text="title"/> there must be a third element in each of the <m>m</m>-classes <m>AB, BC, CA</m>, and by Assumption <xref ref="introduction-assumption-2" text="title"/> these elements must be distinct from each other and from <m>A</m>, <m>B</m>, and <m>C</m>.
+            Let the new elements be <m>D, E, G</m>, so that each of the triples <m>ABD, BCE, CAG</m> belongs to the same <m>m</m>-class.
+            By Assumption <xref ref="introduction-assumption-3" text="title"/> the <m>m</m>-classes <m>AE</m> and <m>BG</m>, which are distinct from all the <m>m</m>-classes thus far obtained, have an element of <m>\mathsf{S}</m> in common, which, by Assumption <xref ref="introduction-assumption-2" text="title"/>, is distinct from those hitherto mentioned; let it be denoted by <m>F</m>, so that each of the triples <m>AEF</m> and <m>BFG</m> belong to the same <m>m</m>-class.
+            No use has as yet been made of Assumption <xref ref="introduction-assumption-7" text="title"/>.
+            We have, then, the theorem:
+        </p>
+
+        <!-- Original: unnumbered italic theorem, page 4 (PDF 18) -->
+        <theorem xml:id="introduction-theorem-seven-elements">
+            <statement>
+                <p>
+                    Any class <m>\mathsf{S}</m> subject to Assumptions <xref ref="introduction-assumption-1" text="title"/><ndash/><xref ref="introduction-assumption-6" text="title"/> contains at least seven elements.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Now, making use of Assumption <xref ref="introduction-assumption-7" text="title"/>, we find that the <m>m</m>-classes thus far obtained contain only the elements mentioned.
+            The <m>m</m>-classes <m>CD</m> and <m>AEF</m> have an element in common (by Assumption <xref ref="introduction-assumption-3" text="title"/>) which cannot be <m>A</m> or <m>E</m>, and must therefore (by Assumption <xref ref="introduction-assumption-7" text="title"/>) be <m>F</m>.
+            Similarly, <m>ACG</m> and the <m>m</m>-class <m>DE</m> have the element <m>G</m> in common.
+            The seven elements <m>A, B, C, D, E, F, G</m> have now been arranged into <m>m</m>-classes according to the table
+            <!-- Original: (1') -->
+            <!-- Dots stand above A, B, C, E, F, G of the first row (none above D), at uneven heights: taken for a reader's marks, not transcribed. -->
+            <md xml:id="introduction-table-1prime" number="yes">
+                \begin{array}{ccccccc} A \amp B \amp C \amp D \amp E \amp F \amp G \\ B \amp C \amp D \amp E \amp F \amp G \amp A \\ D \amp E \amp F \amp G \amp A \amp B \amp C \end{array}
+            </md>
+            in which the columns denote <m>m</m>-classes.
+            The reader may note at once that this table is, except for the substitution of letters for digits, entirely equivalent to Table <xref ref="introduction-table-1"/>; indeed <xref ref="introduction-table-1prime"/> is obtained from <xref ref="introduction-table-1"/> by replacing 0 by <m>A</m>, 1 by <m>B</m>, 2 by <m>C</m>, etc.
+            We can show, furthermore, that <m>\mathsf{S}</m> can contain no other elements than <m>A, B, C, D, E, F, G</m>.
+            For suppose there were another element, <m>T</m>.
+            Then, by Assumption <xref ref="introduction-assumption-3" text="title"/>,
+            <!-- page 5 (PDF 19) -->
+            the <m>m</m>-classes <m>TA</m> and <m>BFG</m> would have an element in common.
+            This element cannot be <m>B</m>, for then <m>ABTD</m> would belong to the same <m>m</m>-class; it cannot be <m>F</m>, for then <m>AFTE</m> would all belong to the same <m>m</m>-class; and it cannot be <m>G</m>, for then <m>AGTC</m> would all belong to the same <m>m</m>-class.
+            These three possibilities all contradict Assumption <xref ref="introduction-assumption-7" text="title"/>.
+            Hence the existence of <m>T</m> would imply the existence of four elements in the <m>m</m>-class <m>BFG</m>, which is likewise contrary to Assumption <xref ref="introduction-assumption-7" text="title"/>.
+        </p>
+
+        <p>
+            The properties of the class <m>\mathsf{S}</m> and its <m>m</m>-classes may also be represented vividly by the accompanying figure (<xref ref="introduction-figure-1"/>).
+            Here we have represented the elements of <m>\mathsf{S}</m> by points (or spots) in a plane, and have joined by a line every triple of these points which form an <m>m</m>-class.
+            It is seen that the points may be so chosen that all but one of these lines is a straight line.
+            This suggests at once a similarity to ordinary plane geometry.
+            Suppose we interpret the elements of <m>\mathsf{S}</m> to be the points of a plane, and interpret the <m>m</m>-classes to be the straight lines of the plane, and let us reread our assumptions with this interpretation.
+            Assumption <xref ref="introduction-assumption-7" text="title"/> is false, but all the others are true with the exception of Assumption <xref ref="introduction-assumption-3" text="title"/>, which is also true except when the lines are parallel.
+            How this exception can be removed we will discuss in the next section, so that we may also regard the ordinary plane geometry as a representation of Assumptions <xref ref="introduction-assumption-1" text="title"/><ndash/><xref ref="introduction-assumption-6" text="title"/>.
+        </p>
+
+        <!-- Original: Fig. 1 -->
+        <figure xml:id="introduction-figure-1">
+            <caption/>
+            <image source="introduction-figure-1" width="50%">
+                <description>
+                    <p>
+                        Seven points joined in threes by seven lines.
+                        The points are labelled both with letters and with digits: A and 0, B and 1, C and 2, D and 3, E and 4, F and 5, G and 6.
+                        The lines are A F E, A B D, A C G, B C E, B F G, D E G, all straight, and C D F, drawn as a broken, dashed line bending at a point near C.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Returning to our miniature mathematical science of triples, we are now in a position to answer another important question: <em>To what extent do Assumptions <xref ref="introduction-assumption-1" text="title"/><ndash/><xref ref="introduction-assumption-7" text="title"/> characterize the class <m>\mathsf{S}</m> and the <m>m</m>-classes?</em>
+            We have just seen that any class <m>\mathsf{S}</m> satisfying these assumptions may be represented by Table <xref ref="introduction-table-1prime"/> merely by properly labeling the elements of <m>\mathsf{S}</m>.
+            In other words, if <m>\mathsf{S}_1</m> and <m>\mathsf{S}_2</m> are two classes <m>\mathsf{S}</m> subject to these assumptions, every element of <m>\mathsf{S}_1</m> may be made to correspond<!-- Original: footnote * --><fn>The notion of <em>correspondence</em> is another primitive notion which we take over without discussion from the general logic of classes.</fn> to a unique element of <m>\mathsf{S}_2</m>, in such a way that every element of <m>\mathsf{S}_2</m> is the correspondent of a unique element of <m>\mathsf{S}_1</m>, and that to every <m>m</m>-class of <m>\mathsf{S}_1</m> there corresponds an <m>m</m>-class of <m>\mathsf{S}_2</m>.
+            The two classes are
+            <!-- page 6 (PDF 20) -->
+            then said to be in <em>one-to-one reciprocal correspondence</em>, or to be <em>simply isomorphic</em>.<!-- Original: footnote * --><fn>The isomorphism of Systems <xref ref="introduction-table-1"/> and <xref ref="introduction-table-1prime"/> is clearly exhibited in <xref ref="introduction-figure-1"/>, where each point is labeled both with a digit and with a letter. This isomorphism may, moreover, be established in <m>7\cdot 6\cdot 4</m> different ways.</fn>
+            Two classes <m>\mathsf{S}</m> are then abstractly equivalent; i.e. there exists essentially only one class <m>\mathsf{S}</m> satisfying Assumptions <xref ref="introduction-assumption-1" text="title"/><ndash/><xref ref="introduction-assumption-7" text="title"/>.
+            This leads to the following fundamental notion:
+        </p>
+
+        <!-- Original: unnumbered italic definition, page 6 (PDF 20) -->
+        <definition xml:id="introduction-definition-categorical">
+            <statement>
+                <p>
+                    A set of assumptions is said to be categorical, if there is essentially only one system for which the assumptions are valid; i.e. if any two such systems may be made simply isomorphic.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            We have just seen that the set of Assumptions <xref ref="introduction-assumption-1" text="title"/><ndash/><xref ref="introduction-assumption-7" text="title"/> is categorical.
+            If, however, Assumption <xref ref="introduction-assumption-7" text="title"/> be omitted, the remaining set of six assumptions is not categorical.
+            We have already observed the possibility of satisfying Assumptions <xref ref="introduction-assumption-1" text="title"/><ndash/><xref ref="introduction-assumption-6" text="title"/> by ordinary plane <!-- As printed: "geom-" / "try" at a line end. -->geomtry.
+            Since Assumption <xref ref="introduction-assumption-3" text="title"/>, however, occupies as yet a doubtful position in this interpretation, we give another, which, by virtue of its simplicity, is peculiarly adapted to make clear the distinction between categorical and noncategorical.
+            The reader will find, namely, that each of the first six assumptions is satisfied by interpreting the class <m>\mathsf{S}</m> to consist of the digits <m>0, 1, 2, \cdots, 12</m>, arranged according to the following table of <m>m</m>-classes, every column constituting one <m>m</m>-class:
+            <!-- Original: (2) -->
+            <md xml:id="introduction-table-2" number="yes">
+                \begin{array}{ccccccccccccc} 0 \amp 1 \amp 2 \amp 3 \amp 4 \amp 5 \amp 6 \amp 7 \amp 8 \amp 9 \amp 10 \amp 11 \amp 12 \\ 1 \amp 2 \amp 3 \amp 4 \amp 5 \amp 6 \amp 7 \amp 8 \amp 9 \amp 10 \amp 11 \amp 12 \amp 0 \\ 3 \amp 4 \amp 5 \amp 6 \amp 7 \amp 8 \amp 9 \amp 10 \amp 11 \amp 12 \amp 0 \amp 1 \amp 2 \\ 9 \amp 10 \amp 11 \amp 12 \amp 0 \amp 1 \amp 2 \amp 3 \amp 4 \amp 5 \amp 6 \amp 7 \amp 8 \end{array}
+            </md>
+        </p>
+
+        <p>
+            Hence Assumptions <xref ref="introduction-assumption-1" text="title"/><ndash/><xref ref="introduction-assumption-6" text="title"/> are not sufficient to characterize completely the class <m>\mathsf{S}</m>, for it is evident that Systems <xref ref="introduction-table-1"/> and <xref ref="introduction-table-2"/> cannot be made isomorphic.
+            On the other hand, it should be noted that all theorems derivable from Assumptions <xref ref="introduction-assumption-1" text="title"/><ndash/><xref ref="introduction-assumption-6" text="title"/> are valid for both <xref ref="introduction-table-1"/> and <xref ref="introduction-table-2"/>.
+            These two systems are two essentially different concrete representations of the same mathematical science.
+        </p>
+
+        <p>
+            This brings us to a third question regarding our assumptions: <em>Are they independent?</em>
+            That is, can any one of them be derived as a logical consequence of the others?
+            Table <xref ref="introduction-table-2"/> is an example which shows that Assumption <xref ref="introduction-assumption-7" text="title"/> is independent of the others, because it shows that they can all be true of a system in which Assumption <xref ref="introduction-assumption-7" text="title"/> is false.
+            Again, if the class <m>\mathsf{S}</m> is taken to mean the three letters <m>A, B, C</m>,
+            <!-- page 7 (PDF 21) -->
+            and the <m>m</m>-classes to consist of the pairs <m>AB, BC, CA</m>, then it is clear that Assumptions <xref ref="introduction-assumption-1" text="title"/>, <xref ref="introduction-assumption-2" text="title"/>, <xref ref="introduction-assumption-3" text="title"/>, <xref ref="introduction-assumption-4" text="title"/>, <xref ref="introduction-assumption-6" text="title"/>, <xref ref="introduction-assumption-7" text="title"/> are true of this class <m>\mathsf{S}</m>, and therefore that any logical consequence of them is true with this interpretation.
+            Assumption <xref ref="introduction-assumption-5" text="title"/>, however, is false for this class, and cannot, therefore, be a logical consequence of the other assumptions.
+            In like manner, other examples can be constructed to show that each of the Assumptions <xref ref="introduction-assumption-1" text="title"/><ndash/><xref ref="introduction-assumption-7" text="title"/> is independent of the remaining ones.
+        </p>
+    </section>
+
+    <!-- Original: § 3 -->
+    <section xml:id="introduction-sec-3">
+        <title>Ideal elements in geometry</title>
+
+        <p>
+            The miniature mathematical science which we have just been studying suggests what we must do on a larger scale in a geometry which describes our ordinary space.
+            We must first choose a set of undefined elements and a set of fundamental assumptions.
+            This choice is in no way prescribed <em>a priori</em>, but, on the contrary, is very arbitrary.
+            It is necessary only that the undefined symbols be such that all other elements and relations that occur are definable in terms of them; and the fundamental assumptions must satisfy the prime requirement of logical consistency, and be such that all other propositions are derivable from them by formal logic.
+            It is desirable, further, that the assumptions be independent<!-- Original: footnote * --><fn>This is obviously necessary for the precise distinction between an assumption and a theorem.</fn> and that certain sets of assumptions be categorical.
+            There is, further, the desideratum of utmost symmetry and generality in the whole body of theorems.
+            The latter means that the applicability of a theorem shall be as wide as possible.
+            This has relation to the arrangement of the assumptions, and can be attained by using in the proof of each theorem a minimum of assumptions.<!-- Original: footnote † --><fn>If the set of assumptions used in the proof of a theorem is not categorical, the applicability of the theorem is evidently wider than in the contrary case. Cf. example of preceding section.</fn>
+        </p>
+
+        <p>
+            Symmetry can frequently be obtained by a judicious choice of terminology.
+            This is well illustrated by the concept of <q>points at infinity</q> which is fundamental in any treatment of projective geometry.
+            Let us note first the reciprocal character of the relation expressed by the two statements:
+        </p>
+
+        <sidebyside widths="45% 45%" margins="5%">
+            <p>
+                A point lies on a line.
+            </p>
+            <p>
+                A line passes through a point.
+            </p>
+        </sidebyside>
+
+        <p>
+            To exhibit clearly this reciprocal character, we agree to use the phrases
+        </p>
+
+        <sidebyside widths="45% 45%" margins="5%">
+            <p>
+                A point is <em>on</em> a line;
+            </p>
+            <p>
+                A line is <em>on</em> a point
+            </p>
+        </sidebyside>
+
+        <!-- page 8 (PDF 22) -->
+        <p>
+            to express this relation.
+            Let us now consider the following two propositions:
+        </p>
+
+        <!-- Original: propositions 1 and 1', set in two columns, italic -->
+        <sidebyside widths="45% 45%" margins="2%">
+            <p xml:id="introduction-proposition-1">
+                1. <em>Any two distinct points of a plane are on one and only one line.</em><!-- Original: footnote * --><fn>By <em>line</em> throughout we mean <em>straight line</em>.</fn>
+            </p>
+            <p xml:id="introduction-proposition-1prime">
+                1<m>'</m>. <em>Any two distinct lines of a plane are on one and only one point.</em>
+            </p>
+        </sidebyside>
+
+        <p>
+            Either of these propositions is obtained from the other by simply interchanging the words <em>point</em> and <em>line</em>.
+            The first of these propositions we recognize as true without exception in the ordinary Euclidean geometry.
+            The second, however, has an exception when the two lines are parallel.
+            In view of the symmetry of these two propositions it would clearly add much to the symmetry and generality of all propositions derivable from these two, if we could regard them both as true without exception.
+            This can be accomplished by <em>attributing to two parallel lines a point of intersection</em>.
+            Such a point is not, of course, a point in the ordinary sense; it is to be regarded as an <em>ideal point</em>, which we suppose two parallel lines to have in common.
+            Its introduction amounts merely to a change in the ordinary terminology.
+            Such an ideal point we call a <em>point at infinity</em>; and we suppose one such point to exist on every line.<!-- Original: footnote † --><fn>It should be noted that (since we are taking the point of view of Euclid) we do not think of a line as containing more than one point at infinity; for the supposition that a line contains two such points would imply either that two parallels can be drawn through a given point to a given line, or that two distinct lines can have more than one point in common.</fn>
+        </p>
+
+        <p>
+            The use of this new term leads to a change in the statement, though not in the meaning, of many familiar propositions, and makes us modify the way in which we think of points, lines, etc.
+            Two <!-- "non-" / "parallel" at a line end; the entry prints no other instance of the word: joined, as "noncategorical" on p. 6. -->nonparallel lines cannot have in common a point at infinity without doing violence to propositions <xref ref="introduction-proposition-1" text="custom">1</xref> and <xref ref="introduction-proposition-1prime" text="custom">1<m>'</m></xref>; and since each of them has a point at infinity, there must be at least two such points.
+            Proposition <xref ref="introduction-proposition-1" text="custom">1</xref>, then, requires that we attach a meaning to the notion of a line on two points at infinity.
+            Such a line we call a <em>line at infinity</em>, and think of it as consisting of all the points at infinity in a plane.
+            In like manner, if we do not confine ourselves to the points of a single plane, it is found desirable to introduce the notion of a plane through three points at infinity which are not all on the same line at infinity.
+            Such a plane we call a <em>plane at infinity</em>, and we think
+            <!-- page 9 (PDF 23) -->
+            of it as consisting of all the points at infinity in space.
+            Every ordinary plane is supposed to contain just one line at infinity; every system of parallel planes in space is supposed to have a line at infinity in common with the plane at infinity, etc.
+        </p>
+
+        <p>
+            The fact that we have difficulty in presenting to our imagination the notions of a point at infinity on a line, the line at infinity in a plane, and the plane at infinity in space, need not disturb us in this connection, provided we can satisfy ourselves that the new terminology is self-consistent and cannot lead to contradictions.
+            The latter condition amounts, in the treatment that follows, simply to the condition that the assumptions on which we build the subsequent theory be consistent.
+            That they are consistent will be shown at the time they are introduced.
+            The use of the new terminology may, however, be justified on the basis of ordinary analytic geometry.
+            This we do in the next section, the developments of which will, moreover, be used frequently in the sequel for proving the consistency of the assumptions there made.
+        </p>
+    </section>
+
+    <!-- Original: § 4 -->
+    <section xml:id="introduction-sec-4">
+        <title>Consistency of the notion of points, lines, and plane at infinity</title>
+
+        <p>
+            We will now reduce the question of the consistency of our new terminology to that of the consistency of an algebraic system.
+            For this purpose we presuppose a knowledge of the elements of analytic geometry of three dimensions.<!-- Original: footnote * --><fn>Such knowledge is not presupposed elsewhere in this book, except in the case of consistency proofs. The elements of analytic geometry are indeed developed from the beginning (cf. Chaps. <xref ref="ch6" text="custom">VI</xref>, <xref ref="ch7" text="custom">VII</xref>).</fn>
+            In this geometry a point is equivalent to a set of three numbers <m>(x, y, z)</m>.
+            The totality of all such sets of numbers constitute the analytic space of three dimensions.
+            If the numbers are all real numbers, we are dealing with the ordinary <q>real</q> space; if they are any complex numbers, we are dealing with the ordinary <q>complex</q> space of three dimensions.
+            The following discussion applies primarily to the real case.
+        </p>
+
+        <p>
+            A <em>plane</em> is the set of all points (number triads) which satisfy a single linear equation
+            <md>
+                <mrow>ax + by + cz + d = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            A <em>line</em> is the set of all points which satisfy two linear equations,
+            <md>
+                <mrow>a_1x + b_1y + c_1z + d_1 \amp = 0,</mrow>
+                <mrow>a_2x + b_2y + c_2z + d_2 \amp = 0,</mrow>
+            </md>
+            <!-- page 10 (PDF 24) -->
+            provided the relations
+            <md>
+                <mrow>\frac{a_1}{a_2} = \frac{b_1}{b_2} = \frac{c_1}{c_2}</mrow>
+            </md>
+            do not hold.<!-- Original: footnote * --><fn>It should be noted that we are not yet, in this section, supposing anything known regarding points, lines, etc., at infinity, but are placing ourselves on the basis of elementary geometry.</fn>
+        </p>
+
+        <p>
+            Now the points <m>(x, y, z)</m>, with the exception of <m>(0, 0, 0)</m>, may also be denoted by the direction cosines of the line joining the point to the origin of coördinates and the distance of the point from the origin; say by
+            <md>
+                <mrow>\left(l, m, n, \frac{1}{d}\right),</mrow>
+            </md>
+            where <m>d = \sqrt{x^2 + y^2 + z^2}</m>, and <m>l = \dfrac{x}{d}</m>, <m>m = \dfrac{y}{d}</m>, <m>n = \dfrac{z}{d}</m>.
+            The origin itself may be denoted by <m>(0, 0, 0, k)</m>, where <m>k</m> is arbitrary.
+            Moreover, any four numbers <m>(x_1, x_2, x_3, x_4)</m> <m>(x_4 \neq 0)</m>, proportional respectively to <m>\left(l, m, n, \dfrac{1}{d}\right)</m>, will serve equally well to represent the point <m>(x, y, z)</m>, provided we agree that <m>(x_1, x_2, x_3, x_4)</m> and <m>(cx_1, cx_2, cx_3, cx_4)</m> represent the same point for all values of <m>c</m> different from 0.
+            For a point <m>(x, y, z)</m> determines
+            <md>
+                <mrow>x_1 \amp = \frac{cx}{\sqrt{x^2 + y^2 + z^2}} = cl, \amp x_2 \amp = \frac{cy}{\sqrt{x^2 + y^2 + z^2}} = cm,</mrow>
+                <mrow>x_3 \amp = \frac{cz}{\sqrt{x^2 + y^2 + z^2}} = cn, \amp x_4 \amp = \frac{c}{\sqrt{x^2 + y^2 + z^2}} = \frac{c}{d},</mrow>
+            </md>
+            where <m>c</m> is arbitrary <m>(c \neq 0)</m>, and <m>(x_1, x_2, x_3, x_4)</m> determines
+            <!-- Original: (1) -->
+            <md xml:id="introduction-equation-cartesian" number="yes">
+                x = \frac{x_1}{x_4}, \quad y = \frac{x_2}{x_4}, \quad z = \frac{x_3}{x_4},
+            </md>
+            provided <m>x_4 \neq 0</m>.
+        </p>
+
+        <p>
+            We have not assigned a meaning to <m>(x_1, x_2, x_3, x_4)</m> when <m>x_4 = 0</m>, but it is evident that if the point <m>\left(cl, cm, cn, \dfrac{c}{d}\right)</m> moves away from the origin an unlimited distance on the line whose direction cosines are <m>l, m, n</m>, its coördinates approach <m>(cl, cm, cn, 0)</m>.
+            A little consideration will show that as a point moves on any other line with direction
+            <!-- page 11 (PDF 25) -->
+            cosines <m>l, m, n</m>, so that its distance from the origin increases indefinitely, its coördinates also approach <m>(cl, cm, cn, 0)</m>.
+            Furthermore, these values are approached, no matter in which of the two opposite directions the point moves away from the origin.
+            We now <em>define</em> <m>(x_1, x_2, x_3, 0)</m> as a <em>point at infinity</em> or an <em>ideal point</em>.
+            We have thus associated with every set of four numbers <m>(x_1, x_2, x_3, x_4)</m> a point, ordinary or ideal, with the exception of the set <m>(0, 0, 0, 0)</m>, which we exclude entirely from the discussion.
+            The ordinary points are those for which <m>x_4</m> is not zero; their ordinary Cartesian coördinates are given by the equations <xref ref="introduction-equation-cartesian"/>.
+            The ideal points are those for which <m>x_4 = 0</m>.
+            The numbers <m>(x_1, x_2, x_3, x_4)</m> we call the <em>homogeneous</em> coördinates of the point.
+        </p>
+
+        <p>
+            We now define a <em>plane</em> to be the set of all points <m>(x_1, x_2, x_3, x_4)</m> which satisfy a linear homogeneous equation:
+            <md>
+                <mrow>ax_1 + bx_2 + cx_3 + dx_4 = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            It is at once clear from the preceding discussion that as far as all ordinary points are concerned, this definition is equivalent to the one given at the beginning of this section.
+            However, according to this definition all the ideal points constitute a plane <m>x_4 = 0</m>.
+            This plane we call the <em>plane at infinity</em>.
+            In like manner, we define a line to consist of all points <m>(x_1, x_2, x_3, x_4)</m> which satisfy two distinct linear homogeneous equations:
+            <md>
+                <mrow>a_1x_1 + b_1x_2 + c_1x_3 + d_1x_4 \amp = 0,</mrow>
+                <mrow>a_2x_1 + b_2x_2 + c_2x_3 + d_2x_4 \amp = 0.</mrow>
+            </md>
+            Since these expressions are to be distinct, the corresponding coefficients throughout must not be proportional.
+            According to this definition the points common to any plane (not the plane at infinity) and the plane <m>x_4 = 0</m> constitute a line.
+            Such a line we call a <em>line at infinity</em>, and there is one such in every ordinary plane.
+            Finally, the line defined above by two equations contains one and only one point with coördinates <m>(x_1, x_2, x_3, 0)</m>; that is, an ordinary line contains one and only one point at infinity.
+            It is readily seen, moreover, that with the above definitions two parallel lines have their points at infinity in common.
+        </p>
+
+        <p>
+            Our discussion has now led us to an analytic definition of what may be called, for the present, an analytic <em>projective space</em> of three dimensions.
+            It may be defined, in a way which allows it to be either real or complex, as consisting of:
+        </p>
+
+        <!-- page 12 (PDF 26) -->
+        <p>
+            <em>Points:</em> All sets of four numbers <m>(x_1, x_2, x_3, x_4)</m>, except the set <m>(0, 0, 0, 0)</m>, where <m>(cx_1, cx_2, cx_3, cx_4)</m> is regarded as identical with <m>(x_1, x_2, x_3, x_4)</m>, provided <m>c</m> is not zero.
+        </p>
+
+        <p>
+            <em>Planes:</em> All sets of points satisfying one linear homogeneous equation.
+        </p>
+
+        <p>
+            <em>Lines:</em> All sets of points satisfying two distinct linear homogeneous equations.
+        </p>
+
+        <p>
+            Such a projective space cannot involve contradictions unless our ordinary system of real or complex algebra is inconsistent.
+            The definitions here made of points, lines, and the plane at infinity are, however, precisely equivalent to the corresponding notions of the preceding section.
+            We may therefore use these notions precisely in the same way that we consider ordinary points, lines, and planes.
+            Indeed, the fact that no exceptional properties attach to our ideal elements follows at once from the symmetry of the analytic formulation; the coördinate <m>x_4</m>, whose vanishing gives rise to the ideal points, occupies no exceptional position in the algebra of the homogeneous equations.
+            The ideal points, then, are not to be regarded as different from the ordinary points.
+        </p>
+
+        <p>
+            All the assumptions we shall make in our treatment of projective geometry will be found to be satisfied by the above analytic creation, which therefore constitutes a proof of the consistency of the assumptions in question.
+            This the reader will verify later.
+        </p>
+    </section>
+
+    <!-- Original: § 5 -->
+    <section xml:id="introduction-sec-5">
+        <title>Projective and metric geometry</title>
+
+        <p>
+            In projective geometry no distinction is made between ordinary points and points at infinity, and it is evident by a reference forward that our assumptions provide for no such distinction.
+            We proceed to explain this a little more fully, and will at the same time indicate in a general way the difference between <em>projective</em> and the ordinary Euclidean <em>metric</em> geometry.
+        </p>
+
+        <p>
+            Confining ourselves first to the plane, let <m>m</m> and <m>m'</m> be two distinct lines, and <m>P</m> a point not on either of the two lines.
+            Then the points of <m>m</m> may be made to correspond to the points of <m>m'</m> as follows: To every point <m>A</m> on <m>m</m> let correspond that point <m>A'</m> on <m>m'</m> in which <m>m'</m> meets the line joining <m>A</m> to <m>P</m> (<xref ref="introduction-figure-2"/>).
+            In this way every point on either line is assigned a unique corresponding point on the other line.
+            This type of correspondence is called <em>perspective</em>, and the points on one line are said to be transformed into the points of the other by
+            <!-- page 13 (PDF 27) -->
+            a <em>perspective transformation with center <m>P</m></em>.
+            If the points of a line <m>m</m> be transformed into the points of a line <m>m'</m> by a perspective transformation with center <m>P</m>, and then the points of <m>m'</m> be transformed into the points of a third line <m>m''</m> by a perspective transformation with a new center <m>Q</m>; and if this be continued any finite number of times, ultimately the points of the line <m>m</m> will have been brought into correspondence with the points of a line <m>m^{(n)}</m>, say, in such a way that every point of <m>m</m> corresponds to a unique point of <m>m^{(n)}</m>.
+            A correspondence obtained in this way is called <em>projective</em>, and the points of <m>m</m> are said to have been transformed into the points of <m>m^{(n)}</m> by a <em>projective transformation</em>.
+        </p>
+
+        <!-- Original: Fig. 2 -->
+        <figure xml:id="introduction-figure-2">
+            <caption/>
+            <image source="introduction-figure-2" width="80%">
+                <description>
+                    <p>
+                        A line m rising to the right and a horizontal line m-prime below it, with a point P above m-prime and to the left of where m ends.
+                        Lines from P meet m in points such as A and m-prime in the corresponding points such as A-prime.
+                        A dashed horizontal line through P is parallel to m-prime, and a dashed line through P is parallel to m; the latter meets m-prime at the point corresponding to the point at infinity of m.
+                        Braces marked with the sign of infinity show the parts of m and of m-prime that run off to infinity.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Similarly, in three-dimensional space, if lines are drawn joining every point of a plane figure to a fixed point <m>P</m> not in the plane <m>\pi</m> of the figure, then the points in which this totality of lines meets another plane <m>\pi'</m> will form a new figure, such that to every point of <m>\pi</m> will correspond a unique point of <m>\pi'</m>, and to every line of <m>\pi</m> will correspond a unique line of <m>\pi'</m>.
+            We say that the figure in <m>\pi</m> has been transformed into the figure in <m>\pi'</m> by a <em>perspective transformation with center <m>P</m></em>.
+            If a plane figure be subjected to a succession of such perspective transformations with different centers, the final figure will still be such that its points and lines correspond uniquely to the points and lines of the original figure.
+            Such a transformation is again called a <em>projective transformation</em>.
+            In projective geometry two figures that may be made to correspond to each other by means of a projective transformation are not regarded as different.
+            In other words,
+            <!-- page 14 (PDF 28) -->
+            <em>projective geometry is concerned with those properties of figures that are left unchanged when the figures are subjected to a projective transformation</em>.
+        </p>
+
+        <p>
+            It is evident that no properties that involve essentially the notion of measurement can have any place in projective geometry as such;<!-- Original: footnote * --><fn>The theorems of metric geometry may however be regarded as special cases of projective theorems.</fn>
+            hence the term <em>projective</em>, to distinguish it from the ordinary geometry, which is almost exclusively concerned with properties involving the idea of measurement.
+            In case of a plane figure, a perspective transformation is clearly equivalent to the change brought about in the aspect of a figure by looking at it from a different angle, the observer's eye being the center of the perspective transformation.
+            The properties of the aspect of a figure that remain unaltered when the observer changes his position will then be properties with which projective geometry concerns itself.
+            For this reason von Staudt called this science <em>Geometrie der Lage</em>.
+        </p>
+
+        <p>
+            In regard to the points and lines at infinity, we can now see why they cannot be treated as in any way different from the ordinary points and lines of a figure.
+            For, in the example given of a perspective transformation between lines, it is clear that to the point at infinity on <m>m</m> corresponds in general an ordinary point on <m>m'</m>, and conversely.
+            And in the example given of a perspective transformation between planes we see that to the line at infinity in one plane corresponds in general an ordinary line in the other.
+            In projective geometry, then, there can be no distinction between the ordinary and the ideal elements of space.
+        </p>
+    </section>
 </chapter>
