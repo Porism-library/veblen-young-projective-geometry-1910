@@ -1,0 +1,39 @@
+entry: ch9
+decisions:
+  - pdf_page: 256
+    where: "§ 85, proof of Theorem 1, last sentence"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "ch8 is now transcribed and ch8-theorem-20 exists; the XREF comment is replaced by xrefs to ch8-theorem-20 and ch8 (\"Theorem 20, Chap. VIII\"), in the two-xref style ch9 already uses for other chapters."
+  - pdf_page: 257
+    where: "§ 85, sentence after Theorem 2"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "XREF comment replaced by xrefs to ch8-theorem-23 and ch8; the printed words are unchanged."
+  - pdf_page: 257
+    where: "§ 85, paragraph \"We have seen earlier\" before Theorem 3"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "XREF comment replaced by xrefs to ch8-corollary-4 (\"Theorem 4, Cor.\") and ch8 (\"Chap. VIII\")."
+  - pdf_page: 262
+    where: "§ 86, Problem 3, sentence after equation (4)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The transcription already reads \"conditions (1), (2), (3) and the notation adopted above\", with no added \"and\". The reviewer quoted text that is not in the file."
+  - pdf_page: 268
+    where: "§ 87, Exercise 2, final parenthetical reference"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "XREF comment replaced by <xref ref=\"ch8-exercise-79-13\" text=\"custom\">Ex. 13, p. 230</xref>. The target is on page 230 (PDF 244) in ch8, which matches the printed reference."
+  - pdf_page: 275
+    where: "§ 92, \"This gives at once h(j) · f(j) = 1,\""
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The reviewer says the equation is run in on the prose line, set off by wide spacing. That is a display placed beside its lead-in, and keeping it as an md inside the same p preserves the text and the sense. PreTeXt cannot set a display on the same line as prose. The other choice, inline m, would lose the display. Layout only; no change."
+summary: "Four references into Chapter VIII (pp. 256, 257 ×2, 268), left as XREF comments while ch8 was a placeholder, now link to the existing ch8 targets. Two findings were rejected: on p. 262 the reviewer quoted text that is not in the file, and on p. 275 the finding concerns layout only. Bash was unavailable, so the scan could not be zoomed. None of the decisions depended on reading a glyph."
