@@ -408,9 +408,6 @@
             <md>
                 x = (\bar{A}_{ij})\, x'.
             </md>
-        </p>
-
-        <p>
             Furthermore, the collineation <m>x' = (a_{ij})\, x</m> is represented in line coördinates by the equation
             <md>
                 u' = (A_{ij})\, u.
@@ -515,7 +512,7 @@
 
         <p>
             A complete enumeration of the possible configurations of double points and lines of a collineation can be made by means of a study of the characteristic equation, making use of the theory of elementary divisors.<!-- Original: footnote * --><fn>Cf. Bôcher, <pubtitle>Introduction to Higher Algebra</pubtitle>, Chaps. XX and XXI.</fn>
-            It seems more natural in the present connection to start with the existence of one fixed point (Proposition <m>\mathrm{K}_3</m>) and discuss geometrically the cases that can arise.
+            It seems more natural in the present connection to start with the existence of one fixed point (Proposition <m>\mathrm{K}_3</m><!-- XREF: ch9-sec-88, Proposition K_n -->) and discuss geometrically the cases that can arise.
         </p>
 
         <p>
@@ -951,7 +948,7 @@
             <md xml:id="ch10-eq-97-2">
                 \begin{vmatrix} a_{11} - \rho a_{11} \amp a_{12} - \rho a_{21} \amp a_{13} - \rho a_{31} \\ a_{21} - \rho a_{12} \amp a_{22} - \rho a_{22} \amp a_{23} - \rho a_{32} \\ a_{31} - \rho a_{13} \amp a_{32} - \rho a_{23} \amp a_{33} - \rho a_{33} \end{vmatrix} = 0, \tag{2}
             </md>
-            which is of the third degree and has (under Proposition <m>\mathrm{K}_2</m>) three roots, of which one is 1, and of which the other two may be proper or improper.
+            which is of the third degree and has (under Proposition <m>\mathrm{K}_2</m><!-- XREF: ch9-sec-85, Proposition K_2 -->) three roots, of which one is 1, and of which the other two may be proper or improper.
             Every root of this equation when substituted for <m>\rho</m> in <xref ref="ch10-eq-97-1" text="custom">(1)</xref> renders these equations consistent.
             The coördinates <m>(x_1, x_2, x_3)</m> are then determined by solving two of these.
         </p>
@@ -1009,7 +1006,7 @@
                 a_{11}\,(1 - \rho) \begin{vmatrix} a_{22} - \rho a_{22} \amp a_{23} - \rho a_{32} \\ a_{32} - \rho a_{23} \amp a_{33} - \rho a_{33} \end{vmatrix} = 0. \tag{4}
             </md>
             The roots, other than 1, of this equation clearly correspond to points on <m>[1, 0, 0]</m>.
-            Choosing one of these points (Proposition <m>\mathrm{K}_2</m>) as <m>(0, 0, 1)</m>, we have either <m>a_{23} = a_{32}</m>, which would lead to a polarity, or <m>a_{33} = 0</m>.
+            Choosing one of these points (Proposition <m>\mathrm{K}_2</m><!-- XREF: ch9-sec-85, Proposition K_2 -->) as <m>(0, 0, 1)</m>, we have either <m>a_{23} = a_{32}</m>, which would lead to a polarity, or <m>a_{33} = 0</m>.
             <!-- page 281 (PDF 295) -->
             In the latter case it is evident that <xref ref="ch10-eq-97-4" text="custom">(4)</xref> has a double root if <m>a_{32} = -a_{23}</m>, but that otherwise it has two distinct roots.
             Therefore a correlation in which <m>(1, 0, 0)</m> and <m>[1, 0, 0]</m> correspond doubly, and which is not a polarity, may be reduced to one of the three forms:
@@ -1269,7 +1266,7 @@
         </p>
 
         <p>
-            Now it is readily verified that the latter of these equations may be derived from the equation <xref ref="ch10-eq-99-1" text="custom">(1)</xref> of the conic by applying to the left-hand member of this equation the polar operator
+            Now it is readily verified that the latter of these equations may be derived from the equation <xref ref="ch10-eq-99-1" text="custom">(1)</xref> of the conic by applying to the left-hand member of this equation the <em>polar operator</em>
             <!-- page 285 (PDF 299) -->
             <md>
                 x_1' \frac{\partial}{\partial x_1} + x_2' \frac{\partial}{\partial x_2} + x_3' \frac{\partial}{\partial x_3}
@@ -1325,7 +1322,7 @@
 
         <p>
             The reader will find it a valuable exercise to derive for himself the fundamental properties of polarities synthetically, and thence to develop the theory of conics from von Staudt's definition, at least so far as to show that his definition is equivalent to Steiner's.
-            It may be noted that von Staudt's definition has the advantage over Steiner's of including, without reference to Proposition <m>\mathrm{K}_2</m>, conics consisting entirely of improper points (since there exist polarities which have no proper self-conjugate points).
+            It may be noted that von Staudt's definition has the advantage over Steiner's of including, without reference to Proposition <m>\mathrm{K}_2</m><!-- XREF: ch9-sec-85, Proposition K_2 -->, conics consisting entirely of improper points (since there exist polarities which have no proper self-conjugate points).
             The reader may in this connection refer to the original work of von Staudt, <pubtitle>Die Geometrie der Lage</pubtitle>, Nürnberg (1847); or to the textbook of Enriques, <pubtitle>Vorlesungen über projective Geometrie</pubtitle>, Leipzig (1903).
         </p>
 
@@ -1693,9 +1690,10 @@
             <image source="ch10-figure-102" width="50%">
                 <description>
                     <p>
-                        Two ovals, one inside the other, both touching the horizontal line a = [0 0 1] at the point A = (1 0 0), drawn as a black dot.
-                        They cross again at a second black dot labelled (0 0 1), at the upper right.
-                        A straight line runs from A up through (0 0 1), and a dashed line through (0 0 1) is drawn as a tangent there.
+                        Two overlapping ovals, a rounder one reaching further to the left and a flatter one reaching further to the right, both touching the horizontal line a = [0 0 1] at the point A = (1 0 0), drawn as a black dot.
+                        They cross at a second black dot labelled (0 0 1), above and to the right of A.
+                        A straight line runs from A up through (0 0 1).
+                        A dashed line, passing just above (0 0 1), is the other common tangent: it touches the rounder oval on its top to the left of (0 0 1) and the flatter oval to the right of (0 0 1).
                     </p>
                 </description>
             </image>
