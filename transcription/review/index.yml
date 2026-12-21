@@ -1,0 +1,39 @@
+entry: index
+decisions:
+  - pdf_page: 349
+    where: "Index locators throughout (first example: Abelian group, 67)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Index locators are printed page numbers of the original book, kept as printed text (see the entry's opening comment); they are not printed section, figure or equation references, the only things conventions.md turns into xrefs."
+  - pdf_page: 349
+    where: "Alignment, theorems of, for the plane, 17–20 (locators into placeholder entries)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The locator is a page number of the printed book, not a reference to a section or chapter, so the XREF-comment rule for placeholder entries does not apply."
+  - pdf_page: 351
+    where: "Group, last line of p. 337: 'on line, 68, 209;'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Already covered by an existing comment: the worn mark is read as the semicolon used everywhere else in the index. The sense does not change."
+  - pdf_page: 352
+    where: "p. 338, right column, 'Jackson, D., 282'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "The page shows 'D.. 282'. It is kept as a comma, since a comma follows the initials in every other entry, and a comment now says what the page shows."
+  - pdf_page: 353
+    where: "Multiplication of points, 'is equivalent to Assumption P, 148'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "In an index entry, 'Assumption P' is the text of the heading and is followed by a page locator. It is not a reference in prose, and the page number is the locator; locators are kept as printed text."
+  - pdf_page: 354
+    where: "Project, a figure from a point, 36"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "There is a small stray speck before 'a'. A hyphen there would make no sense. The text is unchanged and a speck comment was added, in the same style as the others in the entry."
+summary: "Six findings were checked against the page images. The two faint marks that had no comment (Jackson 'D..', the speck after 'Project,') now have comments. The xref requests are rejected because index locators are printed page numbers kept as text, and the '209 :' finding was already settled by an existing comment."
