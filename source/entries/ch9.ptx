@@ -213,7 +213,7 @@
                     Suppose the projectivity given on a conic.
                     If the involution which belongs to this projectivity had two proper double points, they would be the intersections of the axis of the projectivity with the conic, and hence the given projectivity would have proper double points.
                     Let <m>\mathsf{S}'</m> be the extended space in which (<m>\mathrm{K}_2</m>) the involution has double points.
-                    There are then two points of <m>\mathsf{S}'</m> in which the axis of the projectivity meets the conic, and these are, by Theorem 20, Chap. VIII<!-- XREF: ch8, Theorem 20 -->, the double points of the given projectivity.
+                    There are then two points of <m>\mathsf{S}'</m> in which the axis of the projectivity meets the conic, and these are, by <xref ref="ch8-theorem-20" text="custom">Theorem 20</xref>, <xref ref="ch8" text="custom">Chap. VIII</xref>, the double points of the given projectivity.
                 </p>
             </proof>
         </theorem>
@@ -254,7 +254,7 @@
         </theorem>
 
         <p>
-            This follows at once from the preceding and Theorem 23, Chap. VIII<!-- XREF: ch8, Theorem 23 -->.
+            This follows at once from the preceding and <xref ref="ch8-theorem-23" text="custom">Theorem 23</xref>, <xref ref="ch8" text="custom">Chap. VIII</xref>.
         </p>
 
         <!-- Original: Corollary (of Theorem 2) -->
@@ -273,7 +273,7 @@
         </p>
 
         <p>
-            We have seen earlier (Theorem 4, Cor., Chap. VIII<!-- XREF: ch8, Theorem 4, Corollary -->) that any two involutions with double points are conjugate.
+            We have seen earlier (<xref ref="ch8-corollary-4" text="custom">Theorem 4, Cor.</xref>, <xref ref="ch8" text="custom">Chap. VIII</xref>) that any two involutions with double points are conjugate.
             Under Proposition <m>\mathrm{K}_2</m> we may remove the restriction and say that <em>any two involutions are conjugate in an extended space dependent on the two involutions.</em>
             If the involutions are on coplanar lines, we have the following:
         </p>
@@ -878,7 +878,7 @@
                         <md>
                             \begin{vmatrix} a_{11} \amp a_{12} \amp a_{22} \\ b_{11} \amp b_{12} \amp b_{22} \\ c_{11} \amp c_{12} \amp c_{22} \end{vmatrix} = 0.
                         </md>
-                        Hence show that the above determinant is a simultaneous invariant of the three forms (cf. Ex. 13, p. 230<!-- XREF: page 230 (PDF 244), Ex. 13, in ch8 -->).
+                        Hence show that the above determinant is a simultaneous invariant of the three forms (cf. <xref ref="ch8-exercise-79-13" text="custom">Ex. 13, p. 230</xref>).
                     </p>
                 </statement>
             </exercise>
