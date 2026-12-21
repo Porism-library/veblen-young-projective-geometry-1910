@@ -2,7 +2,2130 @@
 <!-- Original: IV. Harmonic constructions and the fundamental theorem of projective geometry -->
 <chapter xml:id="ch4" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Harmonic constructions and the fundamental theorem of projective geometry</title>
-    <p>
-        Not yet transcribed (printed pages 79-108).
-    </p>
+    <!-- page 79 (PDF 93) -->
+
+    <!-- Original: § 30 -->
+    <section xml:id="ch4-sec-30">
+        <title>The projectivity of quadrangular sets</title>
+
+        <p>
+            We return now to a more detailed discussion of the notion of quadrangular sets introduced at the end of <xref ref="ch2" text="custom">Chap. II</xref>.
+            We there defined a <em>quadrangular set of points</em> as the section by a transversal of the sides of a complete quadrangle; the plane dual of this figure we call a <em>quadrangular set of lines</em>;<!-- Original: footnote * --><fn>It would be more natural at this stage to call such a set a quadrilateral set of lines; the next theorem, however, justifies the term we have chosen, which has the advantage of uniformity.</fn> it consists of the projection of the vertices of a complete quadrilateral from a point which is in the plane of the quadrilateral, but not on any of its sides; the space dual of a quadrangular set of points we call a <em>quadrangular set of planes</em>; it is the figure formed by the projection from a point of the figure of a quadrangular set of lines.
+            We may now prove the following important theorem:
+        </p>
+
+        <!-- Original: Theorem 1, set in a narrow column at the left of Fig. 33 -->
+        <theorem xml:id="ch4-theorem-1">
+            <statement>
+                <p>
+                    The section by a transversal of a quadrangular set of lines is a quadrangular set of points. (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    By <xref ref="ch2-theorem-3prime" text="custom">Theorem 3′, Chap. II, p. 49</xref>, and the dual of <xref ref="ch2-note-2" text="custom">Note 2, on p. 48</xref>, we may take the transversal <m>l</m> to be one of the sides of a complete quadrilateral the projection of whose vertices from a point <m>P</m> forms the set of lines in question (<xref ref="ch4-figure-33" text="custom">fig. 33</xref>).
+                    Let the remaining three sides of such a quadrilateral be <m>a</m>, <m>b</m>, <m>c</m>.
+                    Let the points <m>bc</m>, <m>ca</m>, and <m>ab</m>
+                    <!-- page 80 (PDF 94) -->
+                    be denoted by <m>A</m>, <m>B</m>, and <m>C</m> respectively.
+                    The sides of the quadrangle <m>PABC</m> meet <m>l</m> in the same points as the lines of the quadrangular set of lines.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 33 -->
+        <figure xml:id="ch4-figure-33">
+            <caption/>
+            <image source="ch4-figure-33" width="55%">
+                <description>
+                    <p>
+                        A complete quadrilateral with sides a, b, c and l, and a point P below it.
+                        The sides a, b, c meet in the points C (on a and b), A (on b and c) and B (on a and c), drawn as small circles; l is a horizontal line lower down.
+                        Each of the sides a, b, c crosses l, and dashed lines from P run up to these three points of l and on through C, B and A to the vertices, meeting l in three further points between them.
+                        A further dashed line runs from P far to the left.
+                        The point P, at the bottom right, is a black dot.
+                        The printed label Fig. 33 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Corollary (of Theorem 1) -->
+        <corollary xml:id="ch4-corollary-1">
+            <statement>
+                <p>
+                    A set of collinear points which is projective with a quadrangular set is a quadrangular set. (A, E)
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Theorem 1' -->
+        <theorem xml:id="ch4-theorem-1prime">
+            <statement>
+                <p>
+                    The projection from a point of a quadrangular set of points is a quadrangular set of lines. (A, E)
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This is the plane dual of the preceding; the space dual is:
+        </p>
+
+        <!-- Original: Theorem 1'' -->
+        <theorem xml:id="ch4-theorem-1second">
+            <statement>
+                <p>
+                    The section by a plane of a quadrangular set of planes is a quadrangular set of lines. (A, E)
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Corollary (of Theorem 1'') -->
+        <corollary xml:id="ch4-corollary-1second">
+            <statement>
+                <p>
+                    If a set of elements of a primitive one-dimensional form is projective with a quadrangular set, it is itself a quadrangular set. (A, E)
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 31 -->
+    <section xml:id="ch4-sec-31">
+        <title>Harmonic sets</title>
+
+        <!-- Original: unnumbered Definition, run in after the section heading, page 80 (PDF 94) -->
+        <definition xml:id="ch4-definition-harmonic-set">
+            <statement>
+                <p>
+                    A quadrangular set <m>\mathsf{Q}(123,\, 124)</m> is called a <em>harmonic set</em> and is denoted by <m>\mathsf{H}(12,\, 34)</m>.
+                    The elements 3, 4 are called <em>harmonic conjugates with respect to the elements</em> 1, 2; and 3 (or 4) is called the <em>harmonic conjugate of</em> 4 (<em>or</em> 3) <em>with respect to</em> 1 <em>and</em> 2.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            From this definition we see that in a harmonic set of points <m>\mathsf{H}(AC,\, BD)</m>, the points <m>A</m> and <m>C</m> are diagonal points of a complete quadrangle, while the points <m>B</m> and <m>D</m> are the intersections of the remaining two opposite sides of the quadrangle with the line <m>AC</m> (<xref ref="ch4-figure-34" text="custom">fig. 34</xref>).
+            Likewise, in a harmonic set of lines <m>\mathsf{H}(ac,\, bd)</m>, the lines <m>a</m> and <m>c</m> are two diagonal lines of a complete quadrilateral, while the
+            <!-- page 81 (PDF 95) -->
+            lines <m>b</m> and <m>d</m> are the lines joining the remaining pair of opposite vertices of the quadrilateral to the point of intersection <m>ac</m> of the lines <m>a</m> and <m>c</m> (<xref ref="ch4-figure-35" text="custom">fig. 35</xref>).
+            A harmonic set of planes is the space dual of a harmonic set of points, and is therefore the projection from a point of a harmonic set of lines.
+        </p>
+
+        <!-- Original: Figs. 34 and 35, printed side by side on page 80 (PDF 94) -->
+        <figure xml:id="ch4-figure-34">
+            <caption/>
+            <image source="ch4-figure-34" width="45%">
+                <description>
+                    <p>
+                        A complete quadrangle and a harmonic set of points A, B, C, D on one line.
+                        The points A, at the bottom left, B, C and D, at the top right, are black dots on a line rising to the right.
+                        The quadrangle's four vertices are small circles: two on a vertical line through A, one above the other at the upper left, and two further to the right.
+                        Its sides meet in A and in C, which are diagonal points; the remaining two opposite sides meet the line A C in B and in D.
+                        The printed label Fig. 34 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <figure xml:id="ch4-figure-35">
+            <caption/>
+            <image source="ch4-figure-35" width="45%">
+                <description>
+                    <p>
+                        A complete quadrilateral and a harmonic set of lines a, b, c, d through one point.
+                        A large triangle has its apex, a black dot, at the top; a horizontal line forms its base, and a further line crosses the figure, so that four lines make the quadrilateral, whose vertices are drawn as small circles.
+                        Four lines through the apex are labelled a, b, c, d from left to right; a and c are diagonal lines of the quadrilateral, and b and d join the apex, the intersection of a and c, to the remaining pair of opposite vertices.
+                        The printed label Fig. 35 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Printed in small type. -->
+        <p>
+            In case the diagonal points of a complete quadrangle are collinear, any three points of a line form a harmonic set and any point is its own harmonic conjugate with regard to any two points collinear with it.
+            Theorems on harmonic sets are therefore trivial in those spaces for which <xref ref="ch2-assumption-H0" text="custom">Assumption <m>\mathrm{H}_0</m></xref> is not true.
+            We shall therefore base our reasoning, in this and the following two sections, on Assumption <m>\mathrm{H}_0</m>; though most of the theorems are obviously true also in case <m>\mathrm{H}_0</m> is false.
+            This is why some of the theorems are labeled as dependent on Assumptions A and E, whereas the proofs given involve <m>\mathrm{H}_0</m> also.
+            <!-- In this small-type paragraph the letters H_0, A and E are printed italic; they are set here as the book sets the names of assumptions elsewhere. -->
+        </p>
+
+        <p>
+            The <xref ref="ch2-corollary-3" text="custom">corollary of Theorem 3, Chap. II</xref>, when applied to harmonic sets yields the following:
+        </p>
+
+        <!-- Original: Theorem 2 -->
+        <theorem xml:id="ch4-theorem-2">
+            <statement>
+                <p>
+                    The harmonic conjugate of an element with respect to two other elements of a one-dimensional primitive form is a unique element of the form. (A, E)
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            <xref ref="ch4-theorem-1"/> applied to the special case of harmonic sets gives
+        </p>
+
+        <!-- Original: Theorem 3 -->
+        <theorem xml:id="ch4-theorem-3">
+            <statement>
+                <p>
+                    Any section or projection of a harmonic set is a harmonic set. (A, E)
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Corollary (of Theorem 3) -->
+        <corollary xml:id="ch4-corollary-3">
+            <statement>
+                <p>
+                    If a set of four elements of any one-dimensional primitive form is projective with a harmonic set, it is itself a harmonic set. (A, E)
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Theorem 4 -->
+        <theorem xml:id="ch4-theorem-4">
+            <statement>
+                <p>
+                    If 1 and 2 are harmonic conjugates with respect to 3 and 4, 3 and 4 are harmonic conjugates with respect to 1 and 2. (A, E, <m>\mathrm{H}_0</m>)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    By Theorem 2, Chap. III<!-- XREF: ch3, Theorem 2 -->, there exists a projectivity
+                    <md>
+                        1234 \barwedge 3412.
+                    </md>
+                    But by hypothesis we have <m>\mathsf{H}(34,\, 12)</m>.
+                    Hence by the <xref ref="ch4-corollary-3" text="custom">corollary of Theorem 3</xref> we have <m>\mathsf{H}(12,\, 34)</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <p>
+            By virtue of this theorem the pairs 1, 2 and 3, 4 in the expression <m>\mathsf{H}(12,\, 34)</m> play the same rôle and may be interchanged.<!-- Original: footnote * --><fn>The corresponding theorem for the more general expression <m>\mathsf{Q}(123,\, 456)</m> cannot be derived without the use of an additional assumption (cf. <xref ref="ch4-theorem-24" text="custom">Theorem 24, Chap. IV</xref>).</fn>
+        </p>
+
+        <!-- page 82 (PDF 96) -->
+        <!-- Original: Theorem 5 -->
+        <theorem xml:id="ch4-theorem-5">
+            <statement>
+                <p>
+                    Given two harmonic sets <m>\mathsf{H}(12,\, 34)</m> and <m>\mathsf{H}(1'2',\, 3'4')</m>, there exists a projectivity such that <m>1234 \barwedge 1'2'3'4'</m>. (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Any projectivity <m>123 \barwedge 1'2'3'</m> (Theorem 1, Chap. III<!-- XREF: ch3, Theorem 1 -->) must transform 4 into <m>4'</m> by virtue of <xref ref="ch4-corollary-3" text="custom">Theorem 3, Cor.</xref>, and the fact that the harmonic conjugate of 3 with respect to 1 and 2 is unique (<xref ref="ch4-theorem-2"/>).
+                    This is the converse of <xref ref="ch4-corollary-3" text="custom">Theorem 3, Cor.</xref>
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Corollary 1 (of Theorem 5) -->
+        <corollary xml:id="ch4-corollary-5-1">
+            <statement>
+                <p>
+                    If <m>\mathsf{H}(12,\, 34)</m> and <m>\mathsf{H}(12',\, 3'4')</m> are two harmonic sets of different one-dimensional forms having the element 1 in common, we have <m>1234 \doublebarwedge 12'3'4'</m>. (A, E)
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            For under the hypotheses of the corollary the projectivity <m>123 \barwedge 1'2'3'</m> of the preceding proof may be replaced by the perspectivity <m>123 \doublebarwedge 12'3'</m>.
+        </p>
+
+        <!-- Original: Corollary 2 (of Theorem 5) -->
+        <corollary xml:id="ch4-corollary-5-2">
+            <statement>
+                <p>
+                    If <m>\mathsf{H}(12,\, 34)</m> is a harmonic set, there exists a projectivity <m>1234 \barwedge 1243</m>. (A, E)
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            This follows directly from the last theorem and the evident fact that if <m>\mathsf{H}(12,\, 34)</m> we have also <m>\mathsf{H}(12,\, 43)</m>.
+            The converse of this corollary is likewise valid; the proof, however, is given later in this chapter (cf. <xref ref="ch4-corollary-27-5" text="custom">Theorem 27, Cor. 5</xref>).
+        </p>
+
+        <p>
+            We see as a result of the last corollary and Theorem 2, Chap. III<!-- XREF: ch3, Theorem 2 -->, that if we have <m>\mathsf{H}(12,\, 34)</m>, there exist projectivities which will transform 1234 into any one of the eight permutations
+            <md>
+                1234, \quad 1243, \quad 2134, \quad 2143, \quad 3412, \quad 3421, \quad 4312, \quad 4321.
+            </md>
+            <!-- Original: footnote * on the last permutation of the display; PreTeXt allows no footnote in a display, so it hangs on the end of the next sentence. -->
+            In other words, if we have <m>\mathsf{H}(12,\, 34)</m>, we have likewise <m>\mathsf{H}(12,\, 43)</m>, <m>\mathsf{H}(21,\, 34)</m>, <m>\mathsf{H}(21,\, 43)</m>, <m>\mathsf{H}(34,\, 12)</m>, <m>\mathsf{H}(34,\, 21)</m>, <m>\mathsf{H}(43,\, 12)</m>, <m>\mathsf{H}(43,\, 21)</m>.<!-- Original: footnote * (printed on the display above) --><fn>These transformations form the so-called <em>eight-group</em>.</fn>
+        </p>
+
+        <!-- Original: Theorem 6 -->
+        <theorem xml:id="ch4-theorem-6">
+            <statement>
+                <p>
+                    The two sides of a complete quadrangle which meet in a diagonal point are harmonic conjugates with respect to the two sides of the diagonal triangle which meet in this point. (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    The four sides of the complete quadrangle which do not pass through the diagonal point in question form a quadrilateral which defines the set of four lines mentioned as harmonic in the way indicated (<xref ref="ch4-figure-36" text="custom">fig. 36</xref>).
+                </p>
+            </proof>
+        </theorem>
+
+        <p>
+            It is sometimes convenient to speak of a pair of elements of a form as harmonic with a pair of elements of a form of different kind.
+            For example, we may say that two points are harmonic with two lines in a plane with the points, if the points determine two
+            <!-- page 83 (PDF 97) -->
+            lines through the intersection of the given lines which are harmonic with the latter; or, what is the same thing, if the line joining the points meets the lines in two points harmonic with the given points.
+            With this understanding we may restate the last theorem as follows: <em>The sides of a complete quadrangle which meet in a diagonal point are harmonic with the other two diagonal points.</em>
+            In like manner, we may say that two points are harmonic with two planes, if the line joining the points meets the planes in a pair of points harmonic with the given points; and a pair of lines is harmonic with a pair of planes, if they intersect on the intersection of the two planes, and if they determine with this intersection two planes harmonic with the given planes.
+        </p>
+
+        <!-- Original: Fig. 36, set at the right of the paragraph above -->
+        <figure xml:id="ch4-figure-36">
+            <caption/>
+            <image source="ch4-figure-36" width="40%">
+                <description>
+                    <p>
+                        A complete quadrangle with vertices P sub 1, P sub 2, P sub 3, P sub 4, drawn as small circles: P sub 3 at the top, P sub 2 on the left, P sub 4 on the right, and P sub 1 in the middle, below the line P sub 2 P sub 4.
+                        The six sides are drawn, and so are lines through the diagonal points; one diagonal point, D sub 1, is at the bottom right, where the sides P sub 3 P sub 4 and P sub 2 P sub 1 meet.
+                        Further small circles mark where the line through P sub 3 and P sub 1 crosses P sub 2 P sub 4, and a diagonal point at the lower left.
+                        The printed label Fig. 36 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <exercises xml:id="ch4-exercises-31">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch4-exercise-31-1">
+                <statement>
+                    <p>
+                        Prove <xref ref="ch4-theorem-4"/> directly from a figure without using Theorem 2, Chap. III<!-- XREF: ch3, Theorem 2 -->.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch4-exercise-31-2">
+                <statement>
+                    <p>
+                        Prove <xref ref="ch4-corollary-5-2" text="custom">Theorem 5, Cor. 2</xref>, directly from a figure.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch4-exercise-31-3">
+                <statement>
+                    <p>
+                        Through a given point in a plane construct a line which passes through the point of intersection of two given lines in the plane, without making use of the latter point.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch4-exercise-31-4">
+                <statement>
+                    <p>
+                        A line meets the sides of a triangle <m>ABC</m> in the points <m>A_1</m>, <m>B_1</m>, <m>C_1</m>, and the harmonic conjugates <m>A_2</m>, <m>B_2</m>, <m>C_2</m> of these points with respect to the two vertices on the same side are determined, so that we have <m>\mathsf{H}(AB,\, C_1C_2)</m>, <m>\mathsf{H}(BC,\, A_1A_2)</m>, and <m>\mathsf{H}(CA,\, B_1B_2)</m>.
+                        Show that <m>A_1</m>, <m>B_2</m>, <m>C_2</m>; <m>B_1</m>, <m>C_2</m>, <m>A_2</m>; <m>C_1</m>, <m>A_2</m>, <m>B_2</m> are collinear; that <m>AA_2</m>, <m>BB_2</m>, <m>CC_2</m> are concurrent; and that <m>AA_2</m>, <m>BB_1</m>, <m>CC_1</m>; <m>AA_1</m>, <m>BB_2</m>, <m>CC_1</m>; <m>AA_1</m>, <m>BB_1</m>, <m>CC_2</m> are also concurrent.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 5 -->
+            <exercise xml:id="ch4-exercise-31-5">
+                <statement>
+                    <p>
+                        If each of two sides <m>AB</m>, <m>BC</m> of a triangle <m>ABC</m> meets a pair of opposite edges of a tetrahedron in two points which are harmonic conjugates with respect to <m>A</m>, <m>B</m> and <m>B</m>, <m>C</m> respectively, the third side <m>CA</m> will meet the third pair of opposite edges in two points which are harmonic conjugates with respect to <m>C</m>, <m>A</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 6 -->
+            <exercise xml:id="ch4-exercise-31-6">
+                <statement>
+                    <p>
+                        <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> are the vertices of a quadrangle the sides of which meet a given transversal <m>l</m> in the six points <m>P_1</m>, <m>P_2</m>, <m>P_3</m>, <m>P_4</m>, <m>P_5</m>, <m>P_6</m>; the harmonic conjugate of each of these points with respect to the two corresponding vertices of the
+                        <!-- page 84 (PDF 98) -->
+                        quadrangle is constructed and these six points are denoted by <m>P_1'</m>, <m>P_2'</m>, <m>P_3'</m>, <m>P_4'</m>, <m>P_5'</m>, <m>P_6'</m> respectively.
+                        The three lines joining the pairs of the latter points which lie on opposite sides of the quadrangle meet in a point <m>P</m>, which is the harmonic conjugate of each of the points in which these three lines meet <m>l</m> with respect to the pairs of points <m>P'</m> defining the lines.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 7 -->
+            <exercise xml:id="ch4-exercise-31-7">
+                <statement>
+                    <p>
+                        Defining the polar line of a point with respect to a pair of lines as the harmonic conjugate line of the point with regard to the pair of lines, prove that the three polar lines of a point as to the pairs of lines of a triangle form a triangle (called the cogredient triangle) perspective to the given triangle.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 8 -->
+            <exercise xml:id="ch4-exercise-31-8">
+                <statement>
+                    <p>
+                        Show that the polar line defined in <xref ref="ch4-exercise-31-7" text="custom">Ex. 7</xref> is the same as the polar line defined in <xref ref="ch2-exercise-20-3" text="custom">Ex. 3, p. 52</xref>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 9 -->
+            <exercise xml:id="ch4-exercise-31-9">
+                <statement>
+                    <p>
+                        Show that any line through a point <m>O</m> and meeting two intersecting lines <m>l</m>, <m>l'</m> meets the polar of <m>O</m> with respect to <m>l</m>, <m>l'</m> in a point which is the harmonic conjugate of <m>O</m> with respect to the points in which the line through <m>O</m> meets <m>l</m>, <m>l'</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 10 -->
+            <exercise xml:id="ch4-exercise-31-10">
+                <statement>
+                    <p>
+                        The axis of perspectivity of a triangle and its cogredient triangle is the polar line (cf. p. 46<!-- XREF: page 46 (PDF 60), the footnote in ch2-sec-18 defining the polar of a point with respect to a triangle -->) of the triangle as to the given point.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 11 -->
+            <exercise xml:id="ch4-exercise-31-11">
+                <statement>
+                    <p>
+                        If two triangles are perspective, the two polar lines of a point on their axis of perspectivity meet on the axis of perspectivity.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 12 -->
+            <exercise xml:id="ch4-exercise-31-12">
+                <statement>
+                    <p>
+                        If the lines joining corresponding vertices of two <m>n</m>-lines meet in a point, the points of intersection of corresponding sides meet on a line.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 13 -->
+            <exercise xml:id="ch4-exercise-31-13">
+                <statement>
+                    <p>
+                        (Generalization of Exs. <xref ref="ch4-exercise-31-7" text="custom">7</xref>, <xref ref="ch4-exercise-31-10" text="custom">10</xref>.)
+                        The <m>n</m> polar lines of a point <m>P</m> as to the <m>n</m> <m>(n - 1)</m>-lines of an <m>n</m>-line in a plane form an <m>n</m>-line (the cogredient <m>n</m>-line) whose sides meet the corresponding sides of the given <m>n</m>-line in the points of a line <m>p</m>.
+                        The line <m>p</m> is called the polar of <m>P</m> as to the <m>n</m>-line.<!-- Original: footnote * --><fn>This is a definition by induction of the polar line of a point with respect to an <m>n</m>-line.</fn>
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 14 -->
+            <exercise xml:id="ch4-exercise-31-14">
+                <statement>
+                    <p>
+                        (Generalization of <xref ref="ch4-exercise-31-11" text="custom">Ex. 11</xref>.)
+                        If two <m>n</m>-lines are perspective, the two polar lines of a point on their axis of perspectivity meet on this axis.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 15 -->
+            <exercise xml:id="ch4-exercise-31-15">
+                <statement>
+                    <p>
+                        Obtain the plane duals of the last two problems.
+                        Generalize them to three- and <m>n</m>-dimensional space.
+                        These theorems are fundamental for the construction of polars of algebraic curves and surfaces of the <m>n</m>-th degree.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 32 -->
+    <section xml:id="ch4-sec-32">
+        <title>Nets of rationality on a line</title>
+
+        <!-- Original: unnumbered Definition, run in after the section heading, page 84 (PDF 98) -->
+        <definition xml:id="ch4-definition-linear-net">
+            <statement>
+                <p>
+                    A point <m>P</m> of a line is said to be <em>harmonically related to three given distinct points <m>A</m>, <m>B</m>, <m>C</m></em> of the line, provided <m>P</m> is one of a sequence of points <m>A, B, C, H_1, H_2, H_3, \cdots</m> of the line, finite in number, such that <m>H_1</m> is the harmonic conjugate of one of the points <m>A</m>, <m>B</m>, <m>C</m> with respect to the other two, and such that every other point <m>H_i</m> is harmonic with three of the set <m>A, B, C, H_1, H_2, \cdots, H_{i-1}</m>.
+                    The class of all points harmonically related to three distinct points <m>A</m>, <m>B</m>, <m>C</m> on a line is called the <em>one-dimensional net of rationality</em> defined by <m>A</m>, <m>B</m>, <m>C</m>; it is denoted by <m>\mathsf{R}(ABC)</m>.
+                    A net of rationality on a line is also called a <em>linear net</em>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- page 85 (PDF 99) -->
+        <!-- Original: Theorem 7 -->
+        <theorem xml:id="ch4-theorem-7">
+            <statement>
+                <p>
+                    If <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> and <m>A'</m>, <m>B'</m>, <m>C'</m>, <m>D'</m> are respectively points of two lines such that <m>ABCD \barwedge A'B'C'D'</m>, and if <m>D</m> is harmonically related to <m>A</m>, <m>B</m>, <m>C</m>, then <m>D'</m> is harmonically related to <m>A'</m>, <m>B'</m>, <m>C'</m>. (A, E)
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This follows directly from the fact that the projectivity of the theorem makes the set of points <m>H_j</m> which defines <m>D</m> as harmonically related to <m>A</m>, <m>B</m>, <m>C</m> projective with a set of points <m>H_j'</m> such that every harmonic set of points of the sequence <m>A, B, C, H_1, H_2, \cdots, D</m> is homologous with a harmonic set of the sequence <m>A', B', C', H_1', H_2', \cdots, D'</m> (<xref ref="ch4-corollary-3" text="custom">Theorem 3, Cor.</xref>).
+        </p>
+
+        <!-- Original: Corollary (of Theorem 7); no assumptions printed -->
+        <corollary xml:id="ch4-corollary-7">
+            <statement>
+                <p>
+                    If a class of points on a line is projective with a net of rationality on a line, it is itself a net of rationality.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Theorem 8 -->
+        <theorem xml:id="ch4-theorem-8">
+            <statement>
+                <p>
+                    If <m>K</m>, <m>L</m>, <m>M</m> are three distinct points of <m>\mathsf{R}(ABC)</m>, <m>A</m>, <m>B</m>, <m>C</m> are points of <m>\mathsf{R}(KLM)</m>. (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    From the projectivity <m>ABCK \barwedge BAKC</m> follows, by <xref ref="ch4-theorem-7"/>, that <m>C</m> is a point of <m>\mathsf{R}(ABK)</m>.
+                    Hence all points harmonically related to <m>A</m>, <m>B</m>, <m>C</m> are, by definition, harmonically related to <m>A</m>, <m>B</m>, <m>K</m>.
+                    Since <m>K</m> is, by hypothesis, in the net <m>\mathsf{R}(ABC)</m>, the definition also requires that all points of <m>\mathsf{R}(ABK)</m> shall be points of <m>\mathsf{R}(ABC)</m>.
+                    Hence the nets <m>\mathsf{R}(ABC)</m> and <m>\mathsf{R}(ABK)</m> are identical; and so <m>\mathsf{R}(ABC) = \mathsf{R}(ABK) = \mathsf{R}(AMK) = \mathsf{R}(KLM)</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Corollary (of Theorem 8); no assumptions printed -->
+        <corollary xml:id="ch4-corollary-8">
+            <statement>
+                <p>
+                    A net of rationality on a line is determined by any distinct three of its points.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Theorem 9 -->
+        <theorem xml:id="ch4-theorem-9">
+            <statement>
+                <p>
+                    If all but one of the six (or five, or four) points of a quadrangular set are points of the same net of rationality <m>\mathsf{R}</m>, this one point is also a point of <m>\mathsf{R}</m>. (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let the sides of the quadrangle <m>PQRS</m> (<xref ref="ch4-figure-37" text="custom">fig. 37</xref>) meet the line <m>l</m> as indicated in the points <m>A</m>, <m>A_1</m>; <m>B</m>, <m>B_1</m>; <m>C</m>, <m>C_1</m>, so that <m>B \neq B_1</m>; and suppose that the first five of these are points of a net of rationality
+                    <md>
+                        \mathsf{R} = \mathsf{R}(AA_1B_1) = \mathsf{R}(BCB_1) = \cdots.
+                    </md>
+                    We must prove that <m>C_1</m> is a point of <m>\mathsf{R}</m>.
+                    Let the pair of lines <m>RS</m> and <m>PQ</m> meet in <m>B'</m>.
+                    We then have
+                    <md>
+                        BCB_1A \overset{S}{\doublebarwedge} BQB'P \overset{R}{\doublebarwedge} BA_1B_1C_1.
+                    </md>
+                    Since <m>A</m> is in <m>\mathsf{R}(BCB_1)</m>, it follows from this projectivity, in view of <xref ref="ch4-theorem-7"/>, that <m>C_1</m> is in <m>\mathsf{R}(BA_1B_1) = \mathsf{R}</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: unnumbered Definition, page 85 (PDF 99) -->
+        <definition xml:id="ch4-definition-quadrangularly-related">
+            <statement>
+                <p>
+                    A point <m>P</m> of a line is said to be <em>quadrangularly related to three given distinct points <m>A</m>, <m>B</m>, <m>C</m></em> of the line, provided
+                    <!-- page 86 (PDF 100) -->
+                    <m>P</m> is one of a sequence of points <m>A, B, C, H_1, H_2, H_3, \cdots</m> of the line, finite in number, such that <m>H_1</m> is the harmonic conjugate of one of the points <m>A</m>, <m>B</m>, <m>C</m> with respect to the other two, and such that every other point <m>H_i</m> is one of a quadrangular set of which the other five belong to the set <m>A, B, C, H_1, H_2, \cdots, H_{i-1}</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: Fig. 37 -->
+        <figure xml:id="ch4-figure-37">
+            <caption/>
+            <image source="ch4-figure-37" width="90%">
+                <description>
+                    <p>
+                        A complete quadrangle P Q R S and the line l that meets its sides.
+                        P is at the top, Q to its lower right, S and R below between them; all points are small circles.
+                        The line l rises slightly to the right and carries, from left to right, the points C, A, A sub 1, C sub 1, B sub 1 and B, in which the six sides of the quadrangle meet it.
+                        A horizontal line below l passes through X, at the far left, A prime and B prime, at the far right; X is where l meets this line, A prime is on the side through P and S, and B prime is where the sides R S and P Q meet.
+                        The printed label Fig. 37 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Corollary (after the Definition of quadrangularly related points) -->
+        <corollary xml:id="ch4-corollary-9">
+            <statement>
+                <p>
+                    The class of all points quadrangularly related to three distinct collinear points <m>A</m>, <m>B</m>, <m>C</m> is <m>\mathsf{R}(ABC)</m>. (A, E)
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Printed in small type. -->
+        <p>
+            From the last corollary it is plain that <m>\mathsf{R}(ABC)</m> consists of all points that can be constructed from <m>A</m>, <m>B</m>, <m>C</m> by means of points and lines alone; that is to say, all points whose existence can be inferred from Assumptions A, E, <m>\mathrm{H}_0</m>.
+            The existence or nonexistence of further points on the line <m>ABC</m> is undetermined as yet.
+            The analogous class of points in a plane is the system of all points constructible, by means of points and lines, out of four points <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>, no three of which are collinear.
+            This class of points is studied by an indirect method in the next section.
+        </p>
+    </section>
+
+    <!-- Original: § 33 -->
+    <section xml:id="ch4-sec-33">
+        <title>Nets of rationality in the plane</title>
+
+        <!-- Original: unnumbered Definition, run in after the section heading, page 86 (PDF 100) -->
+        <definition xml:id="ch4-definition-planar-net">
+            <statement>
+                <p>
+                    A point is said to be <em>rationally related</em> to two noncollinear nets of rationality <m>\mathsf{R}_1</m>, <m>\mathsf{R}_2</m> having a point in common, provided it is the intersection of two lines each of which joins a point of <m>\mathsf{R}_1</m> to a distinct point of <m>\mathsf{R}_2</m>.
+                    A line is said to be <em>rationally related</em> to <m>\mathsf{R}_1</m> and <m>\mathsf{R}_2</m>, provided it joins two points that are rationally related to them.
+                    The set of all points and lines rationally related to <m>\mathsf{R}_1</m>, <m>\mathsf{R}_2</m> is called the <em>net of rationality in a plane</em> (<em>or of two dimensions</em>) determined by <m>\mathsf{R}_1</m>, <m>\mathsf{R}_2</m>; it is also called the <em>planar net</em> defined by <m>\mathsf{R}_1</m>, <m>\mathsf{R}_2</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            From this definition it follows directly that all the points of <m>\mathsf{R}_1</m> and <m>\mathsf{R}_2</m> are points of the planar net defined by <m>\mathsf{R}_1</m>, <m>\mathsf{R}_2</m>.
+        </p>
+
+        <!-- page 87 (PDF 101) -->
+        <!-- Original: Theorem 10 -->
+        <theorem xml:id="ch4-theorem-10">
+            <statement>
+                <p>
+                    Any line of the planar net <m>\mathsf{R}^2</m> defined by <m>\mathsf{R}_1</m>, <m>\mathsf{R}_2</m> meets <m>\mathsf{R}_1</m> and <m>\mathsf{R}_2</m>. (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    We prove first that if a line of the planar net <m>\mathsf{R}^2</m> meets <m>\mathsf{R}_1</m>, it meets <m>\mathsf{R}_2</m>.
+                    Suppose a line <m>l</m> meets <m>\mathsf{R}_1</m> in <m>A_1</m>; it then contains a second point <m>P</m> of <m>\mathsf{R}^2</m>.
+                    By definition, through <m>P</m> pass two lines, each of which joins a point of <m>\mathsf{R}_1</m> to a distinct point of <m>\mathsf{R}_2</m>.
+                    If <m>l</m> is one of these lines, the proposition is proved; if these lines are distinct from <m>l</m>, let them meet <m>\mathsf{R}_1</m> and <m>\mathsf{R}_2</m> respectively in the points <m>B_1</m>, <m>B_2</m> and <m>P_1</m>, <m>P_2</m> (<xref ref="ch4-figure-38" text="custom">fig. 38</xref>).
+                    If <m>O</m> is the common point of <m>\mathsf{R}_1</m>, <m>\mathsf{R}_2</m>, we then have
+                    <md>
+                        OA_1B_1P_1 \overset{P}{\doublebarwedge} OA_2B_2P_2,
+                    </md>
+                    where <m>A_2</m> is the point in which <m>l</m> meets the line of <m>\mathsf{R}_2</m>.
+                    Hence <m>A_2</m> is a point of <m>\mathsf{R}_2</m> (<xref ref="ch4-theorem-7"/>).
+                </p>
+
+                <p>
+                    Now let <m>l</m> be any line of the net <m>\mathsf{R}^2</m>, and let <m>P</m>, <m>Q</m> be two points of the net and on <m>l</m> (def.).
+                    If one of these points is a point of <m>\mathsf{R}_1</m> or <m>\mathsf{R}_2</m>, the theorem is proved by the case just considered.
+                    If not, two lines, each joining a point of <m>\mathsf{R}_1</m> to a distinct point of <m>\mathsf{R}_2</m>, pass through <m>P</m>; let them meet <m>\mathsf{R}_1</m> in <m>A_1</m>, <m>B_1</m>, and <m>\mathsf{R}_2</m> in <m>A_2</m>, <m>B_2</m> respectively (<xref ref="ch4-figure-38" text="custom">fig. 38</xref>).
+                    Let the lines <m>QA_1</m> and <m>QB_1</m> meet <m>\mathsf{R}_2</m> in <m>A_2'</m> and <m>B_2'</m> respectively (first case).
+                    Then if <m>l</m> meets the lines of <m>\mathsf{R}_1</m> and <m>\mathsf{R}_2</m> in <m>P_1</m> and <m>P_2</m> respectively, the quadrangle <m>PQA_1B_1</m> gives rise to the quadrangular set <m>\mathsf{Q}(P_2A_2B_2,\, OB_2'A_2')</m> of which five points are points of <m>\mathsf{R}_2</m>; hence <m>P_2</m> is a point of <m>\mathsf{R}_2</m> (<xref ref="ch4-theorem-9"/>).
+                    <m>P_1</m> is then a point of <m>\mathsf{R}_1</m> by the first case of this proof.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 38, printed in the middle of the proof of Theorem 10 -->
+        <figure xml:id="ch4-figure-38">
+            <caption/>
+            <image source="ch4-figure-38" width="90%">
+                <description>
+                    <p>
+                        Two lines meeting at O, at the far left: a horizontal line, the line of R sub 2, and a line rising slightly to the right, the line of R sub 1.
+                        Above them are the points P, at the top, and Q, below and to the right of P, both black dots.
+                        On the rising line are A sub 1, B sub 1 and P sub 1, and on the horizontal line, from left to right, A sub 2 prime, A sub 2, B sub 2 prime, B sub 2 and P sub 2, all small circles.
+                        Lines join P to A sub 1 and A sub 2, and to B sub 1 and B sub 2; lines join Q to A sub 1 and A sub 2 prime, and to B sub 1 and B sub 2 prime; the line P Q passes through P sub 1 and P sub 2.
+                        The printed label Fig. 38 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Theorem 11 -->
+        <theorem xml:id="ch4-theorem-11">
+            <statement>
+                <p>
+                    The intersection of any two lines of a planar net is a point of the planar net. (A, E)
+                </p>
+            </statement>
+            <proof>
+                <!-- page 88 (PDF 102) -->
+                <p>
+                    This follows directly from the definition and the last theorem, except when one of the lines passes through <m>O</m>, the point common to the two linear nets <m>\mathsf{R}_1</m>, <m>\mathsf{R}_2</m> defining the planar net.
+                    In the latter case let the two lines of the planar net be <m>l_1</m>, <m>l_2</m> and suppose <m>l_2</m> passes through <m>O</m>, while <m>l_1</m> meets <m>\mathsf{R}_1</m>, <m>\mathsf{R}_2</m> in <m>A_1</m>, <m>A_2</m> respectively (<xref ref="ch4-figure-39" text="custom">fig. 39</xref>).
+                    If the point of intersection <m>P</m> of <m>l_1l_2</m> were not a point of the planar net, <m>l_2</m> would, by definition, contain a point <m>Q</m> of the planar net, distinct from <m>O</m> and <m>P</m>.
+                    The lines <m>QA_1</m> and <m>QA_2</m> would meet <m>\mathsf{R}_2</m> and <m>\mathsf{R}_1</m> in two points <m>B_2</m> and <m>B_1</m> respectively.
+                    The point <m>C_2</m> in which the line <m>PB_1</m> met the line of <m>\mathsf{R}_2</m> would then be the harmonic conjugate of <m>B_2</m> with respect to <m>O</m> and <m>A_2</m> (through the quadrangle <m>PQA_1B_1</m>); <m>C_2</m> would therefore be a point of <m>\mathsf{R}_2</m>, and hence <m>P</m> would be a point of the planar net, being the intersection of the lines <m>A_1A_2</m> and <m>B_1C_2</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 39, set at the left of the proof of Theorem 11 -->
+        <figure xml:id="ch4-figure-39">
+            <caption/>
+            <image source="ch4-figure-39" width="60%">
+                <description>
+                    <p>
+                        A horizontal line, the line of R sub 2, carries from left to right the points O, C sub 2, A sub 2 and B sub 2, drawn as small circles.
+                        From O a line l sub 2 rises to the upper right and carries the points Q and, above it, P, both black dots.
+                        A second line through O rises gently to the right, the line of R sub 1, and carries B sub 1 and A sub 1.
+                        The line l sub 1 runs from P down through A sub 1 to A sub 2; lines join Q to A sub 1 and on to B sub 2, Q to B sub 1 and on to A sub 2, and P to B sub 1 and on to C sub 2.
+                        The printed label Fig. 39 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Theorem 12 -->
+        <theorem xml:id="ch4-theorem-12">
+            <statement>
+                <p>
+                    The points of a planar net <m>\mathsf{R}^2</m> on a line of the planar net form a linear net. (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let the planar net be defined by the linear nets <m>\mathsf{R}_1</m>, <m>\mathsf{R}_2</m> and let <m>l</m> be any line of the planar net.
+                    Let <m>P</m> be any point of the planar net not on <m>l</m> or <m>\mathsf{R}_1</m> or <m>\mathsf{R}_2</m>.
+                    The lines joining <m>P</m> to the points of <m>\mathsf{R}^2</m> on <m>l</m> meet <m>\mathsf{R}_1</m> and <m>\mathsf{R}_2</m> by Theorems <xref ref="ch4-theorem-10" text="global"/> and <xref ref="ch4-theorem-11" text="global"/>.
+                    Hence <m>P</m> is the center of a perspectivity which makes the points of <m>\mathsf{R}^2</m> on <m>l</m> perspective with points of <m>\mathsf{R}_1</m> or <m>\mathsf{R}_2</m>.
+                    Hence the points of <m>l</m> belonging to the planar net form a linear net. (<xref ref="ch4-corollary-7" text="custom">Theorem 7, Cor.</xref>)
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Corollary (of Theorem 12) -->
+        <corollary xml:id="ch4-corollary-12">
+            <statement>
+                <p>
+                    The planar net <m>\mathsf{R}_1^2</m> defined by two linear nets <m>\mathsf{R}_1</m>, <m>\mathsf{R}_2</m> is identical with the planar net <m>\mathsf{R}_2^2</m> defined by two linear nets <m>\mathsf{R}_3</m>, <m>\mathsf{R}_4</m>, provided <m>\mathsf{R}_3</m>, <m>\mathsf{R}_4</m> are linear nets in <m>\mathsf{R}_1^2</m>. (A, E)
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            For every point of <m>\mathsf{R}_1^2</m> is a point of <m>\mathsf{R}_2^2</m> by the above theorem, and every point of <m>\mathsf{R}_2^2</m> is a point of <m>\mathsf{R}_1^2</m> by <xref ref="ch4-theorem-10"/>.
+        </p>
+
+        <!-- page 89 (PDF 103) -->
+        <exercises xml:id="ch4-exercises-33">
+            <title>Exercise</title>
+
+            <!-- Original: unnumbered exercise, page 89 (PDF 103) -->
+            <exercise xml:id="ch4-exercise-33-1">
+                <statement>
+                    <p>
+                        If <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> are the vertices of a complete quadrangle, there is one and only one planar net of rationality containing them; and a point <m>P</m> belongs to this net if and only if <m>P</m> is one of a sequence of points <m>ABCDD_1D_2 \cdots</m>, finite in number, such that <m>D_1</m> is the intersection of two sides of the original quadrangle and such that every other point <m>D_i</m> is the intersection of two lines joining pairs of points of the set <m>ABCDD_1 \cdots D_{i-1}</m>.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 34 -->
+    <section xml:id="ch4-sec-34">
+        <title>Nets of rationality in space</title>
+
+        <!-- Original: unnumbered Definition, run in after the section heading, page 89 (PDF 103) -->
+        <definition xml:id="ch4-definition-spatial-net">
+            <statement>
+                <p>
+                    A point is said to be <em>rationally related</em> to two planar nets <m>\mathsf{R}_1^2</m>, <m>\mathsf{R}_2^2</m> in different planes but having a linear net in common, provided it is the intersection of two lines each of which joins a point of <m>\mathsf{R}_1^2</m> to a distinct point of <m>\mathsf{R}_2^2</m>.
+                    A line is said to be <em>rationally related</em> to <m>\mathsf{R}_1^2</m>, <m>\mathsf{R}_2^2</m>, if it joins two, a plane if it joins three, points which are rationally related to them.
+                    The set of all points, lines, and planes rationally related to <m>\mathsf{R}_1^2</m>, <m>\mathsf{R}_2^2</m> is called the <em>net of rationality in space</em> (<em>or of three dimensions</em>) determined by <m>\mathsf{R}_1^2</m>, <m>\mathsf{R}_2^2</m>; it is also called the <em>spatial net</em> defined by <m>\mathsf{R}_1^2</m>, <m>\mathsf{R}_2^2</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Theorems analogous to those derived for planar nets may now be derived for nets of rationality in space.
+            We note first that every point of <m>\mathsf{R}_1^2</m> and of <m>\mathsf{R}_2^2</m> is a point of the spatial net <m>\mathsf{R}^3</m> defined by <m>\mathsf{R}_1^2</m>, <m>\mathsf{R}_2^2</m> (the definition applies equally well to the points of the linear net common to <m>\mathsf{R}_1^2</m>, <m>\mathsf{R}_2^2</m>); and that no other points of the planes of these planar nets are points of <m>\mathsf{R}^3</m>.
+            The proofs of the fundamental theorems of alignment, etc., for spatial nets can, for the most part, be readily reduced to theorems concerning planar nets.
+            We note first:
+        </p>
+
+        <!-- Original: Lemma (unnumbered) -->
+        <lemma xml:id="ch4-lemma-34">
+            <statement>
+                <p>
+                    Any line joining a point <m>A_1</m> of <m>\mathsf{R}_1^2</m> to a distinct point <m>P</m> of <m>\mathsf{R}^3</m> meets <m>\mathsf{R}_2^2</m>. (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    By hypothesis, through <m>P</m> pass two lines, each of which joins a point of <m>\mathsf{R}_1^2</m> to a distinct point of <m>\mathsf{R}_2^2</m>.
+                    We may assume these lines distinct from the line <m>PA_1</m>, since otherwise the lemma is proved.
+                    Let the two lines through <m>P</m> meet <m>\mathsf{R}_1^2</m>, <m>\mathsf{R}_2^2</m> in <m>B_1</m>, <m>B_2</m> and <m>C_1</m>, <m>C_2</m> respectively (<xref ref="ch4-figure-40" text="custom">fig. 40</xref>).
+                    If <m>A_1</m>, <m>B_1</m>, <m>C_1</m> are not collinear, the planes <m>PA_1B_1</m> and <m>PA_1C_1</m> meet <m>\mathsf{R}_1^2</m> in the lines <m>A_1B_1</m> and <m>A_1C_1</m> respectively, which meet the linear net common to <m>\mathsf{R}_1^2</m>, <m>\mathsf{R}_2^2</m> in two points <m>S</m>, <m>T</m> respectively (Theorems <xref ref="ch4-theorem-11" text="global"/>, <xref ref="ch4-theorem-12" text="global"/>).
+                    The same planes meet the plane of <m>\mathsf{R}_2^2</m> in the lines <m>SB_2</m> and <m>TC_2</m> respectively, which are lines of <m>\mathsf{R}_2^2</m>, since <m>S</m>, <m>T</m> are points of <m>\mathsf{R}_2^2</m>.
+                    These lines meet in a point <m>A_2</m> of <m>\mathsf{R}_2^2</m> (<xref ref="ch4-theorem-11"/>), which is evidently the point in which the line <m>PA_1</m> meets the plane of <m>\mathsf{R}_2^2</m>.
+                    If <m>A_1</m>, <m>B_1</m>, <m>C_1</m> are collinear, let <m>A_2</m> be the intersection of <m>PA_1</m> with the
+                    <!-- page 90 (PDF 104) -->
+                    plane of <m>\mathsf{R}_2^2</m>, and <m>S</m> the intersection of <m>A_1B_1</m> with the linear net common to <m>\mathsf{R}_1^2</m> and <m>\mathsf{R}_2^2</m>.
+                    Since <m>A_1</m> is in <m>\mathsf{R}(SB_1C_1)</m>, the perspectivity <m>SC_1B_1A_1 \overset{P}{\doublebarwedge} SC_2B_2A_2</m> implies that <m>A_2</m> is in <m>\mathsf{R}(SB_2C_2)</m> and hence in <m>\mathsf{R}_2^2</m>.
+                </p>
+            </proof>
+        </lemma>
+
+        <!-- Original: Fig. 40 -->
+        <figure xml:id="ch4-figure-40">
+            <caption/>
+            <image source="ch4-figure-40" width="90%">
+                <description>
+                    <p>
+                        Two planes drawn in perspective as parallelograms, meeting in a line on the left that carries the points S and T, drawn as small circles.
+                        Above the planes is the point P, a black dot.
+                        In the upper plane are B sub 1, A sub 1 and C sub 1, with the lines S B sub 1 A sub 1 and T C sub 1 A sub 1; in the lower plane, drawn dashed, are B sub 2, A sub 2 and C sub 2, with the dashed lines S B sub 2 A sub 2 and T C sub 2 A sub 2.
+                        Lines from P pass down through B sub 1 to B sub 2, through A sub 1 to A sub 2, and through C sub 1 to C sub 2.
+                        The printed label Fig. 40 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Theorem 13 -->
+        <theorem xml:id="ch4-theorem-13">
+            <statement>
+                <p>
+                    Any line of the spatial net <m>\mathsf{R}^3</m> defined by <m>\mathsf{R}_1^2</m>, <m>\mathsf{R}_2^2</m> meets <m>\mathsf{R}_1^2</m> and <m>\mathsf{R}_2^2</m>. (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    By definition the given line <m>l</m> contains two points <m>A</m> and <m>B</m> of the net <m>\mathsf{R}^3</m> (<xref ref="ch4-figure-41" text="custom">fig. 41</xref>).
+                    If <m>A</m> or <m>B</m> is on <m>\mathsf{R}_1^2</m> or <m>\mathsf{R}_2^2</m>, the theorem reduces to the lemma.
+                    If not, let <m>P_1</m> be a point of <m>\mathsf{R}_1^2</m>, and <m>A_2</m> and <m>B_2</m> the points in which, by the lemma, <m>P_1A</m> and <m>P_1B</m> meet <m>\mathsf{R}_2^2</m>; also let <m>P_1'</m> be any
+                    <!-- page 91 (PDF 105) -->
+                    point of <m>\mathsf{R}_1^2</m> not in the plane <m>P_1AB</m>, and let <m>P_1'A</m> and <m>P_1'B</m> meet <m>\mathsf{R}_2^2</m> in <m>A_2'</m> and <m>B_2'</m>.
+                    The lines <m>A_2B_2</m> and <m>A_2'B_2'</m> meet in a point of <m>\mathsf{R}_2^2</m> (<xref ref="ch4-theorem-11"/>), and this point is the point of intersection of <m>l</m> with the plane of <m>\mathsf{R}_2^2</m>.
+                    The argument is now reduced to the case considered in the lemma.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 41, printed between the statement of Theorem 13 and its proof -->
+        <figure xml:id="ch4-figure-41">
+            <caption/>
+            <image source="ch4-figure-41" width="90%">
+                <description>
+                    <p>
+                        Two planes drawn in perspective as parallelograms, meeting in a line on the left.
+                        Above them are the points A, at the top, and B, below and to the right of A, both black dots.
+                        In the planes are the small circles P sub 1 and P sub 1 prime, A sub 2 and B sub 2, A sub 2 prime and B sub 2 prime, and a further point on the right; lines run from A and from B down to A sub 2, B sub 2, A sub 2 prime and B sub 2 prime, continued by short dashed lines to P sub 1 and P sub 1 prime.
+                        Lines join B sub 2 and B sub 2 prime to the point on the right.
+                        The crop also shows, at its top left, the end of the statement of Theorem 13, which is printed beside the drawing; the printed label Fig. 41 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Theorem 14 -->
+        <theorem xml:id="ch4-theorem-14">
+            <statement>
+                <p>
+                    The points of a spatial net lying on a line of the spatial net form a linear net. (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let <m>l</m> be the given line, <m>\mathsf{R}_1^2</m> and <m>\mathsf{R}_2^2</m> the planar nets defining the spatial net <m>\mathsf{R}^3</m>, and <m>L_1</m> and <m>L_2</m> the points in which (<xref ref="ch4-theorem-13"/>) <m>l</m> meets <m>\mathsf{R}_1^2</m> and <m>\mathsf{R}_2^2</m> (<m>L_1</m> and <m>L_2</m> may coincide).
+                    Let <m>A_1</m> be any point of <m>\mathsf{R}_1^2</m> not on <m>l</m> or on <m>\mathsf{R}_2^2</m>, and <m>S</m> the point in which <m>A_1L_1</m> meets the linear net common to <m>\mathsf{R}_1^2</m> and <m>\mathsf{R}_2^2</m> (<xref ref="ch4-figure-42" text="custom">fig. 42</xref>).
+                    If <m>L_1</m> and <m>L_2</m> are distinct, the lines <m>SL_1</m> and <m>SL_2</m> meet <m>\mathsf{R}_1^2</m> and <m>\mathsf{R}_2^2</m> in linear nets (<xref ref="ch4-theorem-12"/>); and, by <xref ref="ch4-theorem-13"/>, a line joining any point <m>P</m> of <m>\mathsf{R}^3</m> on <m>l</m> to <m>A_1</m> meets each of these linear nets.
+                    Hence all points of <m>\mathsf{R}^3</m> on <m>l</m> are in the planar net determined by these two linear nets.
+                    Moreover, by the definition of <m>\mathsf{R}^3</m>, all the points of the projection from <m>A_1</m> of the linear net on <m>SL_2</m> upon <m>l</m> are points of <m>\mathsf{R}^3</m>.
+                    Hence the points of <m>\mathsf{R}^3</m> on <m>l</m> are a linear net.
+                </p>
+
+                <p>
+                    If <m>L_1 = L_2 = S</m>, then, by definition, there is on <m>l</m> a point <m>A</m> of <m>\mathsf{R}^3</m>, and the line <m>AA_1</m> meets <m>\mathsf{R}_2^2</m> in a point <m>A_2</m> (<xref ref="ch4-figure-43" text="custom">fig. 43</xref>).
+                    The lines <m>SA_1</m> and <m>SA_2</m> meet <m>\mathsf{R}_1^2</m> and <m>\mathsf{R}_2^2</m> in linear nets <m>\mathsf{R}_1</m> and <m>\mathsf{R}_2</m> by <xref ref="ch4-theorem-12"/>.
+                    If <m>B_1</m> is any point of <m>\mathsf{R}_1</m> other than <m>A_1</m>, the line <m>AB_1</m> meets <m>\mathsf{R}_2^2</m> in a point <m>B_2</m> by <xref ref="ch4-theorem-13"/>.
+                    By <xref ref="ch4-theorem-12"/> all points of <m>l</m> in the planar net determined by <m>\mathsf{R}_1</m> and <m>\mathsf{R}_2</m> form a linear net, and they obviously belong to <m>\mathsf{R}^3</m>.
+                    Moreover, any point of <m>\mathsf{R}^3</m> on <m>l</m>, when joined to <m>A_1</m>, meets <m>\mathsf{R}_2^2</m> by <xref ref="ch4-theorem-13"/>, and hence belongs to the planar net determined by <m>\mathsf{R}_1</m> and <m>\mathsf{R}_2</m>.
+                    Hence, in this case also, the points of <m>\mathsf{R}^3</m> on <m>l</m> constitute a linear net.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Figs. 42 and 43, printed side by side in the middle of the proof of Theorem 14 -->
+        <figure xml:id="ch4-figure-42">
+            <caption/>
+            <image source="ch4-figure-42" width="45%">
+                <description>
+                    <p>
+                        Two planes drawn in perspective as parallelograms, crossing in a line on the left that carries the point S, a small circle.
+                        Above them is the point P, from which two lines run down: one to A sub 1 and the other, the line l, to L sub 1.
+                        In the upper plane a line from S passes through A sub 1 and L sub 1; in the lower plane a dashed line from S passes through a point below A sub 1 and through L sub 2, below L sub 1, and short dashed lines continue the two lines from P down to these points.
+                        The printed label Fig. 42 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <figure xml:id="ch4-figure-43">
+            <caption/>
+            <image source="ch4-figure-43" width="45%">
+                <description>
+                    <p>
+                        Two planes drawn in perspective as parallelograms, crossing in a line on the left that carries the point S, a small circle.
+                        Above them is the point A, on a line that runs down to S, and from which two more lines run down to B sub 1 and A sub 1.
+                        In the upper plane a line from S passes through B sub 1 and A sub 1; in the lower plane a dashed line from S passes through B sub 2 and A sub 2, below them, and short dashed lines continue the lines from A down to these points.
+                        The printed label Fig. 43 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- page 92 (PDF 106) -->
+        <!-- Original: Theorem 15 -->
+        <theorem xml:id="ch4-theorem-15">
+            <statement>
+                <p>
+                    The points and lines of a spatial net <m>\mathsf{R}^3</m> which lie on a plane <m>\alpha</m> of the net form a planar net. (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    By definition <m>\alpha</m> contains three noncollinear points <m>A</m>, <m>B</m>, <m>C</m> of <m>\mathsf{R}^3</m>, and the three lines <m>AB</m>, <m>BC</m>, <m>CA</m> meet the planar nets <m>\mathsf{R}_1^2</m> and <m>\mathsf{R}_2^2</m>, which determine <m>\mathsf{R}^3</m>, in points of two linear nets <m>\mathsf{R}_1</m> and <m>\mathsf{R}_2</m>, consisting entirely of points of <m>\mathsf{R}^3</m>.
+                    These linear nets, if distinct, determine a planar net <m>\mathsf{R}^2</m> in <m>\alpha</m>, which, by <xref ref="ch4-theorem-10"/>, consists entirely of points and lines of <m>\mathsf{R}^3</m>.
+                    Moreover, any line joining a point of <m>\mathsf{R}^3</m> in <m>\alpha</m> to <m>A</m> or <m>B</m> or <m>C</m> must, by <xref ref="ch4-theorem-13"/>, meet <m>\mathsf{R}_1</m> and <m>\mathsf{R}_2</m> and hence be in <m>\mathsf{R}^2</m>.
+                    Hence all points and lines of <m>\mathsf{R}^3</m> on <m>\alpha</m> are points and lines of <m>\mathsf{R}^2</m>.
+                    This completes the proof except in case <m>\mathsf{R}_1 = \mathsf{R}_2</m>, which case is left as an exercise.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Corollary 1 (of Theorem 15) -->
+        <corollary xml:id="ch4-corollary-15-1">
+            <statement>
+                <p>
+                    A net of rationality in space is a space satisfying Assumptions A and E, if <q>line</q> be interpreted as <q>linear net</q> and <q>plane</q> as <q>planar net.</q> (A, E)
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            For all assumptions A and E, except A 3, are evidently satisfied; and A 3 is satisfied because there is a planar net of points through any three points of a spatial net <m>\mathsf{R}^3</m>, and any two linear nets of this planar net have a point in common.
+        </p>
+
+        <p>
+            This corollary establishes at once all the theorems of alignment in a net of rationality in space, which are proved in Chap. I<!-- XREF: ch1 -->, as also the principle of duality.
+            We conclude then, for example, that two planes of a spatial net meet in a line of the net, and that three planes of a spatial net meet in a point of the net (if they do not meet in a line), etc.
+            Moreover, we have at once the following corollary:
+        </p>
+
+        <!-- Original: Corollary 2 (of Theorem 15) -->
+        <corollary xml:id="ch4-corollary-15-2">
+            <statement>
+                <p>
+                    A spatial net is determined by any two of its planar nets. (A, E)
+                </p>
+            </statement>
+        </corollary>
+
+        <exercises xml:id="ch4-exercises-34">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch4-exercise-34-1">
+                <statement>
+                    <p>
+                        If <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>, <m>E</m> are the vertices of a complete space five-point, there is one and only one net of rationality containing them all.
+                        A point <m>P</m> belongs to this net if and only if <m>P</m> is one of a sequence of points <m>ABCDEI_1I_2 \cdots</m>, finite in number, such that <m>I_1</m> is the point of intersection of three faces of the original five-point and every other point <m>I_i</m> is the intersection of three distinct planes through triples of points of the set <m>ABCDEI_1 \cdots I_{i-1}</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch4-exercise-34-2">
+                <statement>
+                    <p>
+                        Show that a planar net is determined if three noncollinear points and a line not passing through any of these points are given.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch4-exercise-34-3">
+                <statement>
+                    <p>
+                        Under what condition is a planar net determined by a linear net and two points not in this net?
+                        Show that two distinct planar nets in the same plane can have at most a linear net and one other point in common.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- page 93 (PDF 107) -->
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch4-exercise-34-4">
+                <statement>
+                    <p>
+                        Show that a set of points and lines which is projective with a planar net is a planar net.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 5 -->
+            <exercise xml:id="ch4-exercise-34-5">
+                <statement>
+                    <p>
+                        A line joining a point <m>P</m> of a planar net to any point not in the net, but on a line of the net not containing <m>P</m>, has no other point than <m>P</m> in common with the net.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 6 -->
+            <exercise xml:id="ch4-exercise-34-6">
+                <statement>
+                    <p>
+                        Two points and two lines in the same plane do not in general belong to the same planar net.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 7 -->
+            <exercise xml:id="ch4-exercise-34-7">
+                <statement>
+                    <p>
+                        Discuss the determination of spatial nets by points and planes, similarly to Exs. <xref ref="ch4-exercise-34-2" text="custom">2</xref>, <xref ref="ch4-exercise-34-3" text="custom">3</xref>, and <xref ref="ch4-exercise-34-6" text="custom">6</xref>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 8 -->
+            <exercise xml:id="ch4-exercise-34-8">
+                <statement>
+                    <p>
+                        Any class of points projective with a spatial net is itself a spatial net.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 9 -->
+            <exercise xml:id="ch4-exercise-34-9">
+                <statement>
+                    <p>
+                        If a perspective collineation (homology or elation) in a plane with center <m>A</m> and axis <m>l</m> leaves a net of rationality in the plane invariant, the net contains <m>A</m> and <m>l</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 10 -->
+            <exercise xml:id="ch4-exercise-34-10">
+                <statement>
+                    <p>
+                        Prove the corresponding proposition for a net of rationality in space invariant under a perspective transformation.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 11 -->
+            <exercise xml:id="ch4-exercise-34-11">
+                <statement>
+                    <p>
+                        Show that two linear nets on skew lines always belong to some spatial net; in fact, that the number of spatial nets containing two given linear nets on skew lines is the same as the number of linear nets through two given points.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 12 -->
+            <exercise xml:id="ch4-exercise-34-12">
+                <statement>
+                    <p>
+                        Three mutually skew lines and three distinct points on one of them determine one and only one spatial net in which they lie.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 13 -->
+            <exercise xml:id="ch4-exercise-34-13">
+                <statement>
+                    <p>
+                        Give further examples of the determination of spatial nets by lines.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 35 -->
+    <section xml:id="ch4-sec-35">
+        <title>The fundamental theorem of projectivity</title>
+
+        <!-- The parentheses round two passages of this section on page 93 (PDF 107) are a reader's pencil marks, not part of the text. -->
+        <p>
+            It has been shown (Chap. III<!-- XREF: ch3 -->) that any three distinct elements of a one-dimensional form may be made to correspond to any three distinct points of a line by a projective transformation.
+            Likewise any four elements of a two-dimensional form, no three of which belong to the same one-dimensional form, may be made to correspond to the vertices of a complete planar quadrangle by a projective transformation; and any five elements of a three-dimensional form, no four of which belong to the same two-dimensional form, may be made to correspond to the five vertices of a complete spatial five-point by a projective transformation.
+        </p>
+
+        <p>
+            These transformations are of the utmost importance.
+            Indeed, it is the principal object of projective geometry to discover those properties of figures which remain invariant when the figures are subjected to projective transformations.
+            The question now naturally arises, Is it possible to transform any four elements of a one-dimensional form into any four elements of another one-dimensional form?
+            This question must be answered in the negative, since a harmonic set must always correspond to a harmonic set.
+            The question
+            <!-- page 94 (PDF 108) -->
+            then arises whether or not a projective correspondence between one-dimensional forms is completely determined when three pairs of homologous elements are given.
+            A partial answer to this fundamental question is given in the next theorem.
+        </p>
+
+        <!-- Original: Lemma 1; no assumptions printed -->
+        <lemma xml:id="ch4-lemma-1">
+            <statement>
+                <p>
+                    If a projectivity leaves three distinct points of a line fixed, it leaves fixed every point of the linear net defined by these points.
+                </p>
+            </statement>
+        </lemma>
+
+        <p>
+            This follows at once from the fact that if three points are left invariant by a projectivity, the harmonic conjugate of any one of these points with respect to the other two must also be left invariant by the projectivity (<xref ref="ch4-theorem-2"/> and <xref ref="ch4-corollary-3"/>).
+            The projectivity in question must therefore leave invariant every point harmonically related to the three given points.
+        </p>
+
+        <!-- Original: Theorem 16. The fundamental theorem of projectivity for a net of rationality on a line. -->
+        <theorem xml:id="ch4-theorem-16">
+            <title>The fundamental theorem of projectivity for a net of rationality on a line</title>
+            <statement>
+                <p>
+                    If <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> are distinct points of a linear net of rationality, and <m>A'</m>, <m>B'</m>, <m>C'</m> are any three distinct points of another or the same linear net, then for any projectivities giving <m>ABCD \barwedge A'B'C'D'</m> and <m>ABCD \barwedge A'B'C'D_1'</m>, we have <m>D' = D_1'</m>. (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    If <m>\pi</m>, <m>\pi_1</m> are respectively the two projectivities of the theorem, the projectivity <m>\pi_1\pi^{-1}</m> leaves <m>A'B'C'</m> fixed and transforms <m>D'</m> into <m>D_1'</m>.
+                    Since <m>D'</m> is harmonically related to <m>A'</m>, <m>B'</m>, <m>C'</m> (<xref ref="ch4-theorem-7"/>), the theorem follows from the lemma.
+                </p>
+            </proof>
+        </theorem>
+
+        <p>
+            This theorem gives the answer to the question proposed in its relation to the transformation of the points of a linear net.
+            The corresponding proposition for all the points of a line, i.e. the proposition obtained from the last theorem by replacing <q>linear net</q> by <q>line,</q> cannot be proved without the use of one or more additional assumptions (cf. § 50, Chap. VI<!-- XREF: ch6, § 50 -->).
+            We have seen that it is equivalent to the proposition: If a projectivity leaves three points of a line invariant, it leaves every point of the line invariant.
+            Later, by means of a discussion of order and continuity (terms as yet undefined), we shall prove this proposition.
+            This discussion of order and continuity is, however, somewhat tedious and more difficult than the rest of our subject; and, besides, the theorem in question is true in spaces,<!-- Original: footnote * --><fn>Different, of course, from ordinary space; <q>rational spaces</q> (cf. <xref ref="ch4-p-rational-space" text="custom">p. 98</xref> and the next footnote) are examples in which continuity does not exist; <q>finite spaces,</q> of which examples are given in the introduction (<xref ref="introduction-sec-2" text="custom">§ 2</xref>), are spaces in which neither order nor continuity exists.</fn> where order and continuity do not exist.
+            It has
+            <!-- page 95 (PDF 109) -->
+            therefore seemed desirable to give some of the results of this theorem before giving its proof in terms of order and continuity.
+            To this end we introduce here the following <em>provisional assumption of projectivity</em>, which will later be proved a consequence of the order and continuity assumptions which will replace it.
+            This provisional assumption may take any one of several forms.
+            We choose the following as leading most directly to the desired theorem:
+        </p>
+
+        <!-- Printed in small capitals. -->
+        <p>
+            An assumption of projectivity:
+        </p>
+
+        <!-- Original: Assumption P -->
+        <assumption xml:id="ch4-assumption-P">
+            <title>P</title>
+            <statement>
+                <p>
+                    If a projectivity leaves each of three distinct points of a line invariant, it leaves every point of the line invariant.<!-- Original: footnote * --><fn>We have seen in the lemma of the preceding theorem that the projectivity described in this assumption leaves invariant every point of the net of rationality defined by the three given points. The assumption simply states that if all the points of a linear net remain invariant under a projective transformation, then all the points of the line containing this net must also remain invariant. It will be shown later that in the ordinary geometry the points of a linear net of rationality on a line correspond to the points of the line whose coördinates, when represented analytically, are rational numbers. This consideration should make the last assumption almost, if not quite, as intuitionally acceptable as the previous Assumptions A and E.</fn>
+                </p>
+            </statement>
+        </assumption>
+
+        <p>
+            We should note first that the plane and space duals of this assumption are immediate consequences of the assumption.
+            The principle of duality, therefore, is still valid after our set of assumptions has been enlarged by the addition of <xref ref="ch4-assumption-P" text="custom">Assumption P</xref>.
+        </p>
+
+        <p>
+            We now have:
+        </p>
+
+        <!-- Original: Theorem 17. The fundamental theorem of projective geometry. (footnote † on the title; PreTeXt allows no footnote in a title, so it hangs on the first word of the statement) -->
+        <theorem xml:id="ch4-theorem-17">
+            <title>The fundamental theorem of projective geometry</title>
+            <statement>
+                <p>
+                    If<!-- Original: footnote † on the title THE FUNDAMENTAL THEOREM OF PROJECTIVE GEOMETRY --><fn>On this theorem and related questions there is an extensive literature to which references can be found in the <pubtitle>Encyklopädie</pubtitle> articles on Projective Geometry and Foundations of Geometry. It is associated with the names of von Staudt, Klein, Zeuthen, Lüroth, Darboux, F. Schur, Pieri, Wiener, Hilbert. Cf. also § 50, Chap. VI<!-- XREF: ch6, § 50 -->.</fn> 1, 2, 3, 4 are any four elements of a one-dimensional primitive form, and <m>1'</m>, <m>2'</m>, <m>3'</m> are any three elements of another or the same one-dimensional primitive form, then for any projectivities giving <m>1234 \barwedge 1'2'3'4'</m> and <m>1234 \barwedge 1'2'3'4_1'</m>, we have <m>4' = 4_1'</m>. (A, E, P)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    The proof is the same under the principle of duality as that of <xref ref="ch4-theorem-16"/>, <xref ref="ch4-assumption-P" text="custom">Assumption P</xref> replacing the previous lemma.
+                </p>
+            </proof>
+        </theorem>
+
+        <p>
+            This theorem may also be stated as follows:
+        </p>
+
+        <!-- Original: an italic restatement of Theorem 17, printed without a heading -->
+        <theorem xml:id="ch4-theorem-17-restated">
+            <statement>
+                <p>
+                    A projectivity between one-dimensional primitive forms is uniquely determined when three pairs of homologous elements are given. (A, E, P)
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Corollary (of Theorem 17) -->
+        <corollary xml:id="ch4-corollary-17">
+            <statement>
+                <p>
+                    If two pencils of points on different lines are projective and have a self-corresponding point, they are perspective. (A, E, P)
+                </p>
+            </statement>
+            <proof>
+                <!-- page 96 (PDF 110) -->
+                <p>
+                    For if <m>O</m> is the self-corresponding point, and <m>AA'</m> and <m>BB'</m> are any two pairs of homologous points distinct from <m>O</m>, the perspectivity whose center is the intersection of the lines <m>AA'</m>, <m>BB'</m> is a projectivity between the two lines which has the three pairs of homologous points <m>OO</m>, <m>AA'</m>, <m>BB'</m>, which must be the projectivity of the corollary by virtue of the last theorem.
+                </p>
+            </proof>
+        </corollary>
+
+        <p>
+            The corresponding theorems for two- and three-dimensional forms are now readily derived.
+            We note first, as a lemma, the propositions in a plane and in space corresponding to <xref ref="ch4-assumption-P" text="custom">Assumption P</xref>.
+        </p>
+
+        <!-- Original: Lemma 2.  The page sets two readings in one sentence, the words for the plane above those for space: four/five, a plane/space, three/four, line/plane, the plane./space. Each pair is set here as a stack in the same order. -->
+        <lemma xml:id="ch4-lemma-2">
+            <statement>
+                <p>
+                    A projective transformation which leaves invariant each of a set of <m>\genfrac{}{}{0pt}{}{\textit{four}}{\textit{five}}</m> points of <m>\genfrac{}{}{0pt}{}{\textit{a plane}}{\textit{space}}</m> no <m>\genfrac{}{}{0pt}{}{\textit{three}}{\textit{four}}</m> of which belong to the same <m>\genfrac{}{}{0pt}{}{\textit{line}}{\textit{plane}}</m> leaves invariant every point of <m>\genfrac{}{}{0pt}{}{\textit{the plane.}}{\textit{space.}}</m> (A, E, P)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    If <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> are four points of a plane no three of which are collinear, a projective transformation leaving each of them invariant must also leave the intersection <m>O</m> of the lines <m>AB</m>, <m>CD</m> invariant.
+                    By <xref ref="ch4-assumption-P" text="custom">Assumption P</xref> it then leaves every point of each of the lines <m>AB</m>, <m>CD</m> invariant.
+                    Any line of the plane which meets the lines <m>AB</m> and <m>CD</m> in two distinct points is therefore invariant, as well as the intersection of any two such lines.
+                    But any point of the plane may be determined as the intersection of two such lines.
+                    The proof for the case of a projective transformation leaving invariant five points no four of which are in the same plane is entirely similar.
+                    The existence of perspective collineations shows that the condition that no three (four) of the points shall be on the same line (plane) is essential.
+                </p>
+            </proof>
+        </lemma>
+
+        <!-- Original: Theorem 18 -->
+        <theorem xml:id="ch4-theorem-18">
+            <statement>
+                <p>
+                    A projective collineation<!-- Original: footnote * --><fn>We confine the statement to the case of the collineation for the sake of simplicity of enunciation. Projective transformations which are not collineations will be discussed in detail later, at which time attention will be called explicitly to the fundamental theorem.</fn> between two planes (or within a single plane) is uniquely determined when four pairs of homologous points are given, provided no three of either set of four points are collinear. (A, E, P)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Suppose there were two collineations <m>\pi</m>, <m>\pi_1</m> having the given pairs of homologous points.
+                    The collineation <m>\pi_1\pi^{-1}</m> is then, by the lemma, the identical collineation in one of the planes.
+                    This gives at once <m>\pi_1 = \pi</m>, contrary to the hypothesis.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- page 97 (PDF 111) -->
+        <p>
+            By precisely similar reasoning we have:
+        </p>
+
+        <!-- Original: Theorem 19 -->
+        <theorem xml:id="ch4-theorem-19">
+            <statement>
+                <p>
+                    A projective collineation in space is uniquely determined when five pairs of homologous points are given, provided no four of either set of five points are in the same plane. (A, E, P)
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The fundamental theorem deserves its name not only because so large a part of projective geometry is logically connected with it, but also because it is used explicitly in so many arguments.
+            It is indeed possible to announce a general course of procedure that appears in the solution of most <q>linear</q> problems, i.e. problems which depend on constructions involving points, lines, and planes only.
+            If it is desired to prove that certain three lines <m>l_1</m>, <m>l_2</m>, <m>l_3</m> pass through a point, find two other lines <m>m_1</m>, <m>m_2</m> such that the four points <m>m_1l_1</m>, <m>m_1l_2</m>, <m>m_1l_3</m>, <m>m_1m_2</m> may be shown to be projective with the four points <m>m_2l_1</m>, <m>m_2l_2</m>, <m>m_2l_3</m>, <m>m_2m_1</m> respectively.
+            Then, since in this projectivity the point <m>m_1m_2</m> is self-corresponding, the three lines <m>l_1</m>, <m>l_2</m>, <m>l_3</m> joining corresponding points are concurrent (<xref ref="ch4-corollary-17" text="custom">Theorem 17, Cor.</xref>).
+            The dual of this method appears when three points are to be shown collinear.
+            This method may be called the <em>principle of projectivity</em>, and takes its place beside the principle of duality as one of the most powerful instruments of projective geometry.
+            The theorems of the next section may be regarded as illustrations of this principle.
+            They are all propositions from which the principle of projectivity could be derived, i.e. they are propositions which might be chosen to replace <xref ref="ch4-assumption-P" text="custom">Assumption P</xref>.
+        </p>
+
+        <p>
+            We have already said that ordinary real (or complex) space is a space in which Assumption P is valid.
+            Any such space we call a <em>properly projective space</em>.
+            It will appear in Chap. VI<!-- XREF: ch6 --> that there exist spaces in which this assumption is not valid.
+            Such a space, i.e. a space satisfying Assumptions A and E but not P, we will call an <em>improperly projective space</em>.
+        </p>
+
+        <p>
+            From <xref ref="ch4-corollary-15-1" text="custom">Theorem 15, Cor. 1</xref> and <xref ref="ch4-lemma-1" text="custom">Lemma 1</xref>, we then have
+        </p>
+
+        <!-- Original: Theorem 20 -->
+        <theorem xml:id="ch4-theorem-20">
+            <statement>
+                <p>
+                    A net of rationality in space is a properly projective space. (A, E)
+                </p>
+            </statement>
+        </theorem>
+
+        <p xml:id="ch4-p-rational-space">
+            It should here be noted that if we added to our list of Assumptions A and E another assumption of closure, to the effect that all points of space belong to the same net of rationality, we should obtain a space in which all our previous theorems are valid, including the fundamental theorem (without using Assumption P).
+            <!-- page 98 (PDF 112) -->
+            Such a space may be called a <em>rational space</em>.
+            In general, it is clear that any complete five-point in any properly or improperly projective space determines a subspace which is rational and therefore properly projective.
+        </p>
+    </section>
+
+    <!-- Original: § 36 -->
+    <section xml:id="ch4-sec-36">
+        <title>The configuration of Pappus. Mutually inscribed and circumscribed triangles</title>
+
+        <!-- Original: Theorem 21 -->
+        <theorem xml:id="ch4-theorem-21">
+            <statement>
+                <p>
+                    If <m>A</m>, <m>B</m>, <m>C</m> are any three distinct points of a line <m>l</m>, and <m>A'</m>, <m>B'</m>, <m>C'</m> any three distinct points of another line <m>l'</m> meeting <m>l</m>, the three points of intersection of the pairs of lines <m>AB'</m> and <m>A'B</m>, <m>BC'</m> and <m>B'C</m>, <m>CA'</m> and <m>C'A</m> are collinear. (A, E, P)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let the three points of intersection referred to in the theorem be denoted by <m>C''</m>, <m>A''</m>, <m>B''</m> respectively (<xref ref="ch4-figure-44" text="custom">fig. 44</xref>).
+                    Let the line <m>B''C''</m> meet the line <m>B'C</m> in a point <m>D</m> (to be proved identical with <m>A''</m>); also let <m>B''C''</m> meet <m>l'</m> in <m>A_1</m>, the line <m>A'B</m> meet <m>AC'</m> in <m>B_1</m>, the line <m>AB'</m> meet <m>A'C</m> in <m>B_1'</m>.
+                    We then have the following perspectivities:
+                    <md>
+                        A'C''B_1B \overset{A}{\doublebarwedge} A'B_1'B''C \overset{B'}{\doublebarwedge} A_1C''B''D.
+                    </md>
+                    By the principle of projectivity then, since in the projectivity thus established <m>C''</m> is self-corresponding, we conclude that the three lines <m>A_1A'</m>, <m>B''B_1</m>, <m>DB</m> meet in the point <m>C'</m>.
+                    Hence <m>D</m> is identical with <m>A''</m>, and <m>A''</m>, <m>B''</m>, <m>C''</m> are collinear.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 44, printed between the statement of Theorem 21 and its proof -->
+        <figure xml:id="ch4-figure-44">
+            <caption/>
+            <image source="ch4-figure-44" width="90%">
+                <description>
+                    <p>
+                        The configuration of Pappus.
+                        A horizontal line l carries the points A, B, C, and a line l prime rising to the right carries A sub 1, A prime, B prime and C prime, at the upper right; the two lines meet at the far left.
+                        The lines A B prime and A prime B, B C prime and B prime C, C A prime and C prime A are drawn; they meet in C double prime, B double prime and A double prime, black dots on one horizontal line through A sub 1.
+                        Small circles mark B sub 1, where A prime B meets A C prime, and B sub 1 prime, where A B prime meets A prime C; the point D is marked beside A double prime.
+                        The crop also shows, at its top left, the end of the statement of Theorem 21, which is printed beside the drawing; the printed label Fig. 44 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            It should be noted that the figure of the last theorem is a configuration of the symbol
+            <md>
+                \begin{array}{|cc|} \hline 9 \amp 3 \\ 3 \amp 9 \\ \hline \end{array}
+            </md>
+            <!-- page 99 (PDF 113) -->
+            It is known as the <em>configuration of Pappus</em>.<!-- Original: footnote * --><fn>Pappus, of Alexandria, lived about 340 A.D. A special case of this theorem may be proved without the use of the fundamental theorem (cf. <xref ref="ch2-exercise-20-3" text="custom">Ex. 3, p. 52</xref>).</fn>
+            It should also be noted that this configuration may be considered as a simple plane hexagon (six-point) inscribed in two intersecting lines.
+            If the sides of such a hexagon be denoted in order by 1, 2, 3, 4, 5, 6, and if we call the sides 1 and 4 opposite, likewise the sides 2 and 5, and the sides 3 and 6 (cf. <xref ref="ch2" text="custom">Chap. II</xref>, <xref ref="ch2-sec-14" text="custom">§ 14</xref>), the last theorem may be stated in the following form:
+        </p>
+
+        <!-- Original: Corollary (of Theorem 21); no assumptions printed -->
+        <corollary xml:id="ch4-corollary-21">
+            <statement>
+                <p>
+                    If a simple hexagon be inscribed in two intersecting lines, the three pairs of opposite sides will intersect in collinear points.<!-- Original: footnote † --><fn>In this form it is a special case of Pascal's theorem on conic sections (cf. Theorem 3, Chap. V<!-- XREF: ch5, Theorem 3 -->).</fn>
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            Finally, we may note that the nine points of the configuration of Pappus may be arranged in sets of three, the sets forming three triangles, 1, 2, 3, such that 2 is inscribed in 1, 3 in 2, and 1 in 3.
+            This observation leads to another theorem connected with the Pappus configuration.
+        </p>
+
+        <!-- Original: Theorem 22, its first lines set at the left of Fig. 45 -->
+        <theorem xml:id="ch4-theorem-22">
+            <statement>
+                <p>
+                    If <m>A_2B_2C_2</m> be a triangle inscribed in a triangle <m>A_1B_1C_1</m>, there exists a certain set of triangles each of which is inscribed in the former and circumscribed about the latter. (A, E, P)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let <m>[a]</m> be the pencil of lines with center <m>A_1</m>; <m>[b]</m> the pencil with center <m>B_1</m>; and <m>[c]</m> the pencil with center <m>C_1</m> (<xref ref="ch4-figure-45" text="custom">fig. 45</xref>).
+                    Consider the perspectivities <m>[a] \overset{B_2A_2}{\doublebarwedge} [b] \overset{B_2C_2}{\doublebarwedge} [c]</m>.
+                    In the projectivity thus established between <m>[a]</m> and <m>[c]</m> the line <m>A_1C_1</m> is self-corresponding; the pencils of lines <m>[a]</m>, <m>[c]</m> are therefore perspective (<xref ref="ch4-corollary-17" text="custom">Theorem 17, Cor.</xref> (dual)).
+                    Moreover, the axis of this perspectivity is <m>C_2A_2</m>; for the lines <m>A_1C_2</m> and <m>C_1C_2</m> are clearly homologous, as also the lines <m>A_1A_2</m> and <m>C_1A_2</m>.
+                    Any three homologous lines of the perspective pencils <m>[a]</m>, <m>[b]</m>, <m>[c]</m> then form a triangle which is circumscribed about <m>A_1B_1C_1</m> and inscribed in <m>A_2B_2C_2</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 45, set at the right of the paragraph before Theorem 22 and of the theorem's first lines -->
+        <figure xml:id="ch4-figure-45">
+            <caption/>
+            <image source="ch4-figure-45" width="60%">
+                <description>
+                    <p>
+                        Three nearly horizontal lines, one above another, drawn with small circles where other lines cross them.
+                        The bottom line carries A sub 1, at the left, C sub 2, in the middle, and B sub 1, at the right.
+                        The middle line carries B sub 2, at the left, an unlabelled point in the middle, and A sub 2, at the right.
+                        The top line, labelled c, carries an unlabelled point at the left, C sub 1 in the middle, and an unlabelled point at the right.
+                        Lines join points of the three rows so that they cross in threes; two lines through A sub 1 and B sub 1 are labelled a and b.
+                        The printed label Fig. 45 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- page 100 (PDF 114) -->
+        <exercises xml:id="ch4-exercises-36">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch4-exercise-36-1">
+                <statement>
+                    <p>
+                        Given a triangle <m>ABC</m> and two distinct points <m>A'</m>, <m>B'</m>; determine a point <m>C'</m> such that the lines <m>AA'</m>, <m>BB'</m>, <m>CC'</m> are concurrent, and also the lines <m>AB'</m>, <m>BC'</m>, <m>CA'</m> are concurrent, i.e. such that the two triangles are perspective from two different points.
+                        The two triangles are then said to be doubly perspective.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch4-exercise-36-2">
+                <statement>
+                    <p>
+                        If two triangles <m>ABC</m> and <m>A'B'C'</m> are doubly perspective in such a way that the vertices <m>A</m>, <m>B</m>, <m>C</m> are homologous with <m>A'</m>, <m>B'</m>, <m>C'</m> respectively in one perspectivity and with <m>B'</m>, <m>C'</m>, <m>A'</m> respectively in the other, they will also be perspective from a third point in such a way that <m>A</m>, <m>B</m>, <m>C</m> are homologous respectively with <m>C'</m>, <m>A'</m>, <m>B'</m>; i.e. they will be triply perspective.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch4-exercise-36-3">
+                <statement>
+                    <p>
+                        Show that if <m>A''</m>, <m>B''</m>, <m>C''</m> are the centers of perspectivity for the triangles in <xref ref="ch4-exercise-36-2" text="custom">Ex. 2</xref>, the three triangles <m>ABC</m>, <m>A'B'C'</m>, <m>A''B''C''</m> are so related that any two are triply perspective, the centers of perspectivity being in each case the vertices of the remaining triangle.
+                        The nine vertices of the three triangles form the points of a configuration of Pappus.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch4-exercise-36-4">
+                <statement>
+                    <p>
+                        Dualize <xref ref="ch4-exercise-36-3" text="custom">Ex. 3</xref>.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 37 -->
+    <section xml:id="ch4-sec-37">
+        <title>Construction of projectivities on one-dimensional forms</title>
+
+        <!-- Original: Theorem 23 -->
+        <theorem xml:id="ch4-theorem-23">
+            <statement>
+                <p>
+                    A necessary and sufficient condition for the projectivity on a line <m>MNAB \barwedge MNA'B'</m> (<m>M \neq N</m>) is <m>\mathsf{Q}(MAB,\, NB'A')</m>. (A, E, P)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let <m>n</m> be any line on <m>N</m> not passing through <m>A</m> (<xref ref="ch4-figure-46" text="custom">fig. 46</xref>).
+                    Let <m>O_1</m> be any point not on <m>n</m> or on <m>MA</m>, and let <m>A_1</m> and <m>B_1</m> be the intersections respectively of <m>O_1A</m> and <m>O_1B</m> with <m>n</m>.
+                    Let <m>O_2</m> be the intersection of <m>A'A_1</m> and <m>B'B_1</m>.
+                    Then
+                    <md>
+                        NAB \overset{O_1}{\doublebarwedge} NA_1B_1 \overset{O_2}{\doublebarwedge} NA'B'.
+                    </md>
+                    By <xref ref="ch4-theorem-17"/> the projectivity so determined on the line <m>AM</m> is the same as
+                    <md>
+                        MNAB \barwedge MNA'B'.
+                    </md>
+                    The only possible double points of the projectivity are <m>N</m> and the intersection of <m>AN</m> with <m>O_1O_2</m>.
+                    Hence <m>O_1O_2</m> passes through <m>M</m>, and <m>\mathsf{Q}(MAB,\, NB'A')</m> is determined by the quadrangle <m>O_1O_2A_1B_1</m>.
+                </p>
+
+                <!-- page 101 (PDF 115) -->
+                <p>
+                    Conversely, if <m>\mathsf{Q}(MAB,\, NB'A')</m> we have a quadrangle <m>O_1O_2A_1B_1</m>, and hence
+                    <md>
+                        NAB \overset{O_1}{\doublebarwedge} NA_1B_1 \overset{O_2}{\doublebarwedge} NA'B',
+                    </md>
+                    and by this construction <m>M</m> is self-corresponding, so that
+                    <md>
+                        MNAB \barwedge MNA'B'.
+                    </md>
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 46, printed between the statement of Theorem 23 and its proof -->
+        <figure xml:id="ch4-figure-46">
+            <caption/>
+            <image source="ch4-figure-46" width="90%">
+                <description>
+                    <p>
+                        A horizontal line carries, from left to right, the points A prime, B, M, A, B prime and N, drawn as small circles.
+                        A line n runs from N up to the left through B sub 1 and A sub 1.
+                        Above the line are O sub 2, at the top, and O sub 1, lower down, both on a vertical line through M.
+                        Lines join O sub 1 to A through A sub 1 and to B through B sub 1; lines join O sub 2 to A prime through A sub 1 and to B prime through B sub 1.
+                        The printed label Fig. 46 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            If in the above construction we have <m>M = N</m>, we obtain a projectivity with the single double point <m>M = N</m>.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 101 (PDF 115) -->
+        <definition xml:id="ch4-definition-parabolic">
+            <statement>
+                <p>
+                    A projectivity on a one-dimensional primitive form with a single double element is called <em>parabolic</em>.
+                    If the double element is <m>M</m>, and <m>AA'</m>, <m>BB'</m> are any two homologous pairs, the projectivity is completely determined and is conveniently represented by <m>MMAB \barwedge MMA'B'</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: Corollary (of Theorem 23) -->
+        <corollary xml:id="ch4-corollary-23">
+            <statement>
+                <p>
+                    A necessary and sufficient condition for a parabolic projectivity <m>MMAB \barwedge MMA'B'</m> is <m>\mathsf{Q}(MAB,\, MB'A')</m>. (A, E, P)
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Theorem 24; no assumptions printed -->
+        <theorem xml:id="ch4-theorem-24">
+            <statement>
+                <p>
+                    If we have
+                    <md>
+                        <mrow>\amp \mathsf{Q}(ABC,\, A'B'C'),</mrow>
+                        <mrow>\text{we have also} \amp \mathsf{Q}(A'B'C',\, ABC).</mrow>
+                    </md>
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    By the theorem above,
+                    <md>
+                        <mrow>\amp \mathsf{Q}(ABC,\, A'B'C')</mrow>
+                        <mrow>\text{implies} \amp AA'BC \barwedge AA'C'B',</mrow>
+                        <mrow>\text{which is the inverse of} \amp A'AB'C' \barwedge A'ACB,</mrow>
+                    </md>
+                    which, by the theorem above, implies
+                    <md>
+                        \mathsf{Q}(A'B'C',\, ABC).
+                    </md>
+                </p>
+            </proof>
+        </theorem>
+
+        <p>
+            The notation <m>\mathsf{Q}(ABC,\, A'B'C')</m> implies that <m>A</m>, <m>B</m>, <m>C</m> are the traces of a point triple of sides of the quadrangle determining the quadrangular set.
+            The theorem just proved states the existence of another quadrangle for which <m>A'</m>, <m>B'</m>, <m>C'</m> are a point triple, and consequently <m>A</m>, <m>B</m>, <m>C</m> are a triangle triple.
+            This theorem therefore establishes the existence of oppositely placed quadrangles, as stated in <xref ref="ch2-sec-19" text="custom">§ 19</xref>, <xref ref="ch2-definition-similarly-placed" text="custom">p. 50</xref>.
+            This result can also be propounded as follows:
+        </p>
+
+        <!-- Original: Theorem 25 -->
+        <theorem xml:id="ch4-theorem-25">
+            <statement>
+                <p>
+                    If two quadrangles <m>P_1P_2P_3P_4</m> and <m>Q_1Q_2Q_3Q_4</m> are so related <mdash/> <m>P_1</m> to <m>Q_1</m>, <m>P_2</m> to <m>Q_2</m>, etc. <mdash/> that five of the sides <m>P_iP_j</m> (<m>i, j = 1, 2, 3, 4</m>; <m>i \neq j</m>) meet the five sides of the second which are opposite to <m>Q_iQ_j</m> in points of a line <m>l</m>, the remaining sides of the two quadrangles meet on <m>l</m>. (A, E, P)
+                </p>
+            </statement>
+            <proof>
+                <!-- page 102 (PDF 116) -->
+                <p>
+                    The sides of the first quadrangle meet <m>l</m> in a quadrangular set <m>\mathsf{Q}(P_{12}P_{13}P_{14},\, P_{34}P_{24}P_{23})</m>; hence <m>\mathsf{Q}(P_{34}P_{24}P_{23},\, P_{12}P_{13}P_{14})</m>.
+                    But, by hypothesis, five of the sides of the second quadrangle pass through these points as follows: <m>Q_1Q_2</m> through <m>P_{34}</m>, <m>Q_1Q_3</m> through <m>P_{24}</m>, <m>Q_1Q_4</m> through <m>P_{23}</m>, <m>Q_3Q_4</m> through <m>P_{12}</m>, <m>Q_4Q_2</m> through <m>P_{13}</m>, <m>Q_3Q_2</m> through <m>P_{14}</m>.
+                    As five of these conditions are satisfied, by <xref ref="ch2-theorem-3" text="custom">Theorem 3, Chap. II</xref>, they must all be satisfied.
+                </p>
+            </proof>
+        </theorem>
+
+        <exercises xml:id="ch4-exercises-37">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch4-exercise-37-1">
+                <statement>
+                    <p>
+                        Given one double point of a projectivity on a line and two pairs of homologous points, construct the other double point.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch4-exercise-37-2">
+                <statement>
+                    <p>
+                        If <m>a</m>, <m>b</m>, <m>c</m> are three nonconcurrent lines and <m>A'</m>, <m>B'</m>, <m>C'</m> are three collinear points, give a construction for a triangle whose vertices <m>A</m>, <m>B</m>, <m>C</m> are respectively on the given lines and whose sides <m>BC</m>, <m>CA</m>, <m>AB</m> pass respectively through the given points.
+                        What happens when the three lines <m>a</m>, <m>b</m>, <m>c</m> are concurrent?
+                        Dualize.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 38 -->
+    <section xml:id="ch4-sec-38">
+        <title>Involutions</title>
+
+        <!-- Original: unnumbered Definition, run in after the section heading, page 102 (PDF 116) -->
+        <definition xml:id="ch4-definition-involution">
+            <statement>
+                <p>
+                    If a projectivity in a one-dimensional form is of period two, it is called an <em>involution</em>.
+                    Any pair of homologous points of an involution is called a <em>conjugate pair</em> of the involution or a <em>pair of conjugates</em>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            It is clear that if an involution transforms a point <m>A</m> into a point <m>A'</m>, then it also transforms <m>A'</m> into <m>A</m>; this is expressed by the phrase that the points <m>A</m>, <m>A'</m> <em>correspond to each other doubly</em>.
+            The effect of an involution is then simply a pairing of the elements of a one-dimensional form such that each element of a pair corresponds to the other element of the pair.
+            This justifies the expression <q>a conjugate pair</q> applied to an involution.
+        </p>
+
+        <!-- Original: Theorem 26 -->
+        <theorem xml:id="ch4-theorem-26">
+            <statement>
+                <p>
+                    If for a single point <m>A</m> of a line which is not a double point of a projectivity <m>\pi</m> on the line we have the relations <m>\pi(A) = A'</m> and <m>\pi(A') = A</m>, the projectivity is an involution. (A, E, P)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    For suppose <m>P</m> is any other point on the line (not a double point of <m>\pi</m>), and suppose <m>\pi(P) = P'</m>.
+                    There then exists a projectivity giving
+                    <md>
+                        AA'PP' \barwedge A'AP'P
+                    </md>
+                    (Theorem 2, Chap. III<!-- XREF: ch3, Theorem 2 -->).
+                    By <xref ref="ch4-theorem-17"/> this projectivity is <m>\pi</m>, since it has the three pairs of homologous points <m>A</m>, <m>A'</m>; <m>A'</m>, <m>A</m>; <m>P</m>, <m>P'</m>.
+                    But in this projectivity <m>P'</m> is transformed into <m>P</m>.
+                    Thus every pair of homologous points corresponds doubly.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Corollary (of Theorem 26) -->
+        <corollary xml:id="ch4-corollary-26">
+            <statement>
+                <p>
+                    An involution is completely determined when two pairs of conjugate points are given. (A, E, P)
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- page 103 (PDF 117) -->
+        <!-- Original: Theorem 27 -->
+        <theorem xml:id="ch4-theorem-27">
+            <statement>
+                <p>
+                    A necessary and sufficient condition that three pairs of points <m>A</m>, <m>A'</m>; <m>B</m>, <m>B'</m>; <m>C</m>, <m>C'</m> be conjugate pairs of an involution is <m>\mathsf{Q}(ABC,\, A'B'C')</m>. (A, E, P)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    By hypothesis we have
+                    <md>
+                        AA'BC \barwedge A'AB'C'.
+                    </md>
+                    By Theorem 2, Chap. III<!-- XREF: ch3, Theorem 2 -->, we also have
+                    <md>
+                        A'AB'C' \barwedge AA'C'B',
+                    </md>
+                    which, with the first projectivity, gives
+                    <md>
+                        AA'BC \barwedge AA'C'B'.
+                    </md>
+                    A necessary and sufficient condition that the latter projectivity hold is <m>\mathsf{Q}(ABC,\, A'B'C')</m> (<xref ref="ch4-theorem-23"/>).
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Corollary 1 (of Theorem 27) -->
+        <corollary xml:id="ch4-corollary-27-1">
+            <statement>
+                <p>
+                    If an involution has double points, they are harmonic conjugates with respect to every pair of the involution. (A, E, P)
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            For the hypothesis <m>A = A'</m>, <m>B = B'</m> gives at once <m>\mathsf{H}(AB,\, CC')</m> as the condition of the theorem.
+        </p>
+
+        <!-- Original: Corollary 2 (of Theorem 27) -->
+        <corollary xml:id="ch4-corollary-27-2">
+            <statement>
+                <p>
+                    An involution is completely determined when two double points are given, or when one double point and one pair of conjugates are given. (A, E, P)
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 3 (of Theorem 27) -->
+        <corollary xml:id="ch4-corollary-27-3">
+            <statement>
+                <p>
+                    If <m>M</m>, <m>N</m> are distinct double points of a projectivity<!-- The o of "projectivity" is damaged on the page and looks like a d. --> on a line, and <m>A</m>, <m>A'</m>; <m>B</m>, <m>B'</m> are any two pairs of homologous elements, the pairs <m>M</m>, <m>N</m>; <m>A</m>, <m>B'</m>; <m>A'</m>, <m>B</m> are conjugate pairs of an involution.<!-- Original: footnote * --><fn>This relation is sometimes expressed by saying, <q>The pairs of points are <em>in involution</em>.</q> From what precedes it is clear that any two pairs of elements of a one-dimensional form are in involution, but in general three pairs are not.</fn> (A, E, P)
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 4 (of Theorem 27) -->
+        <corollary xml:id="ch4-corollary-27-4">
+            <statement>
+                <p>
+                    If an involution has one double element, it has another distinct from the first. (A, E, <m>\mathrm{H}_0</m>, P)
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 5 (of Theorem 27) -->
+        <corollary xml:id="ch4-corollary-27-5">
+            <statement>
+                <p>
+                    The projectivity <m>ABCD \barwedge ABDC</m> between four distinct points of a line implies the relation <m>\mathsf{H}(AB,\, CD)</m>. (A, E, P)
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            For the projectivity is an involution (<xref ref="ch4-theorem-26"/>) of which <m>A</m>, <m>B</m> are double points.
+            The result then follows from <xref ref="ch4-corollary-27-1" text="custom">Cor. 1</xref>.
+        </p>
+    </section>
+
+    <!-- Original: § 39 -->
+    <section xml:id="ch4-sec-39">
+        <title>Axis and center of homology</title>
+
+        <!-- Original: Theorem 28 and Theorem 28', and the Definition after each, set side by side in two columns, pages 103-104 (PDF 117-118); here one after the other. -->
+        <theorem xml:id="ch4-theorem-28">
+            <statement>
+                <p>
+                    If <m>[A]</m> and <m>[B]</m> are any two projective pencils of points in the same plane on
+                    <!-- page 104 (PDF 118), left column -->
+                    distinct lines <m>l_1</m>, <m>l_2</m>, there exists a line <m>l</m> such that if <m>A_1</m>, <m>B_1</m> and <m>A_2</m>, <m>B_2</m> are any two pairs of homologous points of the two pencils, the lines <m>A_1B_2</m> and <m>A_2B_1</m> intersect on <m>l</m>. (A, E, P)
+                </p>
+            </statement>
+        </theorem>
+
+        <theorem xml:id="ch4-theorem-28prime">
+            <statement>
+                <p>
+                    If <m>[l]</m> and <m>[m]</m> are any two projective pencils of lines in the same plane on distinct
+                    <!-- page 104 (PDF 118), right column -->
+                    points <m>S_1</m>, <m>S_2</m>, there exists a point <m>S</m> such that if <m>a_1</m>, <m>b_1</m> and <m>a_2</m>, <m>b_2</m> are any two pairs of homologous lines of the two pencils, the points <m>a_1b_2</m> and <m>a_2b_1</m> are collinear with <m>S</m>. (A, E, P)
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: unnumbered Definition (left column, after Theorem 28) -->
+        <definition xml:id="ch4-definition-axis-of-homology">
+            <statement>
+                <p>
+                    The line <m>l</m> is called the <em>axis of homology</em> of the two pencils of points.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: unnumbered Definition (right column, after Theorem 28') -->
+        <definition xml:id="ch4-definition-center-of-homology">
+            <statement>
+                <p>
+                    The point <m>S</m> is called the <em>center of homology</em> of the pencils of lines.
+                </p>
+            </statement>
+        </definition>
+
+        <proof xml:id="ch4-proof-theorem-28" ref="ch4-theorem-28">
+            <p>
+                The two theorems being plane duals of each other, we may confine ourselves to the proof of the theorem on the left.
+                From the projectivity <m>[B] \barwedge [A]</m> follows <m>A_1[B] \barwedge B_1[A]</m> (<xref ref="ch4-figure-47" text="custom">fig. 47</xref>).
+                But in this projectivity the line <m>A_1B_1</m> is self-corresponding, so that (<xref ref="ch4-corollary-17" text="custom">Theorem 17, Cor.</xref>) the two pencils are perspective.
+                Hence pairs of corresponding lines meet on a line <m>l</m>; e.g. the lines <m>A_1B_3</m> and <m>B_1A_3</m> meet on <m>l</m> as well as <m>A_1B_2</m> and <m>B_1A_2</m>.
+                To prove our theorem it remains only to show that <m>B_2A_3</m> and <m>A_2B_3</m> also meet on <m>l</m>.
+                But the latter follows at once from <xref ref="ch4-theorem-21"/>, since the figure before us is the configuration of Pappus.
+            </p>
+        </proof>
+
+        <!-- Original: Fig. 47, printed in the middle of the proof -->
+        <figure xml:id="ch4-figure-47">
+            <caption/>
+            <image source="ch4-figure-47" width="90%">
+                <description>
+                    <p>
+                        A horizontal line l sub 2 carries B sub 3, B sub 2 and B sub 1 from left to right, and a line l sub 1 rising to the right carries A sub 3, A sub 2 and A sub 1; the two lines meet at the far left.
+                        Each A is joined to the two B with other subscripts, and these lines cross in pairs in three small circles on a horizontal line l between l sub 1 and l sub 2.
+                        The printed label Fig. 47 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: two Corollaries set side by side in two columns, page 104 (PDF 118); here one after the other. Neither prints the assumptions. -->
+        <corollary xml:id="ch4-corollary-28">
+            <statement>
+                <p>
+                    If <m>[A]</m>, <m>[B]</m> are not perspective, the axis of homology is the line joining the points homologous with the point <m>l_1l_2</m> regarded first as a point of <m>l_1</m> and then as a point of <m>l_2</m>.
+                </p>
+            </statement>
+        </corollary>
+
+        <corollary xml:id="ch4-corollary-28prime">
+            <statement>
+                <p>
+                    If <m>[l]</m>, <m>[m]</m> are not perspective, the center of homology is the point of intersection of the lines homologous with the line <m>S_1S_2</m> regarded first as a line of <m>[l]</m> and then as a line of <m>[m]</m>.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            For in the perspectivity <m>A_1[B] \overset{l}{\doublebarwedge} B_1[A]</m> the line <m>l_1</m> corresponds to <m>B_1(ll_1)</m>, and hence the point <m>l_1l_2</m> corresponds to <m>ll_1</m> in the projectivity <m>[B] \barwedge [A]</m>.
+            Similarly, <m>ll_2</m> corresponds to <m>l_1l_2</m>.
+        </p>
+
+        <!-- page 105 (PDF 119) -->
+        <exercises xml:id="ch4-exercises-39">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch4-exercise-39-1">
+                <statement>
+                    <p>
+                        There is one and only one projectivity of a one-dimensional form leaving invariant one and only one element <m>O</m>, and transforming a given other element <m>A</m> to an element <m>B</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch4-exercise-39-2">
+                <statement>
+                    <p>
+                        Two projective ranges on skew lines are always perspective.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch4-exercise-39-3">
+                <statement>
+                    <p>
+                        Prove <xref ref="ch4-corollary-27-5" text="custom">Cor. 5, Theorem 27</xref>, without using the notion of involution.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch4-exercise-39-4">
+                <statement>
+                    <p>
+                        If <m>MNAB \barwedge MNA'B'</m>, then <m>MNAA' \barwedge MNBB'</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 5 -->
+            <exercise xml:id="ch4-exercise-39-5">
+                <statement>
+                    <p>
+                        If <m>P</m> is any point of the axis of homology of two projective ranges <m>[A] \barwedge [B]</m>, then the projectivity <m>P[A] \barwedge P[B]</m> is an involution.
+                        Dualize.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 6 -->
+            <exercise xml:id="ch4-exercise-39-6">
+                <statement>
+                    <!-- The faces of the first tetrahedron are read as Greek alpha, matching the beta of the second; see the notes. -->
+                    <p>
+                        Call the faces of one tetrahedron <m>\alpha_1</m>, <m>\alpha_2</m>, <m>\alpha_3</m>, <m>\alpha_4</m> and the opposite vertices <m>A_1</m>, <m>A_2</m>, <m>A_3</m>, <m>A_4</m> respectively, and similarly the faces and vertices of another tetrahedron <m>\beta_1</m>, <m>\beta_2</m>, <m>\beta_3</m>, <m>\beta_4</m> and <m>B_1</m>, <m>B_2</m>, <m>B_3</m>, <m>B_4</m>.
+                        If <m>A_1</m>, <m>A_2</m>, <m>A_3</m>, <m>A_4</m> lie on <m>\beta_1</m>, <m>\beta_2</m>, <m>\beta_3</m>, <m>\beta_4</m> respectively, and <m>B_1</m> lies on <m>\alpha_1</m>, <m>B_2</m> on <m>\alpha_2</m>, <m>B_3</m> on <m>\alpha_3</m>, then <m>B_4</m> lies on <m>\alpha_4</m>.
+                        Thus each of the two tetrahedra related in this fashion is both inscribed and circumscribed to the other.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 7 -->
+            <exercise xml:id="ch4-exercise-39-7">
+                <statement>
+                    <p>
+                        Prove the <xref ref="ch2-theorem-1" text="custom">theorem of Desargues</xref> (<xref ref="ch2" text="custom">Chap. II</xref>) by the principle of projectivity.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 8 -->
+            <exercise xml:id="ch4-exercise-39-8">
+                <statement>
+                    <p>
+                        Given a triangle <m>ABC</m> and a point <m>A'</m>, show how to construct two points <m>B'</m>, <m>C'</m> such that the triangles <m>ABC</m> and <m>A'B'C'</m> are perspective from four different centers.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 9 -->
+            <exercise xml:id="ch4-exercise-39-9">
+                <statement>
+                    <p>
+                        If two triangles <m>A_1B_1C_1</m> and <m>A_2B_2C_2</m> are perspective, the three points
+                        <md>
+                            (A_1B_2,\, A_2B_1) = C_3, \quad (A_1C_2,\, A_2C_1) = B_3, \quad (B_1C_2,\, B_2C_1) = A_3,
+                        </md>
+                        if not collinear, form a triangle perspective with the first two, and the three centers of perspectivity are collinear.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: *10 (the asterisk marks a harder exercise) -->
+            <exercise xml:id="ch4-exercise-39-10">
+                <task xml:id="ch4-exercise-39-10-a">
+                    <statement>
+                        <p>
+                            If <m>\pi</m> is a projectivity in a pencil of points <m>[A]</m> on a line <m>a</m> with invariant points <m>A_1</m>, <m>A_2</m>, and if <m>[L]</m>, <m>[M]</m> are the pencils of points on two lines <m>l</m>, <m>m</m> through <m>A_1</m>, <m>A_2</m> respectively, show by the methods of Chap. III<!-- XREF: ch3 --> that there exist three points <m>S_1</m>, <m>S_2</m>, <m>S_3</m> such that we have
+                            <md>
+                                [A] \overset{S_1}{\doublebarwedge} [L] \overset{S_2}{\doublebarwedge} [M] \overset{S_3}{\doublebarwedge} [A'],
+                            </md>
+                            where <m>\pi(A) = A'</m>; that <m>S_1</m>, <m>S_2</m>, <m>A_2</m> are collinear; and that <m>S_2</m>, <m>S_3</m>, <m>A_1</m> are collinear.
+                        </p>
+                    </statement>
+                </task>
+
+                <task xml:id="ch4-exercise-39-10-b">
+                    <statement>
+                        <p>
+                            Using the fundamental theorem, show that there exists on the line <m>S_1A_2</m> a point <m>S</m> such that we have
+                            <md>
+                                [A] \overset{S_1}{\doublebarwedge} [L] \overset{S}{\doublebarwedge} [A'].
+                            </md>
+                        </p>
+                    </statement>
+                </task>
+
+                <task xml:id="ch4-exercise-39-10-c">
+                    <statement>
+                        <!-- The second P in "i.e. P could be replaced" is printed italic; it is set as the name of the assumption. -->
+                        <p>
+                            Show that (<xref ref="ch4-exercise-39-10-b" text="custom">b</xref>) could be used as an assumption of projectivity instead of <xref ref="ch4-assumption-P" text="custom">Assumption P</xref>; i.e. P could be replaced by: If <m>\pi</m> is a projectivity with fixed points <m>A_1</m>, <m>A_2</m>, giving <m>\pi(A) = A'</m> in a pencil of points <m>[A]</m>, and <m>[L]</m> is a pencil of points on a line <m>l</m> through <m>A_1</m>, there exist two points <m>S_1</m>, <m>S_2</m> such that
+                            <md>
+                                [A] \overset{S_1}{\doublebarwedge} [L] \overset{S_2}{\doublebarwedge} [A'].
+                            </md>
+                        </p>
+                    </statement>
+                </task>
+            </exercise>
+
+            <!-- page 106 (PDF 120) -->
+            <!-- Original: *11 (the asterisk marks a harder exercise) -->
+            <exercise xml:id="ch4-exercise-39-11">
+                <statement>
+                    <p>
+                        Show that <xref ref="ch4-assumption-P" text="custom">Assumption P</xref> could be replaced by the <xref ref="ch4-corollary-17" text="custom">corollary of Theorem 17</xref>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: *12 (the asterisk marks a harder exercise) -->
+            <exercise xml:id="ch4-exercise-39-12">
+                <statement>
+                    <p>
+                        Show that <xref ref="ch4-assumption-P" text="custom">Assumption P</xref> could be replaced by the following: If we have a projectivity in a pencil of points defined by the perspectivities
+                        <md>
+                            [X] \overset{S_1}{\doublebarwedge} [L] \overset{S_2}{\doublebarwedge} [X'],
+                        </md>
+                        and <m>[M]</m> is the pencil of points on the line <m>S_1S_2</m>, there exist on the base of <m>[L]</m> two points <m>S_1'</m>, <m>S_2'</m> such that we have also
+                        <md>
+                            [X] \overset{S_1'}{\doublebarwedge} [M] \overset{S_2'}{\doublebarwedge} [X'].
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 40 -->
+    <section xml:id="ch4-sec-40">
+        <title>Types of collineations in the plane</title>
+
+        <p>
+            We have seen in the proof of Theorem 10, Chap. III<!-- XREF: ch3, Theorem 10 -->, that if <m>O_1O_2O_3</m> is any triangle, there exists a collineation <m>\Pi</m> leaving <m>O_1</m>, <m>O_2</m>, and <m>O_3</m> invariant, and transforming any point not on a side of the triangle into any other such
+            <!-- Fig. 48 is printed here, in the middle of the sentence. -->
+            point.
+            By <xref ref="ch4-theorem-18"/> there is only one such collineation <m>\Pi</m>.
+            By the same theorem it is clear that <m>\Pi</m> is fully determined by the projectivity it determines on two of the sides of the invariant triangle, say <m>O_2O_3</m> and <m>O_1O_3</m>.
+            Hence, if <m>\mathrm{H}_1</m> is a homology with center <m>O_1</m> and axis <m>O_2O_3</m>, which determines the same projectivity as <m>\Pi</m> on the line <m>O_1O_3</m>, and if <m>\mathrm{H}_2</m> is a homology with center <m>O_2</m> and axis <m>O_1O_3</m>, which determines the same projectivity as <m>\Pi</m> on the line <m>O_2O_3</m>, then it is evident that
+            <md>
+                \Pi = \mathrm{H}_1\mathrm{H}_2 = \mathrm{H}_2\mathrm{H}_1.
+            </md>
+            <!-- page 107 (PDF 121) -->
+            It is also evident that no point not a vertex of the invariant triangle can be fixed unless <m>\Pi</m> reduces to a homology or to the identity.
+            Such a transformation <m>\Pi</m> when it is not a homology is said to be of <em>Type I</em>, and is denoted by Diagram <em>I</em> (<xref ref="ch4-figure-48" text="custom">fig. 48</xref>).
+        </p>
+
+        <!-- Original: Fig. 48, printed in the middle of the first paragraph of the section, page 106 (PDF 120) -->
+        <figure xml:id="ch4-figure-48">
+            <caption/>
+            <image source="ch4-figure-48" width="90%">
+                <description>
+                    <p>
+                        Five small diagrams of invariant figures, labelled I to V in italic Roman numerals, three in an upper row and two in a lower row; invariant points are small circles.
+                        I: a triangle, its three vertices marked and its sides drawn a little beyond them.
+                        II: two lines meeting in a marked point, with a second marked point on the horizontal line.
+                        III: a single horizontal line with one marked point on it.
+                        IV: a triangle with a marked apex, and a vertical line from the apex to a marked point on the base, which has its two ends marked too.
+                        V: three lines through a marked point, the horizontal one carrying two further marked points.
+                        The printed label Fig. 48 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: EXERCISE (one unnumbered exercise); the section continues after it, so it is an inline exercise, not an exercises division. -->
+        <exercise xml:id="ch4-exercise-40-type-I">
+            <title>Exercise</title>
+            <statement>
+                <p>
+                    Prove that two homologies with the same center and axis are commutative, and hence that two projectivities of Type <em>I</em> with the same invariant figure are commutative.
+                </p>
+            </statement>
+        </exercise>
+
+        <p>
+            Consider the figure of two points <m>O_1</m>, <m>O_2</m> and two lines <m>o_1</m>, <m>o_2</m>, such that <m>O_1</m> and <m>O_2</m> are on <m>o_1</m>, and <m>o_1</m> and <m>o_2</m> are on <m>O_1</m>.
+            A collineation <m>\Pi</m> which is the product of a homology <m>\mathrm{H}</m>, leaving <m>O_2</m> and <m>o_2</m> invariant, and an elation <m>\mathrm{E}</m>, leaving <m>O_1</m> and <m>o_1</m> invariant, evidently leaves this figure invariant and also leaves invariant no other point or line.
+            If <m>A</m> and <m>B</m> are two points not on the lines of the invariant figure, and we require that
+            <md>
+                \Pi(A) = B,
+            </md>
+            this fixes the transformation (with two distinct double lines) among the lines at <m>O_1</m>, and the parabolic transformation among the lines at <m>O_2</m>, and thus determines <m>\Pi</m> completely.
+            Clearly if <m>\Pi</m> is not to reduce to a homology or an elation, the line <m>AB</m> must not pass through <m>O_1</m> or <m>O_2</m>.
+            Such a transformation <m>\Pi</m>, when it does not reduce to a homology or an elation or the identity, is said to be of <em>Type II</em> and is denoted by Diagram <em>II</em> (<xref ref="ch4-figure-48" text="custom">fig. 48</xref>).
+        </p>
+
+        <!-- Original: EXERCISE (one unnumbered exercise); the section continues after it, so it is an inline exercise, not an exercises division. -->
+        <exercise xml:id="ch4-exercise-40-type-II">
+            <title>Exercise</title>
+            <statement>
+                <p>
+                    Two projective collineations of Type <em>II</em>, having the same invariant figure, are commutative.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: unnumbered Definition, page 107 (PDF 121) -->
+        <definition xml:id="ch4-definition-lineal-element">
+            <statement>
+                <p>
+                    The figure of a point <m>O</m> and a line <m>o</m> on <m>O</m> is called a <em>lineal element <m>Oo</m></em>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            A collineation having a lineal element as invariant figure must effect a parabolic transformation both on the points of the line and on the lines through the point.
+            Suppose <m>Aa</m> and <m>Bb</m> are any two lineal elements whose points are not on <m>o</m> or collinear with <m>O</m>, and whose lines are not on <m>O</m> or concurrent with <m>o</m>.
+            Let <m>\mathrm{E}_1</m> be an elation with center <m>O</m> and axis <m>OA</m>, which transforms the point <m>(oa)</m> to the point <m>(ob)</m>.
+            Let <m>\mathrm{E}_2</m> be an elation of center <m>(AB,\, o)</m> and axis <m>o</m>, which transforms <m>A</m> to <m>B</m>.
+            Then <m>\Pi = \mathrm{E}_2\mathrm{E}_1</m> has evidently no other invariant elements than <m>O</m> and <m>o</m> and transforms <m>Aa</m> to <m>Bb</m>.
+        </p>
+
+        <!-- page 108 (PDF 122) -->
+        <p>
+            Suppose that another projectivity <m>\Pi'</m> would transfer <m>Aa</m> to <m>Bb</m> with <m>Oo</m> as only invariant elements.
+            The transformation <m>\Pi'</m> would evidently have the same effect on the lines of <m>O</m> and points of <m>o</m> as <m>\Pi</m>.
+            Hence <m>\Pi'\Pi^{-1}</m> would be the identity or an elation.
+            But as <m>\Pi'\Pi^{-1}(B) = B</m> it would be the identity.
+            Hence <m>\Pi</m> is the only projectivity which transforms <m>Aa</m> to <m>Bb</m> with <m>Oo</m> as only invariant.
+        </p>
+
+        <p>
+            A transformation having as invariant figure a lineal element and no other invariant point or line is said to be of <em>Type III</em>, and is denoted by Diagram <em>III</em> (<xref ref="ch4-figure-48" text="custom">fig. 48</xref>).
+        </p>
+
+        <p>
+            A homology is said to be of <em>Type IV</em> and is denoted by Diagram <em>IV</em>.
+        </p>
+
+        <p>
+            An elation is said to be of <em>Type V</em> and is denoted by Diagram <em>V</em>.
+        </p>
+
+        <p>
+            It will be shown later that any collineation can be regarded as belonging to one of these five types.
+            The results so far obtained may be summarized as follows:
+        </p>
+
+        <!-- Original: Theorem 29; no assumptions printed -->
+        <theorem xml:id="ch4-theorem-29">
+            <statement>
+                <p>
+                    A projective collineation with given invariant figure <m>\mathsf{F}</m>, if of Type I or II will transform any point <m>P</m> not on a line of <m>\mathsf{F}</m> into any other such point not on a line joining <m>P</m> to a point of <m>\mathsf{F}</m>; if of Type III will transform any lineal element <m>Pp</m> such that <m>p</m> is not on a point, or <m>P</m> on a line, of <m>\mathsf{F}</m> into any other such element <m>Qq</m>; if of Type IV or V, will transform any point <m>P</m> into any other point on the line joining <m>P</m> to the center of the collineation.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Printed in small type. -->
+        <p>
+            The rôle of <xref ref="ch4-assumption-P" text="custom">Assumption P</xref> is well illustrated by this theorem.
+            In case of each of the first three types the <em>existence</em> of the required collineation was proved by means of Assumptions A and E, together with the existence of a sufficient number of points to effect the construction.
+            But its <em>uniqueness</em> was established only by means of Assumption P.
+            In case of Types <em>IV</em> and <em>V</em>, both existence and uniqueness follow from Assumptions A and E.
+        </p>
+
+        <exercises xml:id="ch4-exercises-40">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch4-exercise-40-1">
+                <statement>
+                    <p>
+                        State the dual of <xref ref="ch4-theorem-29"/>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2; the paragraph after its table, set in the same small type, is kept inside the exercise. -->
+            <exercise xml:id="ch4-exercise-40-2">
+                <statement>
+                    <p>
+                        If the number of points on a line is <m>p + 1</m>, the number of collineations with a given invariant figure is as follows:
+                        <md>
+                            <mrow>\amp \text{Type } I,\ (p - 2)(p - 3).</mrow>
+                            <mrow>\amp \text{Type } II,\ (p - 2)(p - 1).</mrow>
+                            <mrow>\amp \text{Type } III,\ p(p - 1)^2.</mrow>
+                            <mrow>\amp \text{Type } IV,\ p - 2.</mrow>
+                            <mrow>\amp \text{Type } V,\ p - 1.</mrow>
+                        </md>
+                    </p>
+
+                    <p>
+                        In accordance with the results of this exercise, when the number of points on a line is infinite it is said that there are <m>\infty^2</m> transformations of Type <em>I</em> or <em>II</em>; <m>\infty^3</m> of Type <em>III</em>; and <m>\infty^1</m> of Types <em>IV</em> and <em>V</em>.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
 </chapter>
