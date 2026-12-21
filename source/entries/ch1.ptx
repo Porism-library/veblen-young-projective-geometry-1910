@@ -2,7 +2,1432 @@
 <!-- Original: I. Theorems of Alignment and the Principle of Duality -->
 <chapter xml:id="ch1" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Theorems of Alignment and the Principle of Duality</title>
-    <p>
-        Not yet transcribed (printed pages 15-33).
-    </p>
+    <!-- page 15 (PDF 29) -->
+
+    <!-- Original: § 6 -->
+    <section xml:id="ch1-sec-6">
+        <title>The assumptions of alignment</title>
+
+        <p>
+            In the following treatment of projective geometry we have chosen the point and the line as undefined elements.
+            We consider a <em>class</em> (cf. <xref ref="introduction-sec-2" text="custom">§ 2</xref>, <xref ref="introduction-sec-2" text="custom">p. 2</xref>) the elements of which we call <em>points</em>, and certain <em>undefined classes of points</em> which we call <em>lines</em>.
+            Here the words <em>point</em> and <em>line</em> are to be regarded as mere symbols devoid of all content except as implied in the assumptions (presently to be made) concerning them, and which <em>may represent any elements for which the latter may be valid propositions</em>.
+            In other words, these elements are not to be considered as having properties in common with the points and lines of ordinary Euclidean geometry, except in so far as such properties are formal logical consequences of explicitly stated assumptions.
+        </p>
+
+        <p>
+            We shall in the future generally use the capital letters of the alphabet, as <m>A</m>, <m>B</m>, <m>C</m>, <m>P</m>, etc., as names for points, and the small letters, as <m>a</m>, <m>b</m>, <m>c</m>, <m>l</m>, etc., as names for lines.
+            If <m>A</m> and <m>B</m> denote the same point, this will be expressed by the relation <m>A = B</m>; if they represent distinct points, by the relation <m>A \neq B</m>.
+            If <m>A = B</m>, it is sometimes said that <em><m>A</m> coincides with <m>B</m></em>, or that <em><m>A</m> is coincident with <m>B</m></em>.
+            The same remarks apply to two lines, or indeed to any two elements of the same kind.
+        </p>
+
+        <p>
+            All the relations used are defined in general logical terms, mainly by means of the relation of <em>belonging to a class</em> and the notion of <em>one-to-one correspondence</em>.
+            In case a point is an element of one of the classes of points which we call lines, we shall express this relation by any one of the phrases: the point <em>is on</em> or <em>lies on</em> or <em>is a point of</em> the line, or <em>is united with</em> the line; the line <em>passes through</em> or <em>contains</em> or <em>is united with</em> the point.
+            We shall often find it convenient to use also the phrase <em>the line is on the point</em> to express this relation.
+            Indeed, all the assumptions and theorems in this chapter will be stated consistently in this way.
+            The reader will quickly become accustomed to this <q>on</q> language, which is introduced with the purpose
+            <!-- page 16 (PDF 30) -->
+            of exhibiting in its most elegant form one of the most far-reaching theorems of projective geometry (<xref ref="ch1-theorem-11"/>).
+            Two lines which have a point in common are said to <em>intersect in</em> or to <em>meet in</em> that point, or to <em>be on a common point</em>.
+            Also, if two distinct points lie on the same line, the line is said to <em>join</em> the points.
+            Points which are on the same line are said to be <em>collinear</em>; points which are not on the same line are said to be <em>noncollinear</em>.
+            Lines which are on the same point (i.e. contain the same point) are said to be <em>copunctal</em>, or <em>concurrent</em>.<!-- Original: footnote * --><fn>The object of this paragraph is simply to define the terms in common use in terms of the general logical notion of belonging to a class. In later portions of this book we may omit the explicit definition of such common terms when such definition is obvious.</fn>
+        </p>
+
+        <p>
+            Concerning points and lines we now make the following assumptions:
+        </p>
+
+        <!-- The heading "The Assumptions of Alignment, A:" is printed in small capitals. -->
+        <!-- In this copy the heading and the labels A 1, A 2, A 3 are circled in a reader's pencil, which is not part of the book. -->
+        <p>
+            The Assumptions of Alignment, A:
+            <dl width="narrow">
+                <li xml:id="ch1-assumption-a1">
+                    <title>A 1</title>
+                    <p>
+                        <em>If <m>A</m> and <m>B</m> are distinct points, there is at least one line on both <m>A</m> and <m>B</m>.</em>
+                    </p>
+                </li>
+                <li xml:id="ch1-assumption-a2">
+                    <title>A 2</title>
+                    <p>
+                        <em>If <m>A</m> and <m>B</m> are distinct points, there is not more than one line on both <m>A</m> and <m>B</m>.</em>
+                    </p>
+                </li>
+                <li xml:id="ch1-assumption-a3">
+                    <title>A 3</title>
+                    <p>
+                        <em>If <m>A</m>, <m>B</m>, <m>C</m> are points not all on the same line, and <m>D</m> and <m>E</m> <m>(D \neq E)</m> are points such that <m>B</m>, <m>C</m>, <m>D</m> are on a line and <m>C</m>, <m>A</m>, <m>E</m> are on a line, there is a point <m>F</m> such that <m>A</m>, <m>B</m>, <m>F</m> are on a line and also <m>D</m>, <m>E</m>, <m>F</m> are on a line</em> (<xref ref="ch1-figure-3" text="custom">fig. 3</xref>).<!-- Original: footnote † --><fn>The figures are to be regarded as a concrete representation of our science, in which the undefined <q>points</q> and <q>lines</q> of the science are represented by points and lines of ordinary Euclidean geometry (this requires the notion of ideal points; cf. <xref ref="introduction-sec-3" text="custom">§ 3</xref>, <xref ref="introduction-sec-3" text="custom">p. 8</xref>). Their function is not merely to exhibit one of the many possible concrete representations, but also to help keep in mind the various relations in question. In using them, however, great care must be exercised not to use any properties of such figures that are not formal logical consequences of the assumptions; in other words, care must be taken that all deductions are made formally from the assumptions and theorems previously derived from the assumptions.</fn>
+                    </p>
+                </li>
+            </dl>
+        </p>
+
+        <!-- Original: Fig. 3 -->
+        <figure xml:id="ch1-figure-3">
+            <caption/>
+            <image source="ch1-figure-3" width="45%">
+                <description>
+                    <p>
+                        Assumption A 3.
+                        A horizontal line carries the points A, at the left, B, and F, at the right.
+                        A line rises from A to the upper right through E and on through C.
+                        A second line comes down from above C through C, D and B.
+                        A third line runs from the upper left through E and D down to F.
+                        Thus B, C, D are on a line, C, A, E are on a line, and the line D E meets the line A B in F.
+                        The printed label Fig. 3 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            It should be noted that this set of assumptions is satisfied by the triple system <xref ref="introduction-table-1" text="custom">(1)</xref>, <xref ref="introduction-table-1" text="custom">p. 3</xref>, and also by the system of quadruples <xref ref="introduction-table-2" text="custom">(2)</xref>, <xref ref="introduction-table-2" text="custom">p. 6</xref>, as well as by the points and lines of ordinary Euclidean geometry with the notion of <q>points at infinity</q> (cf. <xref ref="introduction-sec-3" text="custom">§ 3</xref>, <xref ref="introduction-sec-3" text="custom">p. 8</xref>), and by
+            <!-- page 17 (PDF 31) -->
+            the <q>analytic projective space</q> described in <xref ref="introduction-sec-4" text="custom">§ 4</xref>.
+            Any one of these representations shows that <em>our set of Assumptions A is consistent</em>.<!-- Original: footnote * --><fn>In the multiplicity of the possible concrete representations is seen one of the great advantages of the formal treatment quite aside from that of logical rigor. It is clear that there is a great gain in generality as long as the fundamental assumptions are not categorical (cf. <xref ref="introduction-definition-categorical" text="custom">p. 6</xref>). In the present treatment our assumptions are not made categorical until very late.</fn>
+        </p>
+
+        <p>
+            The following three theorems are immediate consequences of the first two assumptions.
+        </p>
+
+        <!-- Original: Theorem 1 -->
+        <!-- The parenthesis naming the assumptions is printed upright after each italic statement, here and throughout the chapter. -->
+        <theorem xml:id="ch1-theorem-1">
+            <statement>
+                <p>
+                    Two distinct points are on one and only one line. (<xref ref="ch1-assumption-a1" text="title"/>, <xref ref="ch1-assumption-a2" text="title"/>)<!-- Original: footnote † --><fn>The symbols placed in parentheses after a theorem indicate the assumptions needed in its proof. The symbol A will be used to denote the whole set of Assumptions <xref ref="ch1-assumption-a1" text="title"/>, <xref ref="ch1-assumption-a2" text="title"/>, <xref ref="ch1-assumption-a3" text="title"/>.</fn>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The line determined by the points <m>A</m>, <m>B</m> <m>(A \neq B)</m> will often be denoted by the symbol or name <m>AB</m>.
+        </p>
+
+        <!-- Original: Theorem 2 -->
+        <theorem xml:id="ch1-theorem-2">
+            <statement>
+                <p>
+                    If <m>C</m> and <m>D</m> <m>(C \neq D)</m> are points on the line <m>AB</m>, <m>A</m> and <m>B</m> are points on the line <m>CD</m>. (<xref ref="ch1-assumption-a1" text="title"/>, <xref ref="ch1-assumption-a2" text="title"/>)
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Theorem 3 -->
+        <theorem xml:id="ch1-theorem-3">
+            <statement>
+                <p>
+                    Two distinct lines cannot be on more than one common point. (<xref ref="ch1-assumption-a2" text="title"/>)
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Assumption <xref ref="ch1-assumption-a3" text="title"/> will be used in the derivation of the next theorem.
+            It may be noted that under Assumptions <xref ref="ch1-assumption-a1" text="title"/>, <xref ref="ch1-assumption-a2" text="title"/> it may be stated more conveniently as follows: If <m>A</m>, <m>B</m>, <m>C</m> are points not all on the same line, the line joining any point <m>D</m> on the line <m>BC</m> to any point <m>E</m> <m>(D \neq E)</m> on the line <m>CA</m> meets the line <m>AB</m> in a point <m>F</m>.
+            This is the form in which this assumption is generally used in the sequel.
+        </p>
+    </section>
+
+    <!-- Original: § 7 -->
+    <section xml:id="ch1-sec-7">
+        <title>The plane</title>
+
+        <!-- Original: unnumbered Definition, page 17 (PDF 31) -->
+        <definition xml:id="ch1-definition-plane">
+            <statement>
+                <p>
+                    If <m>P</m>, <m>Q</m>, <m>R</m> are three points not on the same line, and <m>l</m> is a line joining <m>Q</m> and <m>R</m>, the class <m>\mathsf{S}_2</m> of all points on the lines joining <m>P</m> to the points of <m>l</m> is called the <em>plane</em> determined by <m>P</m> and <m>l</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            We shall use the small letters of the Greek alphabet, <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\pi</m>, etc., as names for planes.
+            It follows at once from the definition that <m>P</m> and every point of <m>l</m> are points of the plane determined by <m>P</m> and <m>l</m>.
+        </p>
+
+        <!-- Original: Theorem 4 -->
+        <theorem xml:id="ch1-theorem-4">
+            <statement>
+                <p>
+                    If <m>A</m> and <m>B</m> are points on a plane <m>\pi</m>, then every point on the line <m>AB</m> is on <m>\pi</m>. (A)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let the plane <m>\pi</m> under consideration be determined by the point <m>P</m> and the line <m>l</m>.
+                </p>
+                <!-- page 18 (PDF 32) -->
+                <p>
+                    1. If both <m>A</m> and <m>B</m> are on <m>l</m>, or if the line <m>AB</m> contains <m>P</m>, the theorem is immediate.
+                </p>
+                <p>
+                    2. Suppose <m>A</m> is on <m>l</m>, <m>B</m> not on <m>l</m>, and <m>AB</m> does not contain <m>P</m> (<xref ref="ch1-figure-4" text="custom">fig. 4</xref>).
+                    Since <m>B</m> is a point of <m>\pi</m>, there is a point <m>B'</m> on <m>l</m> collinear with <m>B</m> and <m>P</m>.
+                    If <m>C</m> be any point on <m>AB</m>, the line joining <m>C</m> on <m>AB</m> to <m>P</m> on <m>BB'</m> will have a point <m>T</m> in common with <m>AB' = l</m> (<xref ref="ch1-assumption-a3" text="title"/>).
+                    Hence <m>C</m> is a point of <m>\pi</m>.
+                </p>
+                <p>
+                    3. Suppose neither <m>A</m> nor <m>B</m> is on <m>l</m> and that <m>AB</m> does not contain <m>P</m> (<xref ref="ch1-figure-5" text="custom">fig. 5</xref>).
+                    Since <m>A</m> and <m>B</m> are points of <m>\pi</m>, there exist two points <m>A'</m> and <m>B'</m> on <m>l</m> collinear with <m>A</m>, <m>P</m> and <m>B</m>, <m>P</m> respectively.
+                    The line joining <m>A</m> on <m>A'P</m> to <m>B</m> on <m>PB'</m> has a point <m>Q</m> in common with <m>B'A'</m> (<xref ref="ch1-assumption-a3" text="title"/>).
+                    Hence every point of the line <m>AB = AQ</m> is a point of <m>\pi</m>, by the preceding case.
+                </p>
+                <p>
+                    This completes the proof.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 4 -->
+        <figure xml:id="ch1-figure-4">
+            <caption/>
+            <image source="ch1-figure-4" width="45%">
+                <description>
+                    <p>
+                        Theorem 4, case 2.
+                        Two lines meet at P at the top.
+                        The left one runs down through T to C; the right one runs down through B prime to B.
+                        A horizontal line at the bottom carries A, at the left, C and B.
+                        The line l rises from A through T to B prime and beyond, where it is labelled l.
+                        The printed label Fig. 4 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Fig. 5 -->
+        <figure xml:id="ch1-figure-5">
+            <caption/>
+            <image source="ch1-figure-5" width="40%">
+                <description>
+                    <p>
+                        Theorem 4, case 3.
+                        Two lines meet at P at the top.
+                        The left one runs down through A to A prime; the right one runs down through B prime to B.
+                        The line l rises from A prime through Q to B prime and beyond, where it is labelled l.
+                        A line from A runs down to the right through Q to B.
+                        The printed label Fig. 5 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            If all the points of a line are points of a plane, the line is said to be a <em>line of the plane</em>, or to <em>lie in</em> or to <em>be in</em> or to <em>be on</em> the plane; the plane is said to <em>pass through</em>, or to <em>contain</em> the line, or we may also say <em>the plane is on the line</em>.
+            Further, a point of a plane is said to <em>be in</em> or to <em>lie in</em> the plane, and <em>the plane is on the point</em>.
+        </p>
+    </section>
+
+    <!-- Original: § 8 -->
+    <!-- In this copy the heading of § 8 is circled in a reader's pencil, which is not part of the book. -->
+    <section xml:id="ch1-sec-8">
+        <title>The first assumption of extension</title>
+
+        <p>
+            The theorems of the preceding section were stated and proved on the assumption (explicitly stated in each case) that the necessary points and lines exist.
+            The <em>assumptions of extension</em>, <em>E</em>, insuring the existence of all the points which we consider, will be given presently.
+            The first of these, however, it is desirable to introduce at this point.
+        </p>
+
+        <!-- The heading "An Assumption of Extension:" is printed in small capitals. -->
+        <p>
+            An Assumption of Extension:
+            <dl width="narrow">
+                <li xml:id="ch1-assumption-e0">
+                    <title>E 0</title>
+                    <p>
+                        <em>There are at least three points on every line.</em>
+                    </p>
+                </li>
+            </dl>
+        </p>
+
+        <p>
+            This assumption is needed in the proof of the following
+        </p>
+
+        <!-- Original: Theorem 5 -->
+        <theorem xml:id="ch1-theorem-5">
+            <statement>
+                <p>
+                    Any two lines on the same plane <m>\pi</m> are on a common point. (A, <xref ref="ch1-assumption-e0" text="title"/>)
+                </p>
+            </statement>
+            <proof>
+                <!-- page 19 (PDF 33) -->
+                <p>
+                    Let the plane <m>\pi</m> be determined by the point <m>P</m> and the line <m>l</m>, and let <m>a</m> and <m>b</m> be two distinct lines of <m>\pi</m>.
+                </p>
+                <p>
+                    1. Suppose <m>a</m> coincides with <m>l</m> (<xref ref="ch1-figure-6" text="custom">fig. 6</xref>).
+                    If <m>b</m> contains <m>P</m>, any point <m>B</m> of <m>b</m> (<xref ref="ch1-assumption-e0" text="title"/>) is collinear with <m>P</m> and some point of <m>l = a</m>, which proves the theorem when <m>b</m> contains <m>P</m>.
+                    If <m>b</m> does not contain <m>P</m>, there exist on <m>b</m> two points <m>A</m> and <m>B</m> not on <m>l</m> (<xref ref="ch1-assumption-e0" text="title"/>), and since they are points of <m>\pi</m>, they are collinear with <m>P</m> and two points <m>A'</m> and <m>B'</m> of <m>l</m> respectively.
+                    The line joining <m>A</m> on <m>A'P</m> to <m>B</m> on <m>PB'</m> has a point <m>R</m> in common with <m>A'B'</m> (<xref ref="ch1-assumption-a3" text="title"/>), i.e. <m>l = a</m> and <m>b</m> have a point in common.
+                    Hence <em>every line in the plane <m>\pi</m> has a point in common with <m>l</m></em>.
+                </p>
+                <p>
+                    2. Let <m>a</m> and <m>b</m> both be distinct from <m>l</m>.
+                    (i) Let <m>a</m> contain <m>P</m> (<xref ref="ch1-figure-7" text="custom">fig. 7</xref>).
+                    The line joining <m>P</m> to any point <m>B</m> of <m>b</m> (<xref ref="ch1-assumption-e0" text="title"/>) has a point <m>B'</m> in common with <m>l</m> (Case 1 of this proof).
+                    <!-- The page shows "(Case 1).." with a second, fainter dot after the period: taken for a speck. -->
+                    Also the lines <m>a</m> and <m>b</m> have points <m>A'</m> and <m>R</m> respectively in common with <m>l</m> (Case 1).
+                    Now the line <m>A'P = a</m> contains the points <m>A'</m> of <m>RB'</m> and <m>P</m> of <m>B'B</m>, and hence has a point <m>A</m> in common with <m>BR = b</m>.
+                    Hence <em>every line of <m>\pi</m> has a point in common with any line of <m>\pi</m> through <m>P</m></em>.
+                    (ii) Let neither <m>a</m> nor <m>b</m> contain <m>P</m> (<xref ref="ch1-figure-8" text="custom">fig. 8</xref>).
+                    As before, <m>a</m> and <m>b</m> meet <m>l</m> in two points <m>Q</m> and <m>R</m> respectively.
+                    Let <m>B'</m> be a point of <m>l</m> distinct from <m>Q</m> and <m>R</m> (<xref ref="ch1-assumption-e0" text="title"/>).
+                    The line <m>PB'</m> then meets <m>a</m> and <m>b</m> in two points <m>A</m> and <m>B</m> respectively (Case 2, (i)).
+                    If <m>A = B</m>, the theorem is proved.
+                    If <m>A \neq B</m>, the line <m>b</m> has the point <m>R</m> in common with <m>QB'</m> and the point <m>B</m> in common with <m>B'A</m>, and hence has a point in common with <m>AQ = a</m> (<xref ref="ch1-assumption-a3" text="title"/>).
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 6 -->
+        <figure xml:id="ch1-figure-6">
+            <caption/>
+            <image source="ch1-figure-6" width="40%">
+                <description>
+                    <p>
+                        Theorem 5, case 1.
+                        A line labelled a = l runs from the upper left down to the right through A prime, R and B prime.
+                        Two lines meet at P at the top: the left one runs down through A prime to A, the right one down through B to B prime.
+                        The line b rises from A through R and B to the upper right, where it is labelled b.
+                        The printed label Fig. 6 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Fig. 7 -->
+        <figure xml:id="ch1-figure-7">
+            <caption/>
+            <image source="ch1-figure-7" width="45%">
+                <description>
+                    <p>
+                        Theorem 5, case 2 (i).
+                        A horizontal line l at the bottom carries R, B prime and A prime.
+                        From P at the top, one line runs down through B to B prime, and the line a runs down to the right through A and A prime.
+                        The line b rises from R through B and A to the upper right, where it is labelled b.
+                        The printed label Fig. 7 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Fig. 8 -->
+        <figure xml:id="ch1-figure-8">
+            <caption/>
+            <image source="ch1-figure-8" width="45%">
+                <description>
+                    <p>
+                        Theorem 5, case 2 (ii).
+                        A nearly horizontal line l carries R, at the left, B prime and Q.
+                        A nearly vertical line runs down from P through B, A and B prime.
+                        The line b rises from R through an unlabelled point and B to the upper right.
+                        The line a runs down from the upper left through the same unlabelled point, A and Q.
+                        The printed label Fig. 8 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- page 20 (PDF 34) -->
+        <!-- Original: Theorem 6 -->
+        <theorem xml:id="ch1-theorem-6">
+            <statement>
+                <p>
+                    The plane <m>\alpha</m> determined by a line <m>l</m> and a point <m>P</m> is identical with the plane <m>\beta</m> determined by a line <m>m</m> and a point <m>Q</m>, provided <m>m</m> and <m>Q</m> are on <m>\alpha</m>. (A, <xref ref="ch1-assumption-e0" text="title"/>)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Any point <m>B</m> of <m>\beta</m> is collinear with <m>Q</m> and a point <m>A</m> of <m>m</m> (<xref ref="ch1-figure-9" text="custom">fig. 9</xref>).
+                    <m>A</m> and <m>Q</m> are both points of <m>\alpha</m>, and hence every point of the line <m>AQ</m> is a point of <m>\alpha</m> (<xref ref="ch1-theorem-4"/>).
+                    Hence every point of <m>\beta</m> is a point of <m>\alpha</m>.
+                    Conversely, let <m>B</m> be any point of <m>\alpha</m>.
+                    The line <m>BQ</m> meets <m>m</m> in a point (<xref ref="ch1-theorem-5"/>).
+                    Hence every point of <m>\alpha</m> is also a point of <m>\beta</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 9 -->
+        <figure xml:id="ch1-figure-9">
+            <caption/>
+            <image source="ch1-figure-9" width="40%">
+                <description>
+                    <p>
+                        Theorem 6.
+                        A vertical line carries, from the top, Q, the point where l crosses it, B, and A.
+                        The point P stands alone to the left of Q.
+                        The line l rises gently from the lower left to the right; the line m falls from the upper left through A to the lower right, and l and m meet at a point at the left.
+                        The printed label Fig. 9 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Corollary (of Theorem 6) -->
+        <corollary xml:id="ch1-corollary-6">
+            <statement>
+                <p>
+                    There is one and only one plane determined by three noncollinear points, or by a line and a point not on the line, or by two intersecting lines. (A, <xref ref="ch1-assumption-e0" text="title"/>)
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            The data of the corollary are all equivalent by virtue of <xref ref="ch1-assumption-e0" text="title"/>.
+            We will denote by <m>ABC</m> the plane determined by the points <m>A</m>, <m>B</m>, <m>C</m>; by <m>aA</m> the plane determined by the line <m>a</m> and the point <m>A</m>, etc.
+        </p>
+
+        <!-- Original: Theorem 7 -->
+        <theorem xml:id="ch1-theorem-7">
+            <statement>
+                <p>
+                    Two distinct planes which are on two common points <m>A</m>, <m>B</m> <m>(A \neq B)</m> are on all the points of the line <m>AB</m>, and on no other common points. (A, <xref ref="ch1-assumption-e0" text="title"/>)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    By <xref ref="ch1-theorem-4"/> the line <m>AB</m> lies in each of the two planes, which proves the first part of the proposition.
+                    Suppose <m>C</m>, not on <m>AB</m>, were a point common to the two planes.
+                    Then the plane determined by <m>A</m>, <m>B</m>, <m>C</m> would be identical with each of the given planes (<xref ref="ch1-theorem-6"/>), which contradicts the hypothesis that the planes are distinct.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Corollary (of Theorem 7) -->
+        <corollary xml:id="ch1-corollary-7">
+            <statement>
+                <p>
+                    Two distinct planes cannot be on more than one common line. (A, <xref ref="ch1-assumption-e0" text="title"/>)
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 9 -->
+    <section xml:id="ch1-sec-9">
+        <title>The three-space</title>
+
+        <!-- Original: unnumbered Definition, page 20 (PDF 34) -->
+        <definition xml:id="ch1-definition-three-space">
+            <statement>
+                <p>
+                    If <m>P</m>, <m>Q</m>, <m>R</m>, <m>T</m> are four points not in the same plane, and if <m>\pi</m> is a plane containing <m>Q</m>, <m>R</m>, and <m>T</m>, the class <m>\mathsf{S}_3</m> of all points on the lines joining <m>P</m> to the points of <m>\pi</m> is called the <em>space of three dimensions</em>, or the <em>three-space</em> determined by <m>P</m> and <m>\pi</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            If a point belongs to a three-space or is a point of a three-space, it is said to <em>be in</em> or to <em>lie in</em> or to <em>be on</em> the three-space.
+            If all the points of a line or plane are points of a three-space <m>\mathsf{S}_3</m>, the line or plane is said
+            <!-- page 21 (PDF 35) -->
+            to <em>lie in</em> or to <em>be in</em> or to <em>be on</em> the <m>\mathsf{S}_3</m>.
+            Also the three-space is said to <em>be on</em> the point, line, or plane.
+            It is clear from the definition that <m>P</m> and every point of <m>\pi</m> are points of the three-space determined by <m>P</m> and <m>\pi</m>.
+        </p>
+
+        <!-- Original: Theorem 8 -->
+        <theorem xml:id="ch1-theorem-8">
+            <statement>
+                <p>
+                    If <m>A</m> and <m>B</m> are distinct points on a three-space <m>\mathsf{S}_3</m>, every point on the line <m>AB</m> is on <m>\mathsf{S}_3</m>. (A)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let <m>\mathsf{S}_3</m> be determined by a plane <m>\pi</m> and a point <m>P</m>.
+                </p>
+                <p>
+                    1. If <m>A</m> and <m>B</m> are both in <m>\pi</m>, the theorem is an immediate consequence of <xref ref="ch1-theorem-4"/>.
+                </p>
+                <p>
+                    2. If the line <m>AB</m> contains <m>P</m>, the theorem is obvious.
+                </p>
+                <p>
+                    3. Suppose <m>A</m> is in <m>\pi</m>, <m>B</m> not in <m>\pi</m>, and <m>AB</m> does not contain <m>P</m> (<xref ref="ch1-figure-10" text="custom">fig. 10</xref>).
+                    There then exists a point <m>B'</m> <m>(\neq A)</m> of <m>\pi</m> collinear with <m>B</m> and <m>P</m> (def.).
+                    The line joining any point <m>M</m> on <m>AB</m> to <m>P</m> on <m>BB'</m> has a point <m>M'</m> in common with <m>B'A</m> (<xref ref="ch1-assumption-a3" text="title"/>).
+                    But <m>M'</m> is a point of <m>\pi</m>, since it is a point of <m>AB'</m>.
+                    Hence <m>M</m> is a point of <m>\mathsf{S}_3</m> (def.).
+                </p>
+                <p>
+                    4. Let neither <m>A</m> nor <m>B</m> lie in <m>\pi</m>, and let <m>AB</m> not contain <m>P</m> (<xref ref="ch1-figure-11" text="custom">fig. 11</xref>).
+                    The lines <m>PA</m> and <m>PB</m> meet <m>\pi</m> in two points <m>A'</m> and <m>B'</m> respectively.
+                    But the line joining <m>A</m> on <m>A'P</m> to <m>B</m> on <m>PB'</m> has a point <m>C</m> in common with <m>B'A'</m>.
+                    <m>C</m> is a point of <m>\pi</m>, which reduces the proof to Case 3.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 10 -->
+        <figure xml:id="ch1-figure-10">
+            <caption/>
+            <image source="ch1-figure-10" width="45%">
+                <description>
+                    <p>
+                        Theorem 8, case 3.
+                        A plane pi is drawn as a parallelogram seen in perspective, with A, B prime and M prime on it.
+                        Above it, P at the top; a line from P runs down through B to B prime, and another from P runs down to M prime.
+                        A line from A runs up through B to M and beyond.
+                        The segment from M prime through B prime to A lies in the plane.
+                        The printed label Fig. 10 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Fig. 11 -->
+        <figure xml:id="ch1-figure-11">
+            <caption/>
+            <image source="ch1-figure-11" width="45%">
+                <description>
+                    <p>
+                        Theorem 8, case 4.
+                        A plane pi is drawn as a parallelogram seen in perspective, with B prime, A prime and C on it, on one line.
+                        Above it, P at the top; a line from P runs down through B to B prime, and another from P down through A to A prime.
+                        The line through B and A runs down to C in the plane.
+                        The printed label Fig. 11 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            It may be noted that in this proof no use has been made of <xref ref="ch1-assumption-e0" text="title"/>.
+        </p>
+
+        <p>
+            In discussing Case 4 we have proved incidentally, in connection with <xref ref="ch1-assumption-e0" text="title"/> and <xref ref="ch1-theorem-4"/>, the following corollary:
+        </p>
+
+        <!-- Original: Corollary 1 (of Theorem 8) -->
+        <corollary xml:id="ch1-corollary-8-1">
+            <statement>
+                <p>
+                    If <m>\mathsf{S}_3</m> is a three-space determined by a point <m>P</m> and a plane <m>\pi</m>, then <m>\pi</m> and any line on <m>\mathsf{S}_3</m> but not on <m>\pi</m> are on one and only one common point. (A, <xref ref="ch1-assumption-e0" text="title"/>)
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 2 (of Theorem 8) -->
+        <corollary xml:id="ch1-corollary-8-2">
+            <statement>
+                <p>
+                    Every point on any plane determined by three noncollinear points on a three-space <m>\mathsf{S}_3</m> is on <m>\mathsf{S}_3</m>. (A)
+                </p>
+            </statement>
+            <proof>
+                <!-- page 22 (PDF 36) -->
+                <p>
+                    As before, let the three-space be determined by <m>\pi</m> and <m>P</m>, and let the three noncollinear points be <m>A</m>, <m>B</m>, <m>C</m>.
+                    Every point of the line <m>BC</m> is a point of <m>\mathsf{S}_3</m> (<xref ref="ch1-theorem-8"/>), and every point of the plane <m>ABC</m><!-- Original: footnote * --><fn>The proof can evidently be so worded as not to imply <xref ref="ch1-theorem-6"/>.</fn> is collinear with <m>A</m> and some point of <m>BC</m>.
+                </p>
+            </proof>
+        </corollary>
+
+        <!-- Original: Corollary 3 (of Theorem 8) -->
+        <corollary xml:id="ch1-corollary-8-3">
+            <statement>
+                <p>
+                    If a three-space <m>\mathsf{S}_3</m> is determined by a point <m>P</m> and a plane <m>\pi</m>, then <m>\pi</m> and any plane on <m>\mathsf{S}_3</m> distinct from <m>\pi</m> are on one and only one common line. (A, <xref ref="ch1-assumption-e0" text="title"/>)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Any plane contains at least three lines not passing through the same point (def., <xref ref="ch1-assumption-a1" text="title"/>).
+                    Two of these lines must meet <m>\pi</m> in two distinct points, which are also points of the plane of the lines (<xref ref="ch1-corollary-8-1" text="custom">Cor. 1</xref>).
+                    The result then follows from <xref ref="ch1-theorem-7"/>.
+                </p>
+            </proof>
+        </corollary>
+
+        <!-- Original: Theorem 9 -->
+        <theorem xml:id="ch1-theorem-9">
+            <statement>
+                <p>
+                    If a plane <m>\alpha</m> and a line <m>a</m> not on <m>\alpha</m> are on the same three-space <m>\mathsf{S}_3</m>, then <m>\alpha</m> and <m>a</m> are on one and only one common point. (A, <xref ref="ch1-assumption-e0" text="title"/>)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let <m>\mathsf{S}_3</m> be determined by the plane <m>\pi</m> and the point <m>P</m>.
+                </p>
+                <p>
+                    1. If <m>\alpha</m> coincides with <m>\pi</m>, the theorem reduces to <xref ref="ch1-corollary-8-1" text="custom">Cor. 1 of Theorem 8</xref>.
+                </p>
+                <p>
+                    2. If <m>\alpha</m> is distinct from <m>\pi</m>, it has a line <m>l</m> in common with <m>\pi</m> (<xref ref="ch1-corollary-8-3" text="custom">Theorem 8, Cor. 3</xref>).
+                    Let <m>A</m> be any point on <m>\alpha</m> not on <m>l</m> (<xref ref="ch1-assumption-e0" text="title"/>) (<xref ref="ch1-figure-12" text="custom">fig. 12</xref>).
+                    The plane <m>aA</m>, determined by <m>A</m> and <m>a</m>, meets <m>\pi</m> in a line <m>m \neq l</m> (<xref ref="ch1-corollary-8-3" text="custom">Theorem 8, Cor. 3</xref>).
+                    The lines <m>l</m>, <m>m</m> have a point <m>B</m> in common (<xref ref="ch1-theorem-5"/>).
+                    The line <m>AB</m> in <m>aA</m> meets <m>a</m> in a point <m>Q</m> (<xref ref="ch1-theorem-5"/>), which is on <m>\alpha</m>, since <m>AB</m> is on <m>\alpha</m>.
+                    That <m>\alpha</m> and <m>a</m> have no other point in common follows from <xref ref="ch1-theorem-4"/>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 12 -->
+        <figure xml:id="ch1-figure-12">
+            <caption/>
+            <image source="ch1-figure-12" width="45%">
+                <description>
+                    <p>
+                        Theorem 9.
+                        Two planes are drawn as parallelograms seen in perspective: alpha, standing up at the back, and pi, lying flat, meeting along the line l.
+                        The point A is on alpha above B, which is on l; the line through A and B continues below the planes, dashed where it is hidden, down to Q.
+                        The line m runs in pi from B to the right through M.
+                        The line a comes down from the upper right through M, dashed below pi, to Q.
+                        The printed label Fig. 12 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Corollary 1 (of Theorem 9) -->
+        <corollary xml:id="ch1-corollary-9-1">
+            <statement>
+                <p>
+                    Any two distinct planes on a three-space are on one and only one common line. (A, <xref ref="ch1-assumption-e0" text="title"/>)
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            The proof is similar to that of <xref ref="ch1-corollary-8-3" text="custom">Theorem 8, Cor. 3</xref>, and is left as an exercise.
+        </p>
+
+        <!-- Original: Corollary 2 (of Theorem 9) -->
+        <corollary xml:id="ch1-corollary-9-2">
+            <statement>
+                <p>
+                    Conversely, if two planes are on a common line, there exists a three-space on both. (A, <xref ref="ch1-assumption-e0" text="title"/>)
+                </p>
+            </statement>
+            <proof>
+                <!-- page 23 (PDF 37) -->
+                <p>
+                    If the planes <m>\alpha</m> and <m>\beta</m> are distinct and have a line <m>l</m> in common, any point <m>P</m> of <m>\beta</m> not on <m>l</m> will determine with <m>\alpha</m> a three-space containing <m>l</m> and <m>P</m> and hence containing <m>\beta</m> (<xref ref="ch1-corollary-8-2" text="custom">Theorem 8, Cor. 2</xref>).
+                </p>
+            </proof>
+        </corollary>
+
+        <!-- Original: Corollary 3 (of Theorem 9) -->
+        <corollary xml:id="ch1-corollary-9-3">
+            <statement>
+                <p>
+                    Three planes on a three-space which are not on a common line are on one and only one common point. (A, <xref ref="ch1-assumption-e0" text="title"/>)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    This follows without difficulty from the theorem and <xref ref="ch1-corollary-9-1" text="custom">Cor. 1</xref>.
+                </p>
+            </proof>
+        </corollary>
+
+        <p>
+            Two planes are said to <em>determine</em> the line which they have in common, and to <em>intersect</em> or <em>meet</em> in that line.
+            Likewise if three planes have a point in common, they are said to <em>intersect</em> or <em>meet</em> in the point.
+        </p>
+
+        <!-- Original: Corollary 4 (of Theorem 9) -->
+        <corollary xml:id="ch1-corollary-9-4">
+            <statement>
+                <p>
+                    If <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> are three distinct planes on the same <m>\mathsf{S}_3</m> but not on the same line, and if a line <m>l</m> is on each of two planes <m>\mu</m>, <m>\nu</m> which are on the lines <m>\beta\gamma</m> and <m>\gamma\alpha</m> respectively, then it is on a plane <m>\lambda</m> which is on the line <m>\alpha\beta</m>. (A, <xref ref="ch1-assumption-e0" text="title"/>)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    By <xref ref="ch1-corollary-9-3" text="custom">Cor. 3</xref> the planes <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> have a point <m>P</m> in common, so that the lines <m>\beta\gamma</m>, <m>\gamma\alpha</m>, <m>\alpha\beta</m> all contain <m>P</m>.
+                    The line <m>l</m>, being common to planes through <m>\beta\gamma</m> and <m>\gamma\alpha</m>, must pass through <m>P</m>, and the lines <m>l</m> and <m>\alpha\beta</m> therefore intersect in <m>P</m> and hence determine a plane <m>\lambda</m> (<xref ref="ch1-corollary-6" text="custom">Theorem 6, Cor.</xref>).
+                </p>
+            </proof>
+        </corollary>
+
+        <!-- Original: Theorem 10 -->
+        <theorem xml:id="ch1-theorem-10">
+            <statement>
+                <p>
+                    The three-space <m>\mathsf{S}_3</m> determined by a plane <m>\pi</m> and a point <m>P</m> is identical with the three-space <m>\mathsf{S}'_3</m> determined by a plane <m>\pi'</m> and a point <m>P'</m>, provided <m>\pi'</m> and <m>P'</m> are on <m>\mathsf{S}_3</m>. (A, <xref ref="ch1-assumption-e0" text="title"/>)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Any point <m>A</m> of <m>\mathsf{S}'_3</m> (<xref ref="ch1-figure-13" text="custom">fig. 13</xref>) is collinear with <m>P'</m> and some point <m>A'</m> of <m>\pi'</m>; but <m>P'</m> and <m>A'</m> are both points of <m>\mathsf{S}_3</m> and hence <m>A</m> is a point of <m>\mathsf{S}_3</m> (<xref ref="ch1-theorem-8"/>).
+                    Hence every point of <m>\mathsf{S}'_3</m> is a point of <m>\mathsf{S}_3</m>.
+                    Conversely, if <m>A</m> is any point of <m>\mathsf{S}_3</m>, the line <m>AP'</m> meets <m>\pi'</m> in a point (<xref ref="ch1-theorem-9"/>).
+                    Hence every point of <m>\mathsf{S}_3</m> is also a point of <m>\mathsf{S}'_3</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 13 -->
+        <figure xml:id="ch1-figure-13">
+            <caption/>
+            <image source="ch1-figure-13" width="45%">
+                <description>
+                    <p>
+                        Theorem 10.
+                        Two planes are drawn as parallelograms seen in perspective: pi, at the top, and pi prime, tilted below it, crossing it.
+                        Above pi are the points P and P prime; a line from P comes down through a point of pi, dashed below it, to A at the bottom left.
+                        A line from P prime comes down through a point of pi, dashed below it, to A prime on pi prime, and on to A.
+                        Further dashed lines cross the planes between them.
+                        The printed label Fig. 13 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Corollary (of Theorem 10) -->
+        <corollary xml:id="ch1-corollary-10">
+            <statement>
+                <p>
+                    There is one and only one three-space on four given points not on the same plane, or a plane and a point not on the plane, or two nonintersecting lines. (A, <xref ref="ch1-assumption-e0" text="title"/>)
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            The last part of the corollary follows from the fact that two nonintersecting lines are equivalent to four points not in the same plane (<xref ref="ch1-assumption-e0" text="title"/>).
+        </p>
+
+        <!-- page 24 (PDF 38) -->
+        <p>
+            It is convenient to use the term <em>coplanar</em> to describe points in the same plane.
+            And we shall use the term <em>skew</em> lines for lines that have no point in common.
+            Four noncoplanar points or two skew lines are said to <em>determine</em> the three-space in which they lie.
+        </p>
+    </section>
+
+    <!-- Original: § 10 -->
+    <section xml:id="ch1-sec-10">
+        <title>The remaining assumptions of extension for a space of three dimensions</title>
+
+        <p>
+            In <xref ref="ch1-sec-8" text="custom">§ 8</xref> we gave a first assumption of extension.
+            We will now add the assumptions which insure the existence of a space of three dimensions, and will exclude from our consideration spaces of higher dimensionality.
+        </p>
+
+        <!-- The heading "Assumptions of Extension, E:" is printed in small capitals. -->
+        <!-- In this copy the heading and the labels E 1, E 2, E 3, E 3' are circled in a reader's pencil, which is not part of the book. -->
+        <p>
+            Assumptions of Extension, E:
+            <dl width="narrow">
+                <li xml:id="ch1-assumption-e1">
+                    <title>E 1</title>
+                    <p>
+                        <em>There exists at least one line.</em>
+                    </p>
+                </li>
+                <li xml:id="ch1-assumption-e2">
+                    <title>E 2</title>
+                    <p>
+                        <em>All points are not on the same line.</em>
+                    </p>
+                </li>
+                <li xml:id="ch1-assumption-e3">
+                    <title>E 3</title>
+                    <p>
+                        <em>All points are not on the same plane.</em>
+                    </p>
+                </li>
+                <li xml:id="ch1-assumption-e3prime">
+                    <title>E 3<m>'</m></title>
+                    <p>
+                        <em>If <m>\mathsf{S}_3</m> is a three-space, every point is on <m>\mathsf{S}_3</m>.</em>
+                    </p>
+                </li>
+            </dl>
+        </p>
+
+        <p>
+            The last may be called an assumption of <em>closure</em>.<!-- Original: footnote * --><fn>The terms <em>extension</em> and <em>closure</em> in this connection were suggested by N. J. Lennes. It will be observed that the notation has been so chosen that Ei insures the existence of a space of <m>i</m> dimensions, the line and the plane being regarded as spaces of one and two dimensions respectively.</fn>
+        </p>
+
+        <p>
+            The last assumption might be replaced by any one of several equivalent propositions, such as for example:
+        </p>
+
+        <p>
+            <em>Every set of five points lie on the same three-space</em>; or
+        </p>
+
+        <p>
+            <em>Any two distinct planes have a line in common.</em> (Cf. <xref ref="ch1-corollary-9-2" text="custom">Cor. 2, Theorem 9</xref>)
+        </p>
+
+        <p>
+            There is no logical difficulty, moreover, in replacing the assumption (<xref ref="ch1-assumption-e3prime" text="title"/>) of closure given above by an assumption that all the points are not on the same three-space, and then to define a <q>four-space</q> in a manner entirely analogous to the definitions of the plane and to the three-space already given.
+            And indeed a meaning can be given to the words <em>point</em> and <em>line</em> such that this last assumption is satisfied as well as those that precede it (excepting <xref ref="ch1-assumption-e3prime" text="title"/> of course).
+            We could thus proceed step by step to define the notion of a linear space of any number of dimensions and derive the fundamental properties of alignment for such a space.
+            But that is aside from our present purpose.
+            The derivation of these properties for a four-space will furnish an excellent exercise, however, in the formal reasoning here emphasized (cf. <xref ref="ch1-exercise-10-4" text="custom">Ex. 4</xref>, <xref ref="ch1-exercise-10-4" text="custom">p. 25</xref>).
+            The treatment for the <m>n</m>-dimensional case will be found in <xref ref="ch1-sec-12" text="custom">§ 12</xref>, <xref ref="ch1-sec-12" text="custom">p. 29</xref>.
+        </p>
+
+        <!-- page 25 (PDF 39) -->
+        <p>
+            The following <em>corollaries of extension</em> are readily derived from the assumptions just made.
+            The proofs are left as exercises.
+        </p>
+
+        <!-- Original: Corollary 1 (of extension) -->
+        <corollary xml:id="ch1-corollary-extension-1">
+            <statement>
+                <p>
+                    At least three coplanar lines are on every point.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 2 (of extension) -->
+        <corollary xml:id="ch1-corollary-extension-2">
+            <statement>
+                <p>
+                    At least three distinct planes are on every line.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 3 (of extension) -->
+        <corollary xml:id="ch1-corollary-extension-3">
+            <statement>
+                <p>
+                    All planes are not on the same line.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 4 (of extension) -->
+        <corollary xml:id="ch1-corollary-extension-4">
+            <statement>
+                <p>
+                    All planes are not on the same point.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 5 (of extension) -->
+        <corollary xml:id="ch1-corollary-extension-5">
+            <statement>
+                <p>
+                    <!-- The S of S_3 is printed here as an italic S, not the sans-serif S used elsewhere for the same three-space; set as \mathsf{S}_3 like the rest. -->
+                    If <m>\mathsf{S}_3</m> is a three-space, every plane is on <m>\mathsf{S}_3</m>.
+                </p>
+            </statement>
+        </corollary>
+
+        <exercises xml:id="ch1-exercises-10">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch1-exercise-10-1">
+                <statement>
+                    <p>
+                        Prove that through a given point <m>P</m> not on either of two skew lines <m>l</m> and <m>l'</m> there is one and only one line meeting both the lines <m>l</m>, <m>l'</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch1-exercise-10-2">
+                <statement>
+                    <p>
+                        Prove that any two lines, each of which meets three given skew lines, are skew to each other.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch1-exercise-10-3">
+                <statement>
+                    <p>
+                        Our assumptions do not as yet determine whether the number of points on a line is finite or infinite.
+                        Assuming that the number of points on one line is finite and equal to <m>n + 1</m>, prove that
+                        <ol marker="i.">
+                            <li>the number of points on every line is <m>n + 1</m>;</li>
+                            <li>the number of points on every plane is <m>n^2 + n + 1</m>;</li>
+                            <li>the number of points on every three-space is <m>n^3 + n^2 + n + 1</m>;</li>
+                            <li>the number of lines on a three-space is <m>(n^2 + 1)(n^2 + n + 1)</m>;</li>
+                            <li>the number of lines meeting any two skew lines on a three-space is <m>(n + 1)^2</m>;</li>
+                            <li>the number of lines on a point or on a plane is <m>n^2 + n + 1</m>.</li>
+                        </ol>
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch1-exercise-10-4">
+                <statement>
+                    <p>
+                        Using the definition below, prove the following <em>theorems of alignment for a four-space</em> on the basis of Assumptions A and <xref ref="ch1-assumption-e0" text="title"/>:
+                    </p>
+                    <!-- "Definition." is printed in small capitals. -->
+                    <p>
+                        Definition. If <m>P</m>, <m>Q</m>, <m>R</m>, <m>S</m>, <m>T</m> are five points not on the same three-space, and <m>\mathsf{S}_3</m> is a three-space on <m>Q</m>, <m>R</m>, <m>S</m>, <m>T</m>, the class <m>\mathsf{S}_4</m> of all points on the lines joining <m>P</m> to the points of <m>\mathsf{S}_3</m> is called the <em>four-space</em> determined by <m>P</m> and <m>\mathsf{S}_3</m>.
+                    </p>
+                    <p>
+                        <ol marker="i.">
+                            <li>If <m>A</m> and <m>B</m> are distinct points on a four-space, every point on the line <m>AB</m> is on the four-space.</li>
+                            <li>Every line on a four-space <m>PQRST</m> which is not on the three-space <m>QRST</m> has one and only one point in common with the three-space.</li>
+                            <li>Every point on any plane determined by three noncollinear points on a four-space is on the four-space.</li>
+                            <li>Every point on a three-space determined by four noncoplanar points of a four-space is on the four-space.</li>
+                            <li>Every plane of a four-space determined by a point <m>P</m> and a three-space <m>\mathsf{S}_3</m> has one and only one line in common with <m>\mathsf{S}_3</m>, provided the plane is not on <m>\mathsf{S}_3</m>.</li>
+                            <li>Every three-space on a four-space determined by a point <m>P</m> and a three-space <m>\mathsf{S}_3</m> has one and only one plane in common with <m>\mathsf{S}_3</m>, provided it does not coincide with <m>\mathsf{S}_3</m>.</li>
+                            <!-- page 26 (PDF 40) -->
+                            <li>If a three-space <m>\mathsf{S}_3</m> and a plane <m>\alpha</m> not on <m>\mathsf{S}_3</m> are on the same four-space, <m>\mathsf{S}_3</m> and <m>\alpha</m> have one and only one line in common.</li>
+                            <li>If a three-space <m>\mathsf{S}_3</m> and a line <m>l</m> not on <m>\mathsf{S}_3</m> are on the same four-space, <m>\mathsf{S}_3</m> and <m>l</m> have one and only one point in common.</li>
+                            <li>Two planes on the same four-space but not on the same three-space have one and only one point in common.</li>
+                            <li>Any two distinct three-spaces on the same four-space have one and only one plane in common.</li>
+                            <li>If two three-spaces have a plane in common, they lie in the same four-space.</li>
+                            <li>The four-space <m>\mathsf{S}_4</m> determined by a three-space <m>\mathsf{S}_3</m> and a point <m>P</m> is identical with the four-space determined by a three-space <m>\mathsf{S}'_3</m> and a point <m>P'</m>, provided <m>\mathsf{S}'_3</m> and <m>P'</m> are on <m>\mathsf{S}_4</m>.</li>
+                        </ol>
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 5 -->
+            <exercise xml:id="ch1-exercise-10-5">
+                <statement>
+                    <p>
+                        On the assumption that a line contains <m>n + 1</m> points, extend the results of <xref ref="ch1-exercise-10-3" text="custom">Ex. 3</xref> to a four-space.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 11 -->
+    <!-- In this copy the heading of § 11 is circled in a reader's pencil, which is not part of the book. -->
+    <section xml:id="ch1-sec-11">
+        <title>The principle of duality</title>
+
+        <p>
+            It is in order to exhibit the theorem of duality as clearly as possible that we have introduced the symmetrical, if not always elegant, terminology:
+        </p>
+
+        <!-- Original: six pairs of statements set in two columns -->
+        <sidebyside widths="45% 45%" margins="5%">
+            <p>
+                A point is on a line.
+            </p>
+            <p>
+                A line is on a point.
+            </p>
+        </sidebyside>
+
+        <sidebyside widths="45% 45%" margins="5%">
+            <p>
+                A point is on a plane.
+            </p>
+            <p>
+                A plane is on a point.
+            </p>
+        </sidebyside>
+
+        <sidebyside widths="45% 45%" margins="5%">
+            <p>
+                A line is on a plane.
+            </p>
+            <p>
+                A plane is on a line.
+            </p>
+        </sidebyside>
+
+        <sidebyside widths="45% 45%" margins="5%">
+            <p>
+                A point is on a three-space.
+            </p>
+            <p>
+                A three-space is on a point.
+            </p>
+        </sidebyside>
+
+        <sidebyside widths="45% 45%" margins="5%">
+            <p>
+                A line is on a three-space.
+            </p>
+            <p>
+                A three-space is on a line.
+            </p>
+        </sidebyside>
+
+        <sidebyside widths="45% 45%" margins="5%">
+            <p>
+                A plane is on a three-space.
+            </p>
+            <p>
+                A three-space is on a plane.
+            </p>
+        </sidebyside>
+
+        <p>
+            The theorem in question rests on the following observation: If any one of the preceding assumptions, theorems, or corollaries is expressed by means of this <q>on</q> terminology and then a new proposition is formed by simply interchanging the words <em>point</em> and <em>plane</em>, then this new proposition will be valid, i.e. will be a logical consequence of the Assumptions A and E.
+            We give below, on the left, a complete list of the assumptions thus far made, expressed in the <q>on</q> terminology, and have placed on the right, opposite each, the corresponding proposition obtained by interchanging the words <em>point</em> and <em>plane</em> together with the reference to the place where the latter proposition occurs in the preceding sections:
+        </p>
+
+        <!-- Original: eight pairs of propositions set in two columns; the labels (Assumption ..., Theorem 9, Cor. 1, Cor. 2, p. 25, ...) are printed in small capitals. -->
+        <sidebyside widths="45% 45%" margins="5%">
+            <p>
+                Assumptions <xref ref="ch1-assumption-a1" text="title"/>, <xref ref="ch1-assumption-a2" text="title"/>.
+                If <m>A</m> and <m>B</m> are distinct points, there is one and only one line on <m>A</m> and <m>B</m>.
+            </p>
+            <p>
+                <xref ref="ch1-corollary-9-1" text="custom">Theorem 9, Cor. 1</xref>.
+                If <m>\alpha</m> and <m>\beta</m> are distinct planes, there is one and only one line on <m>\alpha</m> and <m>\beta</m>.<!-- Original: footnote * --><fn>By virtue of Assumption <xref ref="ch1-assumption-e3prime" text="title"/> it is not necessary to impose the condition that the elements to be considered are in the same three-space. This observation should emphasize, however, that the assumption of closure is essential in the theorem to be proved.</fn>
+            </p>
+        </sidebyside>
+
+        <!-- page 27 (PDF 41) -->
+        <sidebyside widths="45% 45%" margins="5%">
+            <p>
+                Assumption <xref ref="ch1-assumption-a3" text="title"/>.
+                If <m>A</m>, <m>B</m>, <m>C</m> are points not all on the same line, and <m>D</m> and <m>E</m> <m>(D \neq E)</m> are points such that <m>B</m>, <m>C</m>, <m>D</m> are on a line and <m>C</m>, <m>A</m>, <m>E</m> are on a line, then there is a point <m>F</m> such that <m>A</m>, <m>B</m>, <m>F</m> are on a line and also <m>D</m>, <m>E</m>, <m>F</m> are on a line.
+            </p>
+            <p>
+                <xref ref="ch1-corollary-9-4" text="custom">Theorem 9, Cor. 4</xref>.
+                If <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> are planes not all on the same line, and <m>\mu</m> and <m>\nu</m> <m>(\mu \neq \nu)</m> are planes such that <m>\beta</m>, <m>\gamma</m>, <m>\mu</m> are on a line and <m>\gamma</m>, <m>\alpha</m>, <m>\nu</m> are on a line, then there is a plane <m>\lambda</m> such that <m>\alpha</m>, <m>\beta</m>, <m>\lambda</m> are on a line and also <m>\mu</m>, <m>\nu</m>, <m>\lambda</m> are on a line.
+            </p>
+        </sidebyside>
+
+        <sidebyside widths="45% 45%" margins="5%">
+            <p>
+                Assumption <xref ref="ch1-assumption-e0" text="title"/>.
+                There are at least three points on every line.
+            </p>
+            <p>
+                <xref ref="ch1-corollary-extension-2" text="custom">Cor. 2</xref>, <xref ref="ch1-corollary-extension-2" text="custom">p. 25</xref>.
+                There are at least three planes on every line.
+            </p>
+        </sidebyside>
+
+        <sidebyside widths="45% 45%" margins="5%">
+            <p>
+                Assumption <xref ref="ch1-assumption-e1" text="title"/>.
+                There exists at least one line.
+            </p>
+            <p>
+                Assumption <xref ref="ch1-assumption-e1" text="title"/>.
+                There exists at least one line.
+            </p>
+        </sidebyside>
+
+        <sidebyside widths="45% 45%" margins="5%">
+            <p>
+                Assumption <xref ref="ch1-assumption-e2" text="title"/>.
+                All points are not on the same line.
+            </p>
+            <p>
+                <xref ref="ch1-corollary-extension-3" text="custom">Cor. 3</xref>, <xref ref="ch1-corollary-extension-3" text="custom">p. 25</xref>.
+                All planes are not on the same line.
+            </p>
+        </sidebyside>
+
+        <sidebyside widths="45% 45%" margins="5%">
+            <p>
+                Assumption <xref ref="ch1-assumption-e3" text="title"/>.
+                All points are not on the same plane.
+            </p>
+            <p>
+                <xref ref="ch1-corollary-extension-4" text="custom">Cor. 4</xref>, <xref ref="ch1-corollary-extension-4" text="custom">p. 25</xref>.
+                All planes are not on the same point.
+            </p>
+        </sidebyside>
+
+        <sidebyside widths="45% 45%" margins="5%">
+            <p>
+                Assumption <xref ref="ch1-assumption-e3prime" text="title"/>.
+                If <m>\mathsf{S}_3</m> is a three-space, every point is on <m>\mathsf{S}_3</m>.
+            </p>
+            <p>
+                <xref ref="ch1-corollary-extension-5" text="custom">Cor. 5</xref>, <xref ref="ch1-corollary-extension-5" text="custom">p. 25</xref>.
+                If <m>\mathsf{S}_3</m> is a three-space, every plane is on <m>\mathsf{S}_3</m>.
+            </p>
+        </sidebyside>
+
+        <p>
+            In all these propositions it is to be noted that a line is a class of points whose properties are determined by the assumptions, while a plane is a class of points specified by a definition.
+            This definition in the <q>on</q> language is given below on the left, together with a definition obtained from it by the interchange of <em>point</em> and <em>plane</em>.
+            Two statements in this relation to one another are referred to as (space) <em>duals</em> of one another.
+        </p>
+
+        <!-- Original: two definitions set in two columns -->
+        <sidebyside widths="45% 45%" margins="5%">
+            <p>
+                If <m>P</m>, <m>Q</m>, <m>R</m> are points not on the same line, and <m>l</m> is a line on <m>Q</m> and <m>R</m>, the class <m>\mathsf{S}_2</m> of all points such that every point of <m>\mathsf{S}_2</m> is on a line with <m>P</m> and some point on <m>l</m> is called the <em>plane</em> determined by <m>P</m> and <m>l</m>.
+            </p>
+            <p>
+                If <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> are planes not on the same line, and <m>l</m> is a line on <m>\mu</m> and <m>\nu</m>, the class <m>\mathsf{B}_2</m> of all planes such that every plane of <m>\mathsf{B}_2</m> is on a line with <m>\lambda</m> and some plane on <m>l</m> is called the <em>bundle</em> determined by <m>\lambda</m> and <m>l</m>.
+            </p>
+        </sidebyside>
+
+        <p>
+            Now it is evident that, since <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> and <m>l</m> all pass through a point <m>O</m>, the bundle determined by <m>\lambda</m> and <m>l</m> is simply <em>the class of all planes on the point <m>O</m></em>.
+            In like manner, it is evident that the dual of the definition of a three-space is simply a definition <em>of the class of all planes on a three-space</em>.
+            Moreover, dual to the class of all planes on a line we have the class of all points on a line, i.e. the line itself, and conversely.
+        </p>
+
+        <!-- page 28 (PDF 42) -->
+        <p>
+            With the aid of these observations we are now ready to establish the so-called principle of duality:
+        </p>
+
+        <!-- Original: Theorem 11. The Theorem of Duality for a Space of Three Dimensions. (title in small capitals; in this copy the label is circled and the title underlined in a reader's pencil) -->
+        <theorem xml:id="ch1-theorem-11">
+            <title>The Theorem of Duality for a Space of Three Dimensions</title>
+            <statement>
+                <p>
+                    Any proposition deducible from Assumptions A and E concerning points, lines, and planes of a three-space remains valid, if stated in the <q>on</q> terminology, when the words <q>point</q> and <q>plane</q> are interchanged. (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Any proposition deducible from Assumptions A and E is obtained from the assumptions given above on the left by a certain sequence of formal logical inferences.
+                    Clearly the same sequence of logical inferences may be applied to the corresponding propositions given above on the right.
+                    They will, of course, refer to the class of all planes on a line when the original argument refers to the class of all points on a line, i.e. to a line, and to a bundle of planes when the original argument refers to a plane.
+                    The steps of the original argument lead to a conclusion necessarily stated in terms of some or all of the twelve types of <q>on</q> statements enumerated at the beginning of this section.
+                    The derived argument leads in the same way to a conclusion which, whenever the original states that a point <m>P</m> is on a line <m>l</m>, says that a plane <m>\pi'</m> is one of the class of planes on a line <m>l'</m>, i.e. that <m>\pi'</m> is on <m>l'</m>; or which, whenever the original argument states that a plane <m>\pi</m> is on a point <m>P</m>, says that a bundle of planes on a point <m>P'</m> contains a plane <m>\pi'</m>, i.e. that <m>P'</m> is on <m>\pi'</m>.
+                    Applying similar considerations to each of the twelve types of <q>on</q> statements in succession, we see that to each statement in the conclusion arrived at by the original argument corresponds a statement arrived at by the derived argument in which the words <em>point</em> and <em>plane</em> in the original statement have been simply interchanged.
+                </p>
+            </proof>
+        </theorem>
+
+        <p>
+            Any proposition obtained in accordance with the principle of duality just proved is called the <em>space dual</em> of the original proposition.
+            The point and plane are said to be <em>dual</em> elements; the line is <em>self-dual</em>.
+            We may derive from the above similar theorems on duality in a plane and at a point.
+            For, consider a plane <m>\pi</m> and a point <m>P</m> not on <m>\pi</m>, together with all the lines joining <m>P</m> with every point of <m>\pi</m>.
+            Then to every point of <m>\pi</m> will correspond a line through <m>P</m>, and to every line of <m>\pi</m> will correspond a plane through <m>P</m>.
+            Hence every proposition concerning the points and lines of <m>\pi</m> is also valid for the corresponding lines and planes through <m>P</m>.
+            The space dual of the latter
+            <!-- page 29 (PDF 43) -->
+            proposition is a new proposition concerning lines and points on a plane, which could have been obtained directly by interchanging the words <em>point</em> and <em>line</em> in the original proposition, supposing the latter to be expressed in the <q>on</q> language.
+            This gives
+        </p>
+
+        <!-- Original: Theorem 12. The Theorem of Duality in a Plane. (title in small capitals; in this copy the label is circled and parts of the theorem underlined in a reader's pencil) -->
+        <theorem xml:id="ch1-theorem-12">
+            <title>The Theorem of Duality in a Plane</title>
+            <statement>
+                <!-- As printed: a clear period after "terminology", though "when" follows in lower case; Theorems 11 and 13 print a comma at the same place. -->
+                <p>
+                    Any proposition deducible from Assumptions A and E concerning the points and lines of a plane remains valid, if stated in the <q>on</q> terminology. when the words <q>point</q> and <q>line</q> are interchanged. (A, E)
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The space dual of this theorem then gives
+        </p>
+
+        <!-- Original: Theorem 13. The Theorem of Duality at a Point. (title in small capitals) -->
+        <theorem xml:id="ch1-theorem-13">
+            <title>The Theorem of Duality at a Point</title>
+            <statement>
+                <p>
+                    Any proposition deducible from Assumptions A and E concerning the planes and lines through a point remains valid, if stated in the <q>on</q> terminology, when the words <q>plane</q> and <q>line</q> are interchanged. (A, E)
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Printed in small type. -->
+        <p>
+            The principle of duality was first stated explicitly by Gergonne (1826), but was led up to by the writings of Poncelet and others during the first quarter of the nineteenth century.
+            It should be noted that this principle was for several years after its publication the subject of much discussion and often acrimonious dispute, and the treatment of this principle in many standard texts is far from convincing.
+            The method of formal inference from explicitly stated assumptions makes the theorems appear almost self-evident.
+            This may well be regarded as one of the important advantages of this method.
+        </p>
+
+        <!-- Printed in small type. -->
+        <p>
+            It is highly desirable that the reader gain proficiency in forming the duals of given propositions.
+            It is therefore suggested as an exercise that he state the duals of each of the theorems and corollaries in this chapter.
+            He should in this case state both the original and the dual proposition in the ordinary terminology in order to gain facility in dualizing propositions without first stating them in the often cumbersome <q>on</q> language.
+            It is also desirable that he dualize several of the proofs by writing out in order the duals of each proposition used in the proofs in question.
+        </p>
+
+        <exercises xml:id="ch1-exercises-11">
+            <title>Exercise</title>
+
+            <!-- Original: unnumbered exercise, page 29 (PDF 43) -->
+            <exercise xml:id="ch1-exercise-11-1">
+                <statement>
+                    <p>
+                        Prove the theorem of duality for a space of four dimensions: Any proposition derivable from the assumptions of alignment and extension and closure for a space of four dimensions concerning points, lines, planes, and three-spaces remains valid when stated in the <q>on</q> terminology, if the words <em>point</em> and <em>three-space</em> and the words <em>line</em> and <em>plane</em> be interchanged.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: *§ 12 (the asterisk is a footnote mark: "This section may be omitted on a first reading."; PreTeXt allows no footnote in a title, so it hangs on the first word of the section) -->
+    <section xml:id="ch1-sec-12">
+        <title>The theorems of alignment for a space of <m>n</m> dimensions</title>
+
+        <p>
+            We<!-- Original: footnote * on the section number --><fn>This section may be omitted on a first reading.</fn> have already called attention to the fact that Assumption <xref ref="ch1-assumption-e3prime" text="title"/>, whereby we limited ourselves to the consideration of a space of only
+            <!-- page 30 (PDF 44) -->
+            three dimensions, is entirely arbitrary.
+            This section is devoted to the discussion of the theorems of alignment, i.e. theorems derivable from Assumptions A and <xref ref="ch1-assumption-e0" text="title"/>, for a space of any number of dimensions.
+            In this section, then, we make use of Assumptions A and <xref ref="ch1-assumption-e0" text="title"/> only.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 30 (PDF 44) -->
+        <definition xml:id="ch1-definition-n-space">
+            <statement>
+                <p>
+                    If <m>P_0, P_1, P_2, \cdots, P_n</m> are <m>n + 1</m> points not on the same <m>(n - 1)</m>-space, and <m>\mathsf{S}_{n-1}</m> is an <m>(n - 1)</m>-space on <m>P_1, P_2, \cdots, P_n</m>, the class <m>\mathsf{S}_n</m> of all points on the lines joining <m>P_0</m> to the points of <m>\mathsf{S}_{n-1}</m> is called the <em><m>n</m>-space</em> determined by <m>P_0</m> and <m>\mathsf{S}_{n-1}</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            As a three-space has already been defined, this definition clearly determines the meaning of <q><m>n</m>-space</q> for every positive integral value of <m>n</m>.
+            We shall use <m>\mathsf{S}_n</m> as a symbol for an <m>n</m>-space, calling a plane a 2-space, a line a 1-space, and a point a 0-space, when this is convenient.
+            <m>\mathsf{S}_0</m> is then a symbol for a point.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 30 (PDF 44) -->
+        <definition xml:id="ch1-definition-on">
+            <statement>
+                <p>
+                    An <m>\mathsf{S}_r</m> is <em>on</em> an <m>\mathsf{S}_t</m> and an <m>\mathsf{S}_t</m> is <em>on</em> an <m>\mathsf{S}_r</m> <m>(r \lt t)</m>, provided that every point of <m>\mathsf{S}_r</m> is a point of <m>\mathsf{S}_t</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: unnumbered Definition, page 30 (PDF 44) -->
+        <definition xml:id="ch1-definition-independent">
+            <statement>
+                <p>
+                    <m>k</m> points are said to be <em>independent</em>, if there is no <m>\mathsf{S}_{k-2}</m> which contains them all.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Corresponding to the theorems of <xref ref="ch1-sec-6" text="custom">§§ 6</xref><ndash/><xref ref="ch1-sec-9" text="custom">9</xref> we shall now establish the propositions contained in the following Theorems <xref ref="ch1-theorem-sn1" text="title"/>, <xref ref="ch1-theorem-sn2" text="title"/>, <xref ref="ch1-theorem-sn3" text="title"/>.
+            As these propositions have all been proved for the case <m>n = 3</m>, it is sufficient to prove them on the hypothesis that they have already been proved for the cases <m>n = 3, 4, \cdots, n - 1</m>; i.e. we assume that the propositions contained in Theorem <m>\mathsf{S}_{n-1}1</m>, <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m>, <m>e</m>, <m>f</m> have been proved, and derive Theorem <m>\mathsf{S}_n1</m>, <m>a, \cdots, f</m> from them.
+            By the principle of mathematical induction this establishes the theorem for any <m>n</m>.
+        </p>
+
+        <!-- Original: Theorem S_n1 -->
+        <theorem xml:id="ch1-theorem-sn1">
+            <title><m>\mathsf{S}_n1</m></title>
+            <statement>
+                <p>
+                    Let the <m>n</m>-space <m>\mathsf{S}_n</m> be defined by the point <m>\mathsf{R}_0</m> and the <m>(n - 1)</m>-space <m>\mathsf{R}_{n-1}</m>.
+                    <ol marker="a.">
+                        <li>There is an <m>n</m>-space on any <m>n + 1</m> independent points.</li>
+                        <li>Any line on two points of <m>\mathsf{S}_n</m> has one point in common with <m>\mathsf{R}_{n-1}</m>, and is on <m>\mathsf{S}_n</m>.</li>
+                        <li>Any <m>\mathsf{S}_r</m> <m>(r \lt n)</m> on <m>r + 1</m> independent points of <m>\mathsf{S}_n</m> is on <m>\mathsf{S}_n</m>.</li>
+                        <li>Any <m>\mathsf{S}_r</m> <m>(r \lt n)</m> on <m>r + 1</m> independent points of <m>\mathsf{S}_n</m> has an <m>\mathsf{S}_{r-1}</m> in common with <m>\mathsf{R}_{n-1}</m>, provided the <m>r + 1</m> points are not all on <m>\mathsf{R}_{n-1}</m>.</li>
+                        <li>Any line <m>l</m> on two points of <m>\mathsf{S}_n</m> has one point in common with any <m>\mathsf{S}_{n-1}</m> on <m>\mathsf{S}_n</m>.</li>
+                        <li>If <m>\mathsf{T}_0</m> and <m>\mathsf{T}_{n-1}</m> (<m>\mathsf{T}_0</m> not on <m>\mathsf{T}_{n-1}</m>) are any point and any <m>(n - 1)</m>-space respectively of the <m>n</m>-space determined by <m>\mathsf{R}_0</m> and <m>\mathsf{R}_{n-1}</m>, the latter <m>n</m>-space is the same as that determined by <m>\mathsf{T}_0</m> and <m>\mathsf{T}_{n-1}</m>.</li>
+                    </ol>
+                </p>
+            </statement>
+            <proof>
+                <!-- page 31 (PDF 45) -->
+                <p>
+                    <em>a.</em> Let the <m>n + 1</m> independent points be <m>P_0, P_1, \cdots, P_n</m>.
+                    Then the points <m>P_1, P_2, \cdots, P_n</m> are independent; for, otherwise, there would exist an <m>\mathsf{S}_{n-2}</m> containing them all (definition), and this <m>\mathsf{S}_{n-2}</m> with <m>P_0</m> would determine an <m>\mathsf{S}_{n-1}</m> containing all the points <m>P_0, P_1, \cdots, P_n</m>, contrary to the hypothesis that they are independent.
+                    Hence, by Theorem <m>\mathsf{S}_{n-1}1\,a</m>, there is an <m>\mathsf{S}_{n-1}</m> on the points <m>P_1, P_2, \cdots, P_n</m>; and this <m>\mathsf{S}_{n-1}</m> with <m>P_0</m> determines an <m>n</m>-space which is on the points <m>P_0, P_1, P_2, \cdots, P_n</m>.
+                </p>
+                <p>
+                    <em>b.</em> If the line <m>l</m> is on <m>\mathsf{R}_0</m> or <m>\mathsf{R}_{n-1}</m>, the proposition is evident from the definition of <m>\mathsf{S}_n</m>.
+                    If <m>l</m> is not on <m>\mathsf{R}_0</m> or <m>\mathsf{R}_{n-1}</m>, let <m>A</m> and <m>B</m> be the given points of <m>l</m> which are on <m>\mathsf{S}_n</m>.
+                    The lines <m>\mathsf{R}_0A</m> and <m>\mathsf{R}_0B</m> then meet <m>\mathsf{R}_{n-1}</m> in two points <m>A'</m> and <m>B'</m> respectively.
+                    The line <m>l</m> then meets the two lines <m>B'\mathsf{R}_0</m>, <m>\mathsf{R}_0A'</m>; and hence, by Assumption <xref ref="ch1-assumption-a3" text="title"/>, it must meet the line <m>A'B'</m> in a point <m>P</m> which is on <m>\mathsf{R}_{n-1}</m> by Theorem <m>\mathsf{S}_{n-1}1\,b</m>.
+                    To show that every point of <m>l</m> is on <m>\mathsf{S}_n</m>, consider the points <m>A</m>, <m>A'</m>, <m>P</m>.
+                    Any line joining an arbitrary point <m>Q</m> of <m>l</m> to <m>\mathsf{R}_0</m>, meets the two lines <m>PA</m> and <m>AA'</m>, and hence, by Assumption <xref ref="ch1-assumption-a3" text="title"/>, meets the third line <m>A'P</m>.
+                    But every point of <m>A'P</m> is on <m>\mathsf{R}_{n-1}</m> (Theorem <m>\mathsf{S}_{n-1}1\,b</m>), and hence <m>Q</m> is, by definition, a point of <m>\mathsf{S}_n</m>.
+                </p>
+                <p>
+                    <em>c.</em> This may be proved by induction with respect to <m>r</m>.
+                    For <m>r = 1</m> it reduces to <xref ref="ch1-theorem-sn1" text="custom">Theorem <m>\mathsf{S}_n1\,b</m></xref>.
+                    If the proposition is true for <m>r = k - 1</m>, all the points of an <m>\mathsf{S}_k</m> on <m>k + 1</m> independent points of <m>\mathsf{S}_n</m> are, by definition and Theorem <m>\mathsf{S}_k1\,f</m>, on lines joining one of these points to the points of the <m>\mathsf{S}_{k-1}</m> determined by the remaining <m>k</m> points.
+                    But under the hypothesis of the induction this <m>\mathsf{S}_{k-1}</m> is on <m>\mathsf{S}_n</m>, and hence, by <xref ref="ch1-theorem-sn1" text="custom">Theorem <m>\mathsf{S}_n1\,b</m></xref>, all points of <m>\mathsf{S}_k</m> are on <m>\mathsf{S}_n</m>.
+                </p>
+                <p>
+                    <em>d.</em> Let <m>r + 1</m> independent points of <m>\mathsf{S}_n</m> be <m>P_0, P_1, \cdots, P_r</m> and let <m>P_0</m> be not on <m>\mathsf{R}_{n-1}</m>.
+                    Each of the lines <m>P_0P_k</m> <m>(k = 1, \cdots, r)</m> has a point <m>Q_k</m> in common with <m>\mathsf{R}_{n-1}</m> (by <xref ref="ch1-theorem-sn1" text="custom"><m>\mathsf{S}_n1\,b</m></xref>).
+                    The points <m>Q_1, Q_2, \cdots, Q_r</m> are independent; for if not, they would all be on the same <m>\mathsf{S}_{r-2}</m>, which, together with <m>P_0</m>, would determine an <m>\mathsf{S}_{r-1}</m> containing all the points <m>P_k</m> (by <m>\mathsf{S}_{r-1}1\,b</m>).
+                    <!-- As printed: "on both S_r and S_n" (the statement of d speaks of R_{n-1}); checked on a zoom. -->
+                    Hence, by <m>\mathsf{S}_{r-1}1\,a</m>, there is an <m>\mathsf{S}_{r-1}</m> on <m>Q_1, Q_2, \cdots, Q_r</m> which, by <em>c</em>, is on both <m>\mathsf{S}_r</m> and <m>\mathsf{S}_n</m>.
+                </p>
+                <p>
+                    <em>e.</em> We will suppose, first, that one of the given points is <m>\mathsf{R}_0</m>.
+                    Let the other be <m>A</m>.
+                    By definition <m>l</m> then meets <m>\mathsf{R}_{n-1}</m> in a point <m>A'</m>, and, by <m>\mathsf{S}_{n-1}1\,b</m>, in only one such point.
+                    If <m>\mathsf{R}_0</m> is on <m>\mathsf{S}_{n-1}</m>, no proof is required for this case.
+                    Suppose, then, that <m>\mathsf{R}_0</m> is not on <m>\mathsf{S}_{n-1}</m>, and let <m>C</m> be any point of <m>\mathsf{S}_{n-1}</m>.
+                    The line <m>\mathsf{R}_0C</m> meets <m>\mathsf{R}_{n-1}</m> in a point <m>C'</m> (by definition).
+                    By <em>d</em>, <m>\mathsf{S}_{n-1}</m> has in common with <m>\mathsf{R}_{n-1}</m> an <m>(n - 2)</m>-space, <m>\mathsf{S}_{n-2}</m>, and, by
+                    <!-- page 32 (PDF 46) -->
+                    Theorem <m>\mathsf{S}_{n-1}1\,e</m>, this has in common with the line <m>A'C'</m> at least one point <m>D'</m>.
+                    All points of the line <m>D'C</m> are then on <m>\mathsf{S}_{n-1}</m>, by <m>\mathsf{S}_{n-1}1\,b</m>.
+                    Now the line <m>l</m> meets the two lines <m>C'D'</m> and <m>CC'</m>; hence it meets the line <m>CD'</m> (Assumption <xref ref="ch1-assumption-a3" text="title"/>), and has at least one point on <m>\mathsf{S}_{n-1}</m>.
+                </p>
+                <p>
+                    We will now suppose, secondly, that both of the given points are distinct from <m>\mathsf{R}_0</m>.
+                    Let them be denoted by <m>A</m> and <m>B</m>, and suppose that <m>\mathsf{R}_0</m> is not on <m>\mathsf{S}_{n-1}</m>.
+                    By the case just considered, the lines <m>\mathsf{R}_0A</m> and <m>\mathsf{R}_0B</m> meet <m>\mathsf{S}_{n-1}</m> in two points <m>A'</m> and <m>B'</m> respectively.
+                    The line <m>l</m>, which meets <m>\mathsf{R}_0A'</m> and <m>\mathsf{R}_0B'</m> must then meet <m>A'B'</m> in a point which, by Theorem <m>\mathsf{S}_{n-1}1\,b</m>, is on <m>\mathsf{S}_{n-1}</m>.
+                </p>
+                <p>
+                    Suppose, finally, that <m>\mathsf{R}_0</m> is on <m>\mathsf{S}_{n-1}</m>, still under the hypothesis that <m>l</m> is not on <m>\mathsf{R}_0</m>.
+                    By <em>d</em>, <m>\mathsf{S}_{n-1}</m> meets <m>\mathsf{R}_{n-1}</m> in an <m>(n - 2)</m>-space <m>\mathsf{Q}_{n-2}</m>, and the plane <m>\mathsf{R}_0l</m> meets <m>\mathsf{R}_{n-1}</m> in a line <m>l'</m>.
+                    By Theorem <m>\mathsf{S}_{n-1}1\,e</m>, <m>l'</m> and <m>\mathsf{Q}_{n-2}</m> have in common at least one point <m>P</m>.
+                    Now the lines <m>l</m> and <m>\mathsf{R}_0P</m> are on the plane <m>\mathsf{R}_0l</m>, and hence have in common a point <m>Q</m> (by Theorem <m>\mathsf{S}_21\,e</m> = <xref ref="ch1-theorem-5"/>).
+                    By <m>\mathsf{S}_{n-1}1\,b</m> the point <m>Q</m> is common to <m>\mathsf{S}_{n-1}</m> and <m>l</m>.
+                </p>
+                <p>
+                    <em>f.</em> Let the <m>n</m>-space determined by <m>\mathsf{T}_0</m> and <m>\mathsf{T}_{n-1}</m> be denoted by <m>\mathsf{T}_n</m>.
+                    Any point of <m>\mathsf{T}_n</m> is on a line joining <m>\mathsf{T}_0</m> with some point of <m>\mathsf{T}_{n-1}</m>.
+                    Hence, by <em>b</em>, every point of <m>\mathsf{T}_n</m> is on <m>\mathsf{S}_n</m>.
+                    Let <m>P</m> be any point of <m>\mathsf{S}_n</m> distinct from <m>\mathsf{T}_0</m>.
+                    The line <m>\mathsf{T}_0P</m> meets <m>\mathsf{T}_{n-1}</m> in a point, by <em>e</em>.
+                    Hence every point of <m>\mathsf{S}_n</m> is a point of <m>\mathsf{T}_n</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Corollary (of Theorem S_n1) -->
+        <corollary xml:id="ch1-corollary-sn1">
+            <statement>
+                <p>
+                    On <m>n + 1</m> independent points there is one and but one <m>\mathsf{S}_n</m>.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            This is a consequence of <xref ref="ch1-theorem-sn1" text="custom">Theorem <m>\mathsf{S}_n1\,a</m></xref> and <xref ref="ch1-theorem-sn1" text="custom"><m>\mathsf{S}_n1\,f</m></xref>.
+            The formal proof is left as an exercise.
+        </p>
+
+        <!-- Original: Theorem S_n2 -->
+        <theorem xml:id="ch1-theorem-sn2">
+            <title><m>\mathsf{S}_n2</m></title>
+            <statement>
+                <p>
+                    An <m>\mathsf{S}_r</m> and an <m>\mathsf{S}_k</m> having in common an <m>\mathsf{S}_p</m>, but not an <m>\mathsf{S}_{p+1}</m>, are on a common <m>\mathsf{S}_{r+k-p}</m> and are not both on the same <m>\mathsf{S}_n</m>, if <m>n \lt r + k - p</m>.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    If <m>k = p</m>, <m>\mathsf{S}_k</m> is on <m>\mathsf{S}_r</m>.
+                    If <m>k \gt p</m>, let <m>P_1</m> be a point on <m>\mathsf{S}_k</m> not on <m>\mathsf{S}_p</m>.
+                    Then <m>P_1</m> and <m>\mathsf{S}_r</m> determine an <m>\mathsf{S}_{r+1}</m>, and <m>P_1</m> and <m>\mathsf{S}_p</m> an <m>\mathsf{S}_{p+1}</m>, such that <m>\mathsf{S}_{p+1}</m> is contained in <m>\mathsf{S}_{r+1}</m> and <m>\mathsf{S}_k</m>.
+                    If <m>k \gt p + 1</m>, let <m>P_2</m> be a point of <m>\mathsf{S}_k</m> not on <m>\mathsf{S}_{p+1}</m>.
+                    Then <m>P_2</m> and <m>\mathsf{S}_{r+1}</m> determine an <m>\mathsf{S}_{r+2}</m>, while <m>P_2</m> and <m>\mathsf{S}_{p+1}</m> determine an <m>\mathsf{S}_{p+2}</m>, which is on <m>\mathsf{S}_{r+2}</m> and <m>\mathsf{S}_k</m>.
+                    This process can be continued until there results an <m>\mathsf{S}_{p+i}</m> containing all the points of <m>\mathsf{S}_k</m>.
+                    By <xref ref="ch1-corollary-sn1" text="custom">Theorem <m>\mathsf{S}_n1</m>, Cor.</xref>, we have <m>i = k - p</m>.
+                    At this stage in the process we obtain an <m>\mathsf{S}_{r+k-p}</m> which contains both <m>\mathsf{S}_r</m> and <m>\mathsf{S}_k</m>.
+                </p>
+                <p>
+                    The argument just made shows that <m>P_1, P_2, \cdots, P_{k-p}</m>, together with any set <m>Q_1, Q_2, \cdots, Q_{r+1}</m>, of <m>r + 1</m> independent points of <m>\mathsf{S}_r</m>, constitute
+                    <!-- page 33 (PDF 47) -->
+                    a set of <m>r + k - p + 1</m> independent points, each of which is either in <m>\mathsf{S}_r</m> or <m>\mathsf{S}_k</m>.
+                    If <m>\mathsf{S}_r</m> and <m>\mathsf{S}_k</m> were both on an <m>\mathsf{S}_n</m>, where <m>n \lt r + k - p</m>, these could not be independent.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Theorem S_n3 -->
+        <theorem xml:id="ch1-theorem-sn3">
+            <title><m>\mathsf{S}_n3</m></title>
+            <statement>
+                <p>
+                    An <m>\mathsf{S}_r</m> and an <m>\mathsf{S}_k</m> contained in an <m>\mathsf{S}_n</m> are both on the same <m>\mathsf{S}_{r+k-n}</m>.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    If there were less than <m>r + k - n + 1</m> independent points common to <m>\mathsf{S}_r</m> and <m>\mathsf{S}_k</m>, say <m>r + k - n</m> points, they would, by Theorem <xref ref="ch1-theorem-sn2" text="title"/>, determine an <m>\mathsf{S}_q</m>, where <m>q = r + k - (r + k - n - 1) = n + 1</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <p>
+            Theorems <xref ref="ch1-theorem-sn2" text="title"/> and <xref ref="ch1-theorem-sn3" text="title"/> can be remembered and applied very easily by means of a diagram in which <m>\mathsf{S}_n</m> is represented by <m>n + 1</m> points.
+            Thus, if <m>n = 3</m>, we have a set of four points.
+            That any two <m>\mathsf{S}_2</m>'s have an <m>\mathsf{S}_1</m> in common corresponds to the fact that any two sets of three must have at least two points in common.
+            In the general case a set of <m>r + 1</m> points and a set of <m>k + 1</m> selected from the same set of <m>n + 1</m> have in common at least <m>r + k - n + 1</m> points, and this corresponds to the last theorem.
+            This diagram is what our assumptions would describe directly, if Assumption <xref ref="ch1-assumption-e0" text="title"/> were replaced by the assumption:
+        </p>
+
+        <p>
+            <em>Every line contains two and only two points.</em>
+        </p>
+
+        <p>
+            If one wishes to confine one's attention to the geometry in a space of a given number of dimensions, Assumptions <xref ref="ch1-assumption-e2" text="title"/>, <xref ref="ch1-assumption-e3" text="title"/>, and <xref ref="ch1-assumption-e3prime" text="title"/> may be replaced by the following:
+            <dl width="narrow">
+                <li xml:id="ch1-assumption-en">
+                    <title>En</title>
+                    <p>
+                        <em>Not all points are on the same <m>\mathsf{S}_k</m>, if <m>k \lt n</m>.</em>
+                    </p>
+                </li>
+                <li xml:id="ch1-assumption-enprime">
+                    <title>En<m>'</m></title>
+                    <p>
+                        <em>If <m>\mathsf{S}</m> is an <m>\mathsf{S}_n</m>, all points are on <m>\mathsf{S}</m>.</em>
+                    </p>
+                </li>
+            </dl>
+        </p>
+
+        <p>
+            For every <m>\mathsf{S}_n</m> there is a principle of duality analogous to that which we have discussed for <m>n = 3</m>.
+            In <m>\mathsf{S}_n</m> the duality is between <m>\mathsf{S}_k</m> and <m>\mathsf{S}_{n-k-1}</m> (counting a point as an <m>\mathsf{S}_0</m>), for all <m>k</m>'s from 0 to <m>n - 1</m>.
+            If <m>n</m> is odd, there is a self-dual space in <m>\mathsf{S}_n</m>; if <m>n</m> is even, <m>\mathsf{S}_n</m> contains no self-dual space.
+        </p>
+
+        <exercises xml:id="ch1-exercises-12">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch1-exercise-12-1">
+                <statement>
+                    <p>
+                        State and prove the theorems of duality in <m>\mathsf{S}_5</m>; in <m>\mathsf{S}_n</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch1-exercise-12-2">
+                <statement>
+                    <p>
+                        If <m>m + 1</m> is the number of points on a line, how many <m>\mathsf{S}_k</m>'s are there in an <m>\mathsf{S}_n</m>?
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise *3 (the asterisk is a footnote mark: "Exercises marked * are of a more advanced or difficult character."; the note hangs on the first word of the exercise) -->
+            <exercise xml:id="ch1-exercise-12-3">
+                <statement>
+                    <p>
+                        State<!-- Original: footnote * on the exercise number --><fn>Exercises marked * are of a more advanced or difficult character.</fn> the assumptions of extension by which to replace Assumption <xref ref="ch1-assumption-en" text="title"/> and <xref ref="ch1-assumption-enprime" text="title"/> for spaces of an infinite number of dimensions.
+                        Make use of the transfinite numbers.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
 </chapter>
