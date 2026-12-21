@@ -262,9 +262,6 @@
             <md xml:id="introduction-table-2" number="yes">
                 \begin{array}{ccccccccccccc} 0 \amp 1 \amp 2 \amp 3 \amp 4 \amp 5 \amp 6 \amp 7 \amp 8 \amp 9 \amp 10 \amp 11 \amp 12 \\ 1 \amp 2 \amp 3 \amp 4 \amp 5 \amp 6 \amp 7 \amp 8 \amp 9 \amp 10 \amp 11 \amp 12 \amp 0 \\ 3 \amp 4 \amp 5 \amp 6 \amp 7 \amp 8 \amp 9 \amp 10 \amp 11 \amp 12 \amp 0 \amp 1 \amp 2 \\ 9 \amp 10 \amp 11 \amp 12 \amp 0 \amp 1 \amp 2 \amp 3 \amp 4 \amp 5 \amp 6 \amp 7 \amp 8 \end{array}
             </md>
-        </p>
-
-        <p>
             Hence Assumptions <xref ref="introduction-assumption-1" text="title"/><ndash/><xref ref="introduction-assumption-6" text="title"/> are not sufficient to characterize completely the class <m>\mathsf{S}</m>, for it is evident that Systems <xref ref="introduction-table-1"/> and <xref ref="introduction-table-2"/> cannot be made isomorphic.
             On the other hand, it should be noted that all theorems derivable from Assumptions <xref ref="introduction-assumption-1" text="title"/><ndash/><xref ref="introduction-assumption-6" text="title"/> are valid for both <xref ref="introduction-table-1"/> and <xref ref="introduction-table-2"/>.
             These two systems are two essentially different concrete representations of the same mathematical science.
@@ -379,7 +376,7 @@
 
         <p>
             We will now reduce the question of the consistency of our new terminology to that of the consistency of an algebraic system.
-            For this purpose we presuppose a knowledge of the elements of analytic geometry of three dimensions.<!-- Original: footnote * --><fn>Such knowledge is not presupposed elsewhere in this book, except in the case of consistency proofs. The elements of analytic geometry are indeed developed from the beginning (cf. Chaps. <xref ref="ch6" text="custom">VI</xref>, <xref ref="ch7" text="custom">VII</xref>).</fn>
+            For this purpose we presuppose a knowledge of the elements of analytic geometry of three dimensions.<!-- Original: footnote * --><fn>Such knowledge is not presupposed elsewhere in this book, except in the case of consistency proofs. The elements of analytic geometry are indeed developed from the beginning (cf. Chaps. VI, VII<!-- XREF: ch6, ch7 -->).</fn>
             In this geometry a point is equivalent to a set of three numbers <m>(x, y, z)</m>.
             The totality of all such sets of numbers constitute the analytic space of three dimensions.
             If the numbers are all real numbers, we are dealing with the ordinary <q>real</q> space; if they are any complex numbers, we are dealing with the ordinary <q>complex</q> space of three dimensions.
@@ -525,7 +522,7 @@
                         A line m rising to the right and a horizontal line m-prime below it, with a point P above m-prime and to the left of where m ends.
                         Lines from P meet m in points such as A and m-prime in the corresponding points such as A-prime.
                         A dashed horizontal line through P is parallel to m-prime, and a dashed line through P is parallel to m; the latter meets m-prime at the point corresponding to the point at infinity of m.
-                        Braces marked with the sign of infinity show the parts of m and of m-prime that run off to infinity.
+                        Two braces marked with the sign of infinity show where lines meet at infinity: one at the top joins the upper end of m to the upper end of the dashed line through P parallel to m, and one at the right joins the right end of m-prime to the right end of the dashed horizontal line through P.
                     </p>
                 </description>
             </image>

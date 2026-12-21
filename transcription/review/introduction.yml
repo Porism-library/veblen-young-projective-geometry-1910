@@ -1,0 +1,46 @@
+entry: introduction
+decisions:
+  - pdf_page: 15
+    where: "Heading, PROJECTIVE GEOMETRY above INTRODUCTION"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "This is the book's title, printed once above the first entry. It is not part of the Introduction's heading. It is left out with a comment, as before. new rule: conventions.md 'Book title above the first heading' (p. 1)."
+  - pdf_page: 16
+    pdf_pages: [16, 19, 21, 23, 26]
+    where: "'next section' / 'preceding section' (§ 1 end, § 2 opening, § 2 before Fig. 1, § 3 footnote †, § 3 end, § 4 'Such a projective space')"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "None of these phrases prints a number. The words are kept as printed, and no xref is added. Six findings, one decision. new rule: conventions.md 'Relative references in prose' (p. 2, p. 7)."
+  - pdf_page: 20
+    where: "§ 2, after Table (2), 'Hence Assumptions I–VI'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "'Hence' starts flush left under the display, so the text continues the paragraph that holds Table (2). The two p were merged. new rule: conventions.md 'Text that continues after a display' (p. 6)."
+  - pdf_page: 21
+    where: "§ 3, the two-column pairs and 'To exhibit clearly … to express this relation'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The page does run the sentence on, flush left, through both pairs. But a sidebyside cannot stand inside a p, so PreTeXt cannot set the pairs inside one paragraph. The split into p is kept. new rule: conventions.md 'Two-column text pairs' (p. 7)."
+  - pdf_page: 23
+    where: "§ 4, footnote *, 'cf. Chaps. VI, VII'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "ch6 and ch7 are still placeholders. The xrefs were replaced by the printed words 'VI, VII' with <!-- XREF: ch6, ch7 -->. new rule: conventions.md 'References into placeholder entries' (p. 9)."
+  - pdf_page: 24
+    where: "§ 4, '(l, m, n, 1/d), will serve equally well'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The comma after the closing parenthesis is already in the transcription ('</m>, will serve'), and it matches the page."
+  - pdf_page: 27
+    where: "Fig. 2, description"
+    reviewers: [codex]
+    severity: meaning
+    verdict: fixed
+    note: "The page has two ∞ braces. The top one joins m to the dashed line through P parallel to m. The right one joins m′ to the dashed horizontal line through P. They mark where parallels meet, not 'parts that run off to infinity'. The description was rewritten to say this."
+summary: "Of codex's 12 findings, 3 were fixed: the paragraph continuing after Table (2) was merged, the references to the placeholder Chaps. VI, VII became printed words with an XREF comment, and the Fig. 2 description was corrected. The rest were rejected: the book title, six unnumbered section references, a paragraph split PreTeXt requires around sidebyside, and a comma that was already there. Claude reported nothing. The new book-wide rules are in conventions.md."
