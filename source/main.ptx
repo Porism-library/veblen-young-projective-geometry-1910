@@ -9,6 +9,8 @@
         <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
         <macros>
             \newcommand{\crossratio}{\mathcal{R}}
+            \newcommand{\persp}{\mathrel{\underset{\wedge}{=}}}
+            \newcommand{\perspby}[1]{\mathrel{\overset{#1}{\underset{\wedge}{=}}}}
         </macros>
     </docinfo>
 
