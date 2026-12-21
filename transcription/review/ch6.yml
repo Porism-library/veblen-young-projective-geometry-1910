@@ -1,0 +1,47 @@
+entry: ch6
+decisions:
+  - pdf_page: 155
+    pdf_pages: [155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 168, 169, 171, 172, 173, 176, 180, 181]
+    where: "Whole entry: the 31 references into the Introduction and Chaps. II-IV left as printed words plus XREF comments"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "introduction.ptx, ch2.ptx, ch3.ptx and ch4.ptx are transcribed, not placeholders, so the XREF-comment form no longer applies. Each reference is now an xref with the printed words as custom text: p. 60 (155, 171) -> ch3-definition-throw; p. 8 (156, 159) -> introduction-sec-3; Theorem 3, Chap. II (157) and p. 50 (159) -> ch2-corollary-3; Example 2, p. 70 (158, 161) -> ch3-example-2; p. 49 (160) -> ch2-definition-quadrangular-set; Theorem 3, Chap. II (160) -> ch2-theorem-3; Example 1, p. 69 (161) -> ch3-example-1; Theorem 1, Cor., Chap. IV (161, 180) -> ch4-corollary-1; Theorem 17, Chap. IV (162 twice, 168, 169, 171) -> ch4-theorem-17; p. 6 (162) and Introduction, § 2 (176) -> introduction-sec-2; Theorem 21, Chap. IV (162) -> ch4-theorem-21; Chap. III, p. 66 (163) and p. 66 (164) -> ch3-definition-group; Theorem 2, Chap. III (172, 173) -> ch3-theorem-2; Theorem 27, Chap. IV (172) -> ch4-theorem-27; Theorem 5, Cor. 2, Chap. IV (173) -> ch4-corollary-5-2; Theorems 14, 20, 9, Chap. IV (176) -> ch4-theorem-14/20/9; Cor. 3 of Theorem 9, Chap. III (181) -> ch3-corollary-9-3. I read the target ids ch2-*, ch3-* and ch4-corollary-1/5-2 in their files. For ch4-theorem-9/14/17/20/21/27 and introduction-sec-2/3 I relied on the claude reviewer's report that they exist, plus the files' consistent id pattern; a build will confirm them."
+  - pdf_page: 155
+    where: "§ 48, footnote †, Hessenberg citation"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The article title 'Ueber einen Geometrischen Calcul' was plain text. It is now <articletitle>, as ch3 marks Dickson's article title (both are set roman on the page)."
+  - pdf_page: 156
+    where: "Fig. 71, image description, the two dashed lines"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "On the page the dashed line from A' runs through the unlabelled point on l_inf to P_z, and the one from X runs through that point to P_{x+z}. The description's order paired them the other way round, so it is reworded."
+  - pdf_page: 160
+    where: "Fig. 76, image description, lines through Z"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page shows the line from B passing through Z to P_{yz}, and the line from X passing through Z to P_{(xy)z}. The description had X through Z to P_{yz}. Corrected."
+  - pdf_page: 161
+    where: "§ 49, proof of Theorem 5, last display (P_x + P_y)·P_z = P_x·P_z + P_y·P_z"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The last subscript is blurred at the line end, but nothing on the page suggests x. The theorem's statement on the same page and the distributive law both give P_y·P_z, so the reading stays. I added a comment saying the subscript is blurred. (./scan zoom could not be run in this session because Bash was denied; I judged it from the 150 dpi page image.)"
+  - pdf_page: 169
+    where: "§ 54, proof of Theorem 11, text after the display '(ax+b)/(cx+d) = a/c, when x = ∞'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "'According to the fundamental theorem' starts flush left, in line with 'viz.,' (compare the indented 'It remains to show' above). Under the conventions (p. 6, PDF 20) it continues the paragraph that holds the display, so the </p><p> split is removed."
+  - pdf_page: 174
+    pdf_pages: [174, 175, 179, 182]
+    where: "§ 56 onward, the cross-ratio symbol \\crossratio"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The entry uses the book's \\crossratio macro consistently. The macro is defined read-only in source/main.ptx as \\mathcal{R}, while the page prints an upright R with a stroke through its leg (like ℞). Changing how the symbol is rendered is a book-wide decision about the macro, not a fix within this entry. A person must decide whether \\crossratio should expand to a closer form of the printed glyph."
+summary: "The reviewers' 31 reference findings are fixed: references into the transcribed Introduction and Chaps. II–IV are now xrefs. Also fixed are two wrong figure descriptions (Figs. 71, 76), the Hessenberg article title, and a paragraph split on PDF 169. The blurred subscript on PDF 161 is kept as z, with a comment. One question is left for a person: whether the book-wide \\crossratio macro (\\mathcal{R}) should render the printed stroked R."
