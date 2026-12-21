@@ -2,7 +2,2252 @@
 <!-- Original: VIII. Projectivities in one-dimensional forms -->
 <chapter xml:id="ch8" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Projectivities in one-dimensional forms</title>
-    <p>
-        Not yet transcribed (printed pages 205-235).
-    </p>
+    <!-- page 205 (PDF 219) -->
+    <!-- The heading PROJECTIVITIES IN ONE-DIMENSIONAL FORMS carries the footnote mark *; PreTeXt allows no footnote in a title, so the footnote hangs on the first word of Theorem 1. -->
+
+    <!-- Original: § 73 -->
+    <section xml:id="ch8-sec-73">
+        <title>Characteristic throw and cross ratio</title>
+
+        <!-- Original: Theorem 1 -->
+        <theorem xml:id="ch8-theorem-1">
+            <statement>
+                <p>
+                    If<!-- Original: footnote * on the chapter heading --><fn>All the developments of this chapter are on the basis of Assumptions A, E, P, <m>\mathrm{H}_0</m>.</fn> <m>M</m>, <m>N</m> are double points of a projectivity on a line, and <m>AA'</m>, <m>BB'</m> are any two pairs of homologous points (i.e. if <m>MNAB \barwedge MNA'B'</m>), then <m>MNAA' \barwedge MNBB'</m>.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let <m>S</m>, <m>S'</m> be any two distinct points on a line through <m>M</m> (<xref ref="ch8-figure-85" text="custom">fig. 85</xref>), and let the lines <m>SA</m> and <m>S'A'</m> meet in <m>A''</m>, and <m>SB</m> and
+                    <!-- Fig. 85 is printed here, across the page. -->
+                    <m>S'B'</m> meet in <m>B''</m>.
+                    The points <m>A''</m>, <m>B''</m>, <m>N</m> are then collinear (<xref ref="ch4-theorem-23" text="custom">Theorem 23, Chap. IV</xref>).
+                    If the line <m>A''B''</m> meets <m>SS'</m> in a point <m>Q</m>, we have
+                    <md>
+                        MNAA' \perspby{A''} MQSS' \perspby{B''} MNBB'.
+                    </md>
+                </p>
+                <p>
+                    This proves the theorem, which may also be stated as follows:
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 85 -->
+        <figure xml:id="ch8-figure-85">
+            <caption/>
+            <image source="ch8-figure-85" width="90%">
+                <description>
+                    <p>
+                        The proof of Theorem 1.
+                        A horizontal line carries, from left to right, the points M, A, B, A prime, B prime and N; M and N are drawn as black dots, the others as small circles.
+                        A line rises from M to the upper right through Q and S prime to S.
+                        From S, lines run down to A and to B; from S prime, lines run down to A prime and to B prime.
+                        The lines S A and S prime A prime meet in A double prime; the lines S B and S prime B prime meet in B double prime.
+                        The line through A double prime and B double prime meets the line M S in Q and runs on down to N.
+                        The printed label Fig. 85 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: unnumbered italic restatement of Theorem 1, page 205 (PDF 219) -->
+        <theorem xml:id="ch8-theorem-1-restated">
+            <statement>
+                <p>
+                    The throws consisting of the pair of double points in a given order and any pair of homologous points are all equal.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: unnumbered Definition, page 205 (PDF 219) -->
+        <definition xml:id="ch8-definition-characteristic-throw">
+            <statement>
+                <p>
+                    The throw <m>\mathsf{T}(MN,\, AA')</m>, consisting of the double points and a pair of homologous points of a projectivity, is called the <em>characteristic throw</em> of the projectivity; and the cross ratio of this throw is called the <em>characteristic cross ratio</em> of the projectivity.<!-- Original: footnote † --><fn>Since the double points enter symmetrically, the throws <m>\mathsf{T}(MN,\, AA')</m> and <m>\mathsf{T}(NM,\, AA')</m> may be used equally well for the characteristic throw. The corresponding cross ratios <m>\crossratio(MN,\, AA')</m> and <m>\crossratio(NM,\, AA')</m> are reciprocals of each other (cf. <xref ref="ch6-corollary-13-3" text="custom">Theorem 13, Cor. 3, Chap. VI</xref>).</fn>
+                </p>
+            </statement>
+        </definition>
+
+        <!-- page 206 (PDF 220) -->
+        <!-- Original: Corollary 1 (of Theorem 1) -->
+        <corollary xml:id="ch8-corollary-1-1">
+            <statement>
+                <p>
+                    A projectivity on a line with two given distinct double points is uniquely determined by its characteristic throw or cross ratio.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 2 (of Theorem 1) -->
+        <corollary xml:id="ch8-corollary-1-2">
+            <statement>
+                <p>
+                    The characteristic cross ratio of any involution with double points is <m>-1</m>.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            This follows directly from <xref ref="ch4-corollary-27-1" text="custom">Theorem 27, Cor. 1, Chap. IV</xref>, and <xref ref="ch6-corollary-13-2" text="custom">Theorem 13, Cor. 2, Chap. VI</xref>.
+        </p>
+
+        <p>
+            If <m>m</m>, <m>n</m> are nonhomogeneous coördinates of the double points, and <m>k</m> is the characteristic cross ratio of a projectivity on a line, we have
+            <md>
+                \frac{x' - m}{x' - n} : \frac{x - m}{x - n} = k
+            </md>
+            for every pair of homologous points <m>x</m>, <m>x'</m>.
+            This is the analytic expression of the above theorem, and leads at once to the following analytic expression for a projectivity on a line with two distinct double points <m>m</m>, <m>n</m>:
+        </p>
+
+        <!-- Original: Corollary 3 (of Theorem 1) -->
+        <corollary xml:id="ch8-corollary-1-3">
+            <statement>
+                <p>
+                    Any projectivity on a line with two distinct double points <m>m</m>, <m>n</m> may be represented by the equation
+                    <md>
+                        \frac{x' - m}{x' - n} = k \frac{x - m}{x - n},
+                    </md>
+                    <m>x'</m>, <m>x</m> being any pair of homologous points.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            For when cleared of fractions this is a bilinear equation in <m>x'</m>, <m>x</m> which obviously has <m>m</m>, <m>n</m> as roots.
+            Moreover, since any projectivity with two given distinct double points is uniquely determined by one additional pair of homologous elements, it follows that any projectivity of the kind described can be so represented, in view of the fact that one such pair of homologous points will always determine the multiplier <m>k</m>.
+            These considerations offer an analytic proof of <xref ref="ch8-theorem-1" text="custom">Theorem 1</xref>, for the case when the double points <m>M</m>, <m>N</m> are distinct.
+        </p>
+
+        <p>
+            It is to be noted, however, that the proof of <xref ref="ch8-theorem-1" text="custom">Theorem 1</xref> applies equally well when the points <m>M</m>, <m>N</m> coincide, and leads to the following theorem:
+        </p>
+
+        <!-- Original: Theorem 2 -->
+        <theorem xml:id="ch8-theorem-2">
+            <statement>
+                <p>
+                    If in a parabolic projectivity with double point <m>M</m> the points <m>AA'</m> and <m>BB'</m> are two pairs of homologous points, the parabolic projectivity with double point <m>M</m> which puts <m>A</m> into <m>B</m> also puts <m>A'</m> into <m>B'</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Corollary (of Theorem 2) -->
+        <corollary xml:id="ch8-corollary-2">
+            <statement>
+                <p>
+                    The characteristic cross ratio of any parabolic projectivity is unity.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- page 207 (PDF 221) -->
+        <p>
+            The characteristic cross ratio together with the double point is therefore not sufficient to characterize a parabolic projectivity completely.
+            Also, the analytic form for a projectivity with double points <m>m</m>, <m>n</m>, obtained above, breaks down when <m>m = n</m>.
+            We may, however, readily derive a characteristic property of parabolic projectivities, from which will follow an analytic form for these projectivities.
+        </p>
+
+        <!-- Original: Theorem 3 -->
+        <theorem xml:id="ch8-theorem-3">
+            <statement>
+                <p>
+                    If a parabolic projectivity with double point <m>M</m> transforms a point <m>A</m> into <m>A'</m> and <m>A'</m> into <m>A''</m>, the pair of points <m>A</m>, <m>A''</m> is harmonic with the pair <m>A'M</m>; i.e. we have <m>\mathsf{H}(MA',\, AA'')</m>.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    By <xref ref="ch4-corollary-23" text="custom">Theorem 23, Chap. IV, Cor.</xref>, we have <m>\mathsf{Q}(MAA',\, MA''A')</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <p>
+            Analytically, if the coördinates of <m>M</m>, <m>A</m>, <m>A'</m>, <m>A''</m> are <m>m</m>, <m>x</m>, <m>x'</m>, <m>x''</m> respectively, we have, by <xref ref="ch6-corollary-13-4" text="custom">Theorem 13, Cor. 4, Chap. VI</xref>,
+            <md>
+                \frac{2}{x' - m} = \frac{1}{x - m} + \frac{1}{x'' - m}.
+            </md>
+            This gives
+            <md>
+                \frac{1}{x' - m} - \frac{1}{x - m} = \frac{1}{x'' - m} - \frac{1}{x' - m},
+            </md>
+            which shows that if each member of this equation be placed equal to <m>t</m>, the relation
+            <md>
+                <mrow xml:id="ch8-eq-73-1">\frac{1}{x' - m} = \frac{1}{x - m} + t \tag{1}</mrow>
+            </md>
+            is satisfied by every pair of homologous points of the sequence obtained by applying the projectivity successively to the points <m>A</m>, <m>A'</m>, <m>A''</m>, <m>\cdots</m>.
+            It is, however, readily seen that this relation is satisfied by every pair of homologous points on the line.
+            For relation <xref ref="ch8-eq-73-1" text="custom">(1)</xref>, when cleared of fractions, clearly gives a bilinear form in <m>x'</m> and <m>x</m>, and is therefore a projectivity; and this projectivity clearly has only the one double point <m>m</m>.
+            It therefore represents a parabolic projectivity with the double point <m>m</m>, and must represent the projectivity in question, since the relation is satisfied by the coördinates of the pair of homologous points <m>A</m>, <m>A'</m>, which are sufficient with the double point to determine the projectivity.
+        </p>
+
+        <p>
+            We have then:
+        </p>
+
+        <!-- Original: Corollary 1 (of Theorem 3) -->
+        <corollary xml:id="ch8-corollary-3-1">
+            <statement>
+                <p>
+                    Any parabolic projectivity with a double point, <m>M</m>, may be represented by the relation <xref ref="ch8-eq-73-1" text="custom">(1)</xref>.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: unnumbered Definition, page 207 (PDF 221) -->
+        <definition xml:id="ch8-definition-characteristic-constant">
+            <statement>
+                <p>
+                    The number <m>t</m> is called the <em>characteristic constant</em> of the projectivity <xref ref="ch8-eq-73-1" text="custom">(1)</xref>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- page 208 (PDF 222) -->
+        <!-- Original: Corollary 2 (of Theorem 3) -->
+        <corollary xml:id="ch8-corollary-3-2">
+            <statement>
+                <p>
+                    Conversely, if a projectivity with a double point <m>M</m> transforms a point <m>A</m> into <m>A'</m>, and <m>A'</m> into <m>A''</m>, such that we have <m>\mathsf{H}(MA',\, AA'')</m>, the projectivity is parabolic.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    The double point <m>M</m> and the two pairs of homologous points <m>AA'</m>, <m>A'A''</m> are sufficient to determine the projectivity uniquely; and there is a parabolic projectivity satisfying the given conditions.
+                </p>
+            </proof>
+        </corollary>
+    </section>
+
+    <!-- Original: § 74 -->
+    <section xml:id="ch8-sec-74">
+        <title>Projective projectivities</title>
+
+        <p>
+            Let <m>\pi</m> be a projectivity on a line <m>l</m>, and let <m>\pi_1</m> be a projectivity transforming the points of <m>l</m> into the points of another or the same line <m>l'</m>.
+            The projectivity <m>\pi_1\pi\pi_1^{-1}</m> is then a projectivity on <m>l'</m>.
+            For <m>\pi_1^{-1}</m> transforms any point of <m>l'</m> into a point of <m>l</m>, <m>\pi</m> transforms this point into another point of <m>l</m>, which in turn is transformed into a point of <m>l'</m> by <m>\pi_1</m>.
+            Thus, to every point of <m>l'</m> is made to correspond a unique point of <m>l'</m>, and this correspondence is projective, since it is the product of projective correspondences.
+            Clearly, also, the projectivity <m>\pi_1</m> transforms any pair of homologous points of <m>\pi</m> into a pair of homologous points of <m>\pi_1\pi\pi_1^{-1}</m>.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 208 (PDF 222) -->
+        <definition xml:id="ch8-definition-transform">
+            <statement>
+                <p>
+                    The projectivity <m>\pi_1\pi\pi_1^{-1}</m> is called the <em>transform of <m>\pi</m> by <m>\pi_1</m>;</em> two projectivities are said to be <em>projective</em> or <em>conjugate</em> if one is a transform of the other by a projectivity.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            The question now arises as to the conditions under which two projectivities are projective or conjugate.
+            A necessary condition is evident.
+            If one of two conjugate projectivities has two distinct double points, the other must likewise have two distinct double points; if one has no double points, the other likewise can have no double points; and if one is parabolic, the other must be parabolic.
+            The further conditions are readily derivable in the case of two projectivities with distinct double points and in the case of two parabolic projectivities.
+            They are stated in the two following theorems:
+        </p>
+
+        <!-- Original: Theorem 4 -->
+        <theorem xml:id="ch8-theorem-4">
+            <statement>
+                <p>
+                    Two projectivities each of which has two distinct double points are conjugate if and only if their characteristic throws are equal.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    The condition is necessary.
+                    For if <m>\pi</m>, <m>\pi'</m> are two conjugate projectivities, any projectivity <m>\pi_1</m> transforming <m>\pi</m> into <m>\pi'</m> transforms the double points <m>M</m>, <m>N</m> of <m>\pi</m> into the double points <m>M'</m>, <m>N'</m> of <m>\pi'</m>, and also transforms any pair of homologous points <m>A</m>, <m>A_1</m> of <m>\pi</m> into a pair of homologous points <m>A'</m>, <m>A_1'</m> of <m>\pi'</m>; i.e.
+                    <md>
+                        \pi_1(MNAA_1) = M'N'A'A_1'.
+                    </md>
+                    But this states that their characteristic throws are equal.
+                </p>
+                <!-- page 209 (PDF 223) -->
+                <p>
+                    The condition is also sufficient; for if it is satisfied, the projectivity <m>\pi_1</m> defined by
+                    <md>
+                        \pi_1(MNA) = M'N'A'
+                    </md>
+                    clearly transforms <m>\pi</m> into <m>\pi'</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Corollary (of Theorem 4) -->
+        <corollary xml:id="ch8-corollary-4">
+            <statement>
+                <p>
+                    Any two involutions with double points are conjugate.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Theorem 5 -->
+        <theorem xml:id="ch8-theorem-5">
+            <statement>
+                <p>
+                    Any two parabolic projectivities are conjugate.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let the two parabolic projectivities be defined by
+                    <md>
+                        \pi(MMA) = MMA_1, \text{ and } \pi'(M'M'A') = M'M'A_1'.
+                    </md>
+                    Then the projectivity <m>\pi_1</m> defined by
+                    <md>
+                        \pi_1(MAA_1) = M'A'A_1'
+                    </md>
+                    clearly transforms <m>\pi</m> into <m>\pi'</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <p>
+            Since the characteristic cross ratio of any parabolic projectivity is unity, the condition of <xref ref="ch8-theorem-4" text="custom">Theorem 4</xref> may also be regarded as holding for parabolic projectivities.
+        </p>
+    </section>
+
+    <!-- Original: § 75 -->
+    <section xml:id="ch8-sec-75">
+        <title>Groups of projectivities on a line</title>
+
+        <!-- Original: unnumbered Definition, run in after the section heading, page 209 (PDF 223) -->
+        <definition xml:id="ch8-definition-conjugate-groups">
+            <statement>
+                <p>
+                    Two groups <m>\mathsf{G}</m> and <m>\mathsf{G}'</m> of projectivities on a line are said to be <em>conjugate</em> if there exists a projectivity <m>\pi_1</m> which transforms every projectivity of <m>\mathsf{G}</m> into a projectivity of <m>\mathsf{G}'</m>, and conversely.
+                    We may then write <m>\pi_1\mathsf{G}\pi_1^{-1} = \mathsf{G}'</m>; and <m>\mathsf{G}'</m> is said to be the <em>transform of <m>\mathsf{G}</m> by <m>\pi_1</m></em>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            We have already seen (<xref ref="ch3-theorem-8" text="custom">Theorem 8, Chap. III</xref>) that the set of all projectivities on a line form a group, which is called the <em>general projective group on the line.</em>
+            The following are important subgroups:
+        </p>
+
+        <p xml:id="ch8-p-type-1">
+            1. <em>The set of all projectivities leaving a given point of the line invariant.</em>
+        </p>
+
+        <!-- Original: unnumbered italic statement (a theorem), page 209 (PDF 223) -->
+        <theorem xml:id="ch8-theorem-type-1-conjugate">
+            <statement>
+                <p>
+                    Any two groups of this type are conjugate.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For any projectivity transforming the invariant point of one group into the invariant point of the other clearly transforms every projectivity of the one into some projectivity of the other.
+            Analytically, if we choose <m>x = \infty</m> as the invariant point of the group, the group consists of all projectivities of the form
+            <md>
+                x' = ax + b.
+            </md>
+        </p>
+
+        <p xml:id="ch8-p-type-2">
+            2. <em>The set of all projectivities leaving two given distinct points invariant.</em>
+        </p>
+
+        <!-- Original: unnumbered italic statement (a theorem), page 209 (PDF 223) -->
+        <theorem xml:id="ch8-theorem-type-2-conjugate">
+            <statement>
+                <p>
+                    Any two groups of this type are conjugate.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For any projectivity transforming the two invariant points of the one into the invariant points of the other clearly transforms every projectivity of the one
+            <!-- page 210 (PDF 224) -->
+            into a projectivity of the other.
+            Analytically, if <m>x_1</m>, <m>x_2</m> are the two invariant points, the group consists of all projectivities of the form
+            <md>
+                \frac{x' - x_1}{x' - x_2} = k \frac{x - x_1}{x - x_2}.
+            </md>
+            The product of two such projectivities with multipliers <m>k</m> and <m>k'</m> is clearly given by
+            <md>
+                \frac{x' - x_1}{x' - x_2} = kk' \cdot \frac{x - x_1}{x - x_2}.
+            </md>
+            This shows that any two projectivities of this group are commutative.
+            This result gives
+        </p>
+
+        <!-- Original: Theorem 6 -->
+        <theorem xml:id="ch8-theorem-6">
+            <statement>
+                <p>
+                    Any two projectivities which have two double points in common are commutative.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Printed in small type. -->
+        <p>
+            This theorem is equivalent to the commutative law for multiplication.
+            If the double points are the points 0 and <m>\infty</m>, the group consists of all projectivities of the form <m>x' = ax</m>.
+        </p>
+
+        <p xml:id="ch8-p-type-3">
+            3. <em>The set of all parabolic projectivities with a common double point.</em>
+        </p>
+
+        <p>
+            In order to show that this set of projectivities is a group, it is only necessary to show that the product of two parabolic projectivities with the same double point is parabolic.
+            This follows readily from the analytic representation.
+            The set of projectivities above described consists of all transformations of the form
+            <md>
+                \frac{1}{x' - x_1} = \frac{1}{x - x_1} + t,
+            </md>
+            where <m>x_1</m> is the common double point (<xref ref="ch8-corollary-3-1" text="custom">Theorem 3, Cor. 1</xref>).
+            If
+            <md>
+                \frac{1}{x' - x_1} = \frac{1}{x - x_1} + t_1, \text{ and } \frac{1}{x' - x_1} = \frac{1}{x - x_1} + t_2
+            </md>
+            are two projectivities of this set, the product of the first by the second is given by
+            <md>
+                \frac{1}{x' - x_1} = \frac{1}{x - x_1} + t_1 + t_2,
+            </md>
+            which is clearly a projectivity of the set.
+            It shows, moreover, that any two projectivities of this group are commutative.
+            Whence
+        </p>
+
+        <!-- Original: Theorem 7 -->
+        <theorem xml:id="ch8-theorem-7">
+            <statement>
+                <p>
+                    Any two parabolic projectivities on a line with the same double point are commutative.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Printed in small type. -->
+        <p>
+            This theorem is independent of Assumption P, although this assumption is implied in the proof we have given.
+            The theorem has already been proved without this assumption in <xref ref="ch3-example-2" text="custom">Example 2, p. 70</xref>.
+        </p>
+
+        <!-- page 211 (PDF 225) -->
+        <!-- Original: unnumbered italic statement (a theorem), page 211 (PDF 225) -->
+        <theorem xml:id="ch8-theorem-type-3-conjugate">
+            <statement>
+                <p>
+                    Any two groups of this type are conjugate.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            For every projectivity transforming the double point of one group into the double point of the other transforms the one group into the other, since the projective transform of a parabolic projectivity is parabolic.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 211 (PDF 225) -->
+        <definition xml:id="ch8-definition-conjugate-subgroups">
+            <statement>
+                <p>
+                    Two subgroups of a group <m>\mathsf{G}</m> are said to be <em>conjugate under</em> <m>\mathsf{G}</m> if there exists a transformation of <m>\mathsf{G}</m> which transforms one of the subgroups into the other.
+                    A subgroup of <m>\mathsf{G}</m> is said to be <em>self-conjugate</em> or <em>invariant under</em> <m>\mathsf{G}</m> if it is transformed into itself by every transformation of <m>\mathsf{G}</m>; i.e. if every transformation in <m>\mathsf{G}</m> transforms any transformation of the subgroup into another (or the same) transformation of the subgroup.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            We have seen that any two groups of any one of the three types are conjugate subgroups of the general projective group on the line.
+            We may now give an example of a self-conjugate subgroup.
+        </p>
+
+        <!-- Original: unnumbered italic statement (a theorem), page 211 (PDF 225) -->
+        <theorem xml:id="ch8-theorem-self-conjugate-subgroup">
+            <statement>
+                <p>
+                    The set of all parabolic projectivities in a group of <xref ref="ch8-p-type-1" text="custom">Type 1</xref> above is a self-conjugate subgroup of this group.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            It is clearly a subgroup, since it is a group of <xref ref="ch8-p-type-3" text="custom">Type 3</xref>.
+            And it is self-conjugate, since any conjugate of a parabolic projectivity is parabolic, and since every projectivity of the group leaves the common double point invariant.
+        </p>
+
+        <exercises xml:id="ch8-exercises-75">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch8-exercise-75-1">
+                <statement>
+                    <p>
+                        Write the equations of all the projective transformations which permute among themselves (<em>a</em>) the points <m>(0, 1)</m>, <m>(1, 0)</m>, <m>(1, 1)</m>; (<em>b</em>) the points <m>(0, 1)</m>, <m>(1, 0)</m>, <m>(1, 1)</m>, <m>(a, b)</m>; (<em>c</em>) the points <m>(0, 1)</m>, <m>(1, 0)</m>, <m>(1, 1)</m>, <m>(-1, 1)</m>.
+                        What are the equations of the self-conjugate subgroup of the group of transformations (<em>a</em>)?
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch8-exercise-75-2">
+                <statement>
+                    <p>
+                        If a projectivity <m>x' = (ax + b)/(cx + d)</m> having two distinct double elements be written in the form of <xref ref="ch8-corollary-1-3" text="custom">Cor. 3, Theorem 1</xref>, show that
+                        <md>
+                            k = \frac{a - cx_1}{a - cx_2} = \frac{x_2}{x_1} \cdot \frac{b - dx_1}{b - dx_2}; \text{ and that } \frac{(1 + k)^2}{k} = \frac{(a + d)^2}{ad - bc}.
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch8-exercise-75-3">
+                <statement>
+                    <p>
+                        If a parabolic projectivity <m>x' = (ax + b)/(cx + d)</m> be written in the form of <xref ref="ch8-corollary-3-1" text="custom">Theorem 3, Cor. 1</xref>, show that <m>m = (a - d)/2c</m>, and <m>t = 2c/(a + d)</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch8-exercise-75-4">
+                <statement>
+                    <p>
+                        Show that a projectivity with distinct double points <m>x_1</m>, <m>x_2</m> and characteristic cross ratio <m>k</m> can be written in the form
+                        <md>
+                            x' = \frac{\begin{vmatrix} x \amp 0 \amp 1 \\ x_1 \amp x_1 \amp 1 \\ x_2 \amp kx_2 \amp 1 \end{vmatrix}}{\begin{vmatrix} x \amp 0 \amp 1 \\ x_1 \amp 1 \amp 1 \\ x_2 \amp k \amp 1 \end{vmatrix}}.
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- page 212 (PDF 226) -->
+            <!-- Original: Exercise 5 -->
+            <exercise xml:id="ch8-exercise-75-5">
+                <statement>
+                    <p>
+                        Show that the parabolic projectivity of <xref ref="ch8-corollary-3-1" text="custom">Theorem 3, Cor. 1</xref>, may be written in the form
+                        <md>
+                            x' = \frac{\begin{vmatrix} x \amp 0 \amp 1 \\ x_1 \amp x_1 \amp 1 \\ 1 \amp tx_1 + 1 \amp 0 \end{vmatrix}}{\begin{vmatrix} x \amp 0 \amp 1 \\ x_1 \amp 1 \amp 1 \\ 1 \amp t \amp 0 \end{vmatrix}}.
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 6 -->
+            <exercise xml:id="ch8-exercise-75-6">
+                <statement>
+                    <p>
+                        If by means of a suitably chosen transformation of a group any of the elements transformed may be transformed into any other element, the group is said to be <em>transitive.</em>
+                        If by a suitably chosen transformation of a group any set of <m>n</m> distinct elements may be transformed into any other set of <m>n</m> distinct elements, and if this is not true for all sets of <m>n + 1</m> distinct elements, the group is said to be <em><m>n</m>-ply transitive.</em>
+                        Show that the general projective group on a line is triply transitive, and that of the subgroups listed in <xref ref="ch8-sec-75" text="custom">§ 75</xref> the first is doubly transitive and the other two are simply transitive.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 7 -->
+            <exercise xml:id="ch8-exercise-75-7">
+                <statement>
+                    <p>
+                        If two projectivities on a line, each having two distinct double points, have one double point in common, the characteristic cross ratio of their product is equal to the product of their characteristic cross ratios.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 76 -->
+    <section xml:id="ch8-sec-76">
+        <title>Projective transformations between conics</title>
+
+        <p>
+            We have considered hitherto projectivities between one-dimensional forms of the first degree only.
+            We shall now see how projectivities exist also between one-dimensional forms of the second degree, and also between a one-dimensional form of the first and one of the second degree.
+            Many familiar theorems will hereby appear in a new light.
+        </p>
+
+        <p>
+            As typical for the one-dimensional forms of the second degree we choose the conic.
+            The corresponding theorems for the cone then follow by the principle of duality.
+        </p>
+
+        <p>
+            Let <m>\pi_1</m> be a projective collineation between two planes <m>\alpha</m>, <m>\alpha_1</m>, and let <m>C^2</m> be any conic in <m>\alpha</m>.
+            Any two projective pencils of lines in <m>\alpha</m> are then transformed by <m>\pi_1</m> into two projective pencils of lines in <m>\alpha_1</m>, such that any two homologous lines of the pencils in <m>\alpha</m> are transformed into a pair of homologous lines in <m>\alpha_1</m>; for if <m>\pi</m> be the projectivity between the pencils in <m>\alpha</m>, <m>\pi_1\pi\pi_1^{-1}</m> will be a projectivity between the pencils in <m>\alpha_1</m> (cf. <xref ref="ch8-sec-74" text="custom">§ 74</xref>).
+            Two projective pencils of lines generating the conic <m>C^2</m> thus correspond to two pencils of lines in <m>\alpha_1</m> generating a conic <m>C_1^2</m>.
+            The transformation <m>\pi_1</m> then transforms every point of <m>C^2</m> into a unique point of <m>C_1^2</m>.
+            Similarly, it is seen that <m>\pi_1</m> transforms every tangent of <m>C^2</m> into a unique tangent of <m>C_1^2</m>.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 212 (PDF 226) -->
+        <definition xml:id="ch8-definition-projective-conics">
+            <statement>
+                <p>
+                    Two conics are said to be <em>projective</em> if to every point of one corresponds a point of the other, and to every tangent of one
+                    <!-- page 213 (PDF 227) -->
+                    corresponds a tangent of the other, in such a way that this correspondence may be brought about by a projective collineation between the planes of the conics.
+                    The projective collineation is then said to <em>generate</em> the projectivity between the conics.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Printed in small type. -->
+        <p>
+            Two conics in different planes are projective, for example, if one is the projection of the other from a point on neither of the two planes.
+            If the second of these is projected back on the plane of the first from a new center, we obtain two conics in the same plane that are projective.
+            We will see presently that two projective conics may also coincide, in which case we obtain a projectivity on a conic.
+        </p>
+
+        <!-- Original: Theorem 8 -->
+        <theorem xml:id="ch8-theorem-8">
+            <statement>
+                <p>
+                    Two conics that are projective with a third are projective.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    This is an immediate consequence of the definition and the fact that the resultant of two collineations is a collineation.
+                </p>
+            </proof>
+        </theorem>
+
+        <p>
+            We proceed now to prove the fundamental theorem for projectivities between two conics.
+        </p>
+
+        <!-- Original: Theorem 9 -->
+        <theorem xml:id="ch8-theorem-9">
+            <statement>
+                <p>
+                    A projectivity between two conics is uniquely determined if three distinct points (or tangents) of one are made to correspond to three distinct points (or tangents) of the other.
+                </p>
+            </statement>
+            <proof>
+                <!-- Fig. 86 is printed between the statement and the proof. -->
+                <p>
+                    Let <m>C^2</m>, <m>C_1^2</m> be the two conics (<xref ref="ch8-figure-86" text="custom">fig. 86</xref>), and let <m>A</m>, <m>B</m>, <m>C</m> be three points of <m>C^2</m>, and <m>A'</m>, <m>B'</m>, <m>C'</m> the corresponding points of <m>C_1^2</m>.
+                    Let <m>P</m> and <m>P'</m> be the poles of <m>AB</m> and <m>A'B'</m> with respect to <m>C^2</m> and <m>C_1^2</m> respectively.
+                    If now the collineation <m>\pi</m> is defined by the relation <m>\pi(ABCP) = A'B'C'P'</m> (<xref ref="ch4-theorem-18" text="custom">Theorem 18, Chap. IV</xref>), it is clear that the conic <m>C^2</m> is transformed by <m>\pi</m> into a conic through the points <m>A'</m>, <m>B'</m>, <m>C'</m>, with tangents <m>A'P'</m> and <m>B'P'</m>.
+                    This conic is uniquely determined by these specifications, however, and is therefore identical with <m>C_1^2</m>.
+                    The collineation <m>\pi</m> then transforms <m>C^2</m> into <m>C_1^2</m> in such a way that the points <m>A</m>, <m>B</m>, <m>C</m> are transformed into <m>A'</m>, <m>B'</m>, <m>C'</m> respectively.
+                    Moreover,
+                    <!-- page 214 (PDF 228) -->
+                    suppose <m>\pi'</m> were a second collineation transforming <m>C^2</m> into <m>C_1^2</m> in the way specified.
+                    Then <m>\pi'^{-1}\pi</m> would be a collineation leaving <m>A</m>, <m>B</m>, <m>C</m>, <m>P</m> invariant; i.e. <m>\pi = \pi'</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 86 -->
+        <figure xml:id="ch8-figure-86">
+            <caption/>
+            <image source="ch8-figure-86" width="90%">
+                <description>
+                    <p>
+                        Two conics, drawn side by side.
+                        On the left, the conic C squared carries the points A, B and C, drawn as small circles; the tangents at A and at B meet in P, and the chord A B is drawn.
+                        On the right, the conic C sub 1 squared carries the points A prime, B prime and C prime; the tangents at A prime and at B prime meet in P prime, and the chord A prime B prime is drawn.
+                        The printed label Fig. 86 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            The argument applies equally well if <m>A'B'C'</m> are on the conic <m>C^2</m>, i.e. when the two conics <m>C^2</m>, <m>C_1^2</m> coincide.
+            In this case the projectivity is on the conic <m>C</m>.<!-- "C" is printed so, without the superscript 2. -->
+            This gives
+        </p>
+
+        <!-- Original: Corollary 1 (of Theorem 9) -->
+        <corollary xml:id="ch8-corollary-9-1">
+            <statement>
+                <p>
+                    A projectivity on a conic is uniquely determined when three pairs of homologous elements (points or tangents) are given.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            Also from the proof of the theorem follows
+        </p>
+
+        <!-- Original: Corollary 2 (of Theorem 9) -->
+        <corollary xml:id="ch8-corollary-9-2">
+            <statement>
+                <p>
+                    A collineation in a plane which transforms three distinct points of a conic into three distinct points of the same conic and which transforms the pole of the line joining two of the first three points into the pole of the line joining the two corresponding points transforms the conic into itself.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            The two following theorems establish the connection between projectivities between two conics and projectivities between one-dimensional forms of the first degree.
+        </p>
+
+        <!-- Original: Theorems 10 and 10' set side by side in two columns, page 214 (PDF 228); here one after the other. -->
+        <!-- Original: Theorem 10 -->
+        <theorem xml:id="ch8-theorem-10">
+            <statement>
+                <p>
+                    If <m>A</m> and <m>B'</m> are any two points of two projective conics <m>C^2</m> and <m>C_1^2</m> respectively, the pencils of lines with centers at <m>A</m> and <m>B'</m> are projective if every pair of homologous lines of these pencils pass through a pair of homologous points on the two conics respectively.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Theorem 10' -->
+        <theorem xml:id="ch8-theorem-10prime">
+            <statement>
+                <p>
+                    If <m>a</m> and <m>b'</m> are any two tangents of two projective conics <m>C^2</m> and <m>C_1^2</m> respectively, the pencils of points on <m>a</m> and <m>b'</m> are projective if every pair of homologous points on these lines is on a pair of homologous tangents of the conics respectively.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            <em>Proof.</em>
+            <!-- The proof covers Theorems 10 and 10' together, so it is a paragraph after both rather than a proof of one. -->
+            It will suffice to prove the theorem on the left.
+            Let <m>A'</m> be the point of <m>C_1^2</m> homologous with <m>A</m>.
+            The collineation which generates the projectivity between the conics then makes the pencils of lines at <m>A</m> and <m>A'</m> projective, in such a way that every pair of homologous lines contains a pair of homologous points of the two conics.
+            The pencil of lines at <m>B'</m> is projective with that at <m>A'</m> if they correspond in such a way that pairs of homologous lines intersect on <m>C_1^2</m> (<xref ref="ch5-theorem-2" text="custom">Theorem 2, Chap. V</xref>).
+            This establishes a projective correspondence between the pencils at <m>A</m> and <m>B'</m> in which any two homologous lines pass through two homologous points of the conics and proves the theorem.
+        </p>
+
+        <p>
+            It should be noted that in this projectivity the tangent to <m>C^2</m> at <m>A</m> corresponds to the line of the pencil at <m>B'</m> passing through <m>A'</m>.
+        </p>
+
+        <!-- page 215 (PDF 229) -->
+        <!-- Original: two Corollaries set side by side in two columns, page 215 (PDF 229); here one after the other. -->
+        <!-- Original: Corollary (of Theorem 10) -->
+        <corollary xml:id="ch8-corollary-10">
+            <statement>
+                <p>
+                    Conversely, if two conics correspond in such a way that every pair of homologous points is on a pair of homologous lines of two projective pencils of lines whose centers are on the conics, they are projective.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary (of Theorem 10') -->
+        <corollary xml:id="ch8-corollary-10prime">
+            <statement>
+                <p>
+                    Conversely, if two conics correspond in such a way that every pair of homologous tangents is on a pair of homologous points of two projective pencils of points whose axes are tangents of the conics, they are projective.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            <em>Proof.</em>
+            <!-- The proof covers both corollaries, so it is a paragraph after them rather than a proof of one. -->
+            This follows from the fact that the projectivity between the pencils of lines is uniquely determined by three pairs of homologous lines.
+            A projectivity between the conics is also determined by the three pairs of points (<xref ref="ch8-theorem-9" text="custom">Theorem 9</xref>), in which three pairs of homologous lines of the pencils meet the conics.
+            But by what precedes and the theorem above, this projectivity is the same as that described in the corollary on the left.
+            The corollary on the right may be proved similarly.
+            If the two conics are in the same plane, it is simply the plane dual of the one on the left.
+        </p>
+
+        <p>
+            By means of these two theorems the construction of a projectivity between two conics is reduced to the construction of a projectivity between two primitive one-dimensional forms.
+        </p>
+
+        <p>
+            It is now in the spirit of our previous definitions to adopt the following:
+        </p>
+
+        <!-- Original: two Definitions set side by side in two columns, page 215 (PDF 229); here one after the other. -->
+        <!-- Original: unnumbered Definition (left column) -->
+        <definition xml:id="ch8-definition-perspective-point-conic">
+            <statement>
+                <p>
+                    A point conic and a pencil of lines whose center is a point of the conic are said to be <em>perspective</em> if they correspond in such a way that every point of the conic is on the homologous line of the pencil.
+                    A point conic and a pencil of points are said to be <em>perspective</em> if every two homologous points are on the same line of a pencil of lines whose center is a point of the conic.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: unnumbered Definition (right column) -->
+        <definition xml:id="ch8-definition-perspective-line-conic">
+            <statement>
+                <p>
+                    A line conic and a pencil of points whose axis is a line of the conic are said to be <em>perspective</em> if they correspond in such a way that every line of the conic passes through the homologous point of the pencil of points.
+                    A line conic and a pencil of lines are said to be <em>perspective</em> if every two homologous lines meet in a point of a pencil of points whose axis is a line of the conic.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            The reader will now readily verify that with this extended use of the term <em>perspective</em>, any sequence of perspectivities leads to a projectivity.
+            For example, two pencils of lines perspective with the same point conic are projective by <xref ref="ch5-theorem-2" text="custom">Theorem 2, Chap. V</xref>; two point conics
+            <!-- page 216 (PDF 230) -->
+            perspective with the same pencil of lines or with the same pencil of points are projective by <xref ref="ch8-corollary-10" text="custom">Theorem 10, Cor.</xref>, etc.
+        </p>
+
+        <p>
+            Another illustration of this extension of the notion of perspectivity leads readily to the following important theorem:
+        </p>
+
+        <!-- Original: Theorem 11 -->
+        <theorem xml:id="ch8-theorem-11">
+            <statement>
+                <p>
+                    Two conics which are not in the same plane and have a common tangent at a point <m>A</m> are sections of one and the same cone.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    If the two conics <m>C^2</m>, <m>C_1^2</m> (<xref ref="ch8-figure-87" text="custom">fig. 87</xref>) are made to correspond in such a way that every tangent <m>x</m> of one is associated with that tangent <m>x'</m> of the other which meets <m>x</m> in a point of the common tangent <m>a</m> of the conics, they are projective.
+                    <!-- Fig. 87 is printed here, to the left of the text. -->
+                    For the tangents of the conics are then perspective with the same pencil of points (cf. <xref ref="ch8-corollary-10prime" text="custom">Theorem 10<prime/>, Cor.</xref>).
+                    Every pair of homologous tangents of the two conics determines a plane.
+                    If we consider the point <m>O</m> of intersection of three of these planes, say, those determined by the pairs of tangents <m>bb'</m>, <m>cc'</m>, <m>dd'</m>, and project the conic <m>C_1^2</m> on the plane of <m>C^2</m> from <m>O</m>, there results a conic in the plane of <m>C^2</m>.
+                    This conic has the lines <m>b</m>, <m>c</m>, <m>d</m> for tangents and is tangent to <m>a</m> at <m>A</m>; it therefore coincides with <m>C^2</m> (Theorem 6<prime/>, Chap. V<!-- XREF: Theorem 6' of Chap. V, the dual of ch5-theorem-6; ch5 has no block of its own for it -->).
+                    The two conics <m>C^2</m>, <m>C_1^2</m> then have the same projection from <m>O</m>, which proves the theorem.<!-- Original: footnote * --><fn>It will be seen later that this theorem leads to the proposition that any conic may be obtained as the projection of a circle tangent to it in a different plane.</fn>
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 87 -->
+        <figure xml:id="ch8-figure-87">
+            <caption/>
+            <image source="ch8-figure-87" width="60%">
+                <description>
+                    <p>
+                        Two conics tangent to a common line a at the point A.
+                        A horizontal line a carries the point A, drawn as a small circle, and further right another small circle.
+                        Two ovals, C sub 1 squared, the larger, and C squared inside it, both touch the line a at A.
+                        From the small circle at the right of a, two tangents rise to the upper left: x, tangent to C squared, and x prime, tangent to C sub 1 squared.
+                        The printed label Fig. 87 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <exercises xml:id="ch8-exercises-76">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch8-exercise-76-1">
+                <statement>
+                    <p>
+                        State the theorems concerning cones dual to the theorems of the preceding sections.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch8-exercise-76-2">
+                <statement>
+                    <p>
+                        By dualizing the definitions of the last article, define what is meant by the perspectivity between cones and the primitive one-dimensional forms.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch8-exercise-76-3">
+                <statement>
+                    <p>
+                        If two projective conics have three self-corresponding points, they are perspective with a common pencil of lines.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch8-exercise-76-4">
+                <statement>
+                    <p>
+                        If two projective conics have four self-corresponding elements, they coincide.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 5 -->
+            <exercise xml:id="ch8-exercise-76-5">
+                <statement>
+                    <p>
+                        State the space duals of the last two propositions.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- page 217 (PDF 231) -->
+            <!-- Original: Exercise 6 -->
+            <exercise xml:id="ch8-exercise-76-6">
+                <statement>
+                    <p>
+                        If a pencil of lines and a conic in the plane of the pencil are projective, but not perspective, not more than three lines of the pencil pass through their homologous points on the conic.
+                        (<em>Hint.</em> Consider the points of intersection of the given conic with the conic generated by the given pencil and a pencil of lines perspective with the given conic.)
+                        Dualize.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 7 -->
+            <exercise xml:id="ch8-exercise-76-7">
+                <statement>
+                    <p>
+                        The homologous lines of a line conic and a projective pencil of lines in the same plane intersect in points of a <q>curve of the third order</q> such that any line of the plane has at most three points in common with it.
+                        (This follows readily from the last exercise.)
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 8 -->
+            <exercise xml:id="ch8-exercise-76-8">
+                <statement>
+                    <p>
+                        The homologous elements of a cone of lines and a projective pencil of planes meet in a <q>space curve of the third order</q> such that any plane has at most three points in common with it.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 9 -->
+            <exercise xml:id="ch8-exercise-76-9">
+                <statement>
+                    <p>
+                        Dualize the last two propositions.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 77 -->
+    <section xml:id="ch8-sec-77">
+        <title>Projectivities on a conic</title>
+
+        <p>
+            We have seen that two projective conics may coincide (Theorems <xref ref="ch8-theorem-8" text="custom">8</xref><ndash/><xref ref="ch8-theorem-10" text="custom">10</xref>), in which case we obtain a projective correspondence among the points or the tangents of the
+            <!-- Fig. 88 is printed here, across the page. -->
+            conic.
+            The construction of the projectivity in this case is very simple, and leads to many important results.
+            It results from the following theorems:
+        </p>
+
+        <!-- Original: Fig. 88 -->
+        <figure xml:id="ch8-figure-88">
+            <caption/>
+            <image source="ch8-figure-88" width="90%">
+                <description>
+                    <p>
+                        Two diagrams side by side.
+                        On the left, a conic carries the points A, B, C, C prime, B prime and A prime, drawn as small circles.
+                        The lines A prime B and A B prime, A prime C and A C prime, are drawn and meet in points of a straight line o, which runs across the conic from lower left to upper right.
+                        On the right, a conic has the tangents a, a prime, b, b prime, c and c prime.
+                        The points a prime b and a b prime, a prime c and a c prime, drawn as small circles, are joined by lines that pass through a common point O, drawn as a black dot below the conic.
+                        The printed label Fig. 88 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Theorems 12 and 12' set side by side in two columns, pages 217-218 (PDF 231-232); here one after the other. -->
+        <!-- Original: Theorem 12 -->
+        <theorem xml:id="ch8-theorem-12">
+            <statement>
+                <p>
+                    If <m>A</m>, <m>A'</m> are any two distinct homologous points of a projectivity on a conic, and <m>B</m>, <m>B'</m>; <m>C</m>, <m>C'</m>; etc., are any other pairs of
+                    <!-- page 218 (PDF 232) -->
+                    homologous points, the lines <m>A'B</m> and <m>AB'</m>, <m>A'C</m> and <m>AC'</m>, etc., meet in points of the same line; and this line is independent of the pair <m>AA'</m> chosen.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Theorem 12' -->
+        <theorem xml:id="ch8-theorem-12prime">
+            <statement>
+                <p>
+                    If <m>a</m>, <m>a'</m> are any two distinct homologous tangents of a projectivity on a conic, and <m>b</m>, <m>b'</m>; <m>c</m>, <m>c'</m>; etc., are any other pairs of homologous tangents, the points <m>a'b</m> and <m>ab'</m>, <m>a'c</m> and <m>ac'</m>, etc., are collinear with the same point; and this point is independent of the pair <m>aa'</m> chosen.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            <em>Proof.</em>
+            <!-- The proof covers Theorems 12 and 12' together, so it is a paragraph after both rather than a proof of one. -->
+            The pencils of lines <m>A'(ABC\cdots)</m> and <m>A(A'B'C'\cdots)</m> are projective (<xref ref="ch8-theorem-10" text="custom">Theorem 10</xref>), and since they have a self-corresponding line <m>AA'</m>, they are perspective, and the pairs of homologous lines of these two pencils therefore meet in the points of a line (<xref ref="ch8-figure-88" text="custom">fig. 88</xref>).
+            This proves the first part of the theorem on the left.
+            That the line thus determined is independent of the homologous pair <m>AA'</m> chosen then follows at once from the fact this line is the Pascal line of the simple hexagon <m>AB'CA'BC'</m>, so that the lines <m>B'C</m> and <m>BC'</m> and all other analogously formed pairs of lines meet on it.
+            The theorem on the right follows by duality.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 218 (PDF 232) -->
+        <definition xml:id="ch8-definition-axis-center">
+            <statement>
+                <p>
+                    The line and the point determined by the above dual theorems are called the <em>axis</em> and the <em>center</em> of the projectivity respectively.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: Corollaries 1 and 1' set side by side in two columns, page 218 (PDF 232); here one after the other. -->
+        <!-- Original: Corollary 1 (of Theorem 12) -->
+        <corollary xml:id="ch8-corollary-12-1">
+            <statement>
+                <p>
+                    A (nonidentical) projectivity on a conic is uniquely determined when the axis of projectivity and one pair of distinct homologous points are given.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 1' (of Theorem 12') -->
+        <corollary xml:id="ch8-corollary-12prime-1">
+            <statement>
+                <p>
+                    A (nonidentical) projectivity on a conic is uniquely determined when the center and one pair of distinct homologous tangents are given.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            These corollaries follow directly from the construction of the projectivity arising from the above theorem.
+            This construction is as follows: Given the axis <m>o</m> and a pair of distinct homologous points <m>AA'</m>, to get the point <m>P'</m> homologous with any point <m>P</m> on the conic; join <m>P</m> to <m>A'</m>; the point <m>P'</m> is then on the line joining <m>A</m> to the point of intersection of <m>A'P</m> with <m>o</m>.
+            Or, given the center <m>O</m> and a pair of distinct homologous tangents <m>aa'</m>, to construct the tangent <m>p'</m> homologous with any tangent <m>p</m>; the line joining the point <m>a'p</m> to the center meets <m>a</m> in a point of <m>p'</m>.
+        </p>
+
+        <!-- Original: Corollaries 2 and 2' set side by side in two columns, page 218 (PDF 232); here one after the other. -->
+        <!-- Original: Corollary 2 (of Theorem 12) -->
+        <corollary xml:id="ch8-corollary-12-2">
+            <statement>
+                <p>
+                    Every double point of a projectivity on a conic is on the axis of the projectivity; and, conversely, every point common to the axis and the conic is a double point.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 2' (of Theorem 12') -->
+        <corollary xml:id="ch8-corollary-12prime-2">
+            <statement>
+                <p>
+                    Every double line of a projectivity on a conic contains the center of the projectivity; and, conversely, every tangent of a conic through the center is a double line of the projectivity.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- page 219 (PDF 233) -->
+        <!-- Original: Corollaries 3 and 3' set side by side in two columns, page 219 (PDF 233); here one after the other. -->
+        <!-- Original: Corollary 3 (of Theorem 12) -->
+        <corollary xml:id="ch8-corollary-12-3">
+            <statement>
+                <p>
+                    A projectivity among the points on a conic is parabolic if and only if the axis is tangent to the conic.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 3' (of Theorem 12') -->
+        <corollary xml:id="ch8-corollary-12prime-3">
+            <statement>
+                <p>
+                    A projectivity among the tangents to a conic is parabolic if and only if the center is a point of the conic.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Theorem 13 -->
+        <theorem xml:id="ch8-theorem-13">
+            <statement>
+                <p>
+                    A projectivity among the points of a conic determines a projectivity of the tangents in which the tangents at pairs of homologous points are homologous.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    This follows at once from the fact that the collineation in the plane of the conic which generates the projectivity transforms the tangent at any point of the conic into the tangent at the homologous point, and hence also generates a projectivity between the tangents.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Theorem 14 -->
+        <theorem xml:id="ch8-theorem-14">
+            <statement>
+                <p>
+                    The center of a projectivity of tangents on a conic and the axis of the corresponding projectivity of points are pole and polar with respect to the conic.
+                </p>
+            </statement>
+            <proof>
+                <!-- Fig. 89 is printed between the statement and the proof. -->
+                <p>
+                    Let <m>AA'</m>, <m>BB'</m>, <m>CC'</m> (<xref ref="ch8-figure-89" text="custom">fig. 89</xref>) be three pairs of homologous points (<m>AA'</m> being distinct), and let <m>A'B</m> and <m>AB'</m>, <m>A'C</m> and <m>AC'</m>, meet in points <m>R</m> and <m>S</m> respectively, which determine the axis of the projectivity of points.
+                    Now the polar of <m>R</m> with respect to the conic is determined by the intersections of the pairs of tangents at <m>A'</m>, <m>B</m> and <m>A</m>, <m>B'</m> respectively; and the polar of <m>S</m> is determined by the pairs of tangents at <m>A'</m>, <m>C</m> and <m>A</m>, <m>C'</m> respectively (<xref ref="ch5-theorem-13" text="custom">Theorem 13, Chap. V</xref>).
+                    The pole of the axis <m>RS</m> is then determined as the intersection of these
+                    <!-- page 220 (PDF 234) -->
+                    two polars (<xref ref="ch5-theorem-17" text="custom">Theorem 17, Chap. V</xref>).
+                    But by definition these two polars also determine the center of the projectivity of tangents.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 89 -->
+        <figure xml:id="ch8-figure-89">
+            <caption/>
+            <image source="ch8-figure-89" width="90%">
+                <description>
+                    <p>
+                        The proof of Theorem 14.
+                        A conic carries the points A, B prime, C prime, B, C and A prime, drawn as small circles; the tangent at A is a horizontal line across the top.
+                        The lines A prime B and A B prime meet in R, and the lines A prime C and A C prime meet in S; R and S, at the lower left, are joined by a line, the axis.
+                        Tangents at A, B, B prime, C, C prime and A prime are drawn, and their intersections are marked by small circles on the tangent at A and on the tangent at A prime.
+                        Two dashed lines, the polars r and s of R and S, join pairs of these intersections and meet in a black dot inside the conic, the pole of the axis.
+                        The printed label Fig. 89 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Printed in small type. -->
+        <p>
+            This theorem is obvious if the projectivity has double elements; the proof given, however, applies to all cases.
+        </p>
+
+        <p>
+            The collineation generating the projectivity on the conic transforms the conic into itself and clearly leaves the center and axis invariant.
+            The set of all collineations in the plane leaving the conic invariant form a group (cf. <xref ref="ch3-theorem-group-of-correspondences" text="custom">p. 67</xref>).
+            In determining a transformation of this group, any point or any line of the plane may be chosen arbitrarily as a double point or a double line of the collineation; and any two points or lines of the conic may be chosen as a homologous pair of the collineation.
+            The collineation is then, however, uniquely determined.
+            In fact, we have already seen that the projectivity on the conic is uniquely determined by its center and axis and one pair of homologous elements (<xref ref="ch8-corollary-12-1" text="custom">Theorem 12, Cor. 1</xref>); and the theorem just proved shows that if the center of the projectivity is given, the axis is uniquely determined, and conversely.
+        </p>
+
+        <!-- Original: Corollary 1 (of Theorem 14) -->
+        <corollary xml:id="ch8-corollary-14-1">
+            <statement>
+                <p>
+                    A plane projective collineation which leaves a nondegenerate conic in its plane invariant is of Type I if it has two double points on the conic, unless it is of period two, in which case it is of Type IV; and is of Type III if the corresponding projectivity on the conic is parabolic.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 2 (of Theorem 14) -->
+        <corollary xml:id="ch8-corollary-14-2">
+            <statement>
+                <p>
+                    An elation or a collineation of Type II transforms every nondegenerate conic of its plane into a different conic.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 3 (of Theorem 14) -->
+        <corollary xml:id="ch8-corollary-14-3">
+            <statement>
+                <p>
+                    A plane projective collineation which leaves a conic in its plane invariant and has no double point on the conic has one and only one double point in the plane.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Theorem 15 -->
+        <theorem xml:id="ch8-theorem-15">
+            <statement>
+                <p>
+                    The group of projective collineations in a plane leaving a nondegenerate conic invariant is simply isomorphic<!-- Original: footnote * --><fn>Two groups are said to be <em>simply isomorphic</em> if it is possible to establish a <m>(1, 1)</m> correspondence between the elements of the two groups such that to the product of any two elements of one of the groups corresponds the product of the two corresponding elements of the other.</fn> with the general projective group on a line.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let <m>A</m> be any point of the invariant conic.
+                    Any projectivity on the conic then gives rise to a projectivity in the flat pencil at <m>A</m> in which two lines are homologous if they meet the conic in a pair of homologous points.
+                    And, conversely, any projectivity in the flat
+                    <!-- page 221 (PDF 235) -->
+                    pencil at <m>A</m> gives rise to a projectivity on the conic.
+                    The group of all projectivities on a conic is therefore simply isomorphic with the group of all projectivities in a flat pencil, since it is clear that in the correspondence described between the projectivities in the flat pencil and on the conic, the products of corresponding pairs of projectivities will be corresponding projectivities.
+                    Hence the group of plane collineations leaving the conic invariant is simply isomorphic with the general projective group in a flat pencil and hence with the general projective group on a line.
+                </p>
+            </proof>
+        </theorem>
+    </section>
+
+    <!-- Original: § 78 -->
+    <section xml:id="ch8-sec-78">
+        <title>Involutions</title>
+
+        <p>
+            An involution was defined (<xref ref="ch4-definition-involution" text="custom">p. 102</xref>) as any projectivity in a one-dimensional form which is of period two, i.e. by the relation <m>\mathrm{I}^2 = \mathbf{1}\, (\mathrm{I} \neq \mathbf{1})</m>, where <m>\mathrm{I}</m> represents an involution.
+            This relation is clearly equivalent to the other, <m>\mathrm{I} = \mathrm{I}^{-1} (\mathrm{I} \neq \mathbf{1})</m>, so that any projectivity (not the identity) in a one-dimensional form, which is identical with its inverse, is an involution.
+            It will be recalled that since an involution makes every pair of homologous elements correspond doubly, i.e. <m>A</m> to <m>A'</m> and <m>A'</m> to <m>A</m>, an involution may also be considered as a pairing of the elements of a one-dimensional form; any such pair is then called a <em>conjugate pair</em> of the involution.
+            We propose now to consider this important class of projectivities more in detail.
+            To this end it seems desirable to collect the fundamental properties of involutions which have been obtained in previous chapters.
+            They are as follows:
+        </p>
+
+        <p>
+            <ol marker="1.">
+                <li xml:id="ch8-prop-1">
+                    <p>
+                        <em>If the relation <m>\pi^2(A) = A</m> holds for a single element <m>A</m> (not a double element of <m>\pi</m>) of a one-dimensional form, the projectivity <m>\pi</m> is an involution, and the relation holds for every element of the form</em> (<xref ref="ch4-theorem-26" text="custom">Theorem 26, Chap. IV</xref>).
+                    </p>
+                </li>
+                <li xml:id="ch8-prop-2">
+                    <p>
+                        <em>An involution is uniquely determined when two pairs of conjugate elements are given</em> (<xref ref="ch4-corollary-26" text="custom">Theorem 26, Cor., Chap. IV</xref>).
+                    </p>
+                </li>
+                <li xml:id="ch8-prop-3">
+                    <p>
+                        <em>The opposite pairs of any quadrangular set are three pairs of an involution</em> (<xref ref="ch4-theorem-27" text="custom">Theorem 27, Chap. IV</xref>).
+                    </p>
+                </li>
+                <li xml:id="ch8-prop-4">
+                    <p>
+                        <em>If <m>M</m>, <m>N</m> are distinct double elements of any projectivity in a one-dimensional form and <m>A</m>, <m>A'</m> and <m>B</m>, <m>B'</m> are any two pairs of homologous elements of the projectivity, the pairs of elements <m>MN</m>, <m>AB'</m> <m>A'B</m> are three pairs of an involution</em> (<xref ref="ch4-corollary-27-3" text="custom">Theorem 27, Cor. 3, Chap. IV</xref>),<!-- No comma is printed between "AB'" and "A'B"; the item ends with a comma, not a period. Both as printed. -->
+                    </p>
+                </li>
+                <li xml:id="ch8-prop-5">
+                    <p>
+                        <em>If <m>M</m>, <m>N</m> are double elements of an involution, they are distinct, and every conjugate pair of the involution is harmonic with <m>M</m>, <m>N</m></em> (<xref ref="ch4-corollary-27-1" text="custom">Theorem 27, Cor. 1, Chap. IV</xref>).
+                    </p>
+                </li>
+                <!-- page 222 (PDF 236) -->
+                <li xml:id="ch8-prop-6">
+                    <p>
+                        <em>An involution is uniquely determined, if two double elements are given, or if one double element and another conjugate pair are given.</em>
+                        (This follows directly from the preceding.)
+                    </p>
+                </li>
+                <li xml:id="ch8-prop-7">
+                    <p>
+                        <em>An involution is represented analytically by a bilinear form <m>cxx' - a(x + x') - b = 0</m>, or by the transformation</em>
+                        <md>
+                            x' = \frac{ax + b}{cx - a} \qquad\qquad a^2 + bc \neq 0
+                        </md>
+                        (<xref ref="ch6-corollary-12-3" text="custom">Theorem 12, Cor. 3, Chap. VI</xref>).
+                    </p>
+                </li>
+                <li xml:id="ch8-prop-8">
+                    <p>
+                        <em>An involution with double elements <m>m</m>, <m>n</m> may be represented by the transformation</em>
+                        <md>
+                            \frac{x' - m}{x' - n} = -\frac{x - m}{x - n}
+                        </md>
+                        (Theorem 1, Cors. <xref ref="ch8-corollary-1-2" text="custom">2</xref>, <xref ref="ch8-corollary-1-3" text="custom">3</xref>, Chap. VIII).
+                    </p>
+                </li>
+            </ol>
+        </p>
+
+        <p>
+            We recall, finally, the Second Theorem of Desargues and its various modifications (<xref ref="ch5-sec-46" text="custom">§ 46, Chap. V</xref>), which need not be repeated at this place.
+            It has been seen in the preceding sections that any projectivity in a one-dimensional primitive form may be transformed into a projectivity on a conic.
+            We shall find that the construction of an involution on a conic is especially simple, and may be used to advantage in deriving further properties of involutions.
+            Under duality we may confine our consideration to the case of an involution of points on a conic.
+        </p>
+
+        <!-- Original: Theorem 16 -->
+        <theorem xml:id="ch8-theorem-16">
+            <statement>
+                <p>
+                    The lines joining the conjugate points of an involution on a conic all pass through the center of the involution.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let <m>A</m>, <m>A'</m> (<xref ref="ch8-figure-90" text="custom">fig. 90</xref>) be any conjugate pair (<m>A</m> not a double point) of an involution of points on a conic <m>C^2</m>.
+                    The line <m>AA'</m> is then an invariant line of the collineation generating the involution.
+                    Every line joining a pair of distinct conjugate points of the involution is therefore invariant, and the generating collineation must be a perspective collineation, since any collineation leaving four lines invariant is either perspective or the identity
+                    <!-- page 223 (PDF 237) -->
+                    (<xref ref="ch3-corollary-9-3" text="custom">Theorem 9, Cor. 3, Chap. III</xref>).
+                    It remains only to show that the center of this perspective collineation is the center of the involution.
+                    Let <m>B</m>, <m>B'</m> (<m>B</m> not a double point) be any other conjugate pair of the involution, distinct from <m>A</m>, <m>A'</m>.
+                    Then the lines <m>AB'</m> and <m>A'B</m> intersect on the axis of the involution.
+                    But since <m>B</m>, <m>B'</m> correspond to each other doubly, it follows that the lines <m>AB</m> and <m>A'B'</m> also intersect on the axis.
+                    This axis then joins two of the diagonal points of the quadrangle <m>AA'BB'</m>.
+                    The center of the perspective collineation is determined as the intersection of the lines <m>AA'</m> and <m>BB'</m>, i.e. it is the third diagonal point of the quadrangle <m>AA'BB'</m>.
+                    The center of the collineation is therefore the pole of the axis of the involution (<xref ref="ch5-theorem-14" text="custom">Theorem 14, Chap. V</xref>) and is therefore (<xref ref="ch8-theorem-14" text="custom">Theorem 14, above</xref>) the center of the involution.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 90, printed on page 222 (PDF 236) to the left of the statement of Theorem 16 -->
+        <figure xml:id="ch8-figure-90">
+            <caption/>
+            <image source="ch8-figure-90" width="55%">
+                <description>
+                    <p>
+                        An involution on a conic.
+                        A conic carries the points A, B, A prime and B prime, drawn as small circles.
+                        The lines A A prime and B B prime meet in O, a black dot above the conic.
+                        The lines A B and A prime B prime are drawn, as are A B prime and A prime B; the lines A B and A prime B prime meet at a point to the left of the conic, from which a dashed line o, the axis, runs to the upper right through the intersection of A B prime and A prime B.
+                        The printed label Fig. 90 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Since this center of the involution is clearly not on the conic, the generating collineation of any involution of the conic is a homology, whose center <m>O</m> and axis <m>o</m> are pole and polar with respect to the conic.
+            A homology of period two is sometimes called a <em>harmonic homology</em>, since it transforms any point <m>P</m> of the plane into its harmonic conjugate with respect to <m>O</m> and the point in which <m>OP</m> meets the axis.
+            It is also called a <em>projective reflection</em> or a <em>point-line reflection.</em>
+            Clearly this is the only kind of homology that can leave a conic invariant.
+        </p>
+
+        <p>
+            The construction of the pairs of an involution on a conic is now very simple.
+            If two conjugate pairs <m>A</m>, <m>A'</m> and <m>B</m>, <m>B'</m> are given, the lines <m>AA'</m> and <m>BB'</m> determine the center of the involution.
+            The conjugate of any other point <m>C</m> on the conic is then determined as the intersection with the conic of the line joining <m>C</m> to the center.
+            If the involution has double points, the tangents at these points pass through the center of the involution; and, conversely, if tangents can be drawn to the conic from the center of the involution, the points of contact of these tangents are double points of the involution.
+        </p>
+
+        <p>
+            The great importance of involutions is in part due to the following theorem:
+        </p>
+
+        <!-- Original: Theorem 17 -->
+        <theorem xml:id="ch8-theorem-17">
+            <statement>
+                <p>
+                    Any projectivity in a one-dimensional form may be obtained as the product of two involutions.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let <m>\Pi</m> be the projectivity in question, and let <m>A</m> be any point of the one-dimensional form which is not a double point.
+                    <!-- page 224 (PDF 238) -->
+                    Further, let <m>\Pi(A) = A'</m> and <m>\Pi(A') = A''</m>.
+                    Then, if <m>\mathrm{I}_1</m> is the involution of which <m>A'</m> is a double point and of which <m>AA''</m> is a conjugate pair (<xref ref="ch8-prop-6" text="custom">Prop. 6, p. 222</xref>), we have
+                    <md>
+                        \mathrm{I}_1 \cdot \Pi(AA') = A'A,
+                    </md>
+                    so that in the projectivity <m>\mathrm{I}_1 \cdot \Pi</m> the pair <m>AA'</m> corresponds to itself doubly.
+                    <m>\mathrm{I}_1 \cdot \Pi</m> is therefore an involution (<xref ref="ch8-prop-1" text="custom">Prop. 1, p. 221</xref>).
+                    If it be denoted by <m>\mathrm{I}_2</m>, we have <m>\mathrm{I}_1 \cdot \Pi = \mathrm{I}_2</m>, or <m>\Pi = \mathrm{I}_1 \cdot \mathrm{I}_2</m>, which was to be proved.
+                </p>
+            </proof>
+        </theorem>
+
+        <p>
+            This proof gives at once:
+        </p>
+
+        <!-- Original: Corollary 1 (of Theorem 17) -->
+        <corollary xml:id="ch8-corollary-17-1">
+            <statement>
+                <p>
+                    Any projectivity <m>\Pi</m> may be represented as the product of two involutions, <m>\Pi = \mathrm{I}_1 \cdot \mathrm{I}_2</m>, either of which (but not both) has an arbitrary point (not a double point of <m>\Pi</m>) for a double point.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    We have seen above that the involution <m>\mathrm{I}_1</m> may have an arbitrary point (<m>A'</m>) for a double point.
+                    If in the above argument we let <m>\mathrm{I}_2</m> be the involution of which <m>A'</m> is a double point and <m>AA''</m> is a conjugate pair, we have <m>\Pi \cdot \mathrm{I}_2(A'A'') = A''A'</m>; whence <m>\Pi \cdot \mathrm{I}_2</m> is an involution, say <m>\mathrm{I}_1</m>.
+                    We then have <m>\Pi = \mathrm{I}_1 \cdot \mathrm{I}_2</m>, in which <m>\mathrm{I}_2</m> has the arbitrary point <m>A'</m> for a double point.
+                </p>
+            </proof>
+        </corollary>
+
+        <p>
+            The argument given above for the proof of the theorem applies without change when <m>A = A''</m>, i.e. when the projectivity <m>\Pi</m> is an involution.
+            This leads readily to the following important theorem:
+        </p>
+
+        <!-- Original: Corollary 2 (of Theorem 17) -->
+        <corollary xml:id="ch8-corollary-17-2">
+            <statement>
+                <p>
+                    If <m>A A'</m> is a conjugate pair of an involution <m>\mathrm{I}</m>, the involution of which <m>A</m>, <m>A'</m> are double points transforms <m>\mathrm{I}</m> into itself, and the two involutions are commutative.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    The proof of <xref ref="ch8-theorem-17" text="custom">Theorem 17</xref> gives at once <m>\mathrm{I} = \mathrm{I}_1 \cdot \mathrm{I}_2</m>, where <m>\mathrm{I}_1</m> is determined as the involution of which <m>A</m>, <m>A'</m> are double points.
+                    We have then <m>\mathrm{I}_1 \cdot \mathrm{I} = \mathrm{I}_2</m>, from which follows, by taking the inverse of both sides of the equality, <m>\mathrm{I} \cdot \mathrm{I}_1 = \mathrm{I}_2^{-1} = \mathrm{I}_2</m>, or <m>\mathrm{I}_1 \cdot \mathrm{I} = \mathrm{I} \cdot \mathrm{I}_1</m>, or <m>\mathrm{I}_1 \cdot \mathrm{I} \cdot \mathrm{I}_1 = \mathrm{I}</m>.
+                </p>
+            </proof>
+        </corollary>
+
+        <p>
+            As an immediate corollary of the preceding we have
+        </p>
+
+        <!-- Original: Corollary 3 (of Theorem 17) -->
+        <corollary xml:id="ch8-corollary-17-3">
+            <statement>
+                <p>
+                    The product of two involutions with double points <m>A</m>, <m>A'</m> and <m>B</m>, <m>B'</m> respectively transforms into itself the involution in which <m>A A'</m> and <m>B B'</m> are two conjugate pairs.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            Involutions related as are the two in <xref ref="ch8-corollary-17-2" text="custom">Cor. 2</xref> above are worthy of special attention.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 224 (PDF 238) -->
+        <definition xml:id="ch8-definition-harmonic-involutions">
+            <statement>
+                <p>
+                    Two involutions are said to be <em>harmonic</em> if their product is an involution.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- page 225 (PDF 239) -->
+        <!-- Original: Theorem 18 -->
+        <theorem xml:id="ch8-theorem-18">
+            <statement>
+                <p>
+                    Two harmonic involutions are commutative.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    If <m>\mathrm{I}_1</m>, <m>\mathrm{I}_2</m> are harmonic, we have, by definition, <m>\mathrm{I}_1 \cdot \mathrm{I}_2 = \mathrm{I}_3</m>, where <m>\mathrm{I}_3</m> is an involution.
+                    This gives at once the relations <m>\mathrm{I}_1 \cdot \mathrm{I}_2 \cdot \mathrm{I}_3 = \mathbf{1}</m> and <m>\mathrm{I}_1 \cdot \mathrm{I}_2 = \mathrm{I}_2 \cdot \mathrm{I}_1</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Corollary (of Theorem 18) -->
+        <corollary xml:id="ch8-corollary-18">
+            <statement>
+                <p>
+                    Conversely, if two distinct involutions are commutative, they are harmonic.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            For from the relation <m>\mathrm{I}_1 \cdot \mathrm{I}_2 = \mathrm{I}_2 \cdot \mathrm{I}_1</m> follows <m>(\mathrm{I}_1 \cdot \mathrm{I}_2)^2 = \mathbf{1}</m>; i.e. <m>\mathrm{I}_1 \cdot \mathrm{I}_2</m> is an involution, since <m>\mathrm{I}_1 \cdot \mathrm{I}_2 \neq \mathbf{1}</m>.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 225 (PDF 239) -->
+        <definition xml:id="ch8-definition-pencil-of-involutions">
+            <statement>
+                <p>
+                    The set of involutions harmonic with a given involution is called a <em>pencil</em> of involutions.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            It follows then from <xref ref="ch8-corollary-17-2" text="custom">Theorem 17, Cor. 2</xref>, that the set of all involutions in which two given elements form a conjugate pair is a pencil.
+            Thus the double points of the involutions of such a pencil are the pairs of an involution.
+        </p>
+    </section>
+
+    <!-- Original: § 79 -->
+    <section xml:id="ch8-sec-79">
+        <title>Involutions associated with a given projectivity</title>
+
+        <p>
+            In deriving further theorems on involutions we shall find it desirable to suppose the projectivities in question to be on a conic.
+        </p>
+
+        <!-- Original: Theorem 19 -->
+        <theorem xml:id="ch8-theorem-19">
+            <statement>
+                <p>
+                    If a projectivity on a conic is represented as the product of two involutions, the axis of the projectivity is the line joining the centers of the two involutions.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let the given projectivity be <m>\Pi = \mathrm{I}_2 \cdot \mathrm{I}_1</m>; <m>\mathrm{I}_1</m>, <m>\mathrm{I}_2</m> being two involutions.
+                    Let <m>O_1</m>, <m>O_2</m> be the centers of <m>\mathrm{I}_1</m>, <m>\mathrm{I}_2</m> respectively (<xref ref="ch8-figure-91" text="custom">fig. 91</xref>), and let <m>A</m> and <m>B</m> be any two points on the conic which are not double points of either of the involutions <m>\mathrm{I}_1</m> or <m>\mathrm{I}_2</m> and which are not a conjugate pair of <m>\mathrm{I}_1</m> or <m>\mathrm{I}_2</m>.
+                    If, then, we have <m>\Pi(AB) = A'B'</m>, we have, by hypothesis, <m>\mathrm{I}_1(AB) = A_1B_1</m> and <m>\mathrm{I}_2(A_1B_1) = A'B'</m>; <m>A_1</m>, <m>B_1</m> being uniquely determined points of the conic, such that the lines <m>AA_1</m>, <m>BB_1</m> intersect in <m>O_1</m> and the lines <m>A_1A'</m>, <m>B_1B'</m> intersect in <m>O_2</m>.
+                    The Pascal line of the hexagon <m>AA_1A'BB_1B'</m> then passes through <m>O_1</m>, <m>O_2</m> and the intersection of the lines <m>AB'</m> and <m>A'B</m>.
+                    But the latter point is a point on the axis of <m>\Pi</m>.
+                    This proves the theorem.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 91, printed on page 225 (PDF 239) to the right of the proof -->
+        <figure xml:id="ch8-figure-91">
+            <caption/>
+            <image source="ch8-figure-91" width="50%">
+                <description>
+                    <p>
+                        A projectivity on a conic as the product of two involutions.
+                        A conic carries the points A sub 1, B sub 1, A, B, A prime and B prime, drawn as small circles.
+                        The lines A A sub 1 and B B sub 1 meet in O sub 1, a small circle outside the conic at the upper left.
+                        The lines A sub 1 A prime and B sub 1 B prime meet in O sub 2, a small circle inside the conic.
+                        The lines A B prime and A prime B meet in a black dot; a dashed line l, the axis, runs from O sub 1 through O sub 2 and this black dot.
+                        The printed label Fig. 91 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- page 226 (PDF 240) -->
+        <!-- Original: Corollary (of Theorem 19) -->
+        <corollary xml:id="ch8-corollary-19">
+            <statement>
+                <p>
+                    A projectivity on a conic is the product of two involutions, the center of one of which may be any arbitrary point (not a double point) on the axis of the projectivity; the center of the other is then uniquely determined.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let the projectivity <m>\Pi</m> be determined by its axis <m>l</m> and any pair of homologous points <m>A</m>, <m>A'</m> (<xref ref="ch8-figure-91" text="custom">fig. 91</xref>).
+                    Let <m>O_1</m> be any point on the axis not a double point of <m>\Pi</m>, and let <m>\mathrm{I}_1</m> be the involution of which <m>O_1</m> is the center.
+                    If, then, <m>\mathrm{I}_1(A) = A_1</m>, the center <m>O_2</m> of the involution <m>\mathrm{I}_2</m> such that <m>\Pi = \mathrm{I}_2 \cdot \mathrm{I}_1</m> is clearly determined as the intersection of the line <m>A_1A'</m> with the axis.
+                    For by the theorem the product <m>\mathrm{I}_2 \cdot \mathrm{I}_1</m><!-- Printed here with italic I's, elsewhere upright; written upright, as everywhere else. --> is a projectivity having <m>l</m> for an axis, and it has the points <m>A</m>, <m>A'</m> as a homologous pair.
+                    This shows that the center of the first involution may be any point on the axis (not a double point).
+                    The modification of this argument in order to show that the center of the second involution may be chosen arbitrarily (instead of the center of the first) is obvious.
+                </p>
+            </proof>
+        </corollary>
+
+        <!-- Original: Theorem 20 -->
+        <theorem xml:id="ch8-theorem-20">
+            <statement>
+                <p>
+                    There is one and only one involution commutative with a given nonparabolic noninvolutoric projectivity.
+                    If the projectivity is represented on a conic, the center of this involution is the center of the projectivity.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let the given nonparabolic projectivity <m>\Pi</m> be on a conic, and let <m>\mathrm{I}</m> be any involution commutative with <m>\Pi</m>; i.e. such that we have <m>\Pi \cdot \mathrm{I} = \mathrm{I} \cdot \Pi</m>.
+                    This is equivalent to <m>\Pi \cdot \mathrm{I} \cdot \Pi^{-1} = \mathrm{I}</m>.
+                    That is to say, <m>\mathrm{I}</m> is transformed into itself by <m>\Pi</m>.
+                    Hence the center of <m>\mathrm{I}</m> is transformed into itself by the collineation generating <m>\Pi</m>.
+                    But by hypothesis the only invariant points of this collineation are its center and the points (if existent) in which its axis meets the conic.
+                    Since the center of <m>\mathrm{I}</m> cannot be on the conic, it must coincide with the center of <m>\Pi</m>.
+                    Moreover, if the center of <m>\mathrm{I}</m> is the same as the center of <m>\Pi</m>, <m>\mathrm{I}</m> is transformed into itself by the collineation generating <m>\Pi</m>, <m>\Pi \cdot \mathrm{I} \cdot \Pi^{-1} = \mathrm{I}</m>.
+                    Hence <m>\Pi \cdot \mathrm{I} = \mathrm{I} \cdot \Pi</m>.
+                    Hence <m>\mathrm{I}</m> is the one and only involution commutative with <m>\Pi</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Corollary 1 (of Theorem 20) -->
+        <corollary xml:id="ch8-corollary-20-1">
+            <statement>
+                <p>
+                    There is no involution commutative with a parabolic projectivity.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: unnumbered Definition, page 226 (PDF 240) -->
+        <definition xml:id="ch8-definition-involution-belonging">
+            <statement>
+                <p>
+                    The involution commutative with a given nonparabolic noninvolutoric projectivity is called the <em>involution belonging to the given projectivity.</em>
+                    An involution <em>belongs to itself.</em>
+                </p>
+            </statement>
+        </definition>
+
+        <!-- page 227 (PDF 241) -->
+        <!-- Original: Corollary 2 (of Theorem 20) -->
+        <corollary xml:id="ch8-corollary-20-2">
+            <statement>
+                <p>
+                    If a nonparabolic projectivity has double points, the involution belonging to the projectivity has the same double points.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            For if the axis of the projectivity meets the conic in two points, the tangents to the conic at these points meet in the pole of the axis.
+        </p>
+
+        <p>
+            It is to be noted that the involution <m>\mathrm{I}</m> belonging to a given projectivity <m>\Pi</m> transforms <m>\Pi</m> into itself, and is transformed into itself by <m>\Pi</m>.
+            Indeed, from the relation <m>\Pi \cdot \mathrm{I} = \mathrm{I} \cdot \Pi</m> follow at once the relations <m>\mathrm{I} \cdot \Pi \cdot \mathrm{I} = \Pi</m> and <m>\Pi \cdot \mathrm{I} \cdot \Pi^{-1} = \mathrm{I}</m>.
+            Conversely, from the equation <m>\Pi \cdot \mathrm{I} \cdot \Pi^{-1}</m><!-- As printed: the equation has no right-hand member ("= I" is wanted). --> follows <m>\Pi \cdot \mathrm{I} = \mathrm{I} \cdot \Pi</m>.
+        </p>
+
+        <!-- Original: Theorem 21 -->
+        <theorem xml:id="ch8-theorem-21">
+            <statement>
+                <p>
+                    The necessary and sufficient condition that two involutions on a conic be harmonic is that their centers be conjugate with respect to the conic.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    The condition is sufficient.
+                    For let <m>\mathrm{I}_1</m>, <m>\mathrm{I}_2</m> be two involutions on the conic whose centers <m>O_1</m>, <m>O_2</m> respectively are conjugate with respect to the conic (<xref ref="ch8-figure-92" text="custom">fig. 92</xref>).
+                    Let <m>A</m> be any point of the conic not a double point of either involution, and let <m>\mathrm{I}_1(A) = A_1</m> and <m>\mathrm{I}_2(A_1) = A'</m>.
+                    If, then, <m>\mathrm{I}_1(A') = A_1'</m>, the center <m>O_1</m> is a diagonal point of the quadrangle <m>AA_1A'A_1'</m>, and the center <m>O_2</m> is on the side <m>A_1A'</m>.
+                    Since, by hypothesis, <m>O_2</m> is conjugate to <m>O_1</m> with respect to the conic, it must be the diagonal point on <m>A_1A'</m>, i.e. it must be collinear with <m>AA_1'</m>.
+                    We have then <m>\mathrm{I}_2 \cdot \mathrm{I}_1(AA') = A'A</m>, i.e. the projectivity <m>\mathrm{I}_2 \cdot \mathrm{I}_1</m> is an involution <m>\mathrm{I}_3</m>.
+                    The center <m>O_3</m> of the involution <m>\mathrm{I}_3</m> is then the pole of the line <m>O_1O_2</m> with respect to the conic (<xref ref="ch8-theorem-19" text="custom">Theorem 19</xref>).
+                    The triangle <m>O_1O_2O_3</m> is therefore self-polar with respect to the conic.
+                    It follows readily also that the condition is necessary.
+                    For the relation <m>\mathrm{I}_1 \cdot \mathrm{I}_2 = \mathrm{I}_3</m> leads at once to the relation <m>\mathrm{I}_2 = \mathrm{I}_1 \cdot \mathrm{I}_3</m>.
+                    If <m>O_1</m>, <m>O_2</m>, <m>O_3</m> are the centers respectively of the involutions <m>\mathrm{I}_1</m>, <m>\mathrm{I}_2</m>, <m>\mathrm{I}_3</m>, the former of these two relations shows (<xref ref="ch8-theorem-19" text="custom">Theorem 19</xref>) that <m>O_3</m> is the pole of the line <m>O_1O_2</m>; while the latter shows that <m>O_2</m> is the pole of the line <m>O_1O_3</m>.
+                    The triangle <m>O_1O_2O_3</m> is therefore self-polar.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 92, printed on page 227 (PDF 241) to the right of the beginning of the proof -->
+        <figure xml:id="ch8-figure-92">
+            <caption/>
+            <image source="ch8-figure-92" width="60%">
+                <description>
+                    <p>
+                        Two harmonic involutions on a conic.
+                        A conic carries the points A, A prime, A sub 1 and A sub 1 prime, drawn as small circles.
+                        The lines A A sub 1 and A prime A sub 1 prime meet in O sub 1, a black dot at the lower left outside the conic.
+                        The line A sub 1 A prime carries O sub 2, a black dot inside the conic, which is also on the line A A sub 1 prime.
+                        The lines A A prime and A sub 1 A sub 1 prime meet in O sub 3, a black dot above the conic.
+                        The printed label Fig. 92 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- page 228 (PDF 242) -->
+        <!-- Original: Corollary 1 (of Theorem 21) -->
+        <corollary xml:id="ch8-corollary-21-1">
+            <statement>
+                <p>
+                    Given any two involutions, there exists a third involution which is harmonic with each of the given involutions.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            For if we take the two involutions on a conic, the involution whose center is the pole with respect to the conic of the line joining the centers of the given involutions clearly satisfies the condition of the theorem for each of the latter.
+        </p>
+
+        <!-- Original: Corollary 2 (of Theorem 21) -->
+        <corollary xml:id="ch8-corollary-21-2">
+            <statement>
+                <p>
+                    Three involutions each of which is harmonic to the other two constitute, together with the identity, a group.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 3 (of Theorem 21) -->
+        <corollary xml:id="ch8-corollary-21-3">
+            <statement>
+                <p>
+                    The centers of all involutions in a pencil of involutions are collinear.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Theorem 22 -->
+        <theorem xml:id="ch8-theorem-22">
+            <statement>
+                <p>
+                    The set of all projectivities to which belongs the same involution <m>\mathrm{I}</m> forms a commutative group.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    If <m>\Pi</m>, <m>\Pi_1</m> are two projectivities to each of which belongs the involution <m>\mathrm{I}</m>, we have the relations <m>\mathrm{I} \cdot \Pi \cdot \mathrm{I} = \Pi</m> and <m>\mathrm{I} \cdot \Pi_1 \cdot \mathrm{I} = \Pi_1</m>, from which follows <m>\mathrm{I} \cdot \Pi^{-1} \cdot \mathrm{I} = \Pi^{-1}</m> and, by multiplication, the relation <m>\mathrm{I} \cdot \Pi \cdot \mathrm{I} \cdot \mathrm{I} \cdot \Pi_1 \cdot \mathrm{I} = \mathrm{I} \cdot \Pi \cdot \Pi_1 \cdot \mathrm{I} = \Pi \cdot \Pi_1</m>, which shows that the set forms a group.
+                    To show that any two projectivities of this group are commutative, we need only suppose the projectivities given on a conic.
+                    Let <m>A</m> be any point on this conic, and let <m>\Pi(A) = A'</m> and <m>\Pi_1(A') = A_1'</m>, so that <m>\Pi_1 \cdot \Pi(A) = A_1'</m>.
+                    Since the same involution <m>\mathrm{I}</m> belongs, by hypothesis, both to <m>\Pi</m> and <m>\Pi_1</m>, these two projectivities have the same axis; let it be the line <m>l</m> (<xref ref="ch8-figure-93" text="custom">fig. 93</xref>).
+                    The point <m>\Pi_1(A) = A_1</m> is now readily determined (<xref ref="ch8-theorem-12" text="custom">Theorem 12</xref>) as the intersection with the conic of the line joining <m>A'</m> to the intersection of the line <m>AA_1'</m> with the axis <m>l</m>.
+                    In like manner, <m>\Pi(A_1)</m> is determined as the intersection with the conic of the line joining <m>A</m> to the intersection of the line <m>A_1A'</m> with the axis <m>l</m>.
+                    Hence <m>\Pi(A_1) = A_1'</m>, and hence <m>\Pi \cdot \Pi_1(A) = A_1'</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 93, printed on page 228 (PDF 242) to the left of the proof -->
+        <figure xml:id="ch8-figure-93">
+            <caption/>
+            <image source="ch8-figure-93" width="55%">
+                <description>
+                    <p>
+                        Two projectivities with a common axis l.
+                        A conic carries the points A and A sub 1 at the top and A prime and A sub 1 prime at the bottom, drawn as small circles.
+                        The line l crosses the conic from left to right.
+                        The lines A A sub 1 prime and A sub 1 A prime meet in a small circle on l.
+                        The printed label Fig. 93 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            It is noteworthy that when the common axis of the projectivities of this group meets the conic in two points, which are then common double points of all the projectivities of the group, the group is the
+            <!-- page 229 (PDF 243) -->
+            same as the one listed as <xref ref="ch8-p-type-2" text="custom">Type 2, p. 209</xref>.
+            If, however, our geometry admits of a line in the plane of a conic but not meeting the conic, the argument just given proves the existence of a commutative group none of the projectivities of which have a double point.
+        </p>
+
+        <!-- Original: Theorem 23 -->
+        <theorem xml:id="ch8-theorem-23">
+            <statement>
+                <p>
+                    Two involutions have a conjugate pair (or a double point) in common if and only if the product of the two involutions has two double points (or is parabolic).
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    This follows at once if the involutions are taken on a conic.
+                    For a common conjugate pair (or double point) must be on the line joining the centers of the two involutions.
+                    This line must then meet the conic in two points (or be tangent to it) in order that the involutions may have a conjugate pair (or a double point) in common.
+                </p>
+            </proof>
+        </theorem>
+
+        <exercises xml:id="ch8-exercises-79">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch8-exercise-79-1">
+                <statement>
+                    <p>
+                        Dualize all the theorems and corollaries of the last two sections.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch8-exercise-79-2">
+                <statement>
+                    <p>
+                        The product of two involutions on a conic is parabolic if and only if the line joining the centers of the involutions is tangent to the conic.
+                        Dualize.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch8-exercise-79-3">
+                <statement>
+                    <p>
+                        Any involution of a pencil is uniquely determined when one of its conjugate pairs is given.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch8-exercise-79-4">
+                <statement>
+                    <p>
+                        Let <m>\Pi</m> be a noninvolutoric projectivity, and let <m>\mathrm{I}</m> be the involution belonging to <m>\Pi</m>; further, let <m>\Pi(AA') = A'A''</m>, <m>A</m> being any point on which the projectivity operates which is not a double point, and let <m>\mathrm{I}(A') = A_1'</m>.
+                        Show, by taking the projectivity on a conic, that the points <m>A'A_1'</m> are harmonic with the points <m>AA''</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 5 -->
+            <exercise xml:id="ch8-exercise-79-5">
+                <statement>
+                    <p>
+                        Derive the theorem of <xref ref="ch8-exercise-79-4" text="custom">Ex. 4</xref> directly as a corollary of <xref ref="ch8-prop-4" text="custom">Prop. 4, p. 221</xref>, assuming that the projectivity <m>\Pi</m> has two distinct double points.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 6 -->
+            <exercise xml:id="ch8-exercise-79-6">
+                <statement>
+                    <p>
+                        From the theorem of <xref ref="ch8-exercise-79-4" text="custom">Ex. 4</xref> show how to construct the involution belonging to a projectivity <m>\Pi</m> on a line without making use of any double points the projectivity may have.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 7 -->
+            <exercise xml:id="ch8-exercise-79-7">
+                <statement>
+                    <p>
+                        A projectivity is uniquely determined if the involution belonging to it and one pair of homologous points are given.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 8 -->
+            <exercise xml:id="ch8-exercise-79-8">
+                <statement>
+                    <p>
+                        The product of two involutions <m>\mathrm{I}_1</m>, <m>\mathrm{I}_2</m> is a projectivity to which belongs the involution which is harmonic with each of the involutions <m>\mathrm{I}_1</m>, <m>\mathrm{I}_2</m>.<!-- The mark between the last I_1 and I_2 is a speck nearer a period than a comma; read as a comma. -->
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 9 -->
+            <exercise xml:id="ch8-exercise-79-9">
+                <statement>
+                    <p>
+                        Conversely, every projectivity to which a given involution <m>\mathrm{I}</m> belongs can be obtained as the product of two involutions harmonic with <m>\mathrm{I}</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 10 -->
+            <exercise xml:id="ch8-exercise-79-10">
+                <statement>
+                    <p>
+                        Show that any two projectivities <m>\Pi_1</m>, <m>\Pi_2</m> may be obtained as the product of involutions in the form <m>\Pi_1 = \mathrm{I} \cdot \mathrm{I}_1</m>, <m>\Pi_2 = \mathrm{I}_2 \cdot \mathrm{I}</m>; and hence that the product of the two projectivities is given by <m>\Pi_2 \cdot \Pi_1 = \mathrm{I}_2 \cdot \mathrm{I}_1</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 11 -->
+            <exercise xml:id="ch8-exercise-79-11">
+                <statement>
+                    <p>
+                        Show that a projectivity <m>\Pi = \mathrm{I} \cdot \mathrm{I}_1</m> may also be written <m>\Pi = \mathrm{I}_2 \cdot \mathrm{I}</m>, <m>\mathrm{I}_2</m> being a uniquely determined involution: and that in this case the two involutions <m>\mathrm{I}_1</m>, <m>\mathrm{I}_2</m> are distinct unless <m>\Pi</m><!-- The last Pi is broken in the print. --> is involutoric.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- page 230 (PDF 244) -->
+            <!-- Original: Exercise 12 -->
+            <exercise xml:id="ch8-exercise-79-12">
+                <statement>
+                    <p>
+                        Show that if <m>\mathrm{I}_1</m>, <m>\mathrm{I}_2</m>, <m>\mathrm{I}_3</m> are three involutions of the same pencil, the relation <m>(\mathrm{I}_1 \cdot \mathrm{I}_2 \cdot \mathrm{I}_3)^2 = \mathbf{1}</m> must hold.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 13 -->
+            <exercise xml:id="ch8-exercise-79-13">
+                <statement>
+                    <p>
+                        If <m>aa'</m>, <m>bb'</m>, <m>cc'</m> are the coördinates of three pairs of points in involution, show that <m>\dfrac{a' - b}{a' - c} \cdot \dfrac{b' - c}{b' - a} \cdot \dfrac{c' - a}{c' - b} = 1</m>.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 80 -->
+    <section xml:id="ch8-sec-80">
+        <title>Harmonic transformations</title>
+
+        <p>
+            The definition of harmonic involutions in the section above is a special case of a more general notion which can be defined for <m>(1, 1)</m> transformations of any kind whatever.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 230 (PDF 244) -->
+        <definition xml:id="ch8-definition-harmonic-transformations">
+            <statement>
+                <p>
+                    Two distinct transformations <m>\mathrm{A}</m> and <m>\mathrm{B}</m> are said to be <em>harmonic</em> if they satisfy the relation <m>(\mathrm{A}\mathrm{B}^{-1})^2 = \mathbf{1}</m> or the equivalent relation <m>(\mathrm{B}\mathrm{A}^{-1})^2 = \mathbf{1}</m>, provided that <m>\mathrm{A}\mathrm{B}^{-1} \neq \mathbf{1}</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            A number of theorems which are easy consequences of this definition when taken in conjunction with the two preceding sections are stated in the following exercises.
+            (Cf. C. Segre, <articletitle>Note sur les homographies binaires et leur faisceaux</articletitle>, <pubtitle>Journal für die reine und angewandte Mathematik</pubtitle>, Vol. 100 (1887), pp. 317<ndash/>330, and H. Wiener, <articletitle>Ueber die aus zwei Spiegelungen zusammengesetzten Verwandtschaften</articletitle>, <pubtitle>Berichte d. K. sächsischen Gesellschaft der Wissenschaften, Leipzig</pubtitle>, Vol. 43 (1891), pp. 644<ndash/>673.)
+        </p>
+
+        <exercises xml:id="ch8-exercises-80">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch8-exercise-80-1">
+                <statement>
+                    <p>
+                        If <m>\mathrm{A}</m> and <m>\mathrm{B}</m> are two distinct involutoric transformations, they are harmonic to their product <m>\mathrm{A}\mathrm{B}</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch8-exercise-80-2">
+                <statement>
+                    <p>
+                        If three involutoric transformations <m>\mathrm{A}</m>, <m>\mathrm{B}</m>, <m>\Gamma</m> satisfy the relations <m>(\mathrm{A}\mathrm{B}\Gamma)^2 = \mathbf{1}</m>, <m>\mathrm{A}\mathrm{B}\Gamma \neq \mathbf{1}</m>, they are all three harmonic to the transformation <m>\mathrm{A}\mathrm{B}</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch8-exercise-80-3">
+                <statement>
+                    <p>
+                        If a transformation <m>\Sigma</m> is the product of two involutoric transformations <m>\mathrm{A}</m>, <m>\mathrm{B}</m> (i.e. <m>\Sigma = \mathrm{A}\mathrm{B}</m>) and <m>\Gamma</m> is an involutoric transformation harmonic to <m>\Sigma</m>, then we have <m>(\mathrm{A}\mathrm{B}\Gamma)^2 = \mathbf{1}</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch8-exercise-80-4">
+                <statement>
+                    <p>
+                        If <m>A</m>, <m>B</m>, <m>C</m>, <m>A'</m>, <m>B'</m>, <m>C'</m> are six points of a line, the involutions <m>\mathrm{A}</m>, <m>\mathrm{B}</m>, <m>\Gamma</m>, such that <m>\Gamma(AA') = B'B</m>, <m>\mathrm{A}(BB') = C'C</m>, <m>\mathrm{B}(CC') = A'A</m>, are all harmonic to the same projectivity.
+                        Show that if the six points are taken on a conic, this proposition is equivalent to Pascal's theorem (<xref ref="ch5-theorem-3" text="custom">Theorem 3, Chap. V</xref>).
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 5 -->
+            <exercise xml:id="ch8-exercise-80-5">
+                <statement>
+                    <p>
+                        The set of involutions of a one-dimensional form which are harmonic to a given nonparabolic projectivity form a pencil.
+                        Hence, if an involution with double points is harmonic to a projectivity with two double points, the two pairs of double points form a harmonic set.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 6 -->
+            <exercise xml:id="ch8-exercise-80-6">
+                <statement>
+                    <p>
+                        Let <m>O</m> be a fixed point of a line <m>l</m>, and let <m>C</m> be called the <em>mid-point</em> of a pair of points <m>A</m>, <m>B</m>, provided that <m>C</m> is the harmonic conjugate of <m>O</m> with respect to <m>A</m> and <m>B</m>.
+                        If <m>A</m>, <m>B</m>, <m>C</m>, <m>A'</m>, <m>B'</m>, <m>C'</m> are any six points of <m>l</m> distinct from <m>O</m>, and <m>AB'</m> have the same mid-point as <m>A'B</m>, and <m>BC'</m> have the same mid-point as <m>B'C</m>, then <m>CA'</m> will have the same mid-point as <m>C'A</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- page 231 (PDF 245) -->
+            <!-- Original: Exercise 7 -->
+            <exercise xml:id="ch8-exercise-80-7">
+                <statement>
+                    <p>
+                        Any two involutions of the same one-dimensional form determine a pencil of involutions.
+                        Given two involutions <m>\mathrm{A}</m>, <m>\mathrm{B}</m> and a point <m>M</m>, show how to construct the other double point of that involution of the pencil of which one double point is <m>M</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 8 -->
+            <exercise xml:id="ch8-exercise-80-8">
+                <statement>
+                    <p>
+                        The involutions of conjugate points on a line <m>l</m> with regard to the conics of any pencil of conics in a plane with <m>l</m> form a pencil of involutions.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 9 -->
+            <exercise xml:id="ch8-exercise-80-9">
+                <statement>
+                    <p>
+                        If two nonparabolic projectivities are commutative, the involutions belonging to them coincide, unless both projectivities are involutions, in which case the involutions may be harmonic.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 10 -->
+            <exercise xml:id="ch8-exercise-80-10">
+                <statement>
+                    <p>
+                        If <m>[\Pi]</m> is the set of projectivities to which belongs an involution <m>\mathrm{I}</m> and <m>A</m> and <m>B</m> are two given points, then we have <m>[\Pi(A)] \barwedge [\Pi(B)]</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 11 -->
+            <exercise xml:id="ch8-exercise-80-11">
+                <statement>
+                    <p>
+                        A conic through two of the four common points of a pencil of conics of Type <em>I</em> meets the conics of the pencil in pairs of an involution.
+                        Extend this theorem to the other types of pencils of conics.
+                        Dualize.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 12 -->
+            <exercise xml:id="ch8-exercise-80-12">
+                <statement>
+                    <p>
+                        The pairs of second points of intersection of the opposite sides of a complete quadrangle with a conic circumscribed to its diagonal triangle are in involution (Sturm, <pubtitle>Die Lehre von den Geometrischen Verwandtschaften</pubtitle>, Vol. I, p. 149).
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 81 -->
+    <section xml:id="ch8-sec-81">
+        <title>Scale on a conic</title>
+
+        <p>
+            The notions of a point algebra and a scale which we have developed hitherto only for the elements of one-dimensional primitive forms may also be studied to advantage on a conic.
+            The constructions for the sum and the product of two points (numbers) on a conic are remarkably simple.
+            As in the case on the line, let 0, 1, <m>\infty</m> be any three arbitrary distinct points on a conic <m>C^2</m>.
+            Regarding these as the <em>fundamental points</em> of our <em>scale</em> on the conic, the sum and the product of any two points <m>x</m>, <m>y</m> on the conic (which are distinct from <m>\infty</m>) are defined as follows:
+        </p>
+
+        <!-- Original: unnumbered Definition, page 231 (PDF 245) -->
+        <definition xml:id="ch8-definition-sum-product-conic">
+            <statement>
+                <p>
+                    The conjugate of 0 in the involution on the conic having <m>\infty</m> for a double point and <m>x</m>, <m>y</m> for a conjugate pair is called the <em>sum</em> of the two points <m>x</m>, <m>y</m> and is denoted by <m>x + y</m> (<xref ref="ch8-figure-94" text="custom">fig. 94</xref>, left).
+                    The conjugate of 1 in the involution determined on the conic by the conjugate pairs 0, <m>\infty</m> and <m>x</m>, <m>y</m> is called the <em>product</em> of the points <m>x</m>, <m>y</m> and is denoted by <m>x \cdot y</m> (<xref ref="ch8-figure-94" text="custom">fig. 94</xref>, right).
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            It will be noted that under Assumption P this definition is entirely equivalent to the definitions of the sum and product of two points on a line, previously given (<xref ref="ch6" text="custom">Chap. VI</xref>).
+            To construct the point <m>x + y</m> on the conic (<xref ref="ch8-figure-94" text="custom">fig. 94</xref>), we need only determine the center of the involution in question as the intersection of the tangent at <m>\infty</m> with the line joining the points <m>x</m>, <m>y</m>.
+            The point <m>x + y</m> is then determined as the intersection with the conic of the line joining the center to the point 0.
+            Similarly,
+            <!-- page 232 (PDF 246) -->
+            to obtain the product of the points <m>x</m>, <m>y</m> we determine the center of the involution as the intersection of the lines <m>0\infty</m> and <m>xy</m>.
+            The point <m>x \cdot y</m> is then the intersection with the conic of the line joining this center to
+            <!-- Fig. 94 is printed here, across the page. -->
+            the point 1.
+            The inverse operations (subtraction and division) lead to equally simple constructions.
+            Since the scale thus defined is obviously projective with the scale on a line, it is not necessary to derive again the fundamental properties of addition and subtraction, multiplication and division.
+            It is clear from this consideration that <em>the points of a conic form a field with reference to the operations just defined.</em>
+            This fact will be found of use in the analytic treatment of conics.
+        </p>
+
+        <!-- Original: Fig. 94 -->
+        <figure xml:id="ch8-figure-94">
+            <caption/>
+            <image source="ch8-figure-94" width="90%">
+                <description>
+                    <p>
+                        Two diagrams side by side, the sum and the product of two points on a conic.
+                        On the left, a conic carries the points infinity and 0 (black dots), 1 (a black dot), y, x plus y and x (small circles).
+                        The tangent at infinity and the line through x and y meet in a small circle above the conic; the line from this point to 0 meets the conic again in x plus y.
+                        On the right, a conic carries the points infinity, 0 and 1 (black dots) and x, y and x y (small circles).
+                        The lines 0 infinity and x y meet in a small circle above the conic; the line from this point to 1 meets the conic again in x y.
+                        The printed label Fig. 94 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            At this point we will make use of it to discuss the existence of the square root of a number in the field of points.
+            It is clear from the
+            <!-- Fig. 95 is printed here, across the page. -->
+            preceding discussion that if a number <m>x</m> satisfies the equation <m>x^2 = a</m>, the tangent to the conic at the point <m>x</m> must pass through the intersection of the lines <m>0\infty</m> and <m>1a</m> (<xref ref="ch8-figure-95" text="custom">fig. 95</xref>).
+        </p>
+
+        <!-- Original: Fig. 95 -->
+        <figure xml:id="ch8-figure-95">
+            <caption/>
+            <image source="ch8-figure-95" width="85%">
+                <description>
+                    <p>
+                        The square root of a number on a conic.
+                        A conic carries the points 0, 1 and infinity (black dots) and a and x (small circles).
+                        The lines 0 infinity and 1 a meet in a small circle to the left of the conic; from this point a tangent touches the conic at x.
+                        The printed label Fig. 95 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: unnumbered italic statement (a theorem), pages 232-233 (PDF 246-247), in the middle of a paragraph -->
+        <theorem xml:id="ch8-theorem-square-root">
+            <statement>
+                <p>
+                    A number <m>a</m> will therefore have a square root in the field if and only if a tangent can be drawn to
+                    <!-- page 233 (PDF 247) -->
+                    the conic from the intersection of the lines <m>0\infty</m> and <m>1a</m>; and, conversely, if the number <m>a</m> has a square root in the field, a tangent can be drawn to the conic from this point of intersection.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            It follows at once that if a number <m>a</m> has a square root <m>x</m>, it also has another which is obtained by drawing the second tangent to the conic from the point of intersection of the lines <m>0\infty</m> and <m>1a</m>.
+            Since this tangent meets the conic in a point which is the harmonic conjugate of <m>x</m> with respect to <m>0\infty</m>, it follows that this second square root is <m>-x</m>.
+            It follows also from this construction that the point 1 has the two square roots 1 and <m>-1</m> in any field in which 1 and <m>-1</m> are distinct, i.e. whenever <m>\mathrm{H}_0</m><!-- Printed as an italic H with subscript 0; written as the book writes Assumption H0 elsewhere. --> is satisfied.
+        </p>
+
+        <p>
+            We may use these considerations to derive the following theorem, which will be used later.
+        </p>
+
+        <!-- Original: Theorem 24 -->
+        <theorem xml:id="ch8-theorem-24">
+            <statement>
+                <p>
+                    If <m>AA'</m>, <m>BB'</m> are any two distinct pairs of an involution, there exists one and only one pair <m>CC'</m> distinct from <m>BB'</m> such that the cross ratios <m>\crossratio(AA',\, BB')</m> and <m>\crossratio(AA',\, CC')</m> are equal.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let the involution be taken on a conic, and let the pairs <m>AA'</m> and <m>BB'</m> be represented by the points <m>0\infty</m> and <m>1a</m> respectively (<xref ref="ch8-figure-96" text="custom">fig. 96</xref>).
+                    Let <m>xx'</m> be any other pair of the involution.
+                    We then have, clearly from the above, <m>xx' = a</m>.
+                    Further, the cross ratios in question give
+                    <md>
+                        \crossratio(0\infty,\, 1a) = \frac{1}{a}, \quad \crossratio(0\infty,\, xx') = \frac{x}{x'}.
+                    </md>
+                    These are equal, if and only if <m>x' = ax</m>, or if <m>xx' = ax^2</m>.
+                    But this implies the relation <m>a = ax^2</m>, and since we have <m>a \neq 0</m>, this gives <m>x^2 = 1</m>.
+                    The only pair of the involution satisfying the conditions of the theorem is therefore the pair <m>CC' = -1, -a</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 96, printed on page 233 (PDF 247) to the right of the end of the statement and the beginning of the proof -->
+        <figure xml:id="ch8-figure-96">
+            <caption/>
+            <image source="ch8-figure-96" width="65%">
+                <description>
+                    <p>
+                        The proof of Theorem 24.
+                        A conic carries the points 0 (labelled also A), 1 (labelled also B) and infinity (labelled also A prime) as black dots, and a (labelled also B prime), x and x prime as small circles.
+                        The lines 0 infinity, 1 a and x x prime meet in a point to the left of the conic.
+                        The printed label Fig. 96 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <exercises xml:id="ch8-exercises-81">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch8-exercise-81-1">
+                <statement>
+                    <p>
+                        Show that an involution which has two harmonic conjugate pairs has double points if and only if <m>-1</m> has a square root in the field.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch8-exercise-81-2">
+                <statement>
+                    <p>
+                        Show that any involution may be represented by the equation <m>x'x = a</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- page 234 (PDF 248) -->
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch8-exercise-81-3">
+                <statement>
+                    <p>
+                        The equation of <xref ref="ch8-exercise-79-13" text="custom">Ex. 13, p. 230</xref>, is the condition that the lines joining the three pairs of points <m>aa'</m>, <m>bb'</m>, <m>cc'</m> on a conic are concurrent.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch8-exercise-81-4">
+                <statement>
+                    <p>
+                        Show that if the involution <m>x'x = a</m> has a conjugate pair <m>bb'</m> such that the cross ratio <m>\crossratio(0\infty,\, bb')</m> has the value <m>\lambda</m>, the number <m>a\lambda</m> has a square root in the field.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 82 -->
+    <section xml:id="ch8-sec-82">
+        <title>Parametric representation of a conic</title>
+
+        <p>
+            Let a scale be established on a conic <m>C^2</m> by choosing three distinct points of the conic as the fundamental points, say, <m>O = 0</m>, <m>M = \infty</m>, <m>A = 1</m>.
+            Then let us establish a system of nonhomogeneous point coördinates in the plane of the conic as follows:
+            <!-- Fig. 97 is printed here, to the left of the text. -->
+            Let the line <m>OM</m> be the <m>x</m>-axis, with <m>O</m> as origin and <m>M</m> as <m>\infty_x</m> (<xref ref="ch8-figure-97" text="custom">fig. 97</xref>).
+            Let the tangents at <m>O</m> and <m>M</m> to the conic meet in a point <m>N</m>, and let the tangent <m>ON</m> be the <m>y</m>-axis, with <m>N</m> as <m>\infty_y</m>.
+            Finally, let the point <m>A</m> be the point <m>(1, 1)</m>, so that the line <m>AN</m> meets the <m>x</m>-axis in the point for which <m>x = 1</m>, and <m>AM</m> meets the <m>y</m>-axis in the point for which <m>y = 1</m>.
+            Now let <m>P = \lambda</m> be any point on the conic.
+            The coördinates <m>(x, y)</m> of <m>P</m> are determined by the intersections of the lines <m>PN</m> and <m>PM</m> with the <m>x</m>-axis and the <m>y</m>-axis respectively.
+            We have at once the relation
+            <md>
+                y = \lambda,
+            </md>
+            since the points <m>0, \infty, 1, \lambda</m> on the conic are perspective from <m>M</m> with points <m>0, \infty, 1, y</m> on the <m>y</m>-axis.
+            To determine <m>x</m> in terms of <m>\lambda</m>, we note, first, that from the constructions given, any line through <m>N</m> meets the conic (if at all) in two points whose sum in the scale is 0.
+            In particular, the points <m>1, -1</m> on the conic are collinear with <m>N</m> and the point 1 on the <m>x</m>-axis, and the points <m>\lambda, -\lambda</m> on the conic are collinear with <m>N</m> and the point <m>x</m> on the <m>x</m>-axis.
+            Since the latter point is also on the line joining 0 and <m>\infty</m> on the conic, the construction for multiplication on the conic shows that any line through the point <m>x</m> on
+            <!-- page 235 (PDF 249) -->
+            the <m>x</m>-axis meets the conic (if at all) in two points whose product is constant, and hence equal to <m>-\lambda^2</m>.
+            The line joining the point <m>x</m> on the <m>x</m>-axis to the point <m>-1</m> on the conic therefore meets the conic again in the point <m>\lambda^2</m>.
+            But now we have <m>0, \infty, 1, \lambda^2</m> on the conic perspective from the point <m>-1</m> on the conic with the points <m>0, \infty, 1, x</m> on the <m>x</m>-axis.
+            This gives the relation
+            <md>
+                x = \lambda^2.
+            </md>
+            We may now readily express these relations in homogeneous form.
+            If the triangle <m>OMN</m> is taken as triangle of reference, <m>ON</m> being <m>x_1 = 0</m>, <m>OM</m> being <m>x_2 = 0</m>, and the point <m>A</m> being the point <m>(1, 1, 1)</m>, we pass from the nonhomogeneous to the homogeneous by simply placing <m>x = x_1/x_3</m>, <m>y = x_2/x_3</m>.
+        </p>
+
+        <!-- Original: Fig. 97, printed on page 234 (PDF 248) to the left of the text -->
+        <figure xml:id="ch8-figure-97">
+            <caption/>
+            <image source="ch8-figure-97" width="55%">
+                <description>
+                    <p>
+                        Coördinates on a conic.
+                        A conic passes through O, labelled also 0, at the lower left, and through M at the right; both are black dots.
+                        The tangents at O and at M meet in N, a black dot at the top, labelled also infinity sub y; M is labelled also infinity sub x.
+                        The line O M, the x-axis, carries the point 1 sub x (a black dot) and the point x (a small circle); the line O N, the y-axis, carries the point 1 sub y (a black dot) and the point y (a small circle).
+                        On the conic are the points A, labelled also 1 (a black dot), lambda, lambda squared and minus lambda (small circles), and minus 1 (a black dot) at the bottom.
+                        One line runs from N through A and 1 sub x to minus 1; another from N through lambda and x to minus lambda; the line from M through A meets the y-axis in 1 sub y, and the line from M through lambda meets it in y; a line from minus 1 through x meets the conic again in lambda squared.
+                        The printed label Fig. 97 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: unnumbered italic statement (a theorem), page 235 (PDF 249), in the middle of a paragraph -->
+        <theorem xml:id="ch8-theorem-parametric-relations">
+            <statement>
+                <p>
+                    The points of the conic <m>C^2</m> may then be represented by the relations
+                    <md>
+                        <mrow xml:id="ch8-eq-82-1">x_1 : x_2 : x_3 = \lambda^2 : \lambda : 1. \tag{1}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This agrees with our preceding results, since the elimination of <m>\lambda</m> between these equations gives at once
+            <md>
+                x_2^2 - x_1x_3 = 0,
+            </md>
+            which we have previously obtained as the equation of the conic.
+        </p>
+
+        <p>
+            It is to be noted that the point <m>M</m> on the conic, which corresponds to the value <m>\lambda = \infty</m>, is exceptional in this equation.
+            This exceptional character is readily removed by writing the parameter <m>\lambda</m> homogeneously <m>\lambda = \lambda_1 : \lambda_2</m>.
+            Equations <xref ref="ch8-eq-82-1" text="custom">(1)</xref> then readily give
+        </p>
+
+        <!-- Original: Theorem 25 -->
+        <theorem xml:id="ch8-theorem-25">
+            <statement>
+                <p>
+                    A conic may be represented analytically by the equations <m>x_1 : x_2 : x_3 = \lambda_1^2 : \lambda_1\lambda_2 : \lambda_2^2</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This is called a <em>parametric representation of a conic.</em>
+        </p>
+
+        <exercises xml:id="ch8-exercises-82">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch8-exercise-82-1">
+                <statement>
+                    <p>
+                        Show that the equation of the line joining two points <m>\lambda_1</m>, <m>\lambda_2</m> on the conic <xref ref="ch8-eq-82-1" text="custom">(1)</xref> above is <m>x_1 - (\lambda_1 + \lambda_2)x_2 + \lambda_1\lambda_2x_3 = 0</m>; and that the equation of the tangent to the conic at a point <m>\lambda_1</m> is <m>x_1 - 2\lambda_1x_2 + \lambda_1^2x_3 = 0</m>.
+                        Dualize.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch8-exercise-82-2">
+                <statement>
+                    <p>
+                        Show that any collineation leaving the conic <xref ref="ch8-eq-82-1" text="custom">(1)</xref> invariant is of the form
+                        <md>
+                            x_1' : x_2' : x_3' = \alpha^2x_1 + 2\alpha\beta x_2 + \beta^2x_3 : \alpha\gamma x_1 + (\alpha\delta + \beta\gamma)x_2 + \beta\delta x_3 : \gamma^2x_1 + 2\gamma\delta x_2 + \delta^2x_3.
+                        </md>
+                        (<em>Hint.</em> Use the parametric representation of the conic and let the projectivity generated on the conic by the collineation be <m>\lambda_1' = \alpha\lambda_1 + \beta\lambda_2</m>, <m>\lambda_2' = \gamma\lambda_1 + \delta\lambda_2</m>.)
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
 </chapter>
