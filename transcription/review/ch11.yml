@@ -1,0 +1,88 @@
+entry: ch11
+decisions:
+  - pdf_page: 312
+    where: "Chapter XI heading, footnote *"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt cannot put a footnote in a title; the note is hung on the first words of § 103, and the existing comments already say that the mark belongs to the heading CHAPTER XI."
+  - pdf_page: 313
+    where: "§ 103, Theorems 4, 4', 5, 5'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "A sidebyside cannot hold theorem blocks, so the pairs are kept as four consecutive theorems. A comment already records the two-column layout, and the primes are kept in the ids and comments."
+  - pdf_page: 313
+    where: "§ 103, proof after Theorems 5 and 5'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The printed proof stands below both theorems and covers the pair, proving the left one with the right following by duality. Keeping it after 5' keeps the printed order. Moving it into Theorem 5 would put the proof before 5', which is the 'theorem on the left' it refers to, and the layout comment already explains that phrase."
+  - pdf_page: 316
+    where: "§ 104, end of Theorem 8"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The page prints the prime after the period ('P.''), which is misplaced type. The transcription keeps P' followed by the period, and an existing comment records how it is printed."
+  - pdf_page: 319
+    where: "§ 105, Fig. 109"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "A figure cannot stand inside a p. Placing the float after the theorem whose proof cites it is the nearest valid place, and the existing comment gives its printed page."
+  - pdf_page: 322
+    pdf_pages: [322, 344]
+    where: "§ 105 small-type paragraph and the paragraph before Cor. 2 (PDF 322), and the proof of Theorem 31 (PDF 344): Proposition K_2, K_n"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "ch9 is still a placeholder. Added <!-- XREF: ch9-sec-85, Proposition K_2 --> (three places) and <!-- XREF: ch9-sec-88, Proposition K_n --> (one place), using the same form as ch10."
+  - pdf_page: 326
+    where: "§ 107, first sentence, 'upon'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page shows 'upor' at the line end, a broken n of the same kind as 'cor gruence' in the footnote on the same page. Kept 'upon' and added a comment saying what the page shows."
+  - pdf_page: 330
+    where: "Fig. 113 description"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The zoomed figure shows the triangle sides extending only a little past their vertices, not as far as a. The description now says so."
+  - pdf_page: 331
+    where: "§ 107 footnote, second paragraph 'In the parabolic case'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "A PreTeXt fn holds no p, so the two printed paragraphs are joined, and an existing comment records the break."
+  - pdf_page: 337
+    where: "Theorem 21 (Sylvester's theorem *)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt allows no footnote in a title. The note is hung at the start of the statement, and an existing comment says the mark is printed in the heading."
+  - pdf_page: 342
+    where: "§ 109, determinant q_14, lower-left entry"
+    reviewers: [codex]
+    severity: meaning
+    verdict: question
+    note: "Zoomed at full size, the subscript of the lower-left v is a blot that looks more like 4 than 1. The mathematics requires v_1, as in the pattern of the other five determinants. A person must decide whether the page prints v_4, a misprint to keep with a misprint comment, or a damaged v_1 (the current reading, with an UNREADABLE comment)."
+  - pdf_page: 342
+    where: "Theorem 28 proof, '(y_1; y_2, ...)'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The page shows a comma with a speck above it, which is worn type. The comma reading does not change the sense, and an existing comment records what is printed."
+  - pdf_page: 342
+    where: "Theorem 28 proof, 'and adding we obtain'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The mark after 'adding' is a tiny dot at the shadowed page edge, with no comma tail. Read as a speck, it leaves the sense unchanged."
+  - pdf_page: 343
+    where: "§ 109, the single exercise"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt numbers every exercise inside exercises and cannot suppress the number for a lone exercise. The heading 'Exercise' is kept as printed."
+summary: "Four places in ch11 now carry XREF comments for Proposition K into the placeholder ch9, the Fig. 113 description is corrected, and a comment records the broken 'upon' on PDF 326. All other findings are rejected as already matching the page or as layouts PreTeXt cannot express. One question remains: the blotted subscript in q_14 on PDF 342."

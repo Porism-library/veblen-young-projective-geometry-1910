@@ -2,7 +2,2150 @@
 <!-- Original: XI. Families of lines -->
 <chapter xml:id="ch11" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Families of lines</title>
-    <p>
-        Not yet transcribed (printed pages 298-334).
-    </p>
+    <!-- page 298 (PDF 312) -->
+    <!-- The heading CHAPTER XI carries a footnote (*), which PreTeXt cannot hang on a title: it is moved to the first words of § 103. -->
+
+    <!-- Original: § 103 -->
+    <section xml:id="ch11-sec-103">
+        <title>The regulus</title>
+
+        <p>
+            The following theorem,<!-- Original: footnote * (on the chapter heading) --><fn>All the developments of this chapter are on the basis of Assumptions A, E, P, <m>\mathrm{H}_0</m>. But see the exercise on page 261<!-- XREF: page 261 (PDF 275), the exercise on that page, in ch9 -->.</fn> on which depends the existence of the figures to be studied in this chapter, is logically equivalent (in the presence of Assumptions A and E) to Assumption P.
+            It might have been used to replace that assumption.
+        </p>
+
+        <!-- Original: Fig. 108 -->
+        <figure xml:id="ch11-figure-108">
+            <caption/>
+            <image source="ch11-figure-108" width="37%">
+                <description>
+                    <p>
+                        A drawing of a string model: a surface shaped like a waisted cylinder (a hyperboloid of one sheet), wider at top and bottom than at the middle, its top rim drawn as an ellipse.
+                        The surface is covered by two families of straight lines, slanting in opposite directions, so that each line of one family crosses every line of the other.
+                        Four lines of one family are labelled <m>l_1, l_2, l_3, l_4</m> and four lines of the other family <m>m_1, m_2, m_3, m_4</m>; their sixteen crossings are marked with small circles.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Theorem 1 -->
+        <theorem xml:id="ch11-theorem-1">
+            <statement>
+                <p>
+                    If <m>l_1, l_2, l_3</m> are three mutually skew lines, and if <m>m_1, m_2, m_3, m_4</m> are four lines each of which meets each of the lines <m>l_1, l_2, l_3</m>, then any line <m>l_4</m> which meets three of the lines <m>m_1, m_2, m_3, m_4</m> also meets the fourth.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    The four planes <m>l_1m_1</m>, <m>l_1m_2</m>, <m>l_1m_3</m>, <m>l_1m_4</m> of the pencil with axis <m>l_1</m> are perspective through the pencil of points on <m>l_3</m> with the four planes <m>l_2m_1</m>, <m>l_2m_2</m>, <m>l_2m_3</m>, <m>l_2m_4</m> of the pencil with axis <m>l_2</m> (<xref ref="ch11-figure-108"/>).
+                    For, by hypothesis, the lines of intersection <m>m_1, m_2, m_3, m_4</m> of the pairs of homologous planes all meet <m>l_3</m>.
+                    The set of four points in which the four planes of the pencil on <m>l_1</m> meet <m>l_4</m> is therefore projective with the set of four points in which the four planes of the pencil on <m>l_2</m> meet <m>l_4</m>.
+                    But <m>l_4</m> meets three of the pairs of homologous planes in points of their lines of intersection, since, by hypothesis, it meets three of the lines <m>m_1, m_2, m_3, m_4</m>.
+                    Hence in the projectivity on <m>l_4</m> there are three invariant points, and hence (Assumption P) every point is invariant.
+                    Hence <m>l_4</m> meets the remaining line of the set <m>m_1, m_2, m_3, m_4</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- page 299 (PDF 313) -->
+        <!-- Original: unnumbered Definition, page 299 (PDF 313) -->
+        <definition xml:id="ch11-definition-regulus">
+            <statement>
+                <p>
+                    If <m>l_1, l_2, l_3</m> are three lines no two of which are in the same plane, the set of all lines which meet each of the three given lines is called a <em>regulus</em>.
+                    The lines <m>l_1, l_2, l_3</m> are called <em>directrices</em> of this regulus.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            It is clear that no two lines of a regulus can intersect, for otherwise two of the directrices would lie in a plane.
+            The next theorem follows at once from the definition.
+        </p>
+
+        <!-- Original: Theorem 2 -->
+        <theorem xml:id="ch11-theorem-2">
+            <statement>
+                <p>
+                    If <m>l_1, l_2, l_3</m> are three lines of a regulus of which <m>m_1, m_2, m_3</m> are directrices, <m>m_1, m_2, m_3</m> are lines of the regulus of which <m>l_1, l_2, l_3</m> are directrices.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            It follows that any three lines no two of which lie in a plane are directrices of one and only one regulus and are lines of one and only one regulus.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 299 (PDF 313) -->
+        <definition xml:id="ch11-definition-conjugate-reguli">
+            <statement>
+                <p>
+                    Two reguli which are such that every line of one meets all the lines of the other are said to be <em>conjugate</em>.
+                    The lines of a regulus are called its <em>generators</em> or <em>rulers</em>; the lines of a conjugate regulus are called the <em>directrices</em> of the given regulus.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: Theorem 3 -->
+        <theorem xml:id="ch11-theorem-3">
+            <statement>
+                <p>
+                    Every regulus has one and only one conjugate regulus.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This follows immediately from the preceding.
+            Also from the proof of <xref ref="ch11-theorem-1"/> we have
+        </p>
+
+        <!-- Theorems 4 and 4', and 5 and 5', are printed side by side in two columns, each theorem beside its dual. -->
+        <!-- Original: Theorem 4 -->
+        <theorem xml:id="ch11-theorem-4">
+            <statement>
+                <p>
+                    The correspondence established by the lines of a regulus between the points of two lines of its conjugate regulus is projective.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Theorem 4' -->
+        <theorem xml:id="ch11-theorem-4prime">
+            <statement>
+                <p>
+                    The correspondence established by the lines of a regulus between the planes on any two lines of its conjugate regulus is projective.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Theorem 5 -->
+        <theorem xml:id="ch11-theorem-5">
+            <statement>
+                <p>
+                    The set of all lines joining pairs of homologous points of two projective pencils of points on skew lines is a regulus.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Theorem 5' -->
+        <theorem xml:id="ch11-theorem-5prime">
+            <statement>
+                <p>
+                    The set of all lines of intersection of pairs of homologous planes of two projective pencils of planes on skew lines is a regulus.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    We may confine ourselves to the proof of the theorem on the left.
+                    By Theorem 6, Chap. III<!-- XREF: ch3, Theorem 6 -->, the two pencils of points are perspective through a pencil of planes.
+                    Every line joining a pair of homologous points of these two pencils, therefore, meets the axis of the pencil of planes.
+                    Hence all these lines meet three (necessarily skew) lines, namely the axes of the two pencils of points and of the pencil of planes, and therefore satisfy the definition of a regulus.
+                    Moreover, every line which meets these three lines joins a pair of homologous points of the two pencils of points.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- page 300 (PDF 314) -->
+        <!-- Original: Theorem 6 -->
+        <theorem xml:id="ch11-theorem-6">
+            <statement>
+                <p>
+                    If <m>[p]</m> are the lines of a regulus and <m>q</m> is a directrix of the regulus, the pencil of points <m>q[p]</m> is projective with the pencil of planes <m>q[p]</m>.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let <m>q'</m> be any other directrix.
+                    By <xref ref="ch11-theorem-4"/> the pencil of points <m>q[p]</m> is perspective with the pencil of points <m>q'[p]</m>.
+                    But each of the points of this pencil lies on the corresponding plane <m>qp</m>.
+                    Hence the pencil of points <m>q'[p]</m> is also perspective with the pencil of planes <m>q[p]</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <exercises xml:id="ch11-exercises-103">
+            <title>Exercises</title>
+
+            <exercise xml:id="ch11-exercise-103-1">
+                <statement>
+                    <p>
+                        Every point which is on a line of a regulus is also on a line of its conjugate regulus.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-103-2">
+                <statement>
+                    <p>
+                        A plane which contains one line of a regulus contains also a line of its conjugate regulus.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-103-3">
+                <statement>
+                    <p>
+                        Show that a regulus is uniquely defined by two of its lines and three of its points,<!-- Original: footnote * --><fn>By a point of a regulus is meant any point on a line of the regulus.</fn> provided no two of the latter are coplanar with either of the given lines.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-103-4">
+                <statement>
+                    <p>
+                        If four lines of a regulus cut any line of the conjugate regulus in points of a harmonic set, they are cut by every such line in points of a harmonic set.
+                        Hence give a construction for the harmonic conjugate of a line of a regulus with respect to two other lines of the regulus.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-103-5">
+                <statement>
+                    <p>
+                        Two distinct reguli can have in common at most two distinct lines.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-103-6">
+                <statement>
+                    <p>
+                        Show how to construct a regulus having in common with a given regulus one and but one ruler.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 104 -->
+    <section xml:id="ch11-sec-104">
+        <title>The polar system of a regulus</title>
+
+        <p>
+            A plane meets every line of a regulus in a point, unless it contains a line of the regulus in which case it meets all the other lines in points that are collinear.
+            Since the regulus may be thought of as the lines of intersection of pairs of homologous planes of two projective axial pencils (<xref ref="ch11-theorem-5prime"/>), the section by a plane consists of the points of intersection of pairs of homologous lines of two projective flat pencils.
+            Hence the section of a regulus by a plane is a point conic, and the conjugate regulus has the same section.
+            By duality the projection of a regulus and its conjugate from any point is a cone of planes.
+        </p>
+
+        <!-- Printed in small type. -->
+        <p>
+            The last remark implies that a line conic is the <q>picture</q> in a plane of a regulus and its conjugate.
+            For such a picture is clearly a plane section of the projection of the object depicted from the eye of an observer.
+            <xref ref="ch11-figure-108"/> illustrates this fact.
+        </p>
+
+        <!-- page 301 (PDF 315) -->
+        <p>
+            The section of a regulus by a plane containing a line of the regulus is a degenerate conic of two lines.
+            The plane section can never degenerate into two coincident lines because the lines of a regulus and its conjugate are distinct from each other.
+            In like manner, the projection from a point on a line of the regulus is a degenerate cone of planes consisting of two pencils of planes whose axes are a ruler and a directrix of the regulus.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 301 (PDF 315) -->
+        <definition xml:id="ch11-definition-quadric-surface">
+            <statement>
+                <p>
+                    The class of all points on the lines of a regulus is called a <em>surface of the second order</em> or a <em>quadric surface</em>.
+                    The planes on the lines of the regulus are called the <em>tangent planes</em> of the surface or of the regulus.
+                    The point of intersection of the two lines of the regulus and its conjugate in a tangent plane is called the <em>point of contact</em> of the plane.
+                    The lines through the point of contact in a tangent plane are called <em>tangent lines</em>, and the point of contact of the plane is also the <em>point of contact</em> of any tangent line.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            The tangent lines at a point of a quadric surface include the lines of the two conjugate reguli through this point and all other lines through this point which meet the surface in no other point.
+            Any other line, of course, meets the surface in two or no points, since a plane through the line meets the surface in a conic.
+            The tangent lines are, by duality, also the lines through each of which passes only one tangent plane to the surface.
+        </p>
+
+        <!-- Original: Theorem 7 -->
+        <theorem xml:id="ch11-theorem-7">
+            <statement>
+                <p>
+                    The tangent planes at the points of a plane section of a quadric surface pass through a point and constitute a cone of planes.
+                    Dually, the points of contact of the cone of tangent planes through a point are coplanar and form a point conic.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    It will suffice to prove the latter of these two dual theorems.
+                    Let the vertex <m>P</m> of the cone of tangent planes be not a point of the surface.
+                    Consider three tangent planes through <m>P</m>, and their points of contact.
+                    The three lines from these points of contact to <m>P</m> are tangent lines of the surface and hence there is only one tangent plane through each of them.
+                    Hence they are lines of the cone of lines associated with the cone of tangent planes.
+                    Let <m>\pi</m> be the plane through their points of contact.
+                    The section by <m>\pi</m> of the cone of planes through <m>P</m> is therefore the conic determined by the three points of contact and the two tangent lines in which two of the tangent planes meet <m>\pi</m>.
+                    The plane <m>\pi</m>, however, meets the regulus in a conic of which the three points of contact are points.
+                    The two lines of intersection with
+                    <!-- page 302 (PDF 316) -->
+                    <m>\pi</m> of two of the tangent planes through <m>P</m> are tangents to this conic, because they cannot meet it in more than one point each.
+                    The section of the surface and the section of the cone of planes then have three points and the tangents through two of them in common.
+                    Hence these sections are identical, which proves the theorem when <m>P</m> is not on the surface.
+                </p>
+                <p>
+                    If <m>P</m> is on the surface, the cone of planes degenerates into two lines of the surface (or the pencils of planes on these lines), and the points of contact of these planes are all on the same two lines.
+                    Hence the theorem is true also in this case.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: unnumbered Definition, page 302 (PDF 316) -->
+        <definition xml:id="ch11-definition-pole-polar">
+            <statement>
+                <p>
+                    If a point <m>P</m> and a plane <m>\pi</m> are so related to a regulus that all the tangent planes to the regulus at points of its section by <m>\pi</m> pass through <m>P</m> (and hence all the points of contact of tangent planes through <m>P</m> are on <m>\pi</m>), then <m>P</m> is called the <em>pole</em> of <m>\pi</m> and <m>\pi</m> the <em>polar</em> of <m>P</m> with respect to the regulus.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: Corollary (to the definition of pole and polar) -->
+        <corollary xml:id="ch11-corollary-tangent-plane-polar">
+            <statement>
+                <p>
+                    A tangent plane to a regulus is the polar of its point of contact.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Theorem 8 -->
+        <theorem xml:id="ch11-theorem-8">
+            <statement>
+                <p>
+                    <!-- The prime of the last P' is printed after the period ("P.'"). -->
+                    The polar of a point <m>P</m> not on a regulus contains all points <m>P'</m> such that the line <m>PP'</m> meets the surface in two points which are harmonic conjugates with respect to <m>P, P'</m>.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Consider a plane, <m>\alpha</m>, through <m>PP'</m> and containing two lines <m>a, b</m> of the cone of tangent lines through <m>P</m>.
+                    This plane meets the surface in a conic <m>C^2</m>, to which the lines <m>a, b</m> are tangent.
+                    As the polar plane of <m>P</m> contains the points of contact of <m>a</m> and <m>b</m>, its section by <m>\alpha</m> is the polar of <m>P</m> with respect to <m>C^2</m>.
+                    Hence the theorem follows as a consequence of Theorem 13, Chap. V<!-- XREF: ch5, Theorem 13 -->.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Theorem 9 -->
+        <theorem xml:id="ch11-theorem-9">
+            <statement>
+                <p>
+                    The polar of a point of a plane <m>\pi</m> with respect to a regulus meets <m>\pi</m> in the polar line of this point with regard to the conic which is the section of the regulus by <m>\pi</m>.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    By <xref ref="ch11-theorem-8"/> the line in which the polar plane meets <m>\pi</m> has the characteristic property of the polar line with respect to a conic (Theorem 13, Chap. V<!-- XREF: ch5, Theorem 13 -->).
+                    This argument applies equally well if the conic is degenerate.
+                    In this case the theorem reduces to the following
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Corollary (of Theorem 9) -->
+        <corollary xml:id="ch11-corollary-9">
+            <statement>
+                <p>
+                    The tangent lines of a regulus at a point on it are paired in an involution the double lines of which are the ruler and directrix through that point.
+                    Each line of a pair contains the polar points of all the planes on the other line.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- page 303 (PDF 317) -->
+        <!-- Original: Theorem 10 -->
+        <theorem xml:id="ch11-theorem-10">
+            <statement>
+                <p>
+                    The polars with regard to a regulus of the points of a line <m>l</m> are an axial pencil of planes projective with the pencil of points on <m>l</m>.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    In case the given line is a line of the regulus this reduces to <xref ref="ch11-theorem-6"/>.
+                    In any other case consider two planes through <m>l</m>.
+                    In each plane the polars of the points of <m>l</m> determine a pencil of lines projective with the range on <m>l</m>.
+                    Hence the polars must all meet the line joining the centers of these two pencils of lines, and, being perspective with either of these pencils of lines, are projective with the range on <m>l</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: unnumbered Definition, page 303 (PDF 317) -->
+        <definition xml:id="ch11-definition-polar-conjugate">
+            <statement>
+                <p>
+                    A line <m>l'</m> is <em>polar</em> to a line <m>l</m> if the polar planes of the points of <m>l</m> meet on <m>l'</m>.
+                    A line is <em>conjugate</em> to <m>l</m> if it meets <m>l'</m>.
+                    A point <m>P'</m> is <em>conjugate</em> to a point <m>P</m> if it is on the polar of <m>P</m>.
+                    A line <m>p</m> is <em>conjugate</em> to <m>P</m> if it is on the polar of <m>P</m>.
+                    A plane <m>\pi'</m> is <em>conjugate</em> to a plane <m>\pi</m> if <m>\pi'</m> is on the pole of <m>\pi</m>.
+                    A line <m>p</m> is <em>conjugate</em> to <m>\pi</m> if it is on the pole of <m>\pi</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <exercises xml:id="ch11-exercises-104">
+            <title>Exercises</title>
+            <introduction>
+                <p>
+                    <em>Polar points and planes with respect to a regulus are denoted by corresponding capital Roman and small Greek letters. Conjugate elements of the same kind are denoted by the same letters with primes.</em>
+                </p>
+            </introduction>
+
+            <exercise xml:id="ch11-exercise-104-1">
+                <statement>
+                    <p>
+                        If <m>\pi</m> is on <m>R</m>, then <m>P</m> is on <m>\rho</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-104-2">
+                <statement>
+                    <p>
+                        If <m>l</m> is polar to <m>\bar{l}</m>, then <m>\bar{l}</m> is polar to <m>l</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-104-3">
+                <statement>
+                    <p>
+                        If one element (point, line, or plane) is conjugate to a second element, then the second element is conjugate to the first.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-104-4">
+                <statement>
+                    <p>
+                        If two lines intersect, their two polar lines intersect.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-104-5">
+                <statement>
+                    <p>
+                        A ruler or a directrix of a regulus is polar to itself.
+                        A tangent line is polar to its harmonic conjugate with regard to the ruler and directrix through its point of contact.
+                        Any other line is skew to its polar.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-104-6">
+                <statement>
+                    <p>
+                        The points of two polar lines are conjugate.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-104-7">
+                <statement>
+                    <p>
+                        The pairs of conjugate points (or planes) on any line form an involution the double points (planes) of which (if existent) are on the regulus.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-104-8">
+                <statement>
+                    <p>
+                        The conjugate lines in a flat pencil of which neither the center nor the plane is on the regulus form an involution.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-104-9">
+                <statement>
+                    <p>
+                        The line of intersection of two tangent planes is polar to the line joining the two points of contact.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-104-10">
+                <statement>
+                    <p>
+                        A line of the regulus which meets one of two polar lines meets the other.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-104-11">
+                <statement>
+                    <p>
+                        Two one- or two-dimensional forms whose bases are not conjugate or polar are projective if conjugate elements correspond.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-104-12">
+                <statement>
+                    <p>
+                        A line <m>l</m> is conjugate to <m>l'</m> if and only if some plane on <m>l</m> is polar to some point on <m>l'</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- page 304 (PDF 318) -->
+            <exercise xml:id="ch11-exercise-104-13">
+                <statement>
+                    <p>
+                        Show that there are two (proper or improper) lines <m>r, s</m> meeting two given lines and conjugate to them both.
+                        Show also that <m>r</m> is the polar of <m>s</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-104-14">
+                <statement>
+                    <p>
+                        If <m>a, b, c</m> are three generators of a regulus and <m>a', b', c'</m> three of the conjugate regulus, then the three diagonal lines joining the points
+                        <md>
+                            <mrow>(bc') \amp \text{ and } (b'c),</mrow>
+                            <mrow>(c'a) \amp \text{ and } (ca'),</mrow>
+                            <mrow>(ab') \amp \text{ and } (a'b)</mrow>
+                        </md>
+                        meet in a point <m>S</m> which is the pole of a plane containing the lines of intersection of the pairs of tangent planes at the same vertices.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-104-15">
+                <statement>
+                    <p>
+                        The six lines <m>a, b, c, a', b', c'</m> of <xref ref="ch11-exercise-104-14"/> determine the following trios of simple hexagons
+                        <md>
+                            <mrow>(bc'ab'ca'), \amp\quad (ba'ac'cb'), \amp\quad (bb'aa'cc'),</mrow>
+                            <mrow>(bc'aa'cb'), \amp\quad (bb'ac'ca'), \amp\quad (ba'ab'cc').</mrow>
+                        </md>
+                        The points <m>S</m> determined by each trio of hexagons are collinear, and the two lines on which they lie are polar with regard to the quadric surface.<!-- Original: footnote * --><fn>Cf. Sannia, <pubtitle>Lezioni di Geometria Projettiva</pubtitle> (Naples, 1895), pp. 262<ndash/>263.</fn>
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-104-16">
+                <statement>
+                    <p>
+                        The section of the figure of <xref ref="ch11-exercise-104-14"/> by a plane leads to the Pascal and Brianchon theorems; and, in like manner, <xref ref="ch11-exercise-104-15"/> leads to the theorem that the 60 Pascal lines corresponding to the 60 simple hexagons formed from 6 points of a conic meet by threes in 20 points which constitute 10 pairs of points conjugate with regard to the conic (cf. Ex. 19, p. 138<!-- XREF: page 138 (PDF 152), Ex. 19, in ch5 -->).
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 105 -->
+    <section xml:id="ch11-sec-105">
+        <title>Projective conics</title>
+
+        <p>
+            Consider two sections of a regulus by planes which are not tangent to it.
+            These two conics are both perspective with any axial pencil of a pair of axial pencils which generate the regulus (cf. § 76, Chap. VIII<!-- XREF: ch8, § 76 -->).
+            The correspondence established between the conics by letting correspond pairs of points which lie on the same ruler is therefore projective.
+            On the line of intersection, <m>l</m>, of the two planes, if it is not a tangent line, the two conics determine the same involution <m>\mathrm{I}</m> of conjugate points.
+            Hence, if one of them intersects this line in two points, they have these two points in common.
+            If one is tangent, they have one common point and one common tangent.
+            The projectivity between the two conics fully determines a projectivity between their planes in which the line <m>l</m> is transformed into itself.
+            The involution <m>\mathrm{I}</m> belongs to the projectivity thus determined on <m>l</m>.
+            The converse of these statements leads to a theorem which is exemplified in the familiar string models:
+        </p>
+
+        <!-- Original: Theorem 11 -->
+        <theorem xml:id="ch11-theorem-11">
+            <statement>
+                <p>
+                    The lines joining corresponding points of two projective conics in different planes form a regulus, provided the two conics determine the same involution, <m>\mathrm{I}</m>, of conjugate points on the
+                    <!-- page 305 (PDF 319) -->
+                    line of intersection, <m>l</m>, of the two planes; and provided the collineation between the two planes determined by the correspondence of the conics transforms <m>l</m> into itself by a projectivity to which <m>\mathrm{I}</m> belongs (in particular, if the conics meet in two points which are self-corresponding in the projectivity).
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let <m>L</m> be the pole with regard to one conic of the line of intersection, <m>l</m>, of the two planes (<xref ref="ch11-figure-109"/>).
+                    Let <m>A</m> and <m>B</m> be two points of this conic collinear with <m>L</m> and not on <m>l</m>.
+                    The conic is generated by the two pencils <m>A[P]</m> and <m>B[P']</m> where <m>P</m> and <m>P'</m> are conjugates in the involution <m>\mathrm{I}</m> on <m>l</m> (cf. Ex. 1, p. 137<!-- XREF: page 137 (PDF 151), Ex. 1, in ch5 -->).
+                    Let <m>\bar{A}</m> and <m>\bar{B}</m> be the points homologous to <m>A</m> and <m>B</m> on the second conic, and let <m>\bar{\bar{A}}</m> be the point in which the second conic is met by the plane containing <m>A</m>, <m>\bar{A}</m>, and the tangent at <m>A</m>; and let <m>\bar{\bar{B}}</m> be the point in which the second conic is met by the plane of <m>B</m>, <m>\bar{B}</m>, and the tangent at <m>B</m>.
+                </p>
+                <p>
+                    The line <m>\bar{A}\bar{B}</m> contains the pole of <m>l</m> with regard to the second conic because this line is projective with <m>AB</m>.
+                    Since the tangents to the first conic at <m>A</m> and <m>B</m> meet on <m>l</m>, the complete quadrangle <m>\bar{A}\bar{\bar{A}}\bar{B}\bar{\bar{B}}</m> has one diagonal point, the intersection of <m>\bar{A}\bar{\bar{A}}</m> and <m>\bar{B}\bar{\bar{B}}</m>, on <m>l</m>; hence the
+                    <!-- page 306 (PDF 320) -->
+                    opposite side of the diagonal triangle passes through the pole of <m>l</m>.
+                    Hence it intersects <m>\bar{A}\bar{B}</m> in the pole of <m>l</m>.
+                    But the intersection of <m>\bar{\bar{A}}\bar{\bar{B}}</m> with <m>\bar{A}\bar{B}</m> is on this diagonal line.
+                    Hence <m>\bar{\bar{A}}\bar{\bar{B}}</m> meets <m>\bar{A}\bar{B}</m> in the pole of <m>l</m>.
+                    Hence the pencils <m>\bar{\bar{A}}[P]</m> and <m>\bar{\bar{B}}[P']</m> generate the second conic.
+                    Hence, denoting by <m>a</m> and <m>b</m> the lines <m>A\bar{\bar{A}}</m> and <m>B\bar{\bar{B}}</m>, the pencils of planes <m>a[P]</m> and <m>b[P']</m> are projective and generate a regulus of which the two conics are sections.
+                </p>
+                <p>
+                    The projectivity between the planes of the two conics established by this regulus transforms the line <m>l</m> into itself by a projectivity to which the involution <m>\mathrm{I}</m> belongs and makes the point <m>A</m> correspond to <m>\bar{A}</m>.
+                    The projectivity between two conics is fully determined by these conditions (cf. Theorem 12, Cor. 1, Chap. VIII<!-- XREF: ch8, Theorem 12, Corollary 1 -->).
+                    Hence the lines of the regulus constructed above join homologous points in the given projectivity.
+                    Q.E.D.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 109 (page 305, PDF 319) -->
+        <figure xml:id="ch11-figure-109">
+            <caption/>
+            <image source="ch11-figure-109" width="92%">
+                <description>
+                    <p>
+                        Two planes, drawn as rectangles hinged like an open book along a vertical line <m>l</m>.
+                        Each plane holds an oval conic.
+                        In the right plane the conic passes through <m>A</m> and <m>B</m>, and the line <m>AB</m> passes through the point <m>L</m> marked inside the conic.
+                        In the left plane the conic passes through the points marked <m>\bar{B}</m> (upper left), <m>\bar{\bar{A}}</m> (left), <m>\bar{\bar{B}}</m> and <m>\bar{A}</m> (lower middle), with the lines <m>\bar{B}\bar{\bar{B}}</m> and <m>\bar{\bar{A}}\bar{A}</m> drawn.
+                        On <m>l</m> are the points <m>P</m> (above) and <m>P'</m> (below), and a point between them where the lines from <m>\bar{A}</m> and <m>B</m> meet <m>l</m>.
+                        Dashed lines join <m>P</m> and <m>P'</m> to points of both conics: <m>P</m> to <m>A</m>, to a point of the right conic and to points of the left conic; <m>P'</m> to <m>B</m> and to points of the left conic.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            It should be observed that if the two conics are tangent to <m>l</m>, the projectivity on <m>l</m> fully determines the projectivity between the two conics.
+            For if a point <m>P</m> of <m>l</m> corresponds to a point <m>Q</m> of <m>l</m>, the unique tangent other than <m>l</m> through <m>P</m> to the first conic must correspond to the tangent to the second conic from <m>Q</m>.
+            If the projectivity between the two conics is to generate a regulus, the projectivity on <m>l</m> must be parabolic with the double point at the point of contact of the conics with <m>l</m>.
+            For if another point <m>D</m> is a double point of the projectivity on <m>l</m>, the plane of the tangents other than <m>l</m>, through <m>D</m> to the two conics meets each conic in one and only one point, and, as these points are homologous, contains a straight line of the locus generated.
+            As this plane contains only one point on either conic, it meets the locus in only one line, whereas a plane meeting a regulus in one line meets it also in another distinct line.
+        </p>
+
+        <p>
+            Since the parabolic projectivity on <m>l</m> is fully determined by the double point and one pair of homologous points, the projectivity between the two conics is fully determined by the correspondent of one point, not on <m>l</m>, of the first conic.
+        </p>
+
+        <p>
+            To show that a projectivity between the two conics which is parabolic on <m>l</m> does generate a regulus, let <m>A</m> be any point of the first conic and <m>A'</m> its correspondent on the second (<xref ref="ch11-figure-110"/>).
+            Let the plane of <m>A'</m> and the tangent at <m>A</m> meet the second conic in <m>A''</m>.
+            Denote the common point of the two conics by <m>B</m>, and consider the
+            <!-- page 307 (PDF 321) -->
+            two conics as generated by the flat pencils at <m>A</m> and <m>B</m> and at <m>A''</m> and <m>B</m>.
+            The correspondence established between the two flat pencils at <m>B</m> by letting correspond lines joining <m>B</m> to homologous points of the two conics is perspective because the line <m>l</m> corresponds to itself.
+            Hence there is a pencil of planes whose axis, <m>b</m>, passes through <m>B</m> and whose planes contain homologous pairs of lines of the flat pencils at <m>B</m>.
+            The correspondence established in like manner between the flat pencil at <m>A</m> and the flat pencil at <m>A''</m> may be regarded as the product of the projectivity between the two planes, which carries the pencil at <m>A</m> to the pencil at <m>A'</m>, followed by the projectivity between the pencils at <m>A'</m> and <m>A''</m> generated by the second conic.
+            Both of these projectivities determine parabolic projectivities on <m>l</m> with <m>B</m> as invariant point.
+            Hence their product determines on <m>l</m> either a parabolic projectivity with <m>B</m> as invariant point or the identity.
+            This product transforms the tangent at <m>A</m> into the line <m>A''A'</m>.
+            As these lines meet <m>l</m> in the same point, the projectivity determined on <m>l</m> is the identity.
+            Hence corresponding lines of the projective pencils at <m>A</m> and <m>A''</m> meet on <m>l</m>, and hence they determine a pencil of planes whose axis is <m>a = AA''</m>.
+        </p>
+
+        <!-- Original: Fig. 110 (page 307, PDF 321) -->
+        <figure xml:id="ch11-figure-110">
+            <caption/>
+            <image source="ch11-figure-110" width="59%">
+                <description>
+                    <p>
+                        Two planes, drawn as rectangles hinged along a vertical line <m>l</m>.
+                        Each plane holds an oval conic, and the two conics touch <m>l</m> at the same point <m>B</m>.
+                        The larger conic, in the left plane, passes through <m>A</m> at its lower left; the smaller conic, in the right plane, passes through <m>A''</m> (upper right) and <m>A'</m> (lower left).
+                        The line <m>a</m> joins <m>A</m> to <m>A''</m>; a line from <m>A</m> runs to a point at the foot of <m>l</m>, and a line joins <m>A'</m> to <m>A''</m>.
+                        A short line <m>b</m> through <m>B</m> is drawn with arrowheads at both ends.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            The axial pencils on <m>a</m> and <m>b</m> are projective and hence generate a regulus the lines of which, by construction, pass through homologous points of the two conics.
+            We are therefore able to supplement <xref ref="ch11-theorem-11"/> by the following
+        </p>
+
+        <!-- Original: Corollary 1 (of Theorem 11) -->
+        <corollary xml:id="ch11-corollary-11-1">
+            <statement>
+                <p>
+                    The lines joining corresponding points of two projective conics in different planes form a regulus, if the two conics have a common tangent and point of contact and the projectivity determined between the two planes by the projectivity of the conics transforms their common tangent into itself and has the common point of the two conics as its only fixed point.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- page 308 (PDF 322) -->
+        <p>
+            The generation of a regulus by projective ranges of points on skew lines may be regarded as a degenerate case of this theorem and corollary.
+            A further degenerate case is stated in the first exercise.
+        </p>
+
+        <!-- Printed in small type. -->
+        <p>
+            The proof of <xref ref="ch11-theorem-11"/> given above is more complicated than it would have been if, under Proposition <m>\mathrm{K}_2</m><!-- XREF: ch9-sec-85, Proposition K_2 -->, we had made use of the points of intersection of the line <m>l</m> with the two conics.
+            But since the discussion of linear families of lines in the following section employs only proper elements and depends in part on this theorem, it seems more satisfactory to prove this theorem as we have done.
+            It is of course evident that any theorem relating entirely to proper elements of space which is proved with the aid of Proposition <m>\mathrm{K}_n</m><!-- XREF: ch9-sec-88, Proposition K_n --> can also be proved by an argument employing only proper elements.
+            The latter form of proof is often much more difficult than the former, but it often yields more information as to the constructions related to the theorem.
+        </p>
+
+        <p>
+            These results may be applied to the problem of passing a quadric surface through a given set of points in space.
+            Proposition <m>\mathrm{K}_2</m><!-- XREF: ch9-sec-85, Proposition K_2 --> will be used in this discussion so as to allow the possibility that the two conjugate reguli may be improper though intersecting in proper points.
+        </p>
+
+        <!-- Original: Corollary 2 (of Theorem 11) -->
+        <corollary xml:id="ch11-corollary-11-2">
+            <statement>
+                <p>
+                    If three planes <m>\alpha, \beta, \gamma</m> meet in three lines <m>a = \beta\gamma</m>, <m>b = \gamma\alpha</m>, <m>c = \alpha\beta</m> and contain three conics <m>A^2, B^2, C^2</m>, of which <m>B^2</m> and <m>C^2</m> meet in two points <m>P, P'</m> of <m>a</m>, <m>C^2</m> and <m>A^2</m> meet in two points <m>Q, Q'</m> of <m>b</m>, and <m>A^2</m> and <m>B^2</m> meet in two points <m>R, R'</m> of <m>c</m>, then there is one and but one quadric surface<!-- Original: footnote * --><fn>In this corollary and in <xref ref="ch11-theorem-12"/> the term <em>quadric surface</em> must be taken to include the points on a cone of lines as a special case.</fn> containing the points of the three conics.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let <m>M</m> be any point of <m>C^2</m>.
+                    The conic <m>B^2</m> is projected from <m>M</m> by a cone which meets the plane <m>\alpha</m> in a conic which intersects <m>A^2</m> in two points, proper or improper or coincident, other than <m>R</m> and <m>R'</m>.
+                    Hence there are two lines <m>m, m'</m>, proper or improper or coincident, through <m>M</m> which meet both <m>A^2</m> and <m>B^2</m>.
+                    The projectivity determined between <m>A^2</m> and <m>B^2</m> by either of these lines generates a regulus, or, in a special case, a cone of lines, the lines of which must pass through all points of <m>C^2</m> because they pass through <m>P</m>, <m>P'</m>, <m>Q'</m>, <m>Q</m>, and <m>M</m>, all of which are points of <m>C^2</m>.
+                </p>
+                <p>
+                    The conjugate of such a regulus also contains a line through <m>M</m> which meets both <m>A^2</m> and <m>B^2</m>.
+                    Hence the lines <m>m</m> and <m>m'</m> determine conjugate reguli if they are distinct.
+                    If coincident they evidently determine a cone.
+                    The three conics being proper, the quadric must contain proper points even though the lines <m>m, m'</m> are improper.
+                </p>
+            </proof>
+        </corollary>
+
+        <!-- page 309 (PDF 323) -->
+        <p>
+            If six points 1, 2, 3, 4, 5, 6 are given, no four of which are coplanar,<!-- Original: footnote * --><fn>The construction of a quadric surface through nine points by the method used in the text is given in Rohn and Papperitz, <pubtitle>Darstellende Geometrie</pubtitle>, Vol. II (Leipzig, 1896), §§ 676, 677.</fn> there evidently exist two planes, <m>\alpha</m> and <m>\beta</m>, each containing three of the points and having none on their line of intersection.
+            Assign the notation so that 1, 2, 3 are in <m>\alpha</m>.
+            A quadric surface which contains the six points must meet the two planes in two conics <m>A^2</m>, <m>B^2</m> which meet the line <m>\alpha\beta = c</m> in a common point-pair or point of contact; and every point-pair, proper or improper or coincident, of <m>c</m> determines such a pair of conics.
+        </p>
+
+        <!-- Original: Fig. 111 (page 309, PDF 323) -->
+        <figure xml:id="ch11-figure-111">
+            <caption/>
+            <image source="ch11-figure-111" width="88%">
+                <description>
+                    <p>
+                        Three planes drawn as parallelograms: a horizontal plane, an upright plane behind it, and a slanting plane crossing both.
+                        The upright plane and the horizontal plane meet in the line <m>c</m>; the slanting plane meets the others in the lines <m>a</m> and <m>b</m>.
+                        The three lines pass through the point <m>O</m>.
+                        A conic <m>A^2</m> in the upright plane passes through the points 1, 2, 3 and through <m>Q</m> and <m>R'</m>; a conic <m>B^2</m> in the horizontal plane passes through 4, 5, 6 and through <m>P</m> and <m>R'</m>; a conic <m>C^2</m> in the slanting plane passes through 7, 8, 9 and through <m>Q</m> and <m>P</m>.
+                        <m>R</m> and <m>R'</m> lie on <m>c</m>, <m>P</m> and <m>P'</m> on <m>a</m>, and <m>Q</m> and <m>Q'</m> on <m>b</m>; the parts of the conics and lines hidden behind the planes are dashed.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Let us consider the problem of determining the polar plane <m>\omega</m> of an arbitrary point <m>O</m> on the line <m>c</m>.
+            The polar lines of <m>O</m> with regard to a pair of conics <m>A^2</m> and <m>B^2</m> meet <m>c</m> in the same point and hence determine <m>\omega</m>.
+            If no two of the points 1, 2, 3, 4, 5, 6 are collinear with <m>O</m>, any line <m>l</m> in the plane <m>\alpha</m> determines a unique conic <m>A^2</m> with regard to which it is polar to <m>O</m>, and which passes through 1, 2, 3.
+            <m>A^2</m> determines a unique conic <m>B^2</m> which passes through 4, 5, 6 and meets <m>c</m> in the same points as <m>A^2</m>; and with regard to this conic <m>O</m>
+            <!-- page 310 (PDF 324) -->
+            has a polar line <m>m</m>.
+            Thus there is established a one-to-one correspondence <m>\Pi</m> between the lines of <m>\alpha</m> and the lines of <m>\beta</m>.
+            This correspondence is a collineation.
+            For consider a pencil of lines <m>[l]</m> in <m>\alpha</m>.
+            The conics <m>A^2</m> determined by it form a pencil.
+            Hence the point-pairs in which they meet <m>c</m> are an involution.
+            Hence the conics <m>B^2</m> determined by the point-pairs form a pencil, and hence the lines <m>[m]</m> form a pencil.
+            Since every line <m>l</m> meets its corresponding line <m>m</m> on <m>c</m>, the correspondence <m>\Pi</m> is not only a collineation but is a perspectivity, of which let the center be <m>C</m>.
+            Any two corresponding lines <m>l</m> and <m>m</m> are coplanar with <m>C</m>.
+            <em>Hence the polar planes of <m>O</m> with regard to quadrics through 1, 2, 3, 4, 5, 6 are the planes on <m>C</m>.</em>
+        </p>
+
+        <p>
+            This was on the assumption that no two of the points 1, 2, 3, 4, 5, 6 are collinear with <m>O</m>.
+            If two are collinear with <m>O</m>, every polar plane of <m>O</m> must pass through the harmonic conjugate of <m>O</m> with regard to them.
+            This harmonic conjugate may be taken as the point <m>C</m>.
+        </p>
+
+        <p>
+            Now if nine points are given, no four being in the same plane, the notation may be assigned so that the planes <m>\alpha = 123</m>, <m>\beta = 456</m>, <m>\gamma = 789</m> are such that none of their lines of intersection <m>a = \beta\gamma</m>, <m>b = \gamma\alpha</m>, <m>c = \alpha\beta</m> contains one of the nine points.
+            Let <m>O</m> be the point <m>\alpha\beta\gamma</m> (or a point on the line <m>\alpha\beta</m> if <m>\alpha</m>, <m>\beta</m>, and <m>\gamma</m> are in the same pencil).
+            By the argument above the polars of <m>O</m> with regard to all quadrics through the six points in <m>\alpha</m> and <m>\beta</m> must meet in a point <m>C</m>.
+            The polars of <m>O</m> with regard to all quadrics through the six points in <m>\beta</m> and <m>\gamma</m> must similarly pass through a point <m>A</m>, and the polars with regard to all quadrics through the six points in <m>\gamma</m> and <m>\alpha</m> must pass through a point <m>B</m>.
+        </p>
+
+        <p>
+            If <m>A</m>, <m>B</m>, and <m>C</m> are not collinear, the plane <m>\omega = ABC</m> must be the polar of <m>O</m> with regard to any quadric through the nine points.
+            The plane <m>\omega</m> meets <m>\alpha</m>, <m>\beta</m>, and <m>\gamma</m> each in a line which must be polar to <m>O</m> with regard to the section of any such quadric.
+            But this determines three conics <m>A^2</m> in <m>\alpha</m>, <m>B^2</m> in <m>\beta</m>, and <m>C^2</m> in <m>\gamma</m>, which meet by pairs in three point-pairs on the lines <m>a, b, c</m>.
+            Hence if <m>\alpha, \beta, \gamma</m> are not in the same pencil, it follows, by <xref ref="ch11-corollary-11-2"/>, that there is a unique quadric through the nine points.
+            If <m>\alpha, \beta, \gamma</m> have a line in common, the three conics <m>A^2, B^2, C^2</m> meet this line in the same point-pair.
+            Consider a plane <m>\sigma</m> through <m>O</m> which meets the conics <m>A^2, B^2, C^2</m> in three point-pairs.
+            These point-pairs are harmonically conjugate to <m>O</m> and the trace, <m>s</m>, on <m>\sigma</m> of the plane <m>\omega</m>.
+            Hence they lie on a conic <m>D^2</m>, which, with <m>A^2</m> and <m>B^2</m>, determines a unique quadric.
+            The section of this
+            <!-- page 311 (PDF 325) -->
+            quadric by the plane <m>\gamma</m> has in common with <m>C^2</m> two point-pairs and the polar pair <m>O, s</m>.
+            Hence the quadric has <m>C^2</m> as its section by <m>\gamma</m>.
+        </p>
+
+        <p>
+            In case <m>A</m>, <m>B</m>, and <m>C</m> are collinear, there is a pencil of planes <m>\omega</m> which meet them.
+            There is thus determined a family of quadrics which is called a <em>pencil</em> and is analogous to a pencil of conics.
+            In case <m>A</m>, <m>B</m>, and <m>C</m> coincide, there is a bundle of possible planes <m>\omega</m> and a quadric is determined for each one.
+            This family of quadrics is called a <em>bundle</em>.
+            Without inquiring at present under what conditions on the points <m>1, 2, \cdots, 9</m> these cases can arise, we may state the following theorem:
+        </p>
+
+        <!-- Original: Theorem 12 -->
+        <theorem xml:id="ch11-theorem-12">
+            <statement>
+                <p>
+                    Through nine points no four of which are coplanar there passes one quadric surface or a pencil of quadrics or a bundle of quadrics.
+                </p>
+            </statement>
+        </theorem>
+
+        <exercises xml:id="ch11-exercises-105">
+            <title>Exercises</title>
+
+            <exercise xml:id="ch11-exercise-105-1">
+                <statement>
+                    <p>
+                        The lines joining homologous points of a projective conic and straight line form a regulus, provided the line meets the conic and is not coplanar with it, and their point of intersection is self-corresponding.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-105-2">
+                <statement>
+                    <p>
+                        State the duals of Theorems <xref ref="ch11-theorem-11" text="global"/> and <xref ref="ch11-theorem-12" text="global"/>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-105-3">
+                <statement>
+                    <p>
+                        Show that two (proper or improper) conjugate reguli pass through two conics in different planes having two points (proper or improper or coincident) in common and through a point not in the plane of either conic.
+                        Two such conics and a point not in either plane thus determine one quadric surface.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-105-4">
+                <statement>
+                    <p>
+                        Show how to construct a regulus passing through six given points and a given line.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 106 -->
+    <section xml:id="ch11-sec-106">
+        <title>Linear dependence of lines</title>
+
+        <!-- Original: unnumbered Definition, run in after the heading of § 106, page 311 (PDF 325) -->
+        <definition xml:id="ch11-definition-linear-dependence">
+            <statement>
+                <p>
+                    If two lines are coplanar, the lines of the flat pencil containing them both are said to be <em>linearly dependent</em> on them.
+                    If two lines are skew, the only lines linearly dependent on them are the two lines themselves.
+                    On three skew lines are <em>linearly dependent</em> the lines of the regulus, of which they are rulers.
+                    If <m>l_1, l_2, \cdots, l_n</m> are any number of lines and <m>m_1, m_2, \cdots, m_k</m> are lines such that <m>m_1</m> is linearly dependent on two or three of <m>l_1, l_2, \cdots, l_n</m>, and <m>m_2</m> is linearly dependent on two or three of <m>l_1, l_2, \cdots, l_n, m_1</m>, and so on, <m>m_k</m> being linearly dependent on two or three of <m>l_1, l_2, \cdots, l_n, m_1, m_2, \cdots, m_{k-1}</m>, then <m>m_k</m> is said to be <em>linearly dependent</em> on <m>l_1, l_2, \cdots, l_n</m>.
+                    A set of <m>n</m> lines no one of which is linearly dependent on the <m>n-1</m> others is said to be <em>linearly independent</em>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            As examples of these definitions there arise the following cases of linear dependence of lines on three linearly independent lines which may be regarded as degenerate cases of the regulus.
+            (1) If lines <m>a</m>
+            <!-- page 312 (PDF 326) -->
+            and <m>b</m> intersect in a point <m>P</m>, and a line <m>c</m> skew to both of them meets their plane in a point <m>Q</m>, then in the first place all lines of the pencil <m>ab</m> are linearly dependent on <m>a</m>, <m>b</m>, and <m>c</m>; since the line <m>QP</m> is in this pencil, all lines of the pencil determined by <m>QP</m> and <m>c</m> are in the set.
+            As these pencils have in common only the line <m>QP</m> and do not contain three mutually skew lines, the set contains no other lines.
+            Hence in this case the lines linearly dependent on <m>a, b, c</m> are the flat pencil <m>ab</m> and the flat pencil <m>(c, QP)</m>.
+            (2) If one of the lines, as <m>a</m>, meets both of the others, which, however, are skew to each other, the set of linearly dependent lines consists of the flat pencils <m>ab</m> and <m>ac</m>.
+            This is the same as case (1).
+            (3) If every two intersect but not all in the same point, the three lines are coplanar and all lines of their plane are linearly dependent on them.
+            (4) If all three intersect in the same point and are not coplanar, the bundle of lines through their common point is linearly dependent on them.
+            The case where all three are concurrent and coplanar does not arise because three such lines are not independent.
+        </p>
+
+        <p>
+            This enumeration of cases may be summarized as follows:
+        </p>
+
+        <!-- Original: Theorem 13. Definition. -->
+        <theorem xml:id="ch11-theorem-13">
+            <title>Definition</title>
+            <statement>
+                <p>
+                    The set of all lines linearly dependent on three linearly independent lines is either a regulus, or a bundle of lines, or a plane of lines, or two flat pencils having different centers and planes but a common line.
+                    The last three sets of lines are called degenerate reguli.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: unnumbered Definition, page 312 (PDF 326) -->
+        <definition xml:id="ch11-definition-congruence-complex">
+            <statement>
+                <p>
+                    The set of all lines linearly dependent on four linearly independent lines is called a <em>linear congruence</em>.
+                    The set of all lines linearly dependent on five linearly independent lines is called a <em>linear complex</em>.<!-- Original: footnote * --><fn>The terms <em>congruence</em> and <em>complex</em> are general terms to denote <em>two- and three-parameter families</em> of lines respectively. For example, all lines meeting a curve or all tangents to a surface form a complex, while all lines meeting two curves or all common tangents of two surfaces are a congruence.<!-- The last word is printed with a broken n ("cor gruence"); read as "congruence". --></fn>
+                </p>
+            </statement>
+        </definition>
+    </section>
+
+    <!-- Original: § 107 -->
+    <section xml:id="ch11-sec-107">
+        <title>The linear congruence</title>
+
+        <p>
+            <!-- "upon" is printed with a broken n at the line end ("upor"); read as "upon". -->
+            Of the four lines <m>a, b, c, d</m> upon which the lines of the congruence are linearly dependent, <m>b, c, d</m> determine, as we have just seen, either a regulus, or two flat pencils with different centers and planes but with one common line, or a bundle of lines, or a plane of lines.
+            The lines <m>b, c, d</m> can of course be replaced by any three which determine the same regulus or degenerate regulus as <m>b, c, d</m>.
+        </p>
+
+        <!-- page 313 (PDF 327) -->
+        <p>
+            So in case <m>b, c, d</m> determine a nondegenerate regulus of which <m>a</m> is not a directrix, the congruence can be regarded as determined by four mutually skew lines.
+            In case <m>a</m> is a directrix, the lines linearly dependent on <m>a, b, c, d</m> clearly include all tangent lines to the regulus <m>bcd</m>, whose points of contact are on <m>a</m>.
+            But as <m>a</m> is in a flat pencil with any tangent whose point of contact is on <m>a</m> and one of the rulers, the family of lines dependent on <m>a, b, c, d</m> is the family dependent on <m>b, c, d</m> and a tangent line which does not meet <m>b, c, d</m>.
+            Hence in either case the congruence is determined by four skew lines.
+        </p>
+
+        <p>
+            If one of the four skew lines meets the regulus determined by the other three in two distinct points, <m>P</m>, <m>Q</m>, the two directrices <m>p</m>, <m>q</m> through these points meet all four lines.
+            The line not in the regulus determines with the rulers through <m>P</m> and <m>Q</m>, two flat pencils of lines which join <m>P</m> to all the points of <m>q</m>, and <m>Q</m> to all the points of <m>p</m>.
+            From this it is evident that <em>all lines meeting both <m>p</m> and <m>q</m> are linearly dependent on the given four.</em>
+            For if <m>P_1</m> is any point on <m>p</m>, the line <m>P_1Q</m> and the ruler through <m>P_1</m> determine a flat pencil joining <m>P_1</m> to all the points of <m>q</m>; similarly, for any point of <m>q</m>.
+            No other lines can be dependent on them, because if three lines of any regulus meet <m>p</m> and <m>q</m>, so do all the lines.
+        </p>
+
+        <p>
+            If one of the four skew lines is tangent to the regulus determined by the other three in a point <m>P</m>, the family of dependent lines includes the regulus and all lines of the flat pencil of tangents at <m>P</m>.
+            Hence it includes the directrix <m>p</m> through <m>P</m> and hence all the tangent lines whose points of contact are on <m>p</m>.
+            By <xref ref="ch11-theorem-6"/> this family of lines can be described as the set of all lines on homologous pairs in a certain projectivity <m>\Pi</m> between the points and planes of <m>p</m>.
+            Any two lines in this set, if they intersect, determine a flat pencil of lines in the set.
+            Any regulus determined by three skew lines <m>l, m, n</m> of the set determines a projectivity between the points and planes on <m>p</m>, but this projectivity sets up the same correspondence as <m>\Pi</m> for the three points and planes determined by <m>l</m>, <m>m</m>, and <m>n</m>.
+            Hence by the fundamental theorem (Theorem 17, Chap. IV<!-- XREF: ch4, Theorem 17 -->) the projectivity determined by the regulus <m>lmn</m> is the same as <m>\Pi</m>, and all lines of the regulus are in the set.
+            Hence, <em>when one of four skew lines is tangent to the regulus of the other three, the family of dependent lines consists of a regulus and all lines tangent to it at points of a directrix.</em>
+            The directrix is itself in the family.
+        </p>
+
+        <!-- page 314 (PDF 328) -->
+        <p>
+            If no one of the four skew lines meets the regulus of the other three in a proper point, we have a case studied more fully below.
+        </p>
+
+        <p>
+            In case <m>b, c, d</m> determine two flat pencils with a common line, <m>a</m> may meet the center <m>A</m> of one of the pencils.
+            The linearly dependent lines, therefore, include the bundle whose center is <m>A</m>.
+            The plane of the other flat pencil passes through <m>A</m> and contains three nonconcurrent lines dependent on <m>a, b, c, d</m>.
+            Hence the family of lines also includes all lines of this plane.
+            The family of all lines through a point and all lines in a plane containing this point has evidently no further lines dependent on it.
+            This is a degenerate case of a congruence.
+            If <m>a</m> is in the plane of one of the flat pencils, we have, by duality, the case just considered.
+            If <m>a</m> meets the common line of the two flat pencils in a point distinct from the centers, the two flat pencils may be regarded as determined by their common line <m>d'</m> and by lines <m>b'</m> and <m>c'</m>, one from each pencil, not meeting <m>a</m>.
+            Hence the family of lines includes those dependent on the regulus <m>ab'c'</m> and its directrix <m>d'</m>.
+            This case has already been seen to yield the family of all lines of the regulus <m>ab'c'</m> and all lines tangent to it at points of <m>d'</m>.
+        </p>
+
+        <!-- Original: Fig. 112 (page 314, PDF 328) -->
+        <figure xml:id="ch11-figure-112">
+            <caption/>
+            <image source="ch11-figure-112" width="82%">
+                <description>
+                    <p>
+                        Two planes: an upright rectangle and a slanting parallelogram that passes through it along a horizontal line.
+                        The point <m>A</m> lies on that common line at the left, and <m>B</m> on it towards the right.
+                        Above, in the upright plane, is the point <m>C</m>; below, in the slanting plane, is the point <m>D</m>.
+                        The line <m>a</m> joins <m>C</m> and <m>D</m>.
+                        From <m>A</m> a pencil of lines spreads in the slanting plane, and from <m>B</m> a pencil of lines spreads in the upright plane, passing through <m>C</m>; lines hidden behind a plane are dashed.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            If <m>a</m> does not meet the common line, it meets the planes of the two pencils in points <m>C</m> and <m>D</m>.
+            Call the centers of the pencils <m>A</m> and <m>B</m> (<xref ref="ch11-figure-112"/>).
+            The first pencil consists of the lines dependent on <m>AD</m> and <m>AB</m>, the second of those dependent on <m>AB</m> and <m>BC</m>.
+            As <m>CD</m> is the line <m>a</m>, the family of lines is seen to consist of the lines which are linearly dependent on <m>AB, BC, CD, DA</m>.
+            Since any point of <m>BD</m> is joined by lines of the family to <m>A</m> and <m>C</m>, it is joined by lines of
+            <!-- page 315 (PDF 329) -->
+            the family to every point of <m>AC</m>.
+            Hence this case gives the family of all lines meeting both <m>AC</m> and <m>BD</m>.
+        </p>
+
+        <p>
+            In case <m>b, c, d</m> determine a bundle of lines, <m>a</m>, being independent of them, does not pass through the center of the bundle.
+            Hence the family of dependent lines includes all lines of the plane of <m>a</m> and the center of the bundle as well as the bundle itself.
+        </p>
+
+        <p>
+            Lastly, if <m>b, c, d</m> are coplanar, we have, by duality, the same case as if <m>b, c, d</m> were concurrent.
+            We have thus proved
+        </p>
+
+        <!-- Original: Theorem 14 -->
+        <theorem xml:id="ch11-theorem-14">
+            <statement>
+                <p>
+                    A linear congruence is either (1) a set of lines linearly dependent on four linearly independent skew lines, such that no one of them meets the regulus containing the other three in a proper point; or (2) it is the set of all lines meeting two skew lines; or (3) it is the set of all rulers and tangent lines of a given regulus which meet a fixed directrix of the regulus; or (4) it consists of a bundle of lines and a plane of lines, the center of the bundle being on the plane.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: unnumbered Definition, page 315 (PDF 329) -->
+        <definition xml:id="ch11-definition-kinds-of-congruence">
+            <statement>
+                <p>
+                    A congruence of the first kind is called <em>elliptic</em>; of the second kind, <em>hyperbolic</em>; of the third kind, <em>parabolic</em>; of the fourth kind, <em>degenerate</em>.
+                    A line which has points in common with all lines of a congruence is called a <em>directrix</em> of the congruence.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: Corollary (of Theorem 14) -->
+        <corollary xml:id="ch11-corollary-14">
+            <statement>
+                <p>
+                    A parabolic congruence consists of all lines on corresponding points and planes in a projectivity between the points and planes on a line.
+                    The directrix is a line of the congruence.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            To study the general nondegenerate case, let us denote four linearly independent and mutually skew lines on which the other lines of the congruence depend by <m>a, b, c, d</m>, and let <m>\pi_1</m> and <m>\pi_2</m> be two planes intersecting in <m>a</m>.
+            Let the points of intersection with <m>\pi_1</m> and <m>\pi_2</m> of <m>b</m>, <m>c</m>, and <m>d</m> be <m>B_1</m>, <m>C_1</m>, and <m>D_1</m> and <m>B_2</m>, <m>C_2</m>, and <m>D_2</m> respectively.
+            By letting the complete quadrilateral <m>a, B_1C_1, C_1D_1, D_1B_1</m> correspond to the complete quadrilateral <m>a, B_2C_2, C_2D_2, D_2B_2</m>, there is established a projective collineation <m>\Pi</m> between the planes <m>\pi_1</m> and <m>\pi_2</m> in which the lines <m>b, c, d</m> join homologous points (<xref ref="ch11-figure-113"/>).
+        </p>
+
+        <p>
+            Among the lines dependent on <m>a, b, c, d</m> are the lines of the reguli <m>abc</m>, <m>acd</m>, <m>adb</m>, and all reguli containing <m>a</m> and two lines from any of these three reguli.
+            But all such reguli meet <m>\pi_1</m> and <m>\pi_2</m> in lines (e.g. <m>B_1D_1</m>, <m>B_2D_2</m>) because they have <m>a</m> in common with <m>\pi_1</m> and <m>\pi_2</m>.
+            Furthermore, the lines of the fundamental reguli join points
+            <!-- page 316 (PDF 330) -->
+            which correspond in <m>\Pi</m> (<xref ref="ch11-theorem-5"/> of this chapter and Theorem 18, Chap. IV<!-- XREF: ch4, Theorem 18 -->).
+            Hence the reguli which contain <m>a</m> and lines shown by means of such reguli to be dependent on <m>a, b, c, d</m> are those generated by the projectivities determined by <m>\Pi</m> between lines of <m>\pi_1</m> and <m>\pi_2</m>.
+        </p>
+
+        <!-- Original: Fig. 113 (page 316, PDF 330) -->
+        <figure xml:id="ch11-figure-113">
+            <caption/>
+            <image source="ch11-figure-113" width="83%">
+                <description>
+                    <p>
+                        Two slanting planes, <m>\pi_1</m> and <m>\pi_2</m>, drawn as parallelograms that cross along the line <m>a</m> at the back left.
+                        Three lines <m>b</m>, <m>c</m>, <m>d</m> pass through both planes: <m>b</m> meets them in <m>B_1</m> and <m>B_2</m>, <m>c</m> in <m>C_1</m> and <m>C_2</m>, and <m>d</m>, drawn vertical, in <m>D_1</m> and <m>D_2</m>.
+                        The triangle <m>B_2C_2D_2</m> is drawn in <m>\pi_2</m>, and the triangle <m>B_1C_1D_1</m>, partly hidden and dashed, in <m>\pi_1</m>; the sides of each triangle are extended a short way beyond its vertices.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Now consider reguli containing triples of the lines already shown to be in the congruence, but not containing <m>a</m>.
+            Three such lines, <m>l</m>, <m>m</m>, <m>n</m>, join three noncollinear points <m>L_1</m>, <m>M_1</m>, <m>N_1</m> of <m>\pi_1</m> to the points <m>L_2</m>, <m>M_2</m>, <m>N_2</m> of <m>\pi_2</m> which correspond to them in the collineation <m>\Pi</m>.
+            The regulus containing <m>l</m>, <m>m</m>, and <m>n</m> meets <m>\pi_1</m> and <m>\pi_2</m> in two conics which are projective in such a way that <m>L_1, M_1, N_1</m> correspond to <m>L_2, M_2, N_2</m>.
+            The projectivity between the conics determines a projectivity between the planes, and as this projectivity has the same effect as <m>\Pi</m> on the quadrilateral composed of the sides of the triangle <m>L_1M_1N_1</m> and the line <m>a</m>, it is identical with <m>\Pi</m>.
+            Hence the lines of the regulus <m>lmn</m> join points of <m>\pi_1</m> and <m>\pi_2</m> which are homologous under <m>\Pi</m> and are therefore among the lines already constructed.
+        </p>
+
+        <p>
+            Among the lines linearly dependent on the family thus far constructed are also such as appear in flat pencils containing two intersecting lines of the family.
+            If one of the two lines is <m>a</m>, the other must meet <m>a</m> in a double point of the projectivity determined on <m>a</m> by <m>\Pi</m>.
+            If neither of the two lines is <m>a</m>, they must meet <m>\pi_1</m> and <m>\pi_2</m>, the first in points <m>P_1</m>, <m>P_2</m> and the second in points <m>Q_1</m>, <m>Q_2</m>, and these four
+            <!-- page 317 (PDF 331) -->
+            points are clearly distinct from one another.
+            But as the given lines of the congruence, <m>P_1P_2</m> and <m>Q_1Q_2</m>, intersect, so must also the lines <m>P_1Q_1</m> and <m>P_2Q_2</m> of <m>\pi_1</m> and <m>\pi_2</m> intersect, and the projectivity determined between <m>P_1Q_1</m> and <m>P_2Q_2</m> by <m>\Pi</m> is a perspectivity.
+            Hence the common point of <m>P_1Q_1</m> and <m>P_2Q_2</m> is a point of <m>a</m> and is transformed into itself by <m>\Pi</m>.
+            Hence, if lines of the family intersect, <m>\Pi</m> has at least one double point on <m>a</m>, which means, by <xref ref="ch11-sec-105"/>,<!-- Original: footnote * --><fn>If there are two double points, <m>E</m>, <m>F</m>, on <m>a</m>, the conic <m>B_1C_1D_1EF</m> must be transformed by <m>\Pi</m> into the conic <m>B_2C_2D_2EF</m>, and the lines joining corresponding points of these conics must form a regulus contained in the congruence. As <m>E</m> and <m>F</m> are on lines of the regulus <m>bcd</m>, there are two directrices <m>p</m>, <m>q</m> of this regulus which meet <m>E</m> and <m>F</m> respectively. The lines <m>p</m> and <m>q</m> meet all four of the lines <m>a, b, c, d</m>. Hence they meet all lines linearly dependent on <m>a, b, c, d</m>. <!-- The footnote is printed in two paragraphs; fn holds no p, so they are joined. --> In the parabolic case the regulus <m>bcd</m> must be met by <m>a</m> in the single invariant point <m>H</m> of the parabolic projectivity on <m>a</m>, because the conic tangent to <m>a</m> at <m>H</m> and passing through <m>B_1C_1D_1</m> must be transformed by <m>\Pi</m> into the conic tangent to <m>a</m> at <m>H</m> and passing through <m>B_2C_2D_2</m>; and the lines joining homologous points of these conics must form a regulus contained in the congruence. As <m>H</m>, a point of <m>a</m>, is on a line of the regulus <m>bcd</m>, there is one and only one directrix <m>p</m> of this regulus which meets all four of <m>a, b, c, d</m> and hence meets all lines of the congruence.</fn> that the line <m>a</m> meets the regulus <m>bcd</m> and the congruence has one or two directrices.
+            Thus two lines of a nondegenerate congruence intersect only in the parabolic and hyperbolic cases; and from our previous study of these cases we know that the lines of a congruence through a point of intersection of two lines form a flat pencil.
+        </p>
+
+        <p>
+            We have thus shown that all the lines linearly dependent on <m>a, b, c, d</m>, with the exception of a flat pencil at each double point of the projectivity on <m>a</m>, are obtained by joining the points of <m>\pi_1</m> and <m>\pi_2</m> which are homologous under <m>\Pi</m>.
+            From this it is evident that any four linearly independent lines of the congruence could have been taken as the fundamental lines instead of <m>a, b, c, d</m>.
+            These two results are summarized as follows:
+        </p>
+
+        <!-- Original: Theorem 15 -->
+        <theorem xml:id="ch11-theorem-15">
+            <statement>
+                <p>
+                    All the lines of a linear congruence are linearly dependent on any linearly independent four of its lines.
+                    No lines not in the congruence are linearly dependent on four such lines.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Theorem 16 -->
+        <theorem xml:id="ch11-theorem-16">
+            <statement>
+                <p>
+                    If two planes meet in a line of a linear congruence and neither contains a directrix, the other lines of the congruence meet the planes in homologous points of a projectivity.
+                    Conversely, if two planes are projective in such a way that their line of intersection corresponds to itself, the lines joining homologous points are in the same linear congruence.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- page 318 (PDF 332) -->
+        <p>
+            The dual of <xref ref="ch11-theorem-16"/> may be stated in the following form:
+        </p>
+
+        <!-- Original: Theorem 17 -->
+        <theorem xml:id="ch11-theorem-17">
+            <statement>
+                <p>
+                    From two points on the same line of a linear congruence the latter is projected by two projective bundles of planes.
+                    Conversely, two bundles of planes projective in such a way that the line joining their centers is self-corresponding, generate a linear congruence.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: unnumbered Definition, page 318 (PDF 332) -->
+        <definition xml:id="ch11-definition-regulus-of-congruence">
+            <statement>
+                <p>
+                    A regulus all of whose rulers are in a congruence is called a <em>regulus of the congruence</em> and is said <em>to be in</em> or <em>to be contained in</em> the congruence.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: Corollary (to the definition) -->
+        <corollary xml:id="ch11-corollary-regulus-in-congruence">
+            <statement>
+                <p>
+                    If three lines of a regulus are in a congruence, the regulus is in the congruence.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            In the hyperbolic (or parabolic) case the regulus <m>bcd</m> (in the notation already used) is met by <m>a</m> in two points (or one point), its points of intersection with the directrices (or directrix).
+            In the elliptic case the regulus <m>bcd</m> cannot be met by <m>a</m> in proper points, because if it were, the projectivity <m>\Pi</m>, between <m>\pi_1</m> and <m>\pi_2</m>, would have these points as double points.
+            Hence no line of the congruence meets a regulus of the congruence without being itself a generator.
+            Hence through each point of space, without exception, there is one and only one line of the congruence.
+            The involution of conjugate points of the regulus <m>bcd</m> on the line <m>a</m> is transformed into itself by <m>\Pi</m>, and the same must be true of any other regulus of the congruence, if it does not contain <m>a</m>.
+            Since there is but one involution transformed into itself by a noninvolutoric projectivity on a line (Theorem 20, Chap. VIII<!-- XREF: ch8, Theorem 20 -->), we have that the same involution of conjugate points is determined on any line of the congruence by all reguli of the congruence which do not contain the given line.
+            This is entirely analogous to the hyperbolic case, and can be used to gain a representation in terms of proper elements of the improper directrices of an elliptic congruence.
+        </p>
+
+        <p>
+            The three kinds of congruences may be characterized as follows:
+        </p>
+
+        <!-- Original: Theorem 18 -->
+        <theorem xml:id="ch11-theorem-18">
+            <statement>
+                <p>
+                    In a parabolic linear congruence each line is tangent at a fixed one of its points to all reguli of the congruence of which it is not a ruler.
+                    On each line of a hyperbolic or elliptic congruence all reguli of the congruence not containing the given line determine the same involution of conjugate points.
+                    Through each point of space there is one and only one line of an elliptic congruence.
+                    For hyperbolic and parabolic congruences this statement is true except for points on a directrix.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- page 319 (PDF 333) -->
+        <exercises xml:id="ch11-exercises-107">
+            <title>Exercises</title>
+
+            <exercise xml:id="ch11-exercise-107-1">
+                <statement>
+                    <p>
+                        All lines of a congruence can be constructed from four lines by means of reguli all of which have two given lines in common.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-107-2">
+                <statement>
+                    <p>
+                        Given two involutions (both having or both not having double points) on two skew lines.
+                        Through each point of space there are two and only two lines which are axes of perspectivity projecting one involution into the other, i.e. such that two planes through conjugate pairs of the first involution pass through a conjugate pair of the second involution.
+                        These lines constitute two congruences.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-107-3">
+                <statement>
+                    <p>
+                        All lines of a congruence meeting a line not in the congruence form a regulus.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-107-4">
+                <statement>
+                    <p>
+                        A linear congruence is self-polar with regard to any regulus of the congruence.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-107-5">
+                <statement>
+                    <p>
+                        A degenerate linear congruence consists of all lines meeting two intersecting lines.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 108 -->
+    <section xml:id="ch11-sec-108">
+        <title>The linear complex</title>
+
+        <!-- Original: Theorem 19, run in after the heading of § 108 -->
+        <theorem xml:id="ch11-theorem-19">
+            <statement>
+                <p>
+                    A linear complex consists of all lines linearly dependent on the edges of a simple skew pentagon.<!-- Original: footnote * --><fn>The edges of a simple skew pentagon are five lines in a given order, not all coplanar, each line intersecting its predecessor and the last meeting the first.</fn>
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    By definition (<xref ref="ch11-sec-106"/>) the complex consists of all lines linearly dependent on five independent lines.
+                    Let <m>a</m> be one of these which does not meet the other four, <m>b', c', d', e'</m>.
+                    <!-- "b'e'd'e'": the second letter is printed as e (checked at 600 dpi), where c' is expected. Kept as printed. -->
+                    The complex consists of all lines dependent on <m>a</m> and the congruence <m>b'e'd'e'</m>.
+                    If this congruence is degenerate, it consists of all lines dependent on three sides of a triangle <m>cde</m> and a line <m>b</m> not in the plane of the triangle (Theorems <xref ref="ch11-theorem-14" text="global"/>, <xref ref="ch11-theorem-15" text="global"/>).
+                    As <m>b</m> may be any line of a bundle, it may be chosen so as to meet <m>a</m>; <m>c</m> may be chosen so as to meet <m>b</m>, and <m>e</m> may be so chosen as to meet <m>a</m>.
+                    Thus in this case the complex depends on five lines <m>a, b, c, d, e</m> not all coplanar, forming the edges of a simple pentagon.
+                </p>
+                <p>
+                    If the congruence is not degenerate, the four lines <m>b'', c'', d'', e''</m> upon which it depends may (<xref ref="ch11-theorem-15"/>) be chosen so that no two of them intersect, but so that two and only two of them, <m>b''</m> and <m>e''</m>, meet <m>a</m>.
+                    Thus the complex consists of all lines linearly dependent on the two flat pencils <m>ab''</m> and <m>ae''</m> and the two lines <m>c''</m> and <m>d''</m>.
+                    Let <m>b</m> and <m>e</m> be the lines of these pencils (necessarily distinct from each other and from <m>a</m>) which meet <m>c''</m> and <m>d''</m> respectively.
+                    The complex then consists of all lines dependent on the flat pencils <m>ab</m>, <m>bc''</m>, <m>ae</m>, <m>ed''</m>.
+                    <!-- page 320 (PDF 334) -->
+                    Finally, let <m>c</m> and <m>d</m> be two intersecting lines distinct from <m>b</m> and <m>e</m>, which are in the pencils <m>bc''</m> and <m>ed''</m>.
+                    The complex consists of all lines linearly dependent on the flat pencils <m>ab</m>, <m>bc</m>, <m>cd</m>, <m>de</m>, <m>ea</m>.
+                    Not all the vertices of the pentagon <m>abcde</m> can be coplanar, because then all the lines would be in the same degenerate congruence.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Theorem 20. Definition. -->
+        <theorem xml:id="ch11-theorem-20">
+            <title>Definition</title>
+            <statement>
+                <p>
+                    There are two classes of complexes such that all complexes of either class are projectively equivalent.
+                    A complex of one class consists of a line and all lines of space which meet it.
+                    These are called special complexes.
+                    A complex of the other class is called general.
+                    No four vertices of a pentagon which determines it are coplanar.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Given any complex, by the last theorem there is at least one skew pentagon <m>abcde</m> which determines it.
+                    If there is a line <m>l</m> meeting the five edges of this pentagon, this line must meet all lines of the complex, because any line meeting three linearly independent lines of a regulus (degenerate or not) meets all lines of it.
+                    Moreover, if the line <m>l</m> meets <m>a</m> and <m>b</m> as well as <m>c</m> and <m>d</m>, it must either join their two points of intersection or be the line of intersection of their common planes.
+                    If <m>l</m> meets <m>e</m> also, it follows in either case that four of the vertices of the pentagon are coplanar, two of them being on <m>e</m>.
+                    (That all five cannot be coplanar was explained at the end of the last proof.)
+                    Conversely, if four of the five vertices of the skew pentagon are coplanar, two and only two of its edges are not in this plane, and the line of intersection of the plane of the two edges with the plane of the other three meets all five edges.
+                </p>
+                <p>
+                    Hence, <em>if and only if four of the five vertices are coplanar, there exists a line meeting the five lines.</em>
+                    Since any two skew pentagons are projectively equivalent, if no four vertices are coplanar (Theorem 12, Chap. III<!-- XREF: ch3, Theorem 12 -->), any two complexes determined by such pentagons are projectively equivalent.
+                    Two simple pentagons are also equivalent if four vertices, but not five, of each are coplanar, because any simple planar four-point can be transformed by a collineation of space into any other, and then there exists a collineation holding the plane of the second four-point pointwise invariant and transforming any point not on the plane into any other point not on the plane.
+                    Therefore all complexes determined by pentagons of this kind are projectively equivalent.
+                    But these are the only two kinds of skew pentagons.
+                    Hence there are two and only two kinds of complexes.
+                </p>
+                <!-- page 321 (PDF 335) -->
+                <p>
+                    In case four vertices of the pentagon are coplanar, we have seen that there is a line <m>l</m> meeting all its edges.
+                    Since this line was determined as the intersection of the plane of two adjacent edges with the plane of the other three, it contains at least two vertices.
+                    It cannot contain three vertices because then all five would be coplanar.
+                    As one of the two planes meeting on <m>l</m> contains three independent lines, all lines of that plane are lines of the complex.
+                    The line <m>l</m> itself is therefore in the complex as well as the two lines of the other plane.
+                    Hence all lines of both planes are in the complex.
+                    Hence all lines meeting <m>l</m> are in the complex.
+                    But as any regulus three of whose lines meet <m>l</m> has all its lines meeting <m>l</m>, the complex satisfies the requirements stated in the theorem for a special complex.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 114 (page 321, PDF 335) -->
+        <figure xml:id="ch11-figure-114">
+            <caption/>
+            <image source="ch11-figure-114" width="86%">
+                <description>
+                    <p>
+                        Two planes drawn as parallelograms, <m>\pi</m> (lower left) and <m>\rho</m> (upper right), meeting in the line <m>q</m>, which passes through the point <m>R</m>.
+                        A skew pentagon has the vertices <m>P_{12}</m>, <m>P_{23}</m>, <m>P_{34}</m>, <m>P_{45}</m>, <m>P_{51}</m>, and its edges <m>p_1, p_2, p_3, p_4, p_5</m> are drawn as lines through them; the edge <m>p_1</m> passes through <m>R</m>.
+                        Dashed lines show the directrices: <m>a</m> joins <m>R</m> to <m>P_{23}</m>, <m>a'</m> joins <m>P_{12}</m> to <m>P_{34}</m>, <m>b</m> joins <m>R</m> to <m>P_{45}</m>, and <m>b'</m> joins <m>P_{51}</m> to <m>P_{34}</m>.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            A more definite idea of the general complex may be formed as follows.
+            Let <m>p_1p_2p_3p_4p_5</m> (<xref ref="ch11-figure-114"/>) be a simple pentagon upon whose edges all lines of the complex are linearly dependent.
+            Let <m>q</m> be the line of the flat pencil <m>p_3p_4</m> which meets <m>p_1</m>, and let <m>R</m> be the point of intersection of <m>q</m> and <m>p_1</m>.
+            Denote the vertices of the pentagon by <m>P_{12}</m>, <m>P_{23}</m>, <m>P_{34}</m>, <m>P_{45}</m>, <m>P_{51}</m>, the subscripts indicating the edges which meet in a given vertex.
+        </p>
+
+        <p>
+            The four independent lines <m>p_1p_2p_3q</m> determine a congruence of lines all of which are in the complex and whose directrices are <m>a = RP_{23}</m> and <m>a' = P_{12}P_{34}</m>.
+            In like manner, <m>qp_4p_5p_1</m> determine a congruence whose directrices are <m>b = RP_{45}</m> and <m>b' = P_{34}P_{51}</m>.
+            The complex consists of all lines linearly dependent on the lines of these two congruences.
+            The
+            <!-- page 322 (PDF 336) -->
+            directrices of the two congruences intersect at <m>R</m> and <m>P_{34}</m> respectively and determine two planes, <m>ab = \rho</m> and <m>a'b' = \pi</m>, which meet on <m>q</m>.
+        </p>
+
+        <p>
+            Through any point <m>P</m> of space not on <m>\rho</m> or <m>\pi</m> there are two lines <m>l</m>, <m>m</m>, the first meeting <m>a</m> and <m>a'</m>, and the second meeting <m>b</m> and <m>b'</m> (<xref ref="ch11-figure-115"/>).
+            All lines in the flat pencil <m>lm</m> are in the complex by definition.
+            This flat pencil meets <m>\rho</m> and <m>\pi</m> in two perspective ranges of points and thus determines a projectivity between the flat pencil <m>ab</m> and the flat pencil <m>a'b'</m>, in which <m>a</m> and <m>a'</m>, <m>b</m> and <m>b'</m> correspond and <m>q</m> corresponds to itself.
+            The projectivity thus determined between the pencils <m>ab</m> and <m>a'b'</m> is the same for all points <m>P</m>, because <m>a, b, q</m> always correspond to <m>a', b', q'</m>.
+            <em>Hence the complex contains all lines in the flat pencils of lines which meet homologous lines in the projectivity determined by</em>
+            <md>
+                abq \barwedge a'b'q.
+            </md>
+            <em>Denote this set of lines by <m>\mathsf{S}</m>.</em>
+            We have seen that it has the property that all its lines through a point not on <m>\rho</m> or <m>\pi</m> are coplanar.
+            If a point <m>P</m> is on <m>\rho</m> but not on <m>q</m>, the line <m>PR</m> has a corresponding line <m>p'</m> in the pencil <m>a'b'</m> and hence <m>\mathsf{S}</m> contains all lines joining <m>P</m> to points of <m>p'</m>.
+            Similarly, for points on <m>\pi</m> but not on <m>q</m>.
+            By duality every plane not on <m>q</m> contains a flat pencil of lines of <m>\mathsf{S}</m>.
+        </p>
+
+        <!-- Original: Fig. 115 (page 322, PDF 336) -->
+        <figure xml:id="ch11-figure-115">
+            <caption/>
+            <image source="ch11-figure-115" width="83%">
+                <description>
+                    <p>
+                        The two planes <m>\pi</m> (lower left) and <m>\rho</m> (upper right) of <xref ref="ch11-figure-114"/>, drawn as parallelograms meeting in the line <m>q</m> through <m>R</m>, with the point <m>P_{34}</m>.
+                        Dashed lines show <m>a</m> and <m>b</m> through <m>R</m>, and <m>a'</m> and <m>b'</m> through <m>P_{34}</m>.
+                        From a black point <m>P</m> above the planes two lines are drawn: <m>l</m>, which meets <m>a'</m> and <m>a</m>, and <m>m</m>, which meets <m>b'</m> and <m>b</m>; the points where they meet these four lines are marked with small circles.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Each of the flat pencils not on <m>q</m> has one line meeting <m>q</m>.
+            Hence each plane of space not on <m>q</m> contains one and only one line of <m>\mathsf{S}</m> meeting <m>q</m>.
+            Applying this to the planes through <m>P_{34}</m> not containing <m>q</m>, we have that any line through <m>P_{34}</m> and not on <m>\rho</m> is not in the
+            <!-- page 323 (PDF 337) -->
+            set <m>\mathsf{S}</m>.
+            Let <m>l</m> be any such line.
+            All lines of <m>\mathsf{S}</m> in each plane through <m>l</m> form a flat pencil <m>P</m>, and the centers of all these pencils lie on a line <m>l'</m>, because all lines through two points of <m>l</m> form two flat pencils each of which contains a line from each pencil <m>P</m>.
+            Hence the lines of <m>\mathsf{S}</m> meeting <m>l</m> form a congruence whose other directrix <m>l'</m> evidently lies on <m>\rho</m>.
+            The point of intersection of <m>l'</m> with <m>q</m> is the center of a flat pencil of lines of <m>\mathsf{S}</m> all meeting <m>l</m>.
+            Hence all lines of the plane <m>lq</m> form a flat pencil.
+            Since <m>l</m> is any line on <m>P_{34}</m> and not on <m>\pi</m>, this establishes that each plane and, by duality, each point on <m>q</m>, as well as not on <m>q</m>, contains a flat pencil of lines of <m>\mathsf{S}</m>.
+        </p>
+
+        <p>
+            <!-- No period is printed after the S that ends the italic clause. -->
+            We can now prove that <em>the complex contains no lines not in <m>\mathsf{S}</m></em>
+            To do so we have to show that all lines linearly dependent on lines of <m>\mathsf{S}</m> are in <m>\mathsf{S}</m>.
+            If two lines of <m>\mathsf{S}</m> intersect, the flat pencil they determine is by definition in <m>\mathsf{S}</m>.
+            If three lines <m>m_1, m_2, m_3</m> of <m>\mathsf{S}</m> are skew to one another, not more than two of the directrices of the regulus containing them are in <m>\mathsf{S}</m>.
+            For if three directrices were in <m>\mathsf{S}</m>, all the tangent lines at points of these three lines would be in <m>\mathsf{S}</m>, and hence any plane would contain three nonconcurrent lines of <m>\mathsf{S}</m>.
+            Let <m>l</m> be a directrix of the regulus <m>m_1m_2m_3</m>, which is not in <m>\mathsf{S}</m>.
+            By the argument made in the last paragraph all lines of <m>\mathsf{S}</m> meeting <m>l</m> form a congruence.
+            But this congruence contains all lines of the regulus <m>m_1m_2m_3</m>, and hence all lines of this regulus are in <m>\mathsf{S}</m>.
+            Hence the set of lines <m>\mathsf{S}</m> is identical with the complex.
+        </p>
+
+        <!-- Original: Theorem 21 (Sylvester's theorem *) -->
+        <theorem xml:id="ch11-theorem-21">
+            <title>Sylvester's theorem</title>
+            <statement>
+                <p>
+                    <!-- The footnote mark * is printed in the heading, after "Sylvester's theorem"; PreTeXt allows no footnote in a title, so the note is hung here. -->
+                    <!-- Original: footnote * --><fn>Cf. <pubtitle>Comptes Rendus</pubtitle>, Vol. LII (1861), p. 741.</fn>If two projective flat pencils with different centers and planes have a line <m>q</m> in common which is self-corresponding, all lines meeting homologous pairs of lines in these two pencils are in the same linear complex.
+                    This complex consists of these lines together with a parabolic congruence whose directrix is <m>q</m>.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    This has all been proved in the paragraphs above, with the exception of the statement that <m>q</m> and the lines meeting <m>q</m> form a linear congruence.
+                    Take three skew lines of the complex meeting <m>q</m>; they determine with <m>q</m> a congruence <m>\mathsf{C}</m> all of whose lines are in the complex.
+                    There cannot be any other lines of the complex meeting <m>q</m>, because there would be dependent on such lines and on the congruence <m>\mathsf{C}</m> all lines meeting <m>q</m>, and hence all lines meeting <m>q</m> would be in the given complex, contrary to what has been proved above.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- page 324 (PDF 338) -->
+        <p>
+            Another theorem proved in the discussion above is:
+        </p>
+
+        <!-- Original: Theorem 22. Definition of Null System. -->
+        <theorem xml:id="ch11-theorem-22">
+            <title>Definition of null system</title>
+            <statement>
+                <p>
+                    All the lines of a linear complex which pass through a point <m>P</m> lie in a plane <m>\pi</m>, and all the lines which lie in a plane <m>\pi</m> pass through a point <m>P</m>.
+                    In case of a special complex, exception must be made of the points and planes on the directrix.
+                    The point <m>P</m> is called the null point of the plane <m>\pi</m> and <m>\pi</m> is called the null plane of <m>P</m> with regard to the complex.
+                    The correspondence between the points and planes of space thus established is called a null system or null polarity.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Another direct consequence, remembering that there are only two kinds of complexes, is the following:
+        </p>
+
+        <!-- Original: Theorem 23 -->
+        <theorem xml:id="ch11-theorem-23">
+            <statement>
+                <p>
+                    Any five linearly independent lines are in one and only one complex.
+                    If the edges of a simple pentagon are in a given complex, the pentagon is skew and its edges linearly independent.
+                    If the complex is general, no four vertices of a simple pentagon of its lines are coplanar.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Theorem 24 -->
+        <theorem xml:id="ch11-theorem-24">
+            <statement>
+                <p>
+                    Any set of lines, <m>\mathsf{K}</m>, in space such that the lines of the set on each point of space constitute a flat pencil is a linear complex.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    (<em>a</em>) If two lines of the set <m>\mathsf{K}</m> intersect, the set contains all lines linearly dependent on them, by definition.
+                </p>
+                <p>
+                    (<em>b</em>) Consider any line <m>a</m> not in the given set <m>\mathsf{K}</m>.
+                    Two points <m>A, B</m> on <m>a</m> have flat pencils of lines of <m>\mathsf{K}</m> on different planes; for if the planes coincided, every line of the plane would, by (<em>a</em>), be a line of <m>\mathsf{K}</m>.
+                    Hence the lines of <m>\mathsf{K}</m> through <m>A</m> and <m>B</m> all meet a line <m>a'</m> skew to <m>a</m>.
+                    From this it follows that all the lines of the congruence whose directrices are <m>a, a'</m> are in <m>\mathsf{K}</m>.
+                    Similarly, if <m>b</m> is any other line not in <m>\mathsf{K}</m> but meeting <m>a</m>, all lines of <m>\mathsf{K}</m> which meet <m>b</m> also meet another line <m>b'</m>.
+                    Moreover, since any line meeting <m>a</m>, <m>b</m>, and <m>b'</m> is in <m>\mathsf{K}</m> and hence also meets <m>a'</m>, the four lines <m>a, a', b, b'</m> lie on a degenerate regulus consisting of the flat pencils <m>ab</m> and <m>a'b'</m> (<xref ref="ch11-theorem-13"/>).
+                    Let <m>q</m> (<xref ref="ch11-figure-115"/>) be the common line of the pencils <m>ab</m> and <m>a'b'</m>.
+                    Through any point of space not on one of the planes <m>ab</m> and <m>a'b'</m> there are three coplanar lines of <m>\mathsf{K}</m> which meet <m>q</m> and the pairs <m>aa'</m> and <m>bb'</m>.
+                    Hence <m>\mathsf{K}</m> consists of lines meeting homologous lines in the projectivity
+                    <md>
+                        qab \barwedge qa'b',
+                    </md>
+                    and therefore is a complex by <xref ref="ch11-theorem-21"/>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- page 325 (PDF 339) -->
+        <!-- Original: Corollary (of Theorem 24) -->
+        <corollary xml:id="ch11-corollary-24">
+            <statement>
+                <p>
+                    Any (1, 1) correspondence between the points and the planes of space such that each point lies on its corresponding plane is a null system.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Theorem 25 (a speck like a comma is printed between "Theorem" and "25") -->
+        <theorem xml:id="ch11-theorem-25">
+            <statement>
+                <p>
+                    Two linear complexes have in common a linear congruence.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    At any point of space the two flat pencils belonging to the two complexes have a line in common.
+                    Obviously, then, there are three linearly independent lines <m>l_1, l_2, l_3</m> common to the complexes.
+                    All lines in the regulus <m>l_1l_2l_3</m> are, by definition, in each complex.
+                    But as there are points or planes of space not on the regulus, there is a line <m>l_4</m> common to the two complexes and not belonging to this regulus.
+                    All lines linearly dependent on <m>l_1, l_2, l_3, l_4</m> are, by definition, common to the complexes and form a congruence.
+                    No further line could be common or, by <xref ref="ch11-theorem-23"/>, the two complexes would be identical.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Corollary 1 (of Theorem 25) -->
+        <corollary xml:id="ch11-corollary-25-1">
+            <statement>
+                <p>
+                    The lines of a complex meeting a line <m>l</m> not in the complex form a hyperbolic congruence.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    The line is the directrix of a special complex which, by the theorem, has a congruence in common with the given complex.
+                    The common congruence cannot be parabolic because the lines of the first complex in a plane on <m>l</m> form a flat pencil whose center is not on <m>l</m>, since <m>l</m> is not in the complex.
+                </p>
+            </proof>
+        </corollary>
+
+        <!-- Original: Corollary 2 (of Theorem 25) -->
+        <corollary xml:id="ch11-corollary-25-2">
+            <statement>
+                <p>
+                    The lines of a complex meeting a line <m>l</m> of the complex form a parabolic congruence.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    The centers of all pencils of lines in this congruence must be on <m>l</m> because <m>l</m> is itself a line of each pencil.
+                </p>
+            </proof>
+        </corollary>
+
+        <!-- Original: unnumbered Definition, page 325 (PDF 339) -->
+        <definition xml:id="ch11-definition-polar-null-system">
+            <statement>
+                <p>
+                    A line <m>l</m> is a <em>polar</em> to a line <m>l'</m> with regard to a complex or null system, if and only if <m>l</m> and <m>l'</m> are directrices of a congruence of lines of the complex.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: Corollary 3 (of Theorem 25) -->
+        <corollary xml:id="ch11-corollary-25-3">
+            <statement>
+                <p>
+                    If <m>l</m> is polar to <m>l'</m>, <m>l'</m> is polar to <m>l</m>.
+                    A line is polar to itself, if and only if it is a line of the complex.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Theorem 26 -->
+        <theorem xml:id="ch11-theorem-26">
+            <statement>
+                <p>
+                    A null system is a projective correspondence between the points and planes of space.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    The points on a line <m>l</m> correspond to the planes on a line <m>l'</m> by Corollaries <xref ref="ch11-corollary-25-1" text="global"/> and <xref ref="ch11-corollary-25-2" text="global"/> of the last theorem.
+                    If <m>l</m> and <m>l'</m> are distinct, the correspondence between the points of <m>l</m> and planes of <m>l'</m> is a perspectivity.
+                    If <m>l = l'</m>, the correspondence is projective by the corollary of <xref ref="ch11-theorem-14"/>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- page 326 (PDF 340) -->
+        <exercises xml:id="ch11-exercises-108">
+            <title>Exercises</title>
+
+            <exercise xml:id="ch11-exercise-108-1">
+                <statement>
+                    <p>
+                        If a point <m>P</m> is on a plane <m>\rho</m>, the null plane <m>\pi</m> of <m>P</m> is on the null point <m>R</m> of <m>\rho</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-108-2">
+                <statement>
+                    <p>
+                        Two pairs of lines polar with regard to the same null system are always in the same regulus (degenerate, if a line of one pair meets a line of the other pair).
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-108-3">
+                <statement>
+                    <p>
+                        If a line <m>l</m> meets a line <m>m</m>, the polar of <m>l</m> meets the polar of <m>m</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-108-4">
+                <statement>
+                    <p>
+                        Pairs of lines of the regulus in <xref ref="ch11-exercise-108-2"/> which are polar with regard to the complex are met by any directrix of the regulus in pairs of points of an involution.
+                        Thus the complex determines an involution among the lines of the regulus.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-108-5">
+                <statement>
+                    <p>
+                        Conversely (Theorem of Chasles), the lines meeting conjugate pairs of lines in an involution on a regulus are in the same complex.
+                        Show that <xref ref="ch11-theorem-21"/> is a special case of this.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-108-6">
+                <statement>
+                    <p>
+                        Find the lines common to a linear complex and a regulus not in the complex.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-108-7">
+                <statement>
+                    <p>
+                        Three skew lines <m>k, l, m</m> determine one and only one complex containing <m>k</m> and having <m>l</m> and <m>m</m> as polars of each other.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-108-8">
+                <statement>
+                    <p>
+                        If the number of points on a line is <m>n + 1</m>, how many reguli, how many congruences, how many complexes are there in space?
+                        How many lines are there in each kind of regulus, congruence, complex?
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-108-9">
+                <statement>
+                    <p>
+                        Given any general complex and any tetrahedron whose faces are not null planes to its vertices.
+                        The null planes of the vertices constitute a second tetrahedron whose vertices lie on the planes of the first tetrahedron.
+                        The two tetrahedra are mutually inscribed and circumscribed each to the other<!-- Original: footnote * --><fn>This configuration was discovered by Möbius, <pubtitle>Journal für Mathematik</pubtitle>, Vol. III (1828), p. 273. Two tetrahedra in this relation are known as <em>Möbius tetrahedra</em>.</fn> (cf. Ex. 6, p. 105<!-- XREF: page 105 (PDF 119), Ex. 6, in ch4 -->).
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-108-10">
+                <statement>
+                    <p>
+                        A null system is fully determined by associating with the three vertices of a triangle three planes through these vertices and having their one common point in the plane of the triangle but not on one of its sides.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-108-11">
+                <statement>
+                    <p>
+                        A tetrahedron is self-polar with regard to a null system if two opposite edges are polar.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-108-12">
+                <statement>
+                    <p>
+                        Every line of the complex determined by a pair of Möbius tetrahedra meets their faces and projects their vertices in projective throws of points and planes.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-108-13">
+                <statement>
+                    <p>
+                        If a tetrahedron <m>T</m> is inscribed and circumscribed to <m>T_1</m> and also to <m>T_2</m>, the lines joining corresponding vertices of <m>T_1</m> and <m>T_2</m> and the lines of intersection of their corresponding planes are all in the same complex.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-108-14">
+                <statement>
+                    <p>
+                        A null system is determined by the condition that two pairs of lines of a regulus shall be polar.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-108-15">
+                <statement>
+                    <p>
+                        A linear complex is self-polar with regard to a regulus all of whose lines are in the complex.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-108-16">
+                <statement>
+                    <p>
+                        The lines from which two projective pencils of points on skew lines are projected by involutions of planes are all in the same complex.
+                        Dualize.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 109 -->
+    <!-- page 327 (PDF 341) -->
+    <section xml:id="ch11-sec-109">
+        <title>The Plücker line coördinates</title>
+
+        <p>
+            Two points whose coördinates are
+            <md>
+                <mrow>(x_1, x_2, x_3, x_4)</mrow>
+                <mrow>(y_1, y_2, y_3, y_4)</mrow>
+            </md>
+            determine a line <m>l</m>.
+            The coördinates of the two points determine six numbers
+            <md>
+                <mrow>p_{12} = \begin{vmatrix} x_1 \amp x_2 \\ y_1 \amp y_2 \end{vmatrix}, \quad p_{13} = \begin{vmatrix} x_1 \amp x_3 \\ y_1 \amp y_3 \end{vmatrix}, \quad p_{14} = \begin{vmatrix} x_1 \amp x_4 \\ y_1 \amp y_4 \end{vmatrix},</mrow>
+                <mrow>p_{34} = \begin{vmatrix} x_3 \amp x_4 \\ y_3 \amp y_4 \end{vmatrix}, \quad p_{42} = \begin{vmatrix} x_4 \amp x_2 \\ y_4 \amp y_2 \end{vmatrix}, \quad p_{23} = \begin{vmatrix} x_2 \amp x_3 \\ y_2 \amp y_3 \end{vmatrix},</mrow>
+            </md>
+            which are known as the <em>Plücker coördinates of the line</em>.
+            Since the coördinates of the two points are homogeneous, the ratios only of the numbers <m>p_{ij}</m> are determined.
+            Any other two points of the line determine the same set of line coördinates, since the ratios of the <m>p_{ij}</m>'s are evidently unchanged if <m>(x_1, x_2, x_3, x_4)</m> is replaced by <m>(x_1 + \lambda y_1, x_2 + \lambda y_2, x_3 + \lambda y_3, x_4 + \lambda y_4)</m>.
+            The six numbers satisfy the equation<!-- Original: footnote * --><fn>Notice that in Equation <xref ref="ch11-eq-109-1" text="custom">(1)</xref> the number of inversions in the four subscripts of any term is always even.</fn>
+            <!-- Original: (1) -->
+            <md xml:id="ch11-eq-109-1">
+                p_{12}p_{34} + p_{13}p_{42} + p_{14}p_{23} = 0. \tag{1}
+            </md>
+            This is evident on expanding in terms of two-rowed minors the identity
+            <md>
+                \begin{vmatrix} x_1 \amp x_2 \amp x_3 \amp x_4 \\ y_1 \amp y_2 \amp y_3 \amp y_4 \\ x_1 \amp x_2 \amp x_3 \amp x_4 \\ y_1 \amp y_2 \amp y_3 \amp y_4 \end{vmatrix} \equiv 0.
+            </md>
+        </p>
+
+        <p>
+            Conversely, if any six numbers, <m>p_{ij}</m>, are given which satisfy Equation <xref ref="ch11-eq-109-1" text="custom">(1)</xref>, then two points <m>P = (x_1, x_2, x_3, 0)</m>, <m>Q = (y_1, 0, y_3, y_4)</m> can be determined such that the numbers <m>p_{ij}</m> are the coördinates of the line <m>PQ</m>.
+            To do this it is simply necessary to solve the equations
+            <md>
+                <mrow>-x_2y_1 \amp = p_{12}, \amp x_3y_4 \amp = p_{34},</mrow>
+                <mrow>x_1y_3 - x_3y_1 \amp = p_{13}, \amp -x_2y_4 \amp = p_{42},</mrow>
+                <mrow>x_1y_4 \amp = p_{14}, \amp x_2y_3 \amp = p_{23},</mrow>
+            </md>
+            which are easily seen to be consistent if and only if
+            <md>
+                p_{12}p_{34} + p_{13}p_{42} + p_{14}p_{23} = 0.
+            </md>
+            Hence we have
+        </p>
+
+        <!-- Original: Theorem 27 -->
+        <theorem xml:id="ch11-theorem-27">
+            <statement>
+                <p>
+                    Every line of space determines and is determined by the ratios of six numbers <m>p_{12}, p_{13}, p_{14}, p_{34}, p_{42}, p_{23}</m> subject to the
+                    <!-- page 328 (PDF 342) -->
+                    condition <m>p_{12}p_{34} + p_{13}p_{42} + p_{14}p_{23} = 0</m>, such that if <m>(x_1, x_2, x_3, x_4)</m> and <m>(y_1, y_2, y_3, y_4)</m> are any two points on the line,
+                    <md>
+                        <mrow>p_{12} = \begin{vmatrix} x_1 \amp x_2 \\ y_1 \amp y_2 \end{vmatrix}, \quad p_{13} = \begin{vmatrix} x_1 \amp x_3 \\ y_1 \amp y_3 \end{vmatrix}, \quad p_{14} = \begin{vmatrix} x_1 \amp x_4 \\ y_1 \amp y_4 \end{vmatrix},</mrow>
+                        <mrow>p_{34} = \begin{vmatrix} x_3 \amp x_4 \\ y_3 \amp y_4 \end{vmatrix}, \quad p_{42} = -\begin{vmatrix} x_2 \amp x_4 \\ y_2 \amp y_4 \end{vmatrix}, \quad p_{23} = \begin{vmatrix} x_2 \amp x_3 \\ y_2 \amp y_3 \end{vmatrix}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Corollary (of Theorem 27) -->
+        <corollary xml:id="ch11-corollary-27">
+            <statement>
+                <p>
+                    Four independent coördinates determine a line.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            In precisely similar manner two planes <m>(u_1, u_2, u_3, u_4)</m> and <m>(v_1, v_2, v_3, v_4)</m> determine six numbers such that
+            <md>
+                <!-- In q14 the subscript of the lower left v is a broken blot; v_1 is supplied, as the pattern of the other determinants requires. UNREADABLE: PDF page 342, subscript of v in q_{14} -->
+                <mrow>q_{12} = \begin{vmatrix} u_1 \amp u_2 \\ v_1 \amp v_2 \end{vmatrix}, \quad q_{13} = \begin{vmatrix} u_1 \amp u_3 \\ v_1 \amp v_3 \end{vmatrix}, \quad q_{14} = \begin{vmatrix} u_1 \amp u_4 \\ v_1 \amp v_4 \end{vmatrix},</mrow>
+                <mrow>q_{34} = \begin{vmatrix} u_3 \amp u_4 \\ v_3 \amp v_4 \end{vmatrix}, \quad q_{42} = \begin{vmatrix} u_4 \amp u_2 \\ v_4 \amp v_2 \end{vmatrix}, \quad q_{23} = \begin{vmatrix} u_2 \amp u_3 \\ v_2 \amp v_3 \end{vmatrix}.</mrow>
+            </md>
+            The quantities <m>q_{ij}</m> satisfy a theorem dual to the one just proved for the <m>p_{ij}</m>'s.
+        </p>
+
+        <!-- Original: Theorem 28 -->
+        <theorem xml:id="ch11-theorem-28">
+            <statement>
+                <p>
+                    The <m>p</m> and <m>q</m> coördinates of a line are connected by the equations <m>p_{12} : p_{13} : p_{14} : p_{34} : p_{42} : p_{23} = q_{34} : q_{42} : q_{23} : q_{12} : q_{13} : q_{14}</m>.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    <!-- The separator after y_1 in the second point is printed like a semicolon, a worn comma. -->
+                    Let the <m>p</m> coördinates be determined by the two points <m>(x_1, x_2, x_3, x_4)</m>, <m>(y_1, y_2, y_3, y_4)</m>, and the <m>q</m> coördinates by the two planes <m>(u_1, u_2, u_3, u_4)</m>, <m>(v_1, v_2, v_3, v_4)</m>.
+                    These coördinates satisfy the four equations
+                    <md>
+                        <mrow>u_1x_1 + u_2x_2 + u_3x_3 + u_4x_4 \amp = 0,</mrow>
+                        <mrow>v_1x_1 + v_2x_2 + v_3x_3 + v_4x_4 \amp = 0,</mrow>
+                        <mrow>u_1y_1 + u_2y_2 + u_3y_3 + u_4y_4 \amp = 0,</mrow>
+                        <mrow>v_1y_1 + v_2y_2 + v_3y_3 + v_4y_4 \amp = 0.</mrow>
+                    </md>
+                    Multiplying the first equation by <m>-v_1</m> and the second by <m>u_1</m> and adding we obtain
+                    <md>
+                        q_{12}x_2 + q_{13}x_3 + q_{14}x_4 = 0.
+                    </md>
+                    In like manner, from the third and fourth equations we obtain
+                    <md>
+                        q_{12}y_2 + q_{13}y_3 + q_{14}y_4 = 0.
+                    </md>
+                    Combining the last two equations similarly, we obtain
+                    <md>
+                        <mrow>\amp q_{13}p_{23} - q_{14}p_{42} = 0,</mrow>
+                        <mrow>\text{or,} \amp \qquad \frac{q_{13}}{q_{14}} = \frac{p_{42}}{p_{23}}.</mrow>
+                    </md>
+                    By similar combinations of the first four equations we find
+                    <md>
+                        p_{12} : p_{13} : p_{14} : p_{34} : p_{42} : p_{23} = q_{34} : q_{42} : q_{23} : q_{12} : q_{13} : q_{14}.
+                    </md>
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- page 329 (PDF 343) -->
+        <exercises xml:id="ch11-exercises-109">
+            <title>Exercise</title>
+
+            <exercise xml:id="ch11-exercise-109-1">
+                <statement>
+                    <p>
+                        Given the tetrahedron of reference, the point <m>(1, 1, 1, 1)</m>, and a line <m>l</m>, determine six sets of four points each, whose cross ratios are the coördinates of <m>l</m>.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 110 -->
+    <section xml:id="ch11-sec-110">
+        <title>Linear families of lines</title>
+
+        <!-- Original: Theorem 29, run in after the heading of § 110 -->
+        <theorem xml:id="ch11-theorem-29">
+            <statement>
+                <p>
+                    The necessary and sufficient condition that two lines <m>p</m> and <m>p'</m> intersect, and hence are coplanar, is
+                    <md>
+                        p_{12}p'_{34} + p_{13}p'_{42} + p_{14}p'_{23} + p_{34}p'_{12} + p_{42}p'_{13} + p_{23}p'_{14} = 0,
+                    </md>
+                    where <m>p_{ij}</m> are the coördinates of <m>p</m> and <m>p'_{ij}</m> of <m>p'</m>.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    If the first line contains two points <m>x</m> and <m>y</m>, and the second two points <m>x'</m> and <m>y'</m>, the lines will intersect if and only if these four points are coplanar; that is to say, if and only if
+                    <md>
+                        0 = \begin{vmatrix} x_1 \amp x_2 \amp x_3 \amp x_4 \\ y_1 \amp y_2 \amp y_3 \amp y_4 \\ x'_1 \amp x'_2 \amp x'_3 \amp x'_4 \\ y'_1 \amp y'_2 \amp y'_3 \amp y'_4 \end{vmatrix} = p_{12}p'_{34} + p_{13}p'_{42} + p_{14}p'_{23} + p_{34}p'_{12} + p_{42}p'_{13} + p_{23}p'_{14}.
+                    </md>
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Theorem 30 -->
+        <theorem xml:id="ch11-theorem-30">
+            <statement>
+                <p>
+                    A flat pencil of lines consists of the lines whose coördinates are <m>\lambda p_{ij} + \mu p'_{ij}</m>, if <m>p</m> and <m>p'</m> are two lines of the pencil.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    The lines <m>p</m> and <m>p'</m> intersect in a point <m>A</m> and are perspective with a range of points <m>\lambda C + \mu D</m>.
+                    Hence their coördinates may be written
+                    <md>
+                        \begin{vmatrix} a_1 \amp a_2 \\ \lambda c_1 + \mu d_1 \amp \lambda c_2 + \mu d_2 \end{vmatrix}, \text{ etc.,}
+                    </md>
+                    which may be expanded in the form
+                    <md>
+                        \lambda \begin{vmatrix} a_1 \amp a_2 \\ c_1 \amp c_2 \end{vmatrix} + \mu \begin{vmatrix} a_1 \amp a_2 \\ d_1 \amp d_2 \end{vmatrix} = \lambda p_{12} + \mu p'_{12}, \text{ etc.}
+                    </md>
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Theorem 31 -->
+        <theorem xml:id="ch11-theorem-31">
+            <statement>
+                <p>
+                    The lines whose coördinates satisfy one linear equation
+                    <!-- Original: (1) -->
+                    <md xml:id="ch11-eq-110-1">
+                        a_{12}p_{12} + a_{13}p_{13} + a_{14}p_{14} + a_{34}p_{34} + a_{42}p_{42} + a_{23}p_{23} = 0 \tag{1}
+                    </md>
+                    form a linear complex.
+                    Those whose coördinates satisfy two independent linear equations form a linear congruence, and those satisfying three independent linear equations form a regulus.
+                    Four independent linear equations are satisfied by two (distinct or coincident) lines, which may be improper.
+                </p>
+            </statement>
+            <proof>
+                <!-- page 330 (PDF 344) -->
+                <p>
+                    If <m>(b_1, b_2, b_3, b_4)</m> is any point of space, the points <m>(x_1, x_2, x_3, x_4)</m> which lie on lines through <m>b_1, b_2, b_3, b_4</m> satisfying <xref ref="ch11-eq-110-1" text="custom">(1)</xref> must satisfy
+                    <md>
+                        a_{12}\begin{vmatrix} b_1 \amp b_2 \\ x_1 \amp x_2 \end{vmatrix} + a_{13}\begin{vmatrix} b_1 \amp b_3 \\ x_1 \amp x_3 \end{vmatrix} + a_{14}\begin{vmatrix} b_1 \amp b_4 \\ x_1 \amp x_4 \end{vmatrix} + a_{34}\begin{vmatrix} b_3 \amp b_4 \\ x_3 \amp x_4 \end{vmatrix} + a_{42}\begin{vmatrix} b_4 \amp b_2 \\ x_4 \amp x_2 \end{vmatrix} + a_{23}\begin{vmatrix} b_2 \amp b_3 \\ x_2 \amp x_3 \end{vmatrix} = 0,
+                    </md>
+                    or
+                    <!-- Original: (2) -->
+                    <md xml:id="ch11-eq-110-2">
+                        \begin{aligned} \amp (a_{12}b_2 + a_{13}b_3 + a_{14}b_4)x_1 + (-a_{12}b_1 + a_{23}b_3 - a_{42}b_4)x_2 \\ \amp \quad + (-a_{13}b_1 - a_{23}b_2 + a_{34}b_4)x_3 + (-a_{14}b_1 + a_{42}b_2 - a_{34}b_3)x_4 = 0, \end{aligned} \tag{2}
+                    </md>
+                    which is the equation of a plane.
+                    Hence the family of lines represented by <xref ref="ch11-eq-110-1" text="custom">(1)</xref> has a flat pencil of lines at every point of space, and so, by <xref ref="ch11-theorem-24"/>, is a linear complex.
+                </p>
+                <p>
+                    Since two complexes have a congruence of common lines, two linear equations determine a congruence.
+                    Since a congruence and a complex have a regulus in common, three linear equations determine a regulus.
+                </p>
+                <p>
+                    If the four equations
+                    <md>
+                        <mrow>a'_{12}p_{12} + a'_{13}p_{13} + a'_{14}p_{14} + a'_{34}p_{34} + a'_{42}p_{42} + a'_{23}p_{23} \amp = 0,</mrow>
+                        <mrow>a''_{12}p_{12} + a''_{13}p_{13} + a''_{14}p_{14} + a''_{34}p_{34} + a''_{42}p_{42} + a''_{23}p_{23} \amp = 0,</mrow>
+                        <mrow>a'''_{12}p_{12} + a'''_{13}p_{13} + a'''_{14}p_{14} + a'''_{34}p_{34} + a'''_{42}p_{42} + a'''_{23}p_{23} \amp = 0,</mrow>
+                        <mrow>a^{\mathrm{IV}}_{12}p_{12} + a^{\mathrm{IV}}_{13}p_{13} + a^{\mathrm{IV}}_{14}p_{14} + a^{\mathrm{IV}}_{34}p_{34} + a^{\mathrm{IV}}_{42}p_{42} + a^{\mathrm{IV}}_{23}p_{23} \amp = 0,</mrow>
+                    </md>
+                    are independent, one of the four-rowed determinants of their coefficients is different from zero, and the equations have solutions of the form<!-- Original: footnote * --><fn>Cf. Bocher, <pubtitle>Introduction to Higher Algebra</pubtitle>, Chap. IV.</fn>
+                    <md>
+                        p_{12} = \lambda p'_{12} + \mu p''_{12}, \quad p_{13} = \lambda p'_{13} + \mu p''_{13}, \cdots.
+                    </md>
+                    If one of these solutions is to represent the coördinates of a line, it must satisfy the condition
+                    <md>
+                        p_{12}p_{34} + p_{13}p_{42} + p_{14}p_{23} = 0,
+                    </md>
+                    which gives a quadratic equation to determine <m>\lambda/\mu</m>.
+                    Hence, by Proposition <m>\mathrm{K}_2</m><!-- XREF: ch9-sec-85, Proposition K_2 -->, there are two (proper, improper, or coincident) lines whose coördinates satisfy four linear equations.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Corollary 1 (of Theorem 31) -->
+        <corollary xml:id="ch11-corollary-31-1">
+            <statement>
+                <p>
+                    The lines of a regulus are of the form
+                    <md>
+                        p_i = \lambda_1 p'_i + \lambda_2 p''_i + \lambda_3 p'''_i
+                    </md>
+                    where <m>p', p'', p'''</m> are lines of the regulus.
+                    In like manner, the lines of a congruence are of the form
+                    <md>
+                        p_i = \lambda_1 p'_i + \lambda_2 p''_i + \lambda_3 p'''_i + \lambda_4 p^{\mathrm{IV}}_i,
+                    </md>
+                    <!-- page 331 (PDF 345) -->
+                    and of a complex of the form
+                    <md>
+                        p_i = \lambda_1 p'_i + \lambda_2 p''_i + \lambda_3 p'''_i + \lambda_4 p^{\mathrm{IV}}_i + \lambda_5 p^{\mathrm{V}}_i.
+                    </md>
+                    All of these formulas must be taken in connection with
+                    <md>
+                        p_{12}p_{34} + p_{13}p_{42} + p_{14}p_{23} = 0.
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 2 (of Theorem 31) -->
+        <corollary xml:id="ch11-corollary-31-2">
+            <statement>
+                <p>
+                    As a transformation from points to planes the null system determined by the complex whose equation is
+                    <md>
+                        a_{12}p_{12} + a_{13}p_{13} + a_{14}p_{14} + a_{34}p_{34} - a_{24}p_{42} + a_{23}p_{23} = 0
+                    </md>
+                    is
+                    <md>
+                        <mrow>u_1 \amp = 0 + a_{12}x_2 + a_{13}x_3 + a_{14}x_4,</mrow>
+                        <mrow>u_2 \amp = -a_{12}x_1 + 0 + a_{23}x_3 + a_{24}x_4,</mrow>
+                        <mrow>u_3 \amp = -a_{13}x_1 - a_{23}x_2 + 0 + a_{34}x_4,</mrow>
+                        <mrow>u_4 \amp = -a_{14}x_1 - a_{24}x_2 - a_{34}x_3 + 0.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            The first of these corollaries simply states the form of the solutions of systems of homogeneous linear equations in six variables.
+            The second corollary is obtained by inspection of Equation <xref ref="ch11-eq-110-2" text="custom">(2)</xref> the coefficients of which are the coördinates of the null plane of the point <m>(b_1, b_2, b_3, b_4)</m>.
+        </p>
+
+        <!-- Printed in small type. -->
+        <p>
+            <xref ref="ch11-corollary-31-1"/> shows that the geometric definition of linear dependence of lines given in this chapter corresponds to the conventional analytic conception of linear dependence.
+        </p>
+    </section>
+
+    <!-- Original: § 111 -->
+    <section xml:id="ch11-sec-111">
+        <title>Interpretation of line coördinates as point coördinates in <m>\mathsf{S}_5</m></title>
+
+        <p>
+            It may be shown without difficulty that the method of introducing homogeneous coördinates in Chap. VII<!-- XREF: ch7 --> is extensible to space of any number of dimensions (cf. Chap. I, § 12<!-- XREF: ch1, § 12 -->).
+            Therefore the set of all sets of six numbers
+            <md>
+                (p_{12}, p_{13}, p_{14}, p_{34}, p_{42}, p_{23})
+            </md>
+            can be regarded as homogeneous point coördinates in a space of five dimensions, <m>\mathsf{S}_5</m>.
+            Since the coördinates of a line in <m>\mathsf{S}_3</m> satisfy the quadratic condition
+            <!-- Original: (1) -->
+            <md xml:id="ch11-eq-111-1">
+                p_{12}p_{34} + p_{13}p_{42} + p_{14}p_{23} = 0, \tag{1}
+            </md>
+            they may be regarded as forming the points of a quadratic locus or spread,<!-- Original: footnote * --><fn>This is a generalization of a conic section.</fn> <m>\mathsf{L}_4^2</m>, in <m>\mathsf{S}_5</m>.
+            The lines of a linear complex correspond to the points of intersection with this spread of an <m>\mathsf{S}_4</m> that is determined by one linear equation.
+            The lines of a congruence correspond, therefore, to the intersection with <m>\mathsf{L}_4^2</m> of an <m>\mathsf{S}_3</m>, the lines of a regulus to the
+            <!-- page 332 (PDF 346) -->
+            intersection with <m>\mathsf{L}_4^2</m> of an <m>\mathsf{S}_2</m>, and any pair of lines to the intersection with <m>\mathsf{L}_4^2</m> of an <m>\mathsf{S}_1</m>.
+        </p>
+
+        <p>
+            Any point <m>(p'_{12}, p'_{13}, p'_{14}, p'_{34}, p'_{42}, p'_{23})</m> of <m>\mathsf{S}_5</m> has as its polar<!-- Original: footnote * --><fn>Equation <xref ref="ch11-eq-111-2" text="custom">(2)</xref> may be taken as the definition of a <em>polar</em> <m>\mathsf{S}_4</m> of a point with regard to <m>\mathsf{L}_4^2</m>. Two points are <em>conjugate with regard to</em> <m>\mathsf{L}_4^2</m> if the polar <m>\mathsf{S}_4</m> of one contains the other. The polar <m>\mathsf{S}_4</m>'s of the points of an <m>\mathsf{S}_i</m> <m>(i = 1, 2, 3, 4)</m> all have an <m>\mathsf{S}_{4-i}</m> in common which is called the <em>polar</em> <m>\mathsf{S}_{4-i}</m> of the <m>\mathsf{S}_i</m>. These and other obvious generalizations of the polar theory of a conic or a regulus we take for granted without further proof.</fn> <m>\mathsf{S}_4</m>, with regard to <m>\mathsf{L}_4^2</m>,
+            <!-- Original: (2) -->
+            <md xml:id="ch11-eq-111-2">
+                p'_{34}p_{12} + p'_{42}p_{13} + p'_{23}p_{14} + p'_{12}p_{34} + p'_{13}p_{42} + p'_{14}p_{23} = 0, \tag{2}
+            </md>
+            which is the equation of a linear complex in the original <m>\mathsf{S}_3</m>.
+            <em>Hence any point in <m>\mathsf{S}_5</m> can be thought of as representing the complex of lines represented by the points of <m>\mathsf{S}_5</m> in which its polar <m>\mathsf{S}_4</m> meets <m>\mathsf{L}_4^2</m>.</em>
+        </p>
+
+        <p>
+            Since a line is represented by a point on <m>\mathsf{L}_4^2</m>, a special complex is represented by a point on <m>\mathsf{L}_4^2</m>, and all the lines of the special complex by the points in which a tangent <m>\mathsf{S}_4</m> meets <m>\mathsf{L}_4^2</m>.
+        </p>
+
+        <p>
+            The points of a line, <m>a + \lambda b</m>, in <m>\mathsf{S}_5</m> represent a set of complexes whose equations are
+            <!-- Original: (3) -->
+            <md xml:id="ch11-eq-111-3">
+                (a_{34} + \lambda b_{34})p_{12} + (a_{42} + \lambda b_{42})p_{13} + \cdots = 0, \tag{3}
+            </md>
+            and all these complexes have in common the congruence common to the complexes <m>a</m> and <m>b</m>.
+            Their congruence, of course, consists of the lines of the original <m>\mathsf{S}_3</m> represented by the points in which <m>\mathsf{L}_4^2</m> is met by the polar <m>\mathsf{S}_3</m> of the line <m>a + \lambda b</m>.
+        </p>
+
+        <p>
+            A system of complexes, <m>a + \lambda b</m>, is called a <em>pencil of complexes</em>, and their common congruence is called its <em>base</em> or <em>basal congruence</em>.
+            It evidently has the property that the null planes of any point with regard to the complexes of the pencil form an axial pencil whose axis is a line of the basal congruence.
+            Dually, the null points of any plane with regard to the complexes of the pencil form a range of points on a line of the basal congruence.
+        </p>
+
+        <p>
+            The cross ratio of four complexes of a pencil may be defined as the cross ratio of their representative points in <m>\mathsf{S}_5</m>.
+            From the form of Equation <xref ref="ch11-eq-111-3" text="custom">(3)</xref> this is evidently the cross ratio of the four null planes of any point with regard to the four complexes.
+        </p>
+
+        <p>
+            A pencil of complexes evidently contains the special complexes whose directrices are the directrices of the basal congruence.
+            Hence
+            <!-- page 333 (PDF 347) -->
+            there are two improper, two proper, one, or a flat pencil of lines which are the directrices of special complexes of the pencil.
+            These cases arise as the representative line <m>a + \lambda b</m> meets <m>\mathsf{L}_4^2</m> in two improper points, two proper points, or one point, or lies wholly on <m>\mathsf{L}_4^2</m>.
+            Two points in which a representative line meets <m>\mathsf{L}_4^2</m> are the double points of an involution the pairs of which are conjugate with regard to <m>\mathsf{L}_4^2</m>.
+        </p>
+
+        <p>
+            Two complexes <m>p</m>, <m>p'</m> whose representative points are conjugate with regard to <m>\mathsf{L}_4^2</m> are said to be <em>conjugate</em> or <em>in involution</em>.
+            They evidently satisfy Equation <xref ref="ch11-eq-111-2" text="custom">(2)</xref> and have the property that the null points of any plane with regard to them are harmonically conjugate with regard to the directrices of their common congruence.
+            Any complex <m>a</m> is in involution with all the special complexes whose directrices are lines of <m>a</m>.
+        </p>
+
+        <p>
+            Let <m>a_1</m> be an arbitrary complex and <m>a_2</m> any complex conjugate to (in involution with) it.
+            Then any representative point in the polar <m>\mathsf{S}_3</m> with regard to <m>\mathsf{L}_4^2</m> of the representative line <m>a_1a_2</m> represents a complex conjugate to <m>a_1</m> and <m>a_2</m>.
+            Let <m>a_3</m> be any such complex.
+            The representative points of <m>a_1</m>, <m>a_2</m>, <m>a_3</m> form a self-conjugate triangle of <m>\mathsf{L}_4^2</m>.
+            Any point of the representative plane polar to the plane <m>a_1a_2a_3</m> with regard to <m>\mathsf{L}_4^2</m> is conjugate to <m>a_1a_2a_3</m>.
+            Let such a point be <m>a_4</m>.
+            In like manner, <m>a_5</m> and <m>a_6</m> can be determined, forming a self-polar 6-point of <m>\mathsf{L}_4^2</m>, the generalization of a self-polar triangle of a conic section.
+            The six points are the representatives of six complexes, each pair of which is in involution.
+        </p>
+
+        <p>
+            It can be proved that by a proper choice of the six points of reference in the representative <m>\mathsf{S}_5</m>, the equation of <m>\mathsf{L}_4^2</m> may be taken as any quadratic relation among six variables.
+            Hence the lines of a three-space may be represented analytically by six homogeneous coördinates subject to any quadratic relation.
+            In particular they may be represented by <m>(x_1, x_2, \cdots, x_6)</m>, where
+            <md>
+                x_1^2 + x_2^2 + x_3^2 + x_4^2 + x_5^2 + x_6^2 = 0.
+            </md>
+            <!-- The footnote mark * is printed at the end of the display, after the period; PreTeXt allows no footnote in a display, so the note follows it. -->
+            <!-- Original: footnote * --><fn>These are known as Klein's coördinates. Most of the ideas in the present section are to be found in F. Klein, <articletitle>Zur Theorie der Liniencomplexe des ersten und zweiten Grades</articletitle>, <pubtitle>Mathematische Annalen</pubtitle>, Vol. II (1870), p. 198.</fn>
+            In this case, the six-point of reference being self-polar with regard to <m>\mathsf{L}_4^2</m>, its vertices represent complexes which are two by two in involution.
+        </p>
+
+        <!-- page 334 (PDF 348) -->
+        <exercises xml:id="ch11-exercises-111">
+            <title>Exercises</title>
+
+            <exercise xml:id="ch11-exercise-111-1">
+                <statement>
+                    <p>
+                        If a pencil of complexes contains two special complexes, the basal congruence of the pencil is hyperbolic or elliptic, according as the special complexes are proper or improper.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-111-2">
+                <statement>
+                    <p>
+                        If a pencil of linear complexes contains only a single special complex, the basal congruence is parabolic.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-111-3">
+                <statement>
+                    <p>
+                        If all the complexes of a pencil of linear complexes are special, the basal congruence is degenerate.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-111-4">
+                <statement>
+                    <p>
+                        Define a pencil of complexes as the system of all complexes having a common congruence of lines and derive its properties synthetically.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-111-5">
+                <statement>
+                    <p>
+                        The polars of a line with regard to the complexes of a pencil form a regulus.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-111-6">
+                <statement>
+                    <p>
+                        The null points of two planes with regard to the complexes of a pencil generate two projective pencils of points.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-111-7">
+                <statement>
+                    <p>
+                        If <m>C = 0</m>, <m>C' = 0</m>, <m>C'' = 0</m> are the equations of three linear complexes which do not have a congruence in common, the equation <m>C + \lambda C' + \mu C'' = 0</m> is said to represent a <em>bundle</em> of complexes.
+                        The lines common to the three fundamental complexes <m>C</m>, <m>C'</m>, <m>C''</m> of the bundle form a regulus, the conjugate regulus of which consists of all the directrices of the special complexes of the bundle.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-111-8">
+                <statement>
+                    <p>
+                        Two linear complexes <m>\Sigma a_{ij}p_{ij} = 0</m> and <m>\Sigma b_{ij}p_{ij} = 0</m> are in involution if and only if we have
+                        <md>
+                            a_{12}b_{34} + a_{13}b_{42} + a_{14}b_{23} + a_{34}b_{12} + a_{42}b_{13} + a_{23}b_{14} = 0.
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-111-9">
+                <statement>
+                    <p>
+                        Using Klein's coördinates, any two complexes are given by <m>\Sigma a_ix_i = 0</m> and <m>\Sigma b_ix_i = 0</m>.
+                        These two are in involution if <m>\Sigma a_ib_i = 0</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <exercise xml:id="ch11-exercise-111-10">
+                <statement>
+                    <p>
+                        The six fundamental complexes of a system of Klein's coördinates intersect in pairs in fifteen linear congruences all of whose directrices are distinct.
+                        The directrices of one of these congruences are lines of the remaining four fundamental complexes, and meet, therefore, the twelve directrices of the six congruences determined by these four complexes.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
 </chapter>
