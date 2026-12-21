@@ -365,7 +365,7 @@
                         Above the plane are the points O sub 1, at the top, and O sub 2, and the triangle A, B, C.
                         Dashed lines run from O sub 1 and from O sub 2 through A, B and C down to the plane, where they meet it in the triangles A sub 1 B sub 1 C sub 1 and A sub 2 B sub 2 C sub 2, drawn in heavy lines; a dashed line through O sub 1 and O sub 2 meets the plane at O, on the left.
                         Lines from O pass through A sub 1 and A sub 2, B sub 1 and B sub 2, C sub 1 and C sub 2.
-                        The sides of the two triangles meet in the points A sub 3, B sub 3, C sub 3, which lie on one line; dashed lines from A, B, C (the sides of the triangle A B C, extended) reach the plane at these points, C sub 3 being drawn at the far edge of the plane level with A and B.
+                        The sides of the two triangles meet in the points A sub 3, B sub 3, C sub 3, which lie on one line; dashed lines from A, B, C (the sides of the triangle A B C, extended) reach the plane at these points, C sub 3 being drawn inside the plane just below its far edge, about level with A and B.
                         In this copy some sides of the triangles and the points O, A sub 3, B sub 3, C sub 3 are traced over in a reader's red pencil, which is not part of the book.
                         The printed label Fig. 14 is inside the picture, below the drawing.
                     </p>
@@ -656,7 +656,7 @@
 
         <p>
             The assumptions A and E on which all our reasoning is based do not suffice to prove that there are more than three points on any line.
-            In fact, they are all satisfied by the triple system (1), p. 3<!-- XREF: page 3 (PDF 17), Table (1), introduction-table-1 --> (cf. <xref ref="ch2-figure-17" text="custom">fig. 17</xref>).
+            In fact, they are all satisfied by the triple system <xref ref="introduction-table-1" text="custom">(1), p. 3</xref> (cf. <xref ref="ch2-figure-17" text="custom">fig. 17</xref>).
             In a case like this the diagonal points of a complete quadrangle are collinear and the diagonal lines of a complete quadrilateral concurrent, as may readily be verified.
             Two perspective triangles cannot exist in such a plane, and hence the Desargues theorem becomes
             <!-- page 45 (PDF 59) -->
@@ -837,7 +837,7 @@
                 <description>
                     <p>
                         Two complete quadrangles whose homologous sides meet on a horizontal line l.
-                        The quadrangle P sub 1 prime, P sub 2 prime, P sub 3 prime, P sub 4 prime is above the line, P sub 4 prime at the top; the quadrangle P sub 1, P sub 2, P sub 3, P sub 4 is below it, P sub 3 at the bottom left.
+                        The quadrangle P sub 1 prime, P sub 2 prime, P sub 3 prime, P sub 4 prime is above the line, P sub 2 prime at the top, P sub 4 prime below it on the left; the quadrangle P sub 1, P sub 2, P sub 3, P sub 4 is below it, P sub 3 at the bottom left.
                         On the line, from left to right, are the points P sub 14, P sub 24, P sub 13, P sub 23, P sub 12, P sub 34, drawn as small circles, where homologous sides meet.
                         The center O, a black dot just above the line, has dashed lines through it joining each vertex to its primed homologue.
                         In this copy the line l is traced over in a reader's red pencil, which is not part of the book.
