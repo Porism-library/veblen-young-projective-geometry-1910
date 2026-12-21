@@ -41,8 +41,7 @@
                     <p>
                         A complete quadrilateral with sides a, b, c and l, and a point P below it.
                         The sides a, b, c meet in the points C (on a and b), A (on b and c) and B (on a and c), drawn as small circles; l is a horizontal line lower down.
-                        Each of the sides a, b, c crosses l, and dashed lines from P run up to these three points of l and on through C, B and A to the vertices, meeting l in three further points between them.
-                        A further dashed line runs from P far to the left.
+                        Each of the sides a, b, c crosses l, and six dashed lines run from P: three end at these three points of l, the one to the meeting point of b and l running far to the left, and the other three run up through C, B and A, crossing l in three further points between them.
                         The point P, at the bottom right, is a black dot.
                         The printed label Fig. 33 is inside the picture, below the drawing.
                     </p>
@@ -114,34 +113,38 @@
         </p>
 
         <!-- Original: Figs. 34 and 35, printed side by side on page 80 (PDF 94) -->
-        <figure xml:id="ch4-figure-34">
-            <caption/>
-            <image source="ch4-figure-34" width="45%">
-                <description>
-                    <p>
-                        A complete quadrangle and a harmonic set of points A, B, C, D on one line.
-                        The points A, at the bottom left, B, C and D, at the top right, are black dots on a line rising to the right.
-                        The quadrangle's four vertices are small circles: two on a vertical line through A, one above the other at the upper left, and two further to the right.
-                        Its sides meet in A and in C, which are diagonal points; the remaining two opposite sides meet the line A C in B and in D.
-                        The printed label Fig. 34 is inside the picture, below the drawing.
-                    </p>
-                </description>
-            </image>
-        </figure>
+        <sidebyside widths="45% 45%" margins="auto" valign="bottom">
+            <figure xml:id="ch4-figure-34">
+                <caption/>
+                <image source="ch4-figure-34" width="100%">
+                    <description>
+                        <p>
+                            A complete quadrangle and a harmonic set of points A, B, C, D on one line.
+                            The points A, at the bottom left, B, C and D, at the top right, are black dots on a line rising to the right.
+                            The quadrangle's four vertices are small circles: two on a vertical line through A, one above the other at the upper left, and two further to the right.
+                            Its sides meet in A and in C, which are diagonal points; the remaining two opposite sides meet the line A C in B and in D.
+                            The printed label Fig. 34 is inside the picture, below the drawing.
+                        </p>
+                    </description>
+                </image>
+            </figure>
 
-        <figure xml:id="ch4-figure-35">
-            <caption/>
-            <image source="ch4-figure-35" width="45%">
-                <description>
-                    <p>
-                        A complete quadrilateral and a harmonic set of lines a, b, c, d through one point.
-                        A large triangle has its apex, a black dot, at the top; a horizontal line forms its base, and a further line crosses the figure, so that four lines make the quadrilateral, whose vertices are drawn as small circles.
-                        Four lines through the apex are labelled a, b, c, d from left to right; a and c are diagonal lines of the quadrilateral, and b and d join the apex, the intersection of a and c, to the remaining pair of opposite vertices.
-                        The printed label Fig. 35 is inside the picture, below the drawing.
-                    </p>
-                </description>
-            </image>
-        </figure>
+            <figure xml:id="ch4-figure-35">
+                <caption/>
+                <image source="ch4-figure-35" width="100%">
+                    <description>
+                        <p>
+                            A complete quadrilateral and a harmonic set of lines a, b, c, d through one point.
+                            A black dot at the top is the center of the pencil.
+                            The quadrilateral is made of a horizontal base line and three lines crossing below the dot: one rising from the base's left end to the right, and two running down from a vertex at the upper left to the base; its six vertices are drawn as small circles.
+                            The two sloping outer lines from the dot, which look like the sides of a large triangle, belong to the pencil.
+                            Four lines through the dot are labelled a, b, c, d from left to right; a and c are diagonal lines of the quadrilateral, and b and d join the dot, the intersection of a and c, to the remaining pair of opposite vertices.
+                            The printed label Fig. 35 is inside the picture, below the drawing.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+        </sidebyside>
 
         <!-- Printed in small type. -->
         <p>
@@ -392,7 +395,7 @@
             <exercise xml:id="ch4-exercise-31-10">
                 <statement>
                     <p>
-                        The axis of perspectivity of a triangle and its cogredient triangle is the polar line (cf. p. 46<!-- XREF: page 46 (PDF 60), the footnote in ch2-sec-18 defining the polar of a point with respect to a triangle -->) of the triangle as to the given point.
+                        The axis of perspectivity of a triangle and its cogredient triangle is the polar line (cf. <xref ref="ch2-sec-18" text="custom">p. 46</xref><!-- The page cited is page 46 (PDF 60), the footnote in ch2-sec-18 defining the polar of a point with respect to a triangle; that footnote has no id, so the link goes to its section. -->) of the triangle as to the given point.
                     </p>
                 </statement>
             </exercise>
@@ -822,6 +825,7 @@
                         Above them are the points A, at the top, and B, below and to the right of A, both black dots.
                         In the planes are the small circles P sub 1 and P sub 1 prime, A sub 2 and B sub 2, A sub 2 prime and B sub 2 prime, and a further point on the right; lines run from A and from B down to A sub 2, B sub 2, A sub 2 prime and B sub 2 prime, continued by short dashed lines to P sub 1 and P sub 1 prime.
                         Lines join B sub 2 and B sub 2 prime to the point on the right.
+                        The label of the upper left point, which the proof calls A sub 2 prime, shows no prime on the page and reads A sub 2.
                         The crop also shows, at its top left, the end of the statement of Theorem 13, which is printed beside the drawing; the printed label Fig. 41 is inside the picture, below the drawing.
                     </p>
                 </description>
@@ -857,33 +861,35 @@
         </theorem>
 
         <!-- Original: Figs. 42 and 43, printed side by side in the middle of the proof of Theorem 14 -->
-        <figure xml:id="ch4-figure-42">
-            <caption/>
-            <image source="ch4-figure-42" width="45%">
-                <description>
-                    <p>
-                        Two planes drawn in perspective as parallelograms, crossing in a line on the left that carries the point S, a small circle.
-                        Above them is the point P, from which two lines run down: one to A sub 1 and the other, the line l, to L sub 1.
-                        In the upper plane a line from S passes through A sub 1 and L sub 1; in the lower plane a dashed line from S passes through a point below A sub 1 and through L sub 2, below L sub 1, and short dashed lines continue the two lines from P down to these points.
-                        The printed label Fig. 42 is inside the picture, below the drawing.
-                    </p>
-                </description>
-            </image>
-        </figure>
+        <sidebyside widths="45% 45%" margins="auto" valign="bottom">
+            <figure xml:id="ch4-figure-42">
+                <caption/>
+                <image source="ch4-figure-42" width="100%">
+                    <description>
+                        <p>
+                            Two planes drawn in perspective as parallelograms, crossing in a line on the left that carries the point S, a small circle.
+                            Above them is the point P, from which two lines run down: one to A sub 1 and the other, the line l, to L sub 1.
+                            In the upper plane a line from S passes through A sub 1 and L sub 1; in the lower plane a dashed line from S passes through a point below A sub 1 and through L sub 2, below L sub 1, and short dashed lines continue the two lines from P down to these points.
+                            The printed label Fig. 42 is inside the picture, below the drawing.
+                        </p>
+                    </description>
+                </image>
+            </figure>
 
-        <figure xml:id="ch4-figure-43">
-            <caption/>
-            <image source="ch4-figure-43" width="45%">
-                <description>
-                    <p>
-                        Two planes drawn in perspective as parallelograms, crossing in a line on the left that carries the point S, a small circle.
-                        Above them is the point A, on a line that runs down to S, and from which two more lines run down to B sub 1 and A sub 1.
-                        In the upper plane a line from S passes through B sub 1 and A sub 1; in the lower plane a dashed line from S passes through B sub 2 and A sub 2, below them, and short dashed lines continue the lines from A down to these points.
-                        The printed label Fig. 43 is inside the picture, below the drawing.
-                    </p>
-                </description>
-            </image>
-        </figure>
+            <figure xml:id="ch4-figure-43">
+                <caption/>
+                <image source="ch4-figure-43" width="100%">
+                    <description>
+                        <p>
+                            Two planes drawn in perspective as parallelograms, crossing in a line on the left that carries the point S, a small circle.
+                            Above them is the point A, on a line that runs down to S, and from which two more lines run down to B sub 1 and A sub 1.
+                            In the upper plane a line from S passes through B sub 1 and A sub 1; in the lower plane a dashed line from S passes through B sub 2 and A sub 2, below them, and short dashed lines continue the lines from A down to these points.
+                            The printed label Fig. 43 is inside the picture, below the drawing.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+        </sidebyside>
 
         <!-- page 92 (PDF 106) -->
         <!-- Original: Theorem 15 -->
@@ -914,7 +920,7 @@
         </corollary>
 
         <p>
-            For all assumptions A and E, except A 3, are evidently satisfied; and A 3 is satisfied because there is a planar net of points through any three points of a spatial net <m>\mathsf{R}^3</m>, and any two linear nets of this planar net have a point in common.
+            For all assumptions A and E, except A 3<!-- XREF: ch1, Assumption A 3 -->, are evidently satisfied; and A 3<!-- XREF: ch1, Assumption A 3 --> is satisfied because there is a planar net of points through any three points of a spatial net <m>\mathsf{R}^3</m>, and any two linear nets of this planar net have a point in common.
         </p>
 
         <p>
@@ -1088,7 +1094,7 @@
         </lemma>
 
         <p>
-            This follows at once from the fact that if three points are left invariant by a projectivity, the harmonic conjugate of any one of these points with respect to the other two must also be left invariant by the projectivity (<xref ref="ch4-theorem-2"/> and <xref ref="ch4-corollary-3"/>).
+            This follows at once from the fact that if three points are left invariant by a projectivity, the harmonic conjugate of any one of these points with respect to the other two must also be left invariant by the projectivity (Theorems <xref ref="ch4-theorem-2" text="custom">2</xref> and <xref ref="ch4-corollary-3" text="custom">3, Cor.</xref>).
             The projectivity in question must therefore leave invariant every point harmonically related to the three given points.
         </p>
 
@@ -1315,7 +1321,7 @@
                     <p>
                         The configuration of Pappus.
                         A horizontal line l carries the points A, B, C, and a line l prime rising to the right carries A sub 1, A prime, B prime and C prime, at the upper right; the two lines meet at the far left.
-                        The lines A B prime and A prime B, B C prime and B prime C, C A prime and C prime A are drawn; they meet in C double prime, B double prime and A double prime, black dots on one horizontal line through A sub 1.
+                        The lines A B prime and A prime B, B C prime and B prime C, C A prime and C prime A are drawn; they meet in C double prime, A double prime and B double prime respectively, black dots on one horizontal line through A sub 1, lying from left to right in the order C double prime, B double prime, A double prime.
                         Small circles mark B sub 1, where A prime B meets A C prime, and B sub 1 prime, where A B prime meets A prime C; the point D is marked beside A double prime.
                         The crop also shows, at its top left, the end of the statement of Theorem 21, which is printed beside the drawing; the printed label Fig. 44 is inside the picture, below the drawing.
                     </p>
