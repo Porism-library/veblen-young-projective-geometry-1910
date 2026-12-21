@@ -257,6 +257,7 @@
     <!-- J -->
     <p>
         <ul marker="" cols="2">
+            <!-- The page shows "D.. 282", a second dot where the comma stands in every other entry; read as a comma whose tail did not print. -->
             <li>Jackson, D., 282</li>
             <li>Join, 16</li>
         </ul>
@@ -387,6 +388,7 @@
             <li>Poncelet, J. V., 29, 36, 58, 119, 123</li>
             <li>Problem, degree of, 236, 238; algebraic, transcendental, 238; of second degree, 245; of projectivity, 250, Ex. 14</li>
             <li>Product, of two correspondences, 65; of points, 145, 231</li>
+            <!-- A speck stands between "Project," and "a" in the entry below; it is not a character. -->
             <li>Project, a figure from a point, 36; an element into, 58; <m>ABC</m> can be projected into <m>A'B'C'</m>, 59</li>
             <li>Projection, of a figure from a point, 34</li>
             <li>Projective collineation, 71</li>
