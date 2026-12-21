@@ -674,15 +674,15 @@
 
         <!-- Printed in small type. -->
         <p>
-            The proof of <xref ref="ch11-theorem-11"/> given above is more complicated than it would have been if, under Proposition <m>\mathrm{K}_2</m>, we had made use of the points of intersection of the line <m>l</m> with the two conics.
+            The proof of <xref ref="ch11-theorem-11"/> given above is more complicated than it would have been if, under Proposition <m>\mathrm{K}_2</m><!-- XREF: ch9-sec-85, Proposition K_2 -->, we had made use of the points of intersection of the line <m>l</m> with the two conics.
             But since the discussion of linear families of lines in the following section employs only proper elements and depends in part on this theorem, it seems more satisfactory to prove this theorem as we have done.
-            It is of course evident that any theorem relating entirely to proper elements of space which is proved with the aid of Proposition <m>\mathrm{K}_n</m> can also be proved by an argument employing only proper elements.
+            It is of course evident that any theorem relating entirely to proper elements of space which is proved with the aid of Proposition <m>\mathrm{K}_n</m><!-- XREF: ch9-sec-88, Proposition K_n --> can also be proved by an argument employing only proper elements.
             The latter form of proof is often much more difficult than the former, but it often yields more information as to the constructions related to the theorem.
         </p>
 
         <p>
             These results may be applied to the problem of passing a quadric surface through a given set of points in space.
-            Proposition <m>\mathrm{K}_2</m> will be used in this discussion so as to allow the possibility that the two conjugate reguli may be improper though intersecting in proper points.
+            Proposition <m>\mathrm{K}_2</m><!-- XREF: ch9-sec-85, Proposition K_2 --> will be used in this discussion so as to allow the possibility that the two conjugate reguli may be improper though intersecting in proper points.
         </p>
 
         <!-- Original: Corollary 2 (of Theorem 11) -->
@@ -894,6 +894,7 @@
         <title>The linear congruence</title>
 
         <p>
+            <!-- "upon" is printed with a broken n at the line end ("upor"); read as "upon". -->
             Of the four lines <m>a, b, c, d</m> upon which the lines of the congruence are linearly dependent, <m>b, c, d</m> determine, as we have just seen, either a regulus, or two flat pencils with different centers and planes but with one common line, or a bundle of lines, or a plane of lines.
             The lines <m>b, c, d</m> can of course be replaced by any three which determine the same regulus or degenerate regulus as <m>b, c, d</m>.
         </p>
@@ -1032,7 +1033,7 @@
                     <p>
                         Two slanting planes, <m>\pi_1</m> and <m>\pi_2</m>, drawn as parallelograms that cross along the line <m>a</m> at the back left.
                         Three lines <m>b</m>, <m>c</m>, <m>d</m> pass through both planes: <m>b</m> meets them in <m>B_1</m> and <m>B_2</m>, <m>c</m> in <m>C_1</m> and <m>C_2</m>, and <m>d</m>, drawn vertical, in <m>D_1</m> and <m>D_2</m>.
-                        The triangle <m>B_2C_2D_2</m> is drawn in <m>\pi_2</m>, and the triangle <m>B_1C_1D_1</m>, partly hidden and dashed, in <m>\pi_1</m>; the sides of each triangle are extended to meet <m>a</m>.
+                        The triangle <m>B_2C_2D_2</m> is drawn in <m>\pi_2</m>, and the triangle <m>B_1C_1D_1</m>, partly hidden and dashed, in <m>\pi_1</m>; the sides of each triangle are extended a short way beyond its vertices.
                     </p>
                 </description>
             </image>
@@ -1899,7 +1900,7 @@
                         p_{12}p_{34} + p_{13}p_{42} + p_{14}p_{23} = 0,
                     </md>
                     which gives a quadratic equation to determine <m>\lambda/\mu</m>.
-                    Hence, by Proposition <m>\mathrm{K}_2</m>, there are two (proper, improper, or coincident) lines whose coördinates satisfy four linear equations.
+                    Hence, by Proposition <m>\mathrm{K}_2</m><!-- XREF: ch9-sec-85, Proposition K_2 -->, there are two (proper, improper, or coincident) lines whose coördinates satisfy four linear equations.
                 </p>
             </proof>
         </theorem>
