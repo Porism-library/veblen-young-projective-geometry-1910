@@ -2,7 +2,1320 @@
 <!-- Original: IX. Geometric constructions. Invariants -->
 <chapter xml:id="ch9" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Geometric constructions. Invariants</title>
-    <p>
-        Not yet transcribed (printed pages 236-261).
-    </p>
+    <!-- page 236 (PDF 250) -->
+
+    <!-- Original: § 83 -->
+    <section xml:id="ch9-sec-83">
+        <title>The degree of a geometric problem</title>
+
+        <p>
+            The specification of a line by two of its points may be regarded as a <em>geometric operation.</em><!-- Original: footnote * --><fn>An <em>operation</em> on one or more elements is defined as a correspondence whereby to the set of given elements corresponds an element of some sort (cf. <xref ref="ch6-sec-48" text="custom">§ 48</xref>). If the latter element is uniquely defined by the set of given elements (in general, the order of the given elements is an essential factor of this determination), the operation is said to be <em>one-valued.</em> The operation referred to in the text is then a one-valued operation defined for any two distinct points and associating with any such pair (the order of the points is in this case immaterial) a new element, viz. a line.</fn>
+            The plane dual of this operation is the specification of a point by two lines.
+            In space we have hitherto made use of the following geometric operations: the specification of a line by two planes (this is the space dual of the first operation mentioned above); the specification of a plane by two intersecting lines (the space dual of the second operation above); the specification of a plane by three of its points or by a point and a line; the specification of a point by three planes or by a plane and a line.
+            These operations are known as <em>linear</em> operations or operations of the <em>first degree,</em> and the elements determined by them from a set of given elements are said to be obtained by <em>linear constructions,</em> or by <em>constructions of the first degree.</em>
+            The reason for this terminology is found in the corresponding analytic formulations.
+            Indeed, it is at once clear that each of the two linear operations in a plane corresponds analytically to the solution of a pair of linear equations; and the linear operations in space clearly correspond to the solution of systems of three equations, each of the first degree.
+            Any problem which can be solved by a finite sequence of linear constructions is said to be a <em>linear problem</em> or a <em>problem of the first degree.</em>
+            Any such problem has, if determinate, one and only one solution.
+        </p>
+
+        <!-- Printed in small type. -->
+        <p>
+            In the usual representation of the ordinary real projective geometry in a plane by means of points and lines drawn, let us say, with a pencil on a sheet of paper, the linear constructions are evidently those that can be carried out by the use of a straightedge alone.
+            There is no familiar mechanical
+            <!-- page 237 (PDF 251) -->
+            device for drawing lines and planes in space.
+            But a picture (which is the section by a plane of a projection from a point) of the lines and points of intersection of linearly constructed planes may be constructed with a straightedge (cf. the definition of a plane).
+        </p>
+
+        <p>
+            As examples of linear problems we mention: <m>(a)</m> the determination of the point homologous with a given point in a projectivity on a line of which three pairs of homologous points are given; <m>(b)</m> the determination of the sixth point of a quadrangular set of which five points are given; <m>(c)</m> the determination of the second double point of a projectivity on a line of which one double point and two pairs of homologous points are given (this is equivalent to <m>(b)</m>); <m>(d)</m> the determination of the second point of intersection of a line with a conic, one point of intersection and four other points of the conic being given, etc.
+        </p>
+
+        <p>
+            The analytic relations existing between geometric elements offer a convenient means of classifying geometric problems.<!-- Original: footnote * --><fn>The remainder of this section follows closely the discussion given in Castelnuovo, <pubtitle>Lezioni di geometria</pubtitle>, Rome-Milan, Vol. I (1904), pp. 467 ff.</fn>
+            Confining ourselves, for the sake of brevity, to problems in a plane, a geometric problem consists in constructing certain points, lines, etc., which bear given relations to a certain set of points, lines, etc., which are supposed given in advance.
+            In fact, we may suppose that the elements sought are points only; for if a line is to be determined, it is sufficient to determine two points of this line; or if a conic is sought, it is sufficient to determine five points of this conic, etc.
+            Similar considerations may also be applied to the given elements of the problem, to the effect that we may assume these given elements all to be points.
+            This merely involves replacing any given elements that are not points by certain sets of points having the property of uniquely determining these elements.
+            Confining our discussion to problems in which this is possible, any geometric problem may be reduced to one or more problems of the following form: <em>Given in a plane a certain finite number of points, to construct a point which shall bear to the given points certain given relations.</em>
+        </p>
+
+        <p>
+            In the analytic formulation of such a problem the given points are supposed to be determined by their coördinates (homogeneous or nonhomogeneous), referred to a certain frame of reference.
+            The vertices of this frame of reference are either points contained among the given points, or some or all of them are additional points which we
+            <!-- page 238 (PDF 252) -->
+            suppose added to the given points.
+            The set of all given points then gives rise to a certain set of coördinates, which we will denote by <m>1, a, b, c, \cdots,</m><!-- Original: footnote * --><fn>In case homogeneous coördinates are used, <m>a, b, c, \cdots</m> denote the mutual ratios of the coördinates of the given elements.</fn> and which are supposed known.
+            These numbers together with all numbers obtainable from them by a finite number of rational operations constitute a set of numbers,
+            <md>
+                \mathsf{K} = [1, a, b, c, \cdots],
+            </md>
+            which we will call <em>the domain of rationality defined by the data.</em><!-- Original: footnote † --><fn>A moment's consideration will show that the points whose coördinates are numbers of this domain are the points obtainable from the data by linear constructions. Geometrically, any domain of rationality on a line may be defined as any class of points on a line which is closed under harmonic constructions; i.e. such that if <m>A, B, C</m> are any three points of the class, the harmonic conjugate of <m>A</m> with respect to <m>B</m> and <m>C</m> is a point of the class.</fn>
+            In addition to the coördinates of the known points (which, for the sake of simplicity, we will suppose given in nonhomogeneous form), the coördinates <m>(x, y)</m> of the point sought must be considered.
+            The conditions of the problem then lead to certain analytic relations which these coördinates <m>x, y</m> and <m>a, b, c \cdots</m> must satisfy.
+            Eliminating one of the variables, say <m>y</m>, we obtain two equations,
+            <md>
+                f_1(x) = 0,\quad f_2(x, y) = 0,
+            </md>
+            the first containing <m>x</m> but not <m>y</m>; the second, in general, containing both <m>x</m> and <m>y</m>.
+            The problem is thus replaced by two problems: the first depending on the solution of <m>f_1(x) = 0</m> to determine the abscissa of the unknown point; the second to determine the ordinate, assuming the abscissa to be known.
+        </p>
+
+        <p>
+            In view of this fact we may confine ourselves to the discussion of problems depending on a single equation with one unknown.
+            Such problems may be classified according to the equation to which they give rise.
+            A problem is said to be <em>algebraic</em> if the equation on which its solution depends is algebraic, i.e. if this equation can be put in the form
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ch9-eq-83-1">x^n + a_1x^{n-1} + a_2x^{n-2} + \cdots + a_n = 0, \tag{1}</mrow>
+            </md>
+            in which the coefficients <m>a_1, a_2, \cdots, a_n</m> are numbers of the domain of rationality defined by the data.
+            Any problem which is not algebraic is said to be <em>transcendental.</em>
+            Algebraic problems (which alone will be considered) may in turn be classified according to the degree <m>n</m> of
+            <!-- page 239 (PDF 253) -->
+            the equation on which their solutions depend.
+            We have thus problems of the first degree (already referred to), depending merely on the solution of an equation of the first degree; problems of the second degree, depending on the solution of an equation of the second degree, etc.
+        </p>
+
+        <p>
+            Account must however be taken of the fact that equation <xref ref="ch9-eq-83-1" text="custom">(1)</xref> may be <em>reducible</em> within the domain <m>\mathsf{K}</m>; in other words, that the left member of this equation may be the product of two or more polynomials whose coefficients are numbers of <m>\mathsf{K}</m>.
+            In fact, let us suppose, for example, that this equation may be written in the form
+            <md>
+                \phi_1(x) \cdot \phi_2(x) = 0,
+            </md>
+            where <m>\phi_1</m>, <m>\phi_2</m> are two polynomials of the kind indicated, and of degrees <m>n_1</m> and <m>n_2</m> respectively <m>(n_1 + n_2 = n)</m>.
+            Equation <xref ref="ch9-eq-83-1" text="custom">(1)</xref> is then equivalent to the two equations
+            <md>
+                \phi_1(x) = 0,\quad \phi_2(x) = 0.
+            </md>
+            Then either it happens that one of these two equations, e.g. the first, furnishes all the solutions of the given problem, in which case <m>\phi_1</m> being assumed irreducible in <m>\mathsf{K}</m>, the problem is not of degree <m>n</m>, but of degree <m>n_1 \lt n</m>; or, both equations furnish solutions of the problem, in which case <m>\phi_2</m> also being assumed irreducible in <m>\mathsf{K}</m>, the problem reduces to two problems, one of degree <m>n_1</m> and one of degree <m>n_2</m>.
+            In speaking of a problem of the <m>n</m>th degree we will therefore always assume that the associated equation of degree <m>n</m> is irreducible in the domain of rationality defined by the data.
+            Moreover, we have tacitly assumed throughout this discussion that equation <xref ref="ch9-eq-83-1" text="custom">(1)</xref> has a root; we shall see presently that this assumption can always be satisfied by the introduction, if necessary, of so-called <em>improper elements.</em>
+            It is important to note, however, since our Assumptions A, E, P do not in any way limit the field of numbers to which the coördinates of all elements of our space belong, and since equations of degree greater than one do not always have a root in a given field when the coefficients of the equation belong to this field, there exist spaces in which problems of degree higher than the first may have no solutions.
+            Thus in the ordinary real projective geometry a problem of the second degree will have a (real) solution only if the quadratic equation on which it depends has a (real) root.
+        </p>
+
+        <p>
+            The example of a problem of the second degree given in the next section will serve to illustrate the general discussion given above.
+        </p>
+    </section>
+
+    <!-- page 240 (PDF 254) -->
+    <!-- Original: § 84 -->
+    <section xml:id="ch9-sec-84">
+        <title>The intersection of a given line with a given conic</title>
+
+        <p>
+            Given a conic defined, let us say, by three points <m>A, B, C</m> and the tangents at <m>A</m> and <m>B</m>; to find the points of intersection of a given line with this conic.
+            Using nonhomogeneous coördinates and choosing as <m>x</m>-axis one of the given tangents to the conic, as <m>y</m>-axis the line joining the points <m>A</m> and <m>B</m>, and as the point <m>(1, 1)</m> the point <m>C</m>, the equation of the conic may be assumed to be of the form
+            <md>
+                x^2 - y = 0.
+            </md>
+            The equation of the given line may then be assumed to be of the form<!-- Original: footnote *, printed after the display y = px + q.*; PreTeXt allows no fn in md, so the footnote hangs on the words that introduce the display. --><fn>There is no loss in generality in assuming this form; for if in the choice of coördinates the equation of the given line were of the form <m>x = c</m>, we should merely have to choose the other tangent as <m>x</m>-axis to bring the problem into the form here assumed.</fn>
+            <md>
+                y = px + q.
+            </md>
+        </p>
+
+        <p>
+            The domain of rationality defined by the data is in this case
+            <md>
+                \mathsf{K} = [1, p, q].
+            </md>
+            The elimination of <m>y</m> between the two equations above then leads to the equation
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ch9-eq-84-1">x^2 - px - q = 0. \tag{1}</mrow>
+            </md>
+            This equation is not in general reducible in the domain <m>\mathsf{K}</m>.
+            The problem of determining the points of intersection of an arbitrary line in a plane with a given conic in this plane is then a problem of the second degree.
+            If equation <xref ref="ch9-eq-84-1" text="custom">(1)</xref> has a root in the field of the geometry, it is clear that this root gives rise to a solution of the problem proposed; if this equation has no root in the field, the problem has no solution.
+        </p>
+
+        <p>
+            If, on the other hand, one point of intersection of the line with the conic is given, so that one root of equation <xref ref="ch9-eq-84-1" text="custom">(1)</xref>, say <m>x = r</m>, is known, the domain given by the data is
+            <md>
+                \mathsf{K}' = [1, p, q, r],
+            </md>
+            and in this domain <xref ref="ch9-eq-84-1" text="custom">(1)</xref> is reducible; in fact, it is equivalent to the equation
+            <md>
+                (x + r - p)\,(x - r) = 0.
+            </md>
+            The problem of finding the remaining point of intersection then depends merely on the solution of the linear equation
+            <md>
+                x + r - p = 0;
+            </md>
+            <!-- page 241 (PDF 255) -->
+            that is, the problem is of the first degree, as already noted among the examples of linear problems.
+        </p>
+
+        <p>
+            It is important to note that equation <xref ref="ch9-eq-84-1" text="custom">(1)</xref> is the most general form of equation of the second degree.
+            It follows that <em>every problem of the second degree in a plane can be reduced to the construction of the points of intersection of an arbitrary line with a particular conic.</em>
+            We shall return to this later (<xref ref="ch9-sec-86" text="custom">§ 86</xref>).
+        </p>
+    </section>
+
+    <!-- Original: § 85 -->
+    <section xml:id="ch9-sec-85">
+        <title>Improper elements. Proposition <m>\mathrm{K}_2</m></title>
+
+        <p>
+            We have called attention frequently to the fact that the nature of the field of points on a line is not completely determined by Assumptions A, E, P, under which we are working.
+            We have seen in particular that this field may be finite or infinite.
+            The example of an analytic space discussed in the <xref ref="introduction" text="custom">Introduction</xref> shows that the theory thus far developed applies equally well whether we assume the field of points on a line to consist of all the ordinary rational numbers, or of all the ordinary real numbers, or of all the ordinary complex numbers.
+            According to which of these cases we assume, our space may be said to be the <em>ordinary rational space,</em> or the <em>ordinary real space,</em> or the <em>ordinary complex space.</em>
+            Now, in the latter we know that every number has a square root.
+            Moreover, each of the former spaces (the rational and the real) are clearly contained in the complex space as subspaces.
+            Suppose now that our space <m>\mathsf{S}</m> is one in which not every number has a square root.
+            In such a case it is often convenient to be able to think of our space <m>\mathsf{S}</m> as forming a subspace in a more extensive space <m>\mathsf{S}'</m>, in which some or all of these numbers do have square roots.
+        </p>
+
+        <p>
+            We have seen that the ordinary rational and ordinary real spaces are such that they may be regarded as subspaces of a more extensive space in the number system associated with which the square root of any number always exists.
+            In fact, they may be regarded as subspaces of the ordinary complex space which has this property.
+            For a general field it is easy to prove that <em>if <m>a_1, a_2, \cdots, a_n</m> are any finite set of elements of a field <m>\mathsf{F}</m>, there exists a field <m>\mathsf{F}'</m>, containing all the elements of <m>\mathsf{F}</m>, such that each of the elements <m>a_1, a_2, \cdots, a_n</m> is a square in <m>\mathsf{F}'</m>.</em>
+            This is, of course, less general than the theorem that a field <m>\mathsf{F}'</m> exists in which every element of <m>\mathsf{F}</m> is a square, but it is sufficiently general for many geometric purposes.
+            In the presence of Assumptions A, E, P, <m>\mathrm{H}_0</m> it is equivalent (cf. <xref ref="ch6-sec-54" text="custom">§ 54</xref>) to the following statement:
+        </p>
+
+        <!-- page 242 (PDF 256) -->
+        <!-- Original: Proposition K_2 -->
+        <proposition xml:id="ch9-proposition-K2">
+            <title><m>\mathrm{K}_2</m></title>
+            <statement>
+                <p>
+                    If any finite number of involutions are given in a space <m>\mathsf{S}</m> satisfying Assumptions A, E, P, there exists a space <m>\mathsf{S}'</m> of which <m>\mathsf{S}</m> is a subspace,<!-- Original: footnote * --><fn>We use the word <em>subspace</em> to mean any space, every point of which is a point of the space of which it is a subspace. With this understanding the subspace may be identical with the space of which it is a subspace. The ordinary complex space then satisfies Proposition <m>\mathrm{K}_2</m>.</fn> such that all the given involutions have double points in <m>\mathsf{S}'</m>.
+                </p>
+            </statement>
+        </proposition>
+
+        <p>
+            A proof of this theorem will be found at the end of the chapter.
+            The proposition is, from the analytic point of view, that the domain of rationality determined by a quadratic problem may be extended so as to include solutions of that problem.
+            The space <m>\mathsf{S}'</m> may be called an <em>extended space.</em>
+            The elements of <m>\mathsf{S}</m> may be called <em>proper elements,</em> and those of <m>\mathsf{S}'</m> which are not in <m>\mathsf{S}</m> may be called <em>improper.</em>
+            A projective transformation which changes every proper element into a proper element is likewise a <em>proper transformation;</em> one which transforms proper elements into improper elements, on the other hand, is called an <em>improper transformation.</em>
+            Taking Proposition <m>\mathrm{K}_2</m> for the present as an assumption like A, E, P, and <m>\mathrm{H}_0</m>, and noting that it is consistent with these other assumptions because they are all satisfied by the ordinary complex space, we proceed to derive some of its consequences.
+        </p>
+
+        <!-- Original: Theorem 1 -->
+        <theorem xml:id="ch9-theorem-1">
+            <statement>
+                <p>
+                    A proper one-dimensional projectivity without proper double elements may always be regarded in an extended space as having two improper double elements.
+                    (A, E, P, <m>\mathrm{H}_0</m>, <m>\mathrm{K}_2</m>)<!-- Original: footnote † --><fn>Cf. <xref ref="ch9-exercise-92-1" text="custom">Ex., p. 261</xref>.</fn>
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Suppose the projectivity given on a conic.
+                    If the involution which belongs to this projectivity had two proper double points, they would be the intersections of the axis of the projectivity with the conic, and hence the given projectivity would have proper double points.
+                    Let <m>\mathsf{S}'</m> be the extended space in which (<m>\mathrm{K}_2</m>) the involution has double points.
+                    There are then two points of <m>\mathsf{S}'</m> in which the axis of the projectivity meets the conic, and these are, by Theorem 20, Chap. VIII<!-- XREF: ch8, Theorem 20 -->, the double points of the given projectivity.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Corollary 1 (of Theorem 1) -->
+        <corollary xml:id="ch9-corollary-1-1">
+            <statement>
+                <p>
+                    If a line does not meet a conic in proper points, it may be regarded in an extended space as meeting it in two improper points.
+                    (A, E, P, <m>\mathrm{H}_0</m>, <m>\mathrm{K}_2</m>)
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 2 (of Theorem 1) -->
+        <corollary xml:id="ch9-corollary-1-2">
+            <statement>
+                <p>
+                    Every quadratic equation with proper coefficients has two roots which, if distinct, are both proper or both improper.
+                    (A, E, P, <m>\mathrm{H}_0</m>, <m>\mathrm{K}_2</m>)
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- page 243 (PDF 257) -->
+        <p>
+            For the double points of any projectivity satisfy an equation of the form <m>cx^2 + (d - a)\, x - b = 0</m> (<xref ref="ch6-corollary-11-4" text="custom">Theorem 11, Cor. 4</xref>, <xref ref="ch6" text="custom">Chap. VI</xref>), and any quadratic equation may be put into this form.
+        </p>
+
+        <!-- Original: Theorem 2 -->
+        <theorem xml:id="ch9-theorem-2">
+            <statement>
+                <p>
+                    Any two involutions in the same one-dimensional form have a conjugate pair in common, which may be proper or improper.
+                    (A, E, P, <m>\mathrm{H}_0</m>, <m>\mathrm{K}_2</m>)
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This follows at once from the preceding and Theorem 23, Chap. VIII<!-- XREF: ch8, Theorem 23 -->.
+        </p>
+
+        <!-- Original: Corollary (of Theorem 2) -->
+        <corollary xml:id="ch9-corollary-2">
+            <statement>
+                <p>
+                    In any involution there exists a conjugate pair, proper or improper, which is harmonic with any given conjugate pair.
+                    (A, E, P, <m>\mathrm{H}_0</m>, <m>\mathrm{K}_2</m>)
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            For the involution which has the given pair for double elements has (by the theorem) a pair, proper or improper, in common with the given involution.
+            The latter pair satisfies the condition of the theorem (<xref ref="ch4-corollary-27-1" text="custom">Theorem 27, Cor. 1</xref>, <xref ref="ch4" text="custom">Chap. IV</xref>).
+        </p>
+
+        <p>
+            We have seen earlier (Theorem 4, Cor., Chap. VIII<!-- XREF: ch8, Theorem 4, Corollary -->) that any two involutions with double points are conjugate.
+            Under Proposition <m>\mathrm{K}_2</m> we may remove the restriction and say that <em>any two involutions are conjugate in an extended space dependent on the two involutions.</em>
+            If the involutions are on coplanar lines, we have the following:
+        </p>
+
+        <!-- Original: Theorem 3 -->
+        <theorem xml:id="ch9-theorem-3">
+            <statement>
+                <p>
+                    Two involutions on distinct lines in the same plane are perspective (the center of perspectivity being proper or improper), provided the point of intersection of the lines is a double point for both or for neither of the involutions.
+                    (A, E, P, <m>\mathrm{K}_2</m>)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    If the point of intersection <m>O</m> of the two lines be a double point of each of the involutions, let <m>Q</m> and <m>R</m> be an arbitrary pair of one involution and <m>Q'</m> and <m>R'</m> an arbitrary pair of the other involution.
+                    The point of intersection of the lines <m>QQ'</m> and <m>RR'</m> is then a center of a perspectivity which transforms elements which determine the first involution into elements which determine the second.
+                    If the point <m>O</m> is a double point of neither of the two involutions, let <m>M</m> be a double point of one and <m>M'</m> of the other (these double points are proper or else exist in an extended space <m>S'</m><!-- The page prints an italic S' here, not the sans-serif S' used elsewhere in the chapter; kept as printed. --> which exists by Proposition <m>\mathrm{K}_2</m>).
+                    Also let <m>N</m> and <m>N'</m> be the conjugates of <m>O</m> in the two involutions.
+                    Then by the same argument as before, the point of intersection of the lines <m>MM'</m>, <m>NN'</m> may be taken as the center of the perspectivity.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- page 244 (PDF 258) -->
+        <p>
+            It was proved in <xref ref="ch7-sec-66" text="custom">§ 66</xref>, <xref ref="ch7" text="custom">Chap. VII</xref>, that the equation of any point conic is of the form
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="ch9-eq-85-1">a_{11}x_1^2 + a_{22}x_2^2 + a_{33}x_3^2 + 2\, a_{12}x_1x_2 + 2\, a_{13}x_1x_3 + 2\, a_{23}x_2x_3 = 0; \tag{1}</mrow>
+            </md>
+            but it was not shown that every equation of this form represents a conic.
+            The line <m>x_1 = 0</m> contains the point <m>(0, x_2, x_3)</m> satisfying <xref ref="ch9-eq-85-1" text="custom">(1)</xref>, provided the ratio <m>x_2 : x_3</m> satisfies the quadratic equation
+            <md>
+                a_{22}x_2^2 + 2\, a_{23}x_2x_3 + a_{33}x_3^2 = 0.
+            </md>
+        </p>
+
+        <p>
+            Similarly, the lines <m>x_2 = 0</m> and <m>x_3 = 0</m> contain points of the locus defined by <xref ref="ch9-eq-85-1" text="custom">(1)</xref>, provided two other quadratic equations are satisfied.
+            By Proposition <m>\mathrm{K}_2</m> there exists an extended space in which these three quadratic equations are solvable.
+            Hence <xref ref="ch9-eq-85-1" text="custom">(1)</xref> is satisfied by the coördinates of at least two distinct points <m>P</m>, <m>Q</m> (proper or improper).<!-- Original: footnote * --><fn>Proposition <m>\mathrm{K}_2</m> has been used merely to establish the existence of points satisfying <xref ref="ch9-eq-85-1" text="custom">(1)</xref>. In case there are proper points satisfying <xref ref="ch9-eq-85-1" text="custom">(1)</xref>, the whole argument can be made without <m>\mathrm{K}_2</m>.</fn>
+        </p>
+
+        <p>
+            A linear transformation
+            <!-- Original: (2), printed at the left of the middle line -->
+            <md>
+                <mrow>\rho x_1' \amp = b_{11}x_1 + b_{12}x_2 + b_{13}x_3</mrow>
+                <mrow xml:id="ch9-eq-85-2">\rho x_2' \amp = b_{21}x_1 + b_{22}x_2 + b_{23}x_3 \tag{2}</mrow>
+                <mrow>\rho x_3' \amp = b_{31}x_1 + b_{32}x_2 + b_{33}x_3</mrow>
+            </md>
+            evidently transforms the points satisfying <xref ref="ch9-eq-85-1" text="custom">(1)</xref> into points satisfying another equation of the second degree.
+            If, then, <xref ref="ch9-eq-85-2" text="custom">(2)</xref> is so chosen as to transform <m>P</m> and <m>Q</m> into the points <m>(0, 0, 1)</m> and <m>(0, 1, 0)</m> respectively, <xref ref="ch9-eq-85-1" text="custom">(1)</xref> will be transformed into an equation which is satisfied by the latter pair of points, and which is therefore of the form
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="ch9-eq-85-3">ax_1^2 + c_1x_2x_3 + c_2x_1x_3 + c_3x_1x_2 = 0. \tag{3}</mrow>
+            </md>
+            If <m>c_1 = 0</m>, the points satisfying <xref ref="ch9-eq-85-3" text="custom">(3)</xref> lie on the two lines
+            <md>
+                x_1 = 0,\quad ax_1 + c_2x_3 + c_3x_2 = 0;
+            </md>
+            and hence <xref ref="ch9-eq-85-1" text="custom">(1)</xref> is satisfied by the points on the lines into which these lines are transformed by the inverse of <xref ref="ch9-eq-85-2" text="custom">(2)</xref>.
+            If <m>c_1 \neq 0</m>, the transformation
+            <!-- Original: (4), printed at the left of the middle line -->
+            <md>
+                <mrow>x_1 \amp = x_1'</mrow>
+                <mrow xml:id="ch9-eq-85-4">x_2 \amp = -\frac{c_2}{c_1}x_1' + x_2' \tag{4}</mrow>
+                <mrow>x_3 \amp = x_3'</mrow>
+            </md>
+            <!-- page 245 (PDF 259) -->
+            transforms the points <m>(x_1, x_2, x_3)</m> satisfying <xref ref="ch9-eq-85-3" text="custom">(3)</xref> into points <m>(x_1', x_2', x_3')</m> satisfying
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="ch9-eq-85-5">\left(a - \frac{c_2c_3}{c_1}\right)x_1'^2 + (c_1x_3' + c_3x_1')\, x_2' = 0. \tag{5}</mrow>
+            </md>
+            But <xref ref="ch9-eq-85-5" text="custom">(5)</xref> is in the form which was proved in <xref ref="ch7-theorem-7" text="custom">Theorem 7</xref>, <xref ref="ch7" text="custom">Chap. VII</xref>, to be the equation of a conic.
+            As the points which satisfy <xref ref="ch9-eq-85-5" text="custom">(5)</xref> are transformed by the inverse of the product of the collineations <xref ref="ch9-eq-85-2" text="custom">(2)</xref> and <xref ref="ch9-eq-85-4" text="custom">(4)</xref> into points which satisfy <xref ref="ch9-eq-85-1" text="custom">(1)</xref>, we see that in all cases <xref ref="ch9-eq-85-1" text="custom">(1)</xref> represents a point conic (proper or improper, degenerate or nondegenerate).
+        </p>
+
+        <p>
+            This gives rise to the two following dual theorems:
+        </p>
+
+        <!-- Original: Theorem 4 -->
+        <theorem xml:id="ch9-theorem-4">
+            <statement>
+                <p>
+                    Every equation of the form
+                    <md>
+                        a_{11}x_1^2 + a_{22}x_2^2 + a_{33}x_3^2 + 2\, a_{12}x_1x_2 + 2\, a_{13}x_1x_3 + 2\, a_{23}x_2x_3 = 0
+                    </md>
+                    represents a point conic (proper or improper) which may, however, degenerate; and, conversely, every point conic may be represented by an equation of this form.
+                    (A, E, P, <m>\mathrm{H}_0</m>, <m>\mathrm{K}_2</m>)
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Theorem 4' -->
+        <theorem xml:id="ch9-theorem-4prime">
+            <statement>
+                <p>
+                    Every equation of the form
+                    <md>
+                        A_{11}u_1^2 + A_{22}u_2^2 + A_{33}u_3^2 + 2\, A_{12}u_1u_2 + 2\, A_{13}u_1u_3 + 2\, A_{23}u_2u_3 = 0
+                    </md>
+                    represents a line conic (proper or improper) which may, however, degenerate; and, conversely, every line conic may be represented by an equation of this form.
+                    (A, E, P, <m>\mathrm{H}_0</m>, <m>\mathrm{K}_2</m>)
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 86 -->
+    <section xml:id="ch9-sec-86">
+        <title>Problems of the second degree</title>
+
+        <p>
+            We have seen in <xref ref="ch9-sec-83" text="custom">§ 83</xref> that any problem of the first degree can be solved completely by means of linear constructions; but that a problem of degree higher than the first cannot be solved by linear constructions alone.
+            In regard to problems of the second degree in a plane, however, it was seen in <xref ref="ch9-sec-84" text="custom">§ 84</xref> that any such problem may be reduced to the problem of finding the points of intersection of an arbitrary line in the plane with a particular conic in the plane.
+            This result we may state in the following form:
+        </p>
+
+        <!-- Original: Theorem 5 -->
+        <theorem xml:id="ch9-theorem-5">
+            <statement>
+                <p>
+                    Any problem of the second degree in a plane may be solved by linear constructions if the intersections of every line in the plane with a single conic in this plane are assumed known.
+                    (A, E, P, <m>\mathrm{H}_0</m>, <m>\mathrm{K}_2</m>)
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Printed in small type. -->
+        <p>
+            In the usual representation of the projective geometry of a real plane by means of points, lines, etc., drawn with a pencil, say, on a sheet of paper, the linear constructions, as has already been noted, are those that can be performed with the use of a straightedge alone.
+            It will be shown later that any
+            <!-- page 246 (PDF 260) -->
+            conic in the real geometry is equivalent projectively to a circle.
+            The instrument usually employed to draw circles is the compass.
+            It is then clear that in this representation <em>any problem of the second degree can be solved by means of a straightedge and compass alone.</em>
+            The theorem just stated, however, shows that if <em>a single circle</em> is drawn once for all in the plane, the straightedge alone suffices for the solution of any problem of the second degree in this plane.
+            The discussion immediately following serves to indicate briefly how this may be accomplished.
+        </p>
+
+        <p>
+            We proceed to show how this theorem may be used in the solution of problems of the second degree.
+            Any such problem may be reduced more or less readily to the first of the following:
+        </p>
+
+        <!-- Original: Problem 1 -->
+        <problem xml:id="ch9-problem-1">
+            <p>
+                <em>To find the double points of a projectivity on a line of which three pairs of homologous points are given.</em>
+                We may assume
+                <!-- Fig. 98 is printed here, inside this sentence. -->
+                that the given pairs of homologous points all consist of distinct points (otherwise the problem is linear).
+                In accordance with <xref ref="ch9-theorem-5" text="custom">Theorem 5</xref>, we suppose given a conic (in a plane with the line) and assume known the intersections of any line of the plane with this conic.
+                Let <m>O</m> be any point of the given conic, and with <m>O</m> as center project the given pairs of homologous points on the conic (<xref ref="ch9-figure-98" text="custom">fig. 98</xref>).
+                These define a projectivity on the conic.
+                Construct the axis of this projectivity and let it meet the conic in the points <m>P, Q</m>.
+                The lines <m>OP</m>, <m>OQ</m> then meet the given line in the required double points.
+            </p>
+        </problem>
+
+        <!-- Original: Fig. 98 -->
+        <figure xml:id="ch9-figure-98">
+            <caption/>
+            <image source="ch9-figure-98" width="100%">
+                <description>
+                    <p>
+                        A horizontal line at the bottom carries, from left to right, the points C prime, P, A prime, B prime, C, Q, B, A; the points P and Q are drawn as solid dots, the others as small circles.
+                        Above the line is a circle, with the point O at its top.
+                        Lines from O run down through the circle to each of the points C prime, A prime, B prime, C, B, A on the bottom line, meeting the circle again in points also labelled C prime, A prime, B prime, C, B, A.
+                        Dashed lines run from O through the points P and Q of the circle (solid dots) down to P and Q on the bottom line.
+                        Further lines join pairs of the points on the circle, and a dashed line, the axis of the projectivity on the circle, passes through P and Q on the circle; at the far left several of these lines meet in a point marked by a small circle.
+                        The printed label Fig. 98 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Problem 2 -->
+        <problem xml:id="ch9-problem-2">
+            <p>
+                <em>To find the points of intersection of a given line with a conic of which five points are given.</em>
+                Let <m>A, B, C, D, E</m> be the given points of the conic.
+                The conic is then defined by the projectivity <m>D(A, B, C) \barwedge E(A, B, C)</m> between the pencils of lines at <m>D</m> and <m>E</m>.
+                <!-- page 247 (PDF 261) -->
+                This projectivity gives rise to a projectivity on the given line of which three pairs of homologous points are known.
+                The double points of the latter projectivity are the points of intersection of the line with the conic.
+                The problem is thus reduced to <xref ref="ch9-problem-1" text="custom">Problem 1</xref>.
+            </p>
+        </problem>
+
+        <!-- Original: Problem 3 -->
+        <problem xml:id="ch9-problem-3">
+            <p>
+                We have seen that it is possible for two triangles in a plane to be perspective from four different centers (cf. <xref ref="ch4-exercise-39-8" text="custom">Ex. 8, p. 105</xref>).
+                The maximum number of ways in which it is conceivable that two triangles may be perspective is clearly equal to the number of permutations of three things three at a time, i.e. six.
+                The question then arises, <em>Is it possible to construct two triangles that are perspective from six different centers?</em>
+                Let the two triangles be <m>ABC</m> and <m>A'B'C'</m>, and let
+                <md>
+                    x_1 = 0,\quad x_2 = 0,\quad x_3 = 0
+                </md>
+                be the sides of the first opposite to <m>A, B, C</m> respectively.
+                Let the sides of the second opposite to <m>A', B', C'</m> respectively be
+                <md>
+                    x_1 + x_2 + x_3 = 0,\quad x_1 + k'x_2 + k''x_3 = 0,\quad x_1 + l'x_2 + l''x_3 = 0.
+                </md>
+                The condition for <m>ABC \persp A'B'C'</m> is that the points of intersection of corresponding sides be collinear, i.e.
+                <!-- Original: (1) -->
+                <md>
+                    <mrow xml:id="ch9-eq-86-1">\begin{vmatrix} 0 \amp 1 \amp -1 \\ -k'' \amp 0 \amp 1 \\ -l' \amp 1 \amp 0 \end{vmatrix} = k'' - l' = 0. \tag{1}</mrow>
+                </md>
+            </p>
+
+            <p>
+                In like manner, the condition for <m>BCA \persp A'B'C'</m> is
+                <!-- Original: (2) -->
+                <md>
+                    <mrow xml:id="ch9-eq-86-2">\begin{vmatrix} 0 \amp -l'' \amp l' \\ -1 \amp 0 \amp 1 \\ -k' \amp 1 \amp 0 \end{vmatrix} = k'l'' - l' = 0. \tag{2}</mrow>
+                </md>
+                From these two conditions follows
+                <md>
+                    \begin{vmatrix} 0 \amp -k'' \amp k' \\ -l'' \amp 0 \amp 1 \\ 1 \amp -1 \amp 0 \end{vmatrix} = k'l'' - k'' = 0,
+                </md>
+                which is the condition for <m>CAB \persp A'B'C'</m>.
+                Hence, <em>if two triangles are in the relations <m>ABC \persp A'B'C'</m> and <m>BCA \persp A'B'C'</m>, they are also in the relation <m>CAB \persp A'B'C'</m>.</em>
+                Two triangles in this relation are said to be <em>triply perspective</em> (cf. <xref ref="ch4-exercise-36-2" text="custom">Ex. 2, p. 100</xref>).
+                The domain of rationality defined by the data of our problem is clearly
+                <md>
+                    \mathsf{K} = [1].
+                </md>
+                <!-- page 248 (PDF 262) -->
+                Since numbers in this domain may be found which satisfy equations <xref ref="ch9-eq-86-1" text="custom">(1)</xref> and <xref ref="ch9-eq-86-2" text="custom">(2)</xref>, the problem of constructing two triply perspective triangles is linear.
+            </p>
+
+            <p>
+                The condition for <m>ACB \persp A'B'C'</m> is
+                <!-- Original: (3) -->
+                <md>
+                    <mrow xml:id="ch9-eq-86-3">k' - l'' = 0. \tag{3}</mrow>
+                </md>
+                If relations <xref ref="ch9-eq-86-1" text="custom">(1)</xref>, <xref ref="ch9-eq-86-2" text="custom">(2)</xref>, and <xref ref="ch9-eq-86-3" text="custom">(3)</xref> are satisfied, the triangles will be perspective from four centers.
+                Let <m>k</m> be the common value of <m>k'</m> and <m>l''</m> <xref ref="ch9-eq-86-3" text="custom">(3)</xref>, and let <m>l</m> be the common value of <m>l'</m> and <m>k''</m> <xref ref="ch9-eq-86-1" text="custom">(1)</xref>.
+                Relation <xref ref="ch9-eq-86-2" text="custom">(2)</xref> then gives the condition <m>k^2 - l = 0</m>.
+                The relations
+                <md>
+                    k' = l'' = k,\quad l' = k'' = k^2
+                </md>
+                then define two quadruply perspective triangles.
+                The problem of constructing two such triangles is therefore still linear.
+            </p>
+
+            <p>
+                If now we add the condition for <m>CBA \persp A'B'C'</m>, the two triangles will, by what precedes, be perspective from six different centers.
+                The latter condition is
+                <!-- Original: (4) -->
+                <md>
+                    <mrow xml:id="ch9-eq-86-4">k''l' - l'' = 0. \tag{4}</mrow>
+                </md>
+                With the preceding conditions <xref ref="ch9-eq-86-1" text="custom">(1)</xref>, <xref ref="ch9-eq-86-2" text="custom">(2)</xref>, <xref ref="ch9-eq-86-3" text="custom">(3)</xref> and the notation adopted above, this leads to the condition
+                <md>
+                    k^3 = l^3 = 1.
+                </md>
+                The equation <m>k^3 - 1 = 0</m> is, however, reducible in <m>\mathsf{K}</m>; indeed, it is equivalent to
+                <md>
+                    k - 1 = 0,\quad k^2 + k + 1 = 0.
+                </md>
+                The first of these equations leads to the condition that <m>A', B', C'</m> are collinear, and does not therefore give a solution of the problem.
+                The problem of constructing two triangles that are sextuply perspective is therefore of the second degree.
+                The equation
+                <md>
+                    k^2 + k + 1 = 0
+                </md>
+                has two roots <m>w, w^2</m> (proper or improper and, in general,<!-- Original: footnote * --><fn>They can coincide only if the number system is such that <m>1 + 1 + 1 = 0</m>; e.g. in a finite space involving the modulus 3.</fn> distinct).
+                Hence our problem has two solutions.
+                One of these consists of the triangles
+                <md>
+                    <mrow>x_1 = 0,\quad x_2 = 0,\quad x_3 = 0;</mrow>
+                    <mrow>x_1 + x_2 + x_3 = 0,\quad x_1 + wx_2 + w^2x_3 = 0,\quad x_1 + w^2x_2 + wx_3 = 0.</mrow>
+                </md>
+                <!-- page 249 (PDF 263) -->
+                Two of the sides of the second triangle may be improper.<!-- Original: footnote * --><fn>It may be noted that in the ordinary real geometry two sides of the second triangle are necessarily improper, so that in this geometry our problem has no <em>real</em> solution.</fn>
+                The points of intersection of the sides of one of these triangles with the sides of the other are the following nine points:
+                <!-- Original: (5), printed at the left of the middle row -->
+                <md>
+                    <mrow xml:id="ch9-eq-86-5">\begin{array}{lll} (\phantom{-}0,\ -1,\ 1) \amp (\phantom{-}0,\ w^2,\ -w) \amp (\phantom{-}0,\ w,\ -w^2) \\ (-1,\ \phantom{-}0,\ 1) \amp (-w^2,\ 0,\ 1) \amp (-w,\ 0,\ 1) \\ (-1,\ \phantom{-}1,\ 0) \amp (\phantom{-}w,\ -1,\ 0) \amp (\phantom{-}w^2,\ -1,\ 0) \end{array} \tag{5}</mrow>
+                </md>
+                They form a configuration
+                <md>
+                    \begin{array}{|cc|} \hline 9 \amp 4 \\ 3 \amp 12 \\ \hline \end{array}
+                </md>
+                which contains four configurations
+                <md>
+                    \begin{array}{|cc|} \hline 9 \amp 3 \\ 3 \amp 9 \\ \hline \end{array}
+                </md>
+                of the kind studied in <xref ref="ch4-sec-36" text="custom">§ 36</xref>, <xref ref="ch4" text="custom">Chap. IV</xref>.
+                All triples of points in the same row or column or term of the determinant expansion of their matrix are collinear.<!-- Original: footnote † --><fn>They all lie on any cubic curve of the form <m>x_1^3 + x_2^3 + x_3^3 + 3\,\lambda x_1x_2x_3 = 0</m> for any value of <m>\lambda</m>, and are, in fact, the points of inflexion of the cubic. This configuration forms the point of departure for a variety of investigations leading into many different branches of mathematics.</fn>
+                If one line is omitted from a finite plane (in the sense of <xref ref="ch7-sec-72" text="custom">§ 72</xref>, <xref ref="ch7" text="custom">Chap. VII</xref>) having four points on each line, the remaining nine points and twelve lines are isomorphic with this configuration.
+            </p>
+        </problem>
+
+        <exercises xml:id="ch9-exercises-86">
+            <title>Exercises</title>
+            <introduction>
+                <!-- Printed in italic type. -->
+                <p>
+                    <em>The problems in a plane given below that are of the second degree are to be solved by linear constructions, with the assumption that the points of intersection of any line in the plane with a given fixed conic in the plane are known; i.e. <q>with a straightedge and a given circle in the plane.</q></em>
+                </p>
+            </introduction>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch9-exercise-86-1">
+                <statement>
+                    <p>
+                        Construct the points of intersection of a given line with a conic determined by (i) four points and a tangent through one of them; (ii) three points and the tangents through two of them; (iii) five tangents.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch9-exercise-86-2">
+                <statement>
+                    <p>
+                        Construct the conjugate pair common to two involutions on a line.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch9-exercise-86-3">
+                <statement>
+                    <p>
+                        Given a conic determined by five points, construct a triangle inscribed in this conic whose sides pass through three given points of the plane.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- page 250 (PDF 264) -->
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch9-exercise-86-4">
+                <statement>
+                    <p>
+                        Given a triangle <m>A_2B_2C_2</m> inscribed in a triangle <m>A_1B_1C_1</m>.
+                        In how many ways can a triangle <m>A_3B_3C_3</m> be inscribed in <m>A_2B_2C_2</m> and circumscribed to <m>A_1B_1C_1</m>?
+                        Show that in one case, in which one vertex of <m>A_3B_3C_3</m> may be chosen arbitrarily, the problem is linear (cf. <xref ref="ch4-sec-36" text="custom">§ 36</xref>, <xref ref="ch4" text="custom">Chap. IV</xref>); and that in another case the problem is quadratic.
+                        Show that this problem gives all configurations of the symbol <m>\begin{array}{|cc|} \hline 9 \amp 3 \\ 3 \amp 9 \\ \hline \end{array}</m>.
+                        Give the constructions for all cases (cf. S. Kantor, <pubtitle>Sitzungsberichte der mathematisch-naturwissenschaftlichen Classe der Kaiserlichen Akademie der Wissenschaften zu Wien</pubtitle>, Vol. LXXXIV (1881), p. 915).
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 5 -->
+            <exercise xml:id="ch9-exercise-86-5">
+                <statement>
+                    <p>
+                        If opposite vertices of a simple plane hexagon <m>P_1P_2P_3P_4P_5P_6</m> are on three concurrent lines, and the lines <m>P_1P_2</m>, <m>P_3P_4</m>, <m>P_5P_6</m> are concurrent, then the lines <m>P_2P_3</m>, <m>P_4P_5</m>, <m>P_6P_1</m> are also concurrent, and the figure thus formed is a configuration of Pappus.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 6 -->
+            <exercise xml:id="ch9-exercise-86-6">
+                <statement>
+                    <p>
+                        Show how to construct a simple <m>n</m>-point inscribed in a given simple <m>n</m>-point and circumscribed to another given simple <m>n</m>-point.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 7 -->
+            <exercise xml:id="ch9-exercise-86-7">
+                <statement>
+                    <p>
+                        Show how to inscribe in a given conic a simple <m>n</m>-point whose sides pass respectively through <m>n</m> given points.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 8 -->
+            <exercise xml:id="ch9-exercise-86-8">
+                <statement>
+                    <p>
+                        Construct a conic through four points and tangent to a line not meeting any of the four points.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 9 -->
+            <exercise xml:id="ch9-exercise-86-9">
+                <statement>
+                    <p>
+                        Construct a conic through three points and tangent to two lines not meeting any of the points.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 10 -->
+            <exercise xml:id="ch9-exercise-86-10">
+                <statement>
+                    <p>
+                        Construct a conic through four given points and meeting a given line in two points harmonic with two given points on the line.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 11 -->
+            <exercise xml:id="ch9-exercise-86-11">
+                <statement>
+                    <p>
+                        If <m>A</m> is a given point of a conic and <m>X</m>, <m>Y</m> are two variable points of the conic such that <m>AX</m>, <m>AY</m> always pass through a conjugate pair of a given involution on a line <m>l</m>, the line <m>XY</m> will always pass through a fixed point <m>B</m>.
+                        The line <m>AB</m> and the tangent to the conic at <m>A</m> pass through a conjugate pair of the given involution.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 12 -->
+            <exercise xml:id="ch9-exercise-86-12">
+                <statement>
+                    <p>
+                        Given a collineation in a plane and a line which does not contain a fixed point of the collineation; show that there is one and only one point on the line which is transformed by the collineation into another point on the line.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 13 -->
+            <exercise xml:id="ch9-exercise-86-13">
+                <statement>
+                    <p>
+                        Given four skew lines, show that there are in general two lines which meet each of the given four lines; and that if there are three such lines, there is one through every point on one of the lines.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 14 -->
+            <exercise xml:id="ch9-exercise-86-14">
+                <statement>
+                    <p>
+                        Given in a plane two systems of five points <m>A_1A_2A_3A_4A_5</m> and <m>B_1B_2B_3B_4B_5</m>; given also a point <m>X</m> in the plane, determine a point <m>Y</m> such that we have <m>X(A_1A_2A_3A_4A_5) \barwedge Y(B_1B_2B_3B_4B_5)</m>.
+                        In general, there is one and only one such point <m>Y</m>.
+                        Under what condition is there more than one?
+                        (R. Sturm, <pubtitle>Mathematische Annalen</pubtitle>, Vol. I (1869), p. 533.<!-- Original: footnote * --><fn>This is a special case of the so-called problem of projectivity. For references and a systematic treatment see Sturm, <pubtitle>Die Lehre von den geometrischen Verwandtschaften</pubtitle>, Vol. I, p. 348.</fn>)
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- page 251 (PDF 265) -->
+    <!-- Original: § 87 -->
+    <section xml:id="ch9-sec-87">
+        <title>Invariants of linear and quadratic binary forms</title>
+
+        <p>
+            An expression of the form <m>a_1x_1 + a_2x_2</m> is called a <em>linear binary form</em> in the two variables <m>x_1</m>, <m>x_2</m>.
+            The word <em>linear</em> refers to the degree in the variables, the word <em>binary</em> to the number (two) of the variables.
+            A convenient notation for such a form is <m>a_x</m>.
+            The equation
+            <md>
+                a_x = a_1x_1 + a_2x_2 = 0
+            </md>
+            defines a unique element <m>A</m> of a one-dimensional form in which a scale has been established, viz. the element whose homogeneous coördinates are <m>(x_1, x_2) = (a_2, -a_1)</m>.
+            If <m>b_x = b_1x_1 + b_2x_2</m> is another linear binary form determining the element <m>B</m>, say, the question arises as to the condition under which the two elements <m>A</m> and <m>B</m> coincide.
+            This condition is at once obtained as the vanishing of the determinant <m>\Delta</m> formed by the coefficients of the two forms; i.e. the elements <m>A</m> and <m>B</m> will coincide if and only if we have
+            <md>
+                \Delta = \begin{vmatrix} a_1 \amp a_2 \\ b_1 \amp b_2 \end{vmatrix} = 0.
+            </md>
+        </p>
+
+        <p>
+            Now suppose the two elements <m>A</m> and <m>B</m> are subjected to any projective transformation <m>\Pi</m>:
+            <md>
+                \Pi:\ \begin{aligned} x_1 \amp = \alpha x_1' + \beta x_2', \\ x_2 \amp = \gamma x_1' + \delta x_2', \end{aligned} \qquad \begin{vmatrix} \alpha \amp \beta \\ \gamma \amp \delta \end{vmatrix} \neq 0.
+            </md>
+            The forms <m>a_x</m> and <m>b_x</m> will be transformed into two forms <m>a_{x'}'</m> and <m>b_{x'}'</m> respectively, which, when equated to 0, define the points <m>A'</m>, <m>B'</m> into which the points <m>A</m>, <m>B</m> are transformed by <m>\Pi</m>.
+            The coefficients of the forms <m>a_{x'}'</m>, <m>b_{x'}'</m> in terms of those of <m>a_x</m>, <m>b_x</m> are readily calculated as follows:
+            <md>
+                <mrow>a_1x_1 + a_2x_2 \amp = a_1(\alpha x_1' + \beta x_2') + a_2(\gamma x_1' + \delta x_2')</mrow>
+                <mrow>\amp = (\alpha a_1 + \gamma a_2)\, x_1' + (\beta a_1 + \delta a_2)\, x_2',</mrow>
+            </md>
+            which gives
+            <md>
+                a_1' = \alpha a_1 + \gamma a_2,\quad a_2' = \beta a_1 + \delta a_2.
+            </md>
+            Similarly, we find
+            <md>
+                b_1' = \alpha b_1 + \gamma b_2,\quad b_2' = \beta b_1 + \delta b_2.
+            </md>
+        </p>
+
+        <p>
+            Now it is clear that if the elements <m>A</m>, <m>B</m> coincide, so also will the new elements <m>A'</m>, <m>B'</m> coincide.
+            If we have <m>\Delta = 0</m>, therefore we should also have <m>\Delta' = \begin{vmatrix} a_1' \amp a_2' \\ b_1' \amp b_2' \end{vmatrix} = 0</m>.
+            That this is the case is readily verified.
+            We have
+            <md>
+                \Delta' = \begin{vmatrix} \alpha a_1 + \gamma a_2 \amp \beta a_1 + \delta a_2 \\ \alpha b_1 + \gamma b_2 \amp \beta b_1 + \delta b_2 \end{vmatrix} = \begin{vmatrix} a_1 \amp a_2 \\ b_1 \amp b_2 \end{vmatrix} \cdot \begin{vmatrix} \alpha \amp \beta \\ \gamma \amp \delta \end{vmatrix},
+            </md>
+            <!-- page 252 (PDF 266) -->
+            by a well-known theorem in determinants.
+            This relation may also be written
+            <md>
+                \Delta' = \begin{vmatrix} \alpha \amp \beta \\ \gamma \amp \delta \end{vmatrix} \cdot \Delta.
+            </md>
+            The determinant <m>\Delta</m> is then a function of the coefficients of the forms <m>a_x</m>, <m>b_x</m>, with the property that, if the two forms are subjected to a linear homogeneous transformation of the variables (with nonvanishing determinant), the same function of the coefficients of the new forms is equal to the function of the coefficients of the old forms multiplied by an expression which is a function of the coefficients of the transformation only.
+            Such a function of the coefficients of two forms is called a (simultaneous) <em>invariant</em> of the forms.
+        </p>
+
+        <p>
+            Suppose, now, we form the product <m>a_x \cdot b_x</m> of the two forms <m>a_x</m>, <m>b_x</m>.
+            If multiplied out, this product is of the form
+            <md>
+                a_x^2 = a_{11}x_1^2 + 2\, a_{12}x_1x_2 + a_{22}x_2^2.
+            </md>
+            Any such form is called a <em>quadratic binary form.</em>
+            Under Proposition <m>\mathrm{K}_2</m> every such form may be factored into two linear factors (proper or improper), and hence any such form represents two elements (proper or improper) of a one-dimensional form.
+            These two elements will coincide, if and only if the discriminant <m>D_a = a_{12}^2 - a_{11} \cdot a_{22}</m> of the quadratic form vanishes.
+            The condition <m>D_a = 0</m> therefore expresses a property which is invariant under any projectivity.
+            If, then, the form <m>a_x^2</m> be subjected to a projective transformation, the discriminant <m>D_{a'}</m> of the new form <m>a_x'</m><!-- As printed: a with a prime and the subscript x, no exponent 2. --> must vanish whenever <m>D_a</m> vanishes.
+            There must accordingly be a relation of the form <m>D_{a'} = k \cdot D_a</m>.
+            If <m>a_x^2</m> be subjected to the transformation <m>\Pi</m> given above, the coefficients <m>a_{11}'</m>, <m>a_{12}'</m>, <m>a_{22}'</m> of the new form <m>a_x'</m> are readily found to be
+            <!-- Original: (1), printed at the left of the middle line -->
+            <md>
+                <mrow>a_{11}' \amp = a_{11}\alpha^2 + 2\, a_{12}\alpha\gamma + a_{22}\gamma^2,</mrow>
+                <mrow xml:id="ch9-eq-87-1">a_{12}' \amp = a_{11}\alpha\beta + a_{12}(\alpha\delta + \beta\gamma) + a_{22}\gamma\delta, \tag{1}</mrow>
+                <mrow>a_{22}' \amp = a_{11}\beta^2 + 2\, a_{12}\beta\delta + a_{22}\delta^2.</mrow>
+            </md>
+            By actual computation the reader may then verify the relation
+            <md>
+                D_{a'} = a_{12}'^2 - a_{11}'a_{22}' = \begin{vmatrix} \alpha \amp \beta \\ \gamma \amp \delta \end{vmatrix}^2 \cdot (a_{12}^2 - a_{11}a_{22}) = (\alpha\delta - \beta\gamma)^2 \cdot D_a.
+            </md>
+            The discriminant <m>D_a</m> of a quadratic form <m>a_x^2</m> is therefore called an <em>invariant</em> of the form.
+        </p>
+
+        <!-- page 253 (PDF 267) -->
+        <p>
+            Suppose, now, we consider two binary quadratic forms
+            <md>
+                <mrow>a_x^2 \amp = a_{11}x_1^2 + 2\, a_{12}x_1x_2 + a_{22}x_2^2,</mrow>
+                <mrow>b_x^2 \amp = b_{11}x_1^2 + 2\, b_{12}x_1x_2 + b_{22}x_2^2.</mrow>
+            </md>
+            Each of these (under <m>K_2</m><!-- The page prints an italic K here, not the roman K of Proposition K_2 elsewhere; kept as printed. -->) represents a pair of points (proper or improper).
+            Let us seek the condition that these two pairs be harmonic.
+            This property is invariant under projective transformations; we may therefore expect the condition sought to be an invariant of the two forms.
+            We know that if <m>a_1</m>, <m>a_2</m> are the <em>nonhomogeneous</em> coördinates of the two points represented by <m>a_x^2 = 0</m>, we have relations
+            <md>
+                a_1 \cdot a_2 = \frac{a_{22}}{a_{11}},\quad a_1 + a_2 = -\frac{2\, a_{12}}{a_{11}},
+            </md>
+            with similar relations for the nonhomogeneous coördinates <m>b_1</m>, <m>b_2</m> of the points represented by <m>b_x^2 = 0</m>.
+            The two pairs of points <m>a_1, a_2; b_1, b_2</m> will be harmonic if we have (<xref ref="ch6-corollary-13-2" text="custom">Theorem 13, Cor. 2</xref>, <xref ref="ch6" text="custom">Chap. VI</xref>)
+            <md>
+                \frac{a_1 - b_1}{a_1 - b_2} \cdot \frac{a_2 - b_2}{a_2 - b_1} = -1.
+            </md>
+            This relation may readily be changed into the following:
+            <md>
+                a_1a_2 + b_1b_2 - \tfrac{1}{2}(a_1 + a_2)(b_1 + b_2) = 0,
+            </md>
+            which, on substituting from the relations just given, becomes
+            <md>
+                D_{ab} = a_{11}b_{22} + a_{22}b_{11} - 2\, a_{12}b_{12} = 0.
+            </md>
+            This is the condition sought.
+            If we form the same function of the coefficients of the two forms <m>a_x'^2</m>, <m>b_x'^2</m> obtained from <m>a_x^2</m>, <m>b_x^2</m> by subjecting them to the transformation <m>\Pi</m>, and substitute from equations <xref ref="ch9-eq-87-1" text="custom">(1)</xref>, we obtain the relation
+            <md>
+                D_{a'b'} = (\alpha\delta - \beta\gamma)^2 \cdot D_{ab}.
+            </md>
+        </p>
+
+        <p>
+            In the three examples of invariants of binary forms thus far obtained, the function of the new coefficients was always equal to the function of the old coefficients multiplied by a power of the determinant of the transformation.
+            This is a general theorem regarding invariants to which we shall refer again in <xref ref="ch9-sec-90" text="custom">§ 90</xref>, when a formal definition of an invariant will be given.
+            Before closing this section, however, let us consider briefly the cross ratio <m>\crossratio(a_1a_2, b_1b_2)</m> of the two pairs of points represented by <m>a_x^2 = 0</m>, <m>b_x^2 = 0</m>.
+            This cross ratio
+            <!-- page 254 (PDF 268) -->
+            is entirely unchanged when the two forms are subjected to a projective transformation.
+            If, therefore, this cross ratio be calculated in terms of the coefficients of the two forms, the resulting function of the coefficients must be exactly equal to the same function of the coefficients of the forms <m>a_x'</m>, <m>b_x'</m>; the power of the determinant referred to above is in this case zero.
+            Such an invariant is called an <em>absolute invariant;</em> for purposes of distinction the invariants which when transformed are multiplied by a power <m>\neq 0</m> of the determinant of the transformation are then called <em>relative invariants.</em>
+        </p>
+
+        <exercises xml:id="ch9-exercises-87">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch9-exercise-87-1">
+                <statement>
+                    <p>
+                        Show that the cross ratio <m>\crossratio(a_1a_2, b_1b_2)</m> referred to at the end of the last section is
+                        <md>
+                            \crossratio(a_1a_2, b_1b_2) = \frac{D_{ab} + 2\sqrt{D_aD_b}}{D_{ab} - 2\sqrt{D_aD_b}};
+                        </md>
+                        and hence show, by reference to preceding results, that it is indeed an absolute invariant.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch9-exercise-87-2">
+                <statement>
+                    <p>
+                        Given three pairs of points defined by the three binary quadratic forms <m>a_x^2 = 0</m>, <m>b_x^2 = 0</m>, <m>c_x^2 = 0</m>; show that the three will be in involution if we have
+                        <md>
+                            \begin{vmatrix} a_{11} \amp a_{12} \amp a_{22} \\ b_{11} \amp b_{12} \amp b_{22} \\ c_{11} \amp c_{12} \amp c_{22} \end{vmatrix} = 0.
+                        </md>
+                        Hence show that the above determinant is a simultaneous invariant of the three forms (cf. Ex. 13, p. 230<!-- XREF: page 230 (PDF 244), Ex. 13, in ch8 -->).
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 88 -->
+    <section xml:id="ch9-sec-88">
+        <title>Proposition <m>\mathrm{K}_n</m></title>
+
+        <p>
+            If we form the product of <m>n</m> linear binary forms <m>a_x \cdot a_x' \cdot a_x'' \cdot\ \cdots a_x^{(n-1)}</m>, we obtain an expression of the form
+            <md>
+                a_x^n = a_0x_1^n + na_1x_1^{n-1}x_2 + \frac{n(n - 1)}{2}\, a_2x_1^{n-2}x_2^2 + \cdots + na_{n-1}x_1x_2^{n-1} + a_nx_2^n.
+            </md>
+            An expression of this form is called a <em>binary homogeneous form or quantic of the <m>n</m>th degree.</em>
+            If it is obtained as the product of <m>n</m> linear forms, it will represent a set of <m>n</m> points on a line (or a set of <m>n</m> elements of some one-dimensional form).
+        </p>
+
+        <p>
+            If it is of the second degree, we have, by Proposition <m>\mathrm{K}_2</m>, that there exists an extended space in which it represents a pair of points.
+            At the end of this chapter there will be proved the following generalization of <m>\mathrm{K}_2</m>:
+        </p>
+
+        <!-- page 255 (PDF 269) -->
+        <!-- Original: Proposition K_n -->
+        <proposition xml:id="ch9-proposition-Kn">
+            <title><m>\mathrm{K}_n</m></title>
+            <statement>
+                <p>
+                    If <m>a_x^k, a_x^l, \cdots</m> are a finite number of binary homogeneous forms whose coefficients are proper in a space <m>\mathsf{S}</m> which satisfies<!-- The page shows "satisfics": the e is broken or worn; read as "satisfies". --> Assumptions A, E, P, there exists a space <m>\mathsf{S}'</m>, of which <m>\mathsf{S}</m> is a subspace, in the number system of which each of these forms is a product of linear factors.
+                </p>
+            </statement>
+        </proposition>
+
+        <p>
+            As in <xref ref="ch9-sec-85" text="custom">§ 85</xref>, <m>\mathsf{S}'</m> is called an <em>extended space,</em> and elements in <m>\mathsf{S}'</m> but not in <m>\mathsf{S}</m> are called <em>improper elements.</em>
+            Proposition <m>\mathrm{K}_n</m> thus implies that an equation of the form <m>a_x^n = 0</m> can always be thought of as representing <m>n</m> (distinct or partly coinciding) improper points in an extended space in case it does not represent any proper points.
+        </p>
+
+        <p>
+            Proposition <m>\mathrm{K}_n</m> could be introduced as an (not independent) assumption in addition to A, E, P, and <m>\mathrm{H}_0</m>.
+            Its consistency with the other assumptions would be shown by the example of the ordinary complex space in which it is equivalent to the fundamental theorem of algebra.
+        </p>
+    </section>
+
+    <!-- Original: § 89 -->
+    <section xml:id="ch9-sec-89">
+        <title>Taylor's theorem. Polar forms</title>
+
+        <p>
+            It is desirable at this point to borrow an important theorem from elementary algebra.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 255 (PDF 269) -->
+        <definition xml:id="ch9-definition-derivative">
+            <statement>
+                <p>
+                    Given a term <m>Ax_i^n</m> of any polynomial, the expression <m>nAx_i^{n-1}</m> is called the <em>derivative of <m>Ax_i^n</m> with respect to <m>x_i</m></em> in symbols
+                    <md>
+                        \frac{\partial}{\partial x_i}A\, x_i^n = nAx_i^{n-1}.
+                    </md>
+                    The <em>derivative of a polynomial</em> with respect to <m>x_i</m> is, by definition, the sum of the derivatives of its respective terms.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            This definition gives at once <m>\dfrac{\partial}{\partial x_i}A = 0</m>, if <m>A</m> is independent of <m>x_i</m>.
+            Applied to a term of a binary form it gives
+            <md>
+                \frac{\partial}{\partial x_1}kx_1^nx_2^m = nkx_1^{n-1}x_2^m,\quad \frac{\partial}{\partial x_2}kx_1^nx_2^m = mkx_1^nx_2^{m-1}.
+            </md>
+            With this definition it is possible to derive <em>Taylor's theorem</em> for the expansion of a polynomial.<!-- Original: footnote *, its mark printed before the next word, We --><fn>For the proof of this theorem on the basis of the definition just given, cf. Fine, <pubtitle>College Algebra</pubtitle>, pp. 460<ndash/>462.</fn>
+            We state it for a binary form as follows:
+        </p>
+
+        <p>
+            Given the binary form
+            <md>
+                <mrow>f(x_1, x_2) = a_x^n = a_0x_1^n + na_1x_1^{n-1}x_2 \amp + \frac{n(n - 1)}{2}\, a_2x_1^{n-2}x_2^2</mrow>
+                <mrow>\amp + \cdots + na_{n-1}x_1x_2^{n-1} + a_nx_2^n.</mrow>
+            </md>
+            <!-- page 256 (PDF 270) -->
+            If herein we substitute for <m>x_1</m>, <m>x_2</m> respectively the expressions <m>x_1 + \lambda y_1</m>, <m>x_2 + \lambda y_2</m>, we obtain,
+            <md>
+                <mrow>f(x_1 + \lambda y_1, x_2 + \lambda y_2) = f(x_1, x_2) \amp + \lambda\left(y_1\frac{\partial}{\partial x_1} + y_2\frac{\partial}{\partial x_2}\right) f(x_1, x_2)</mrow>
+                <mrow>\amp + \frac{\lambda^2}{2!}\left(y_1\frac{\partial}{\partial x_1} + y_2\frac{\partial}{\partial x_2}\right)^2 f(x_1, x_2)</mrow>
+                <mrow>\amp + \cdots + \frac{\lambda^n}{n!}\left(y_1\frac{\partial}{\partial x_1} + y_2\frac{\partial}{\partial x_2}\right)^n f(x_1, x_2).</mrow>
+            </md>
+            Here the parentheses are <em>differential operators.</em>
+            Thus
+            <md>
+                \left(y_1\frac{\partial}{\partial x_1} + y_2\frac{\partial}{\partial x_2}\right)^2 f = y_1^2\frac{\partial^2 f}{\partial x_1^2} + 2\, y_1y_2\frac{\partial^2 f}{\partial x_2\partial x_1} + y_2^2\frac{\partial^2 f}{\partial x_2^2},
+            </md>
+            where <m>\dfrac{\partial^2 f}{\partial x_1^2}</m> means <m>\dfrac{\partial}{\partial x_1}\left[\dfrac{\partial f}{\partial x_1}\right]</m>, <m>\dfrac{\partial^2 f}{\partial x_2\partial x_1}</m> means <m>\dfrac{\partial}{\partial x_2}\left[\dfrac{\partial f}{\partial x_1}\right]</m>, etc.
+            It is readily proved for any term of a polynomial (and hence for the polynomial itself) that the value of such a higher derivative as <m>\partial^2 f/\partial x_2\partial x_1</m> is independent of the order of differentiation; i.e. that we have
+            <md>
+                \frac{\partial^2 f}{\partial x_2\partial x_1} = \frac{\partial^2 f}{\partial x_1\partial x_2}.
+            </md>
+        </p>
+
+        <!-- Original: unnumbered Definition, page 256 (PDF 270) -->
+        <definition xml:id="ch9-definition-polar-form">
+            <statement>
+                <p>
+                    The coefficient of <m>\lambda</m> in the above expansion, viz. <m>y_1\partial f/\partial x_1 + y_2\partial f/\partial x_2</m> is called the <em>first polar form of <m>(y_1, y_2)</m> with respect to <m>f(x_1, x_2)</m></em>; the coefficient of <m>\lambda^2</m> is called the <em>second;</em> the coefficient of <m>\lambda^n</m> is called the <em><m>n</m>th polar form of <m>(y_1, y_2)</m> with respect to the form <m>f</m>.</em>
+                    If any polar form be equated to 0, it represents a set of points which is called the <em>first, second, <m>\cdots</m>, <m>n</m>th polar of the point <m>(y_1, y_2)</m> with respect to the set of points represented by <m>f(x_1, x_2) = 0</m>.</em>
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Consider now a binary form <m>f(x_1, x_2) = 0</m> and the effect upon it of a projective transformation
+            <md>
+                \Pi:\ \begin{aligned} x_1' \amp = \alpha x_1 + \beta x_2, \\ x_2' \amp = \gamma x_1 + \delta x_2. \end{aligned} \qquad (\alpha\delta - \beta\gamma \neq 0)
+            </md>
+            If we substitute these values in <m>f(x_1, x_2)</m>, we obtain a new form <m>F(x_1', x_2')</m>.
+            A point <m>(x_1, x_2)</m> represented by <m>f(x_1, x_2) = 0</m> will be transformed into a point <m>(x_1', x_2')</m> represented by the form <m>F(x_1', x_2') = 0</m>.
+            Moreover, if the point <m>(y_1, y_2)</m> be subjected to the same projectivity, it is evident from the nature of the expansion given above that the polars of <m>(y_1, y_2)</m> with respect to <m>f(x_1, x_2) = 0</m> are transformed into the polars of <m>(y_1', y_2')</m> with respect to <m>F(x_1', x_2') = 0</m>.
+        </p>
+
+        <!-- page 257 (PDF 271) -->
+        <p>
+            We may summarize the results thus obtained as follows:
+        </p>
+
+        <!-- Original: Theorem 6 -->
+        <theorem xml:id="ch9-theorem-6">
+            <statement>
+                <p>
+                    If a binary form <m>f</m> is transformed by a projective transformation into the form <m>F</m>, the set of points represented by <m>f = 0</m> is transformed into the set represented by <m>F = 0</m>.
+                    Any polar of a point <m>(y_1, y_2)</m> with respect to <m>f = 0</m> is transformed into the corresponding polar of the point <m>(y_1', y_2')</m> with respect to <m>F = 0</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The following is a simple illustration of a polar of a point with respect to a set of points on a line.
+        </p>
+
+        <p>
+            The form <m>x_1x_2 = 0</m> represents the two points whose nonhomogeneous coördinates are 0 and <m>\infty</m> respectively.
+            The first polar of any point <m>(y_1, y_2)</m> with respect to this form is clearly <m>y_1x_2 + y_2x_1 = 0</m>, and represents the point <m>(-y_1, y_2)</m>; in other words, the first polar of a point <m>P</m> with respect to the pair of points represented by the given form is the harmonic conjugate of this point with respect to the pair.
+        </p>
+
+        <exercises xml:id="ch9-exercises-89">
+            <title>Exercise</title>
+            <!-- Original: EXERCISE (one unnumbered exercise), page 257 (PDF 271) -->
+            <exercise xml:id="ch9-exercise-89-1">
+                <statement>
+                    <p>
+                        Determine the geometrical construction of the <m>(n - 1)</m>th polar of a point with respect to a set of <m>n</m> distinct points on a line (cf. <xref ref="ch2-exercise-19-3" text="custom">Ex. 3, p. 51</xref>).
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 90 -->
+    <section xml:id="ch9-sec-90">
+        <title>Invariants and covariants of binary forms</title>
+
+        <!-- Original: unnumbered Definition, page 257 (PDF 271) -->
+        <definition xml:id="ch9-definition-invariant">
+            <statement>
+                <p>
+                    If a binary form <m>a_x^n = a_0x_1^n + na_1x_1^{n-1}x_2 + \cdots + a_nx_2^n</m> be changed by the transformation
+                    <md>
+                        \Pi:\ \begin{aligned} x_1' \amp = \alpha x_1 + \beta x_2, \\ x_2' \amp = \gamma x_1 + \delta x_2 \end{aligned} \qquad (\alpha\delta - \beta\gamma \neq 0)
+                    </md>
+                    into a new form <m>A_{x'}^n = A_0x_1'^n + A_1x_1'^{n-1}x_2' + \cdots + A_nx_2'^n</m>, any rational function <m>I(a_0, a_1, \cdots, a_n)</m> of the coefficients such that we have
+                    <md>
+                        I(A_0, A_1, \cdots, A_n) = \phi(\alpha, \beta, \gamma, \delta) \cdot I(a_0, a_1, \cdots, a_n)
+                    </md>
+                    is called an <em>invariant</em> of the form <m>a_x^n</m>.
+                    A function
+                    <md>
+                        C(a_0, a_1, \cdots, a_n;\ x_1, x_2)
+                    </md>
+                    of the coefficients and the variables such that we have
+                    <md>
+                        C(A_0, A_1, \cdots, A_n;\ x_1', x_2') = \psi(\alpha, \beta, \gamma, \delta) \cdot C(a_0, a_1, \cdots, a_n;\ x_1, x_2)
+                    </md>
+                    is called a <em>covariant</em> of the form <m>a_x^n</m>.
+                    The same terms apply to functions <m>I</m> and <m>C</m> of the coefficients and variables of any finite number of binary forms with the property that the same function of the coefficients and variables of the new forms is equal to the original function multiplied by a function of <m>\alpha, \beta, \gamma, \delta</m> only; they are then called <em>simultaneous invariants</em> or <em>covariants.</em>
+                </p>
+            </statement>
+        </definition>
+
+        <!-- page 258 (PDF 272) -->
+        <p>
+            In <xref ref="ch9-sec-87" text="custom">§ 87</xref> we gave several examples of invariants of binary forms, linear and quadratic.
+            It is evident from the definition that <em>the condition obtained by equating to 0 any invariant of a form (or of a system of forms) must determine a property of the set of points represented by the form (or forms) which is invariant under a projective transformation.</em>
+            Hence the complete study of the projective geometry of a single line would involve the complete theory of invariants and covariants of binary forms.
+            It is not our purpose in this book to give an account of this theory.
+            But we will mention one theorem which we have already seen verified in special cases.
+        </p>
+
+        <!-- Original: unnumbered theorem, set in italic without a heading, page 258 (PDF 272) -->
+        <theorem xml:id="ch9-theorem-invariant-powers">
+            <statement>
+                <p>
+                    The functions <m>\phi(\alpha, \beta, \gamma, \delta)</m> and <m>\psi(\alpha, \beta, \gamma, \delta)</m> occurring in the definition above are always powers of the determinant <m>\alpha\delta - \beta\gamma</m> of the projective transformation in question.<!-- Original: footnote * --><fn>For proof, cf., for example, Grace and Young, <pubtitle>Algebra of Invariants</pubtitle>, pp. 21, 22.</fn>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Before closing this section we will give a simple example of a covariant.
+            Consider two binary quadratic forms <m>a_x^2</m>, <m>b_x^2</m> and form the new quantic
+            <md>
+                C_{ab} = (a_0b_1 - a_1b_0)\, x_1^2 + (a_0b_2 - a_2b_0)\, x_1x_2 + (a_1b_2 - a_2b_1)\, x_2^2.
+            </md>
+            By means of equations <xref ref="ch9-eq-87-1" text="custom">(1)</xref>, <xref ref="ch9-sec-87" text="custom">§ 87</xref>, the reader may then verify without difficulty that the relation
+            <md>
+                C_{a'b'} = (\alpha\delta - \beta\gamma) \cdot C_{ab}
+            </md>
+            holds, which proves <m>C_{ab}</m> to be a covariant.
+            The two points represented by <m>C_{ab} = 0</m> are the double points (proper or improper) of the involution of which the pairs determined by <m>a_x^2 = 0</m>, <m>b_x^2 = 0</m> are conjugate pairs.
+            This shows why the form should be a covariant.
+        </p>
+
+        <exercises xml:id="ch9-exercises-90">
+            <title>Exercise</title>
+            <!-- Original: EXERCISE (one unnumbered exercise), page 258 (PDF 272) -->
+            <exercise xml:id="ch9-exercise-90-1">
+                <statement>
+                    <p>
+                        Prove the statement contained in the next to the last sentence.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 91 -->
+    <section xml:id="ch9-sec-91">
+        <title>Ternary and quaternary forms and their invariants</title>
+
+        <p>
+            The remarks which have been made above regarding binary forms can evidently be generalized.
+            A <em><m>p</m>-ary form of the <m>n</m>th degree</em> is a polynomial of the <m>n</m>th degree homogeneous in <m>p</m> variables.
+            When the number of variables is three or four, the form is called <em>ternary</em> or <em>quaternary</em> respectively.
+            The general ternary form of the second degree when equated to zero has been shown to be the equation of a conic.
+            In general, the set of points (proper and improper) in a plane which satisfy an equation
+            <md>
+                a_x^n = a_1x_1^n + a_2x_2^n + a_3x_3^n + \cdots = 0
+            </md>
+            <!-- page 259 (PDF 273) -->
+            obtained by equating to zero a ternary form of the <m>n</m>th degree is called an <em>algebraic curve of the <m>n</m>th degree (order).</em>
+            Similarly, the set of points determined in space by a quaternary form of the <m>n</m>th degree equated to zero is called an <em>algebraic surface of the <m>n</m>th degree.</em>
+        </p>
+
+        <p>
+            The definitions of invariants and covariants of <m>p</m>-ary forms is precisely the same as that given above for binary forms, allowance being made for the change in the number of variables.
+            Just as in the binary case, if an invariant of a ternary or quaternary form vanishes, the corresponding function of the coefficients of any projectively equivalent form also vanishes, and consequently <em>it represents a property of the corresponding algebraic curve or surface which is not changed when the curve or surface undergoes a projective transformation.</em>
+            Similar remarks apply to covariants of systems of ternary and quaternary forms.
+        </p>
+
+        <p>
+            Invariants and covariants as defined above are with respect to the group of all projective collineations.
+            The geometric properties which they represent are properties unaltered by any projective collineation.
+            Like definitions can of course be made of invariants with respect to any subgroup of the total group.
+            Evidently any function of the coefficients of a form which is invariant under the group of all collineations will also be an invariant under any subgroup.
+            But there will in general be functions which remain invariant under a subgroup but which are not invariant under the total group.
+            These correspond to properties of figures which are invariant under the subgroup without being invariant under the total group.
+            We thus arrive at the fundamental notion of <em>a geometry as associated with a given group,</em> a subject to which we shall return in detail in a later chapter.
+        </p>
+
+        <exercises xml:id="ch9-exercises-91">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch9-exercise-91-1">
+                <statement>
+                    <p>
+                        Define by analogy with the developments of <xref ref="ch9-sec-89" text="custom">§ 89</xref>, the <m>n - 1</m> polars of a ternary or quaternary form of the <m>n</m>th degree.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch9-exercise-91-2">
+                <statement>
+                    <p>
+                        Regarding a triangle as a curve of the third degree, show that the second polar of a point with regard to a triangle is the polar line defined on <xref ref="ch2-sec-18" text="custom">page 46</xref><!-- page 46 (PDF 60): the footnote in § 18 defining the polar line of a point with respect to a triangle; the footnote has no id, so the link goes to § 18, as in ch4 and ch7. -->.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch9-exercise-91-3">
+                <statement>
+                    <p>
+                        Generalize <xref ref="ch9-exercise-91-2" text="custom">Ex. 2</xref> in the plane and in space, and dualize.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch9-exercise-91-4">
+                <statement>
+                    <p>
+                        Prove that the discriminant <m>\begin{vmatrix} a_{11} \amp a_{12} \amp a_{13} \\ a_{12} \amp a_{22} \amp a_{23} \\ a_{13} \amp a_{23} \amp a_{33} \end{vmatrix}</m> of the ternary quadratic form
+                        <md>
+                            a_{11}x_1^2 + a_{22}x_2^2 + a_{33}x_3^2 + 2\,(a_{12}x_1x_2 + a_{13}x_1x_3 + a_{23}x_2x_3) = 0
+                        </md>
+                        is an invariant.
+                        What is its geometrical interpretation?
+                        Cf. <xref ref="ch7-exercise-66-a" text="custom">Ex., p. 187</xref>.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- page 260 (PDF 274) -->
+    <!-- Original: § 92 -->
+    <section xml:id="ch9-sec-92">
+        <title>Proof of Proposition <m>\mathrm{K}_n</m></title>
+
+        <!-- Original: unnumbered theorem, set in italic as the run-in opening of the section, page 260 (PDF 274) -->
+        <theorem xml:id="ch9-theorem-field-root">
+            <statement>
+                <p>
+                    Given a rational integral function
+                    <md>
+                        \phi(x) = a_0x^n + a_1x^{n-1} + \cdots + a_n,\quad a_0 \neq 0,
+                    </md>
+                    whose coefficients belong to a given field <m>\mathsf{F}</m>, and which is irreducible in <m>\mathsf{F}</m>, there exists a field <m>\mathsf{F}'</m>, containing <m>\mathsf{F}</m>, in which the equation <m>\phi(x) = 0</m> has a root.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Let <m>f(x)</m> be any rational integral function of <m>x</m> with coefficients in <m>\mathsf{F}</m>, and let <m>j</m> be an arbitrary symbol not an element of <m>\mathsf{F}</m>.
+            Consider the class <m>\mathsf{F}_j = [f(j)]</m> of all symbols <m>f(j)</m>, where <m>[f(x)]</m> is the class of all rational integral functions with coefficients in <m>\mathsf{F}</m>.
+            We proceed to define laws of combination for the elements of <m>\mathsf{F}_j</m> which render the latter a field.
+            The process depends on the theorem<!-- Original: footnote * --><fn>Fine, <pubtitle>College Algebra</pubtitle>, p. 156.</fn> that any polynomial <m>f(x)</m> can be represented uniquely in the form
+            <md>
+                f(x) = q(x)\, \phi(x) + r(x),
+            </md>
+            where <m>q(x)</m> and <m>r(x)</m> are polynomials belonging to <m>\mathsf{F}</m>,<mdash/>i.e. with coefficients in <m>\mathsf{F}</m>,<mdash/>and where <m>r(x)</m> is of degree lower than the degree <m>n</m> of <m>\phi(x)</m>.
+            If two polynomials <m>f_1</m>, <m>f_2</m> belonging to <m>\mathsf{F}</m> are such that their difference is exactly divisible by <m>\phi(x)</m>, then they are said to be <em>congruent</em> modulo <m>\phi(x)</m>, in symbols <m>f_1 \equiv f_2</m>, mod. <m>\phi(x)</m>.
+        </p>
+
+        <p>
+            <ol marker="1.">
+                <li>
+                    <p>
+                        Two elements <m>f_1(j)</m>, <m>f_2(j)</m> of <m>\mathsf{F}_j</m> are said to be <em>equal,</em> if and only if <m>f_1(x)</m> and <m>f_2(x)</m> are congruent mod. <m>\phi(x)</m>.
+                        By virtue of the theorem referred to above, every element <m>f(j)</m> of <m>\mathsf{F}_j</m> is equal to one and only one element <m>f'(j)</m> of degree less than <m>n</m>.
+                        We need hence consider only those elements <m>f(j)</m> of degree less than <m>n</m>.
+                        Further, it follows from this definition that <m>\phi(j) = 0</m>.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        If <m>f_1(x) + f_2(x) \equiv f_3(x)</m>, mod. <m>\phi(x)</m>, then <m>f_1(j) + f_2(j) = f_3(j)</m>.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        If <m>f_1(x) \cdot f_2(x) \equiv f_3(x)</m>, mod. <m>\phi(x)</m>, then <m>f_1(j) \cdot f_2(j) = f_3(j)</m>.
+                    </p>
+                </li>
+            </ol>
+        </p>
+
+        <p>
+            Addition and multiplication of the elements of <m>\mathsf{F}_j</m> having thus been defined, the associative and distributive laws follow as immediate consequences of the corresponding laws for the polynomials <m>f(x)</m>.
+            It remains merely to show that the inverse operations exist and are unique.
+            That addition has a unique inverse is obvious.
+            To prove that the same holds for multiplication (with the exception of 0) we need only recall<!-- Original: footnote † --><fn>Fine, loc. cit., p. 208.</fn> that, since <m>\phi(x)</m> and any polynomial <m>f(x)</m> have no common factors, there exist two polynomials <m>h(x)</m> and <m>k(x)</m> with coefficients in <m>\mathsf{F}</m> such that
+            <md>
+                h(x) \cdot f(x) + k(x) \cdot \phi(x) = 1.
+            </md>
+            <!-- page 261 (PDF 275) -->
+            This gives at once
+            <md>
+                h(j) \cdot f(j) = 1,
+            </md>
+            so that every element <m>f(j)</m> distinct from 0 has a reciprocal.
+            The class <m>\mathsf{F}_j</m> is therefore a field with respect to the operations of addition and mutiplication<!-- As printed: "mutiplication". --> defined above (cf. <xref ref="ch6-sec-52" text="custom">§ 52</xref>), such that <m>\phi(j) = 0</m>.
+            It follows at once<!-- Original: footnote * --><fn>Fine, <pubtitle>College Algebra</pubtitle>, p. 169.</fn> that <m>x - j</m> is a factor of <m>\phi(x)</m> in the field <m>\mathsf{F}_j</m>, which is therefore the required field <m>\mathsf{F}'</m>.
+            The quotient <m>\phi(x)/(x - j)</m> is either irreducible in <m>\mathsf{F}_j</m>, or, if reducible, has certain irreducible factors.
+            If the degree of one of the latter is greater than unity, the above process may be repeated leading to a field <m>\mathsf{F}_{j, j'}</m>, <m>j'</m> being a zero of the factor in question.
+            Continuing in this way, it is possible to construct a field <m>\mathsf{F}_{j, j', \ldots, j^{(m)}}</m>, where <m>m \leq n - 1</m>, in which <m>\phi(x)</m> is completely reducible, i.e. in which <m>\phi(x)</m> may be decomposed into <m>n</m> linear factors.
+            This gives the following corollary:
+        </p>
+
+        <!-- Original: unnumbered corollary, set in italic without a heading, page 261 (PDF 275) -->
+        <corollary xml:id="ch9-corollary-field-reducible">
+            <statement>
+                <p>
+                    Given a polynomial <m>\phi(x)</m> belonging to a given field <m>\mathsf{F}</m>, there exists a field <m>\mathsf{F}'</m> containing <m>\mathsf{F}</m> in which <m>\phi(x)</m> is completely reducible.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            Finally, an obvious extension of this argument gives the corollary:
+        </p>
+
+        <!-- Original: unnumbered corollary, set in italic without a heading, page 261 (PDF 275) -->
+        <corollary xml:id="ch9-corollary-fields-reducible">
+            <statement>
+                <p>
+                    Given a finite number of polynomials each of which belongs to a given field <m>\mathsf{F}</m>, there exists a field <m>\mathsf{F}'</m>, containing <m>\mathsf{F}</m>, in which each of the given polynomials is completely reducible.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            This corollary is equivalent to Proposition <m>\mathrm{K}_n</m>.
+            For if <m>\mathsf{S}</m> be any space, let <m>\mathsf{F}</m> be the number system on one of its lines.
+            Then, as in the <xref ref="introduction" text="custom">Introduction</xref> (<xref ref="introduction-sec-4" text="custom">p. 11</xref>), <m>\mathsf{F}'</m> determines an analytic space which is the required space <m>\mathsf{S}'</m> of Proposition <m>\mathrm{K}_n</m>.
+        </p>
+
+        <p>
+            The more general question at once presents itself: Given a field <m>\mathsf{F}</m>, does there exist a field <m>\mathsf{F}'</m>, containing <m>\mathsf{F}</m>, in which <em>every</em> polynomial belonging to <m>\mathsf{F}</m> is completely reducible?
+            The argument used above does not appear to offer a direct answer to this question.
+            The question has, however, recently been answered in the affirmative by an extension of the above argument which assumes the possibility of <q>well ordering</q> any class.<!-- Original: footnote † --><fn>Cf. E. Steinitz, <articletitle>Algebraische Theorie der Körper</articletitle>, <pubtitle>Journal für reine u. angewandte Mathematik</pubtitle>, Vol. CXXXVII (1909), p. 167; especially pp. 271<ndash/>286.</fn>
+        </p>
+
+        <exercises xml:id="ch9-exercises-92">
+            <title>Exercise</title>
+            <!-- Original: EXERCISE (one unnumbered exercise), page 261 (PDF 275) -->
+            <exercise xml:id="ch9-exercise-92-1">
+                <statement>
+                    <p>
+                        Many theorems of this and other chapters are given as dependent on A, E, P, <m>\mathrm{H}_0</m>, whereas they are provable without the use of <m>\mathrm{H}_0</m>.
+                        Determine which theorems are true in those spaces for which <m>\mathrm{H}_0</m> is false.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
 </chapter>
