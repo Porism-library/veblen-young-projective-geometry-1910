@@ -1,0 +1,87 @@
+entry: ch10
+decisions:
+  - pdf_page: 276
+    where: "Chapter X heading footnote, hung on the first word of § 93"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt allows no fn in a title; the skill's rule is to hang a heading footnote on the first words of the division and record the move, which the comment does."
+  - pdf_page: 279
+    where: "Fig. 99, empty caption"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "A PreTeXt figure needs a caption element; the empty caption with the printed label kept in the cropped image is the practice for every figure of the entry. PreTeXt's own figure number cannot be suppressed."
+  - pdf_page: 284
+    where: "§ 95, 'Furthermore, the collineation' after the inverse-collineation display"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The line after the display starts flush left, so by the conventions it continues the paragraph holding the display; the two p were merged."
+  - pdf_page: 285
+    where: "§ 95, the single unnumbered exercise"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt numbers every exercise in an exercises division and cannot express an unnumbered one there; the comment records that the original is unnumbered."
+  - pdf_page: 286
+    where: "§ 96, '(Proposition K₃)'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Page shows K₃ (zoomed). Chapter IX is a placeholder; added <!-- XREF: ch9-sec-88, Proposition K_n --> (Kₙ is stated in § 88)."
+  - pdf_page: 292
+    where: "§ 96, Ex. 21, Type III: coefficient in αt² + 2βt, 2αs₁t, 2αs₂t"
+    reviewers: [codex]
+    severity: meaning
+    verdict: question
+    note: "At 300 dpi the glyph is not clearly distinguishable from the italic a of a₁, a₂; its pairing with β (αt² + 2βt) favours α, which is kept. A person should decide α or Latin a (the same reading in all six places), e.g. from a better copy of p. 278."
+  - pdf_page: 293
+    where: "§ 97, '(under Proposition K₂)'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Added <!-- XREF: ch9-sec-85, Proposition K_2 --> (K₂ is stated in § 85; ch9 is a placeholder)."
+  - pdf_page: 294
+    where: "§ 97, '(Proposition K₂)' after display (4)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Added <!-- XREF: ch9-sec-85, Proposition K_2 -->."
+  - pdf_page: 295
+    where: "§ 97, footnote on the heading EXERCISES"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Heading footnote moved to the first word with a comment, as the skill requires (no fn in a title)."
+  - pdf_page: 298
+    where: "§ 99, 'the polar operator'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints 'polar operator' in italic; wrapped in em."
+  - pdf_page: 300
+    where: "§ 100, 'without reference to Proposition K₂'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Added <!-- XREF: ch9-sec-85, Proposition K_2 -->."
+  - pdf_page: 305
+    where: "§ 101, Fig. 102 description"
+    reviewers: [codex]
+    severity: meaning
+    verdict: fixed
+    note: "The ovals overlap (neither inside the other), and the dashed line passes just above (0 0 1) as the other common tangent, touching each oval away from the crossing. Description rewritten."
+  - pdf_page: 307
+    where: "§ 101, 'Theorems 12–16' before Theorem 17"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Custom xref text keeps the printed numbers, as the entry does for every in-chapter reference; it links to the right targets."
+  - pdf_page: 308
+    where: "§ 102 heading footnote"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Heading footnote moved to the first word with a comment, as the skill requires (no fn in a title)."
+summary: "Seven findings fixed: a paragraph split after a display, the italic 'polar operator', the Fig. 102 description, and XREF comments on four references to Propositions K₂/K₃ in placeholder Chapter IX. Six rejected under PreTeXt limits or the skill's rules. One question: α or Latin a in Ex. 21 (Type III)."
