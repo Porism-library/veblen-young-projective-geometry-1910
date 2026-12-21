@@ -1,0 +1,99 @@
+entry: ch4
+decisions:
+  - pdf_page: 93
+    where: "Fig. 33, image description"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page shows six dashed lines from P: three end where a, b, c meet l (the one to b·l running far left), and three run up through C, B, A, crossing l between. The description ran these together; rewritten."
+  - pdf_page: 94
+    pdf_pages: [94, 95]
+    where: "Figs. 34 and 35 in § 31"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The two figures share one row on the page; they are now two figures in a sidebyside (widths 45% 45%, each image 100% of its panel). They stay after the paragraph, since a sidebyside cannot stand inside a p."
+  - pdf_page: 94
+    pdf_pages: [94, 95]
+    where: "Fig. 35, image description"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The quadrilateral is the base line and three crossing lines below the dot; the two outer sloping lines, which look like a triangle's sides, are the lines a and d of the pencil. Description rewritten, and 'apex' changed to 'dot'."
+  - pdf_page: 96
+    where: "§ 31, footnote on the eight permutations"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The star is printed after 4321 in the display, but PreTeXt allows no fn in an md. The footnote is on the next sentence, with a comment saying where the mark was printed."
+  - pdf_page: 98
+    where: "§ 31, Exercise 10, 'cf. p. 46'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Chapter II has been transcribed, so the XREF placeholder no longer applies. The footnote defining the polar has no id, so 'p. 46' now links to ch2-sec-18, with a comment naming the footnote."
+  - pdf_page: 104
+    where: "Fig. 41, crop includes 'R₁² and R₂². (A, E)'"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "Fig. 41 sits beside the end of Theorem 13's statement on the page, and the description says the crop takes in those words. The crop is in assets/, which this review cannot edit. Someone must decide whether to re-crop ch4-figure-41 tighter at the top left. The .ptx is unchanged for this."
+  - pdf_page: 104
+    pdf_pages: [104, 105]
+    where: "Fig. 41, labels of the upper pair of points"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Zoomed: the upper pair reads A₂ (no prime visible) and B₂′; the proof calls the left one A₂′. The description now says the label prints A sub 2 with no prime. The figure label is a probable misprint, and is described as printed."
+  - pdf_page: 105
+    where: "Figs. 42 and 43 in the proof of Theorem 14"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The two figures share one row on the page; they are now two figures in a sidebyside (widths 45% 45%, each image 100% of its panel). They stay after the theorem, since a figure cannot stand inside a p."
+  - pdf_page: 106
+    where: "§ 34, after Theorem 15, Cor. 1: 'except A 3, ... and A 3'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Both A 3 refer to Assumption A 3 in Chap. I, which is still a placeholder. Added <!-- XREF: ch1, Assumption A 3 --> after each."
+  - pdf_page: 108
+    pdf_pages: [107, 108]
+    where: "§ 35, after the Lemma: '(Theorems 2 and 3, Cor.)'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The auto-text xrefs lost the printed 'Theorems ... 3, Cor.'. It is now 'Theorems <xref text=custom>2</xref> and <xref text=custom>3, Cor.</xref>', as elsewhere in the chapter."
+  - pdf_page: 112
+    where: "Fig. 44, crop includes the end of Theorem 21's statement"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "Same as Fig. 41: the description says the crop includes 'are collinear. (A, E, P)', which is printed beside the drawing. Re-cropping assets/ch4-figure-44 is outside this review's reach. Someone must decide whether to re-crop it. The .ptx is unchanged for this."
+  - pdf_page: 112
+    where: "Fig. 44, description of the three intersection points"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "In the order the pairs are listed, they meet in C″, A″, B″ (as the proof says); left to right the dots are C″, B″, A″. The description now gives both."
+  - pdf_page: 117
+    where: "§ 38, Theorem 27, Cor. 3, 'prdjectivity'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "Zoomed: the italic o carries an upstroke and looks like a d, either a damaged o or a wrong sort. Neither reading changes the sense, so 'projectivity' stands with the comment already there saying what the page shows."
+  - pdf_page: 118
+    pdf_pages: [117, 118]
+    where: "§ 39, Theorems 28/28′, definitions and corollaries in paired columns"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt allows no theorem, definition or corollary inside a sidebyside, and the convention's sidebyside-of-p is for short plain statements. Comments already record the two-column layout."
+  - pdf_page: 119
+    pdf_pages: [119, 120]
+    where: "§ 39, Exercises *10, *11, *12"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "An exercise number cannot carry the star. The book's practice (ch2, Exercises *19-*26) is a comment '<!-- Original: *N (the asterisk marks a harder exercise) -->', which all three exercises already have."
+summary: "Ten findings were fixed: four figure descriptions, two pairs of figures set side by side, the p. 46 link into Chapter II, XREF comments on A 3, and the printed form of '(Theorems 2 and 3, Cor.)'. Four were rejected as already settled or not expressible in PreTeXt. Two are open: the Fig. 41 and Fig. 44 crops include text from the theorem statements beside them, and must be re-cropped in assets/ if wanted."
