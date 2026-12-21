@@ -10,7 +10,7 @@
         <title>Nonhomogeneous coördinates in a plane</title>
 
         <p>
-            In order<!-- Original: footnote * on the chapter heading --><fn>All the developments of this chapter are on the basis of Assumptions A, E, P.</fn> to represent the points and lines of a plane analytically we proceed as follows: Choose any two distinct lines of the plane, which we will call the <em>axes of coördinates</em>, and determine on each a scale (§ 48<!-- XREF: ch6-sec-48 -->) arbitrarily, except that the point of intersection <m>O</m> of the lines shall be the 0-point on each scale (<xref ref="ch7-figure-78" text="custom">fig. 78</xref>).
+            In order<!-- Original: footnote * on the chapter heading --><fn>All the developments of this chapter are on the basis of Assumptions A, E, P.</fn> to represent the points and lines of a plane analytically we proceed as follows: Choose any two distinct lines of the plane, which we will call the <em>axes of coördinates</em>, and determine on each a scale (<xref ref="ch6-sec-48" text="custom">§ 48</xref>) arbitrarily, except that the point of intersection <m>O</m> of the lines shall be the 0-point on each scale (<xref ref="ch7-figure-78" text="custom">fig. 78</xref>).
             This point we call the <em>origin</em>.
             Denote the fundamental points on one of the lines, which we call the <em><m>x</m>-axis</em>, by <m>0_x</m>, <m>1_x</m>, <m>\infty_x</m>; and on the other line, which we will call the <em><m>y</m>-axis</em>, by <m>0_y</m>, <m>1_y</m>, <m>\infty_y</m>.
             Let the line <m>\infty_x\infty_y</m> be denoted by <m>l_\infty</m>.
@@ -40,7 +40,7 @@
             Thus every point in the plane not on <m>l_\infty</m> is represented by a pair of numbers; and, conversely, every pair of numbers of which one belongs to the scale on the <m>x</m>-axis and the other to the scale on the <m>y</m>-axis determines a point in the plane (the pair of symbols <m>\infty_x</m>, <m>\infty_y</m> being excluded).
             The exceptional character of the points on <m>l_\infty</m> will be removed presently (<xref ref="ch7-sec-63" text="custom">§ 63</xref>) by considerations similar to those used to remove the exceptional character of
             <!-- page 170 (PDF 184) -->
-            the point <m>\infty</m> in the case of the analytic treatment of the points of a line (§ 58<!-- XREF: ch6-sec-58 -->).
+            the point <m>\infty</m> in the case of the analytic treatment of the points of a line (<xref ref="ch6-sec-58" text="custom">§ 58</xref>).
             The two numbers just described, determining the point <m>P</m>, are called the <em>nonhomogeneous coördinates</em> of <m>P</m> with reference to the two scales on the <m>x</m>- and the <m>y</m>-axes.
             The point <m>P</m> is then represented analytically by the symbol <m>(a, b)</m>.
             The number <m>a</m> is called the <em><m>x</m>-coördinate</em> or the <em>abscissa</em> of the point, and is always written first in the symbol representing the point; the number <m>b</m> is called the <em><m>y</m>-coördinate</em> or the <em>ordinate</em> of the point, and is always written last in this symbol.
@@ -103,7 +103,7 @@
             Let us choose arbitrarily a point <m>1_x</m> on the <m>x</m>-axis and a point <m>1_y</m> on the <m>y</m>-axis (distinct, of course, from the points <m>O</m>, <m>U</m>, <m>V</m>).
             The scales on the axes now being determined, we determine the scales on the centers as follows: Let the line on <m>U</m> and the point <m>-1_x</m> on the <m>x</m>-axis be the line <m>1_u</m>; and let the line on <m>V</m> and the point <m>-1_y</m> on the <m>y</m>-axis be the line <m>1_v</m>.
             All the scales are now fixed.
-            Let <m>\pi</m> be the projectivity (§ 59, Chap. VI<!-- XREF: ch6-sec-59 -->) between the points of the <m>x</m>-axis and the lines of the <m>u</m>-center in which points and lines correspond when their <m>x</m>- and <m>u</m>-coördinates respectively are the same.
+            Let <m>\pi</m> be the projectivity (<xref ref="ch6-sec-59" text="custom">§ 59, Chap. VI</xref>) between the points of the <m>x</m>-axis and the lines of the <m>u</m>-center in which points and lines correspond when their <m>x</m>- and <m>u</m>-coördinates respectively are the same.
             If <m>\pi'</m> is the perspectivity in which every line on the <m>u</m>-center corresponds to the point in which it meets the <m>x</m>-axis, the product <m>\pi'\pi</m> transforms the <m>x</m>-axis into itself and interchanges <m>O</m> and <m>\infty_x</m>, and <m>1_x</m> and <m>-1_x</m>.
             Hence <m>\pi'\pi</m> is the involution <m>x' = -1/x</m>.
             Hence it follows that <em>the line on <m>U</m> whose coördinate is <m>u</m> is on the point of the <m>x</m>-axis whose coördinate is <m>-1/u</m></em>; and <em>the point on the <m>x</m>-axis whose coördinate is <m>x</m> is on the line of the <m>u</m>-center whose coördinate is <m>-1/x</m></em>.
@@ -155,13 +155,13 @@
             <md xml:id="ch7-eq-62-2">
                 \crossratio\left(-\frac{1}{m}\, O,\, a\infty_x\right) = \crossratio\left(-\frac{1}{n}\, O,\, \infty_y b\right), \tag{2}
             </md>
-            which, when expanded (Theorem 13, Chap. VI<!-- XREF: ch6, Theorem 13 -->), gives for the desired condition
+            which, when expanded (<xref ref="ch6-theorem-13" text="custom">Theorem 13, Chap. VI</xref>), gives for the desired condition
             <!-- Original: (3) -->
             <md xml:id="ch7-eq-62-3">
                 ma + nb + 1 = 0. \tag{3}
             </md>
             This condition has been shown to be necessary.
-            It is also sufficient, for, if it is satisfied, relation <xref ref="ch7-eq-62-2" text="custom">(2)</xref> must hold, and hence would follow (Theorem 13, Cor. 5, Chap. VI<!-- XREF: ch6, Theorem 13, Corollary 5 -->)
+            It is also sufficient, for, if it is satisfied, relation <xref ref="ch7-eq-62-2" text="custom">(2)</xref> must hold, and hence would follow (<xref ref="ch6-corollary-13-5" text="custom">Theorem 13, Cor. 5, Chap. VI</xref>)
             <md>
                 -\frac{1}{m}\, Oa\infty_x \barwedge -\frac{1}{n}\, O\infty_y b.
             </md>
@@ -467,7 +467,7 @@
             <exercise xml:id="ch7-exercise-63-1">
                 <statement>
                     <p>
-                        The line <m>[1, 1, 1]</m> is the polar of the point <m>(1, 1, 1)</m> with regard to the triangle of reference (cf. p. 46<!-- XREF: page 46 (PDF 60), ch2 § 18, the footnote defining the polar of a point with respect to a triangle -->).
+                        The line <m>[1, 1, 1]</m> is the polar of the point <m>(1, 1, 1)</m> with regard to the triangle of reference (cf. <xref ref="ch2-sec-18" text="custom">p. 46</xref><!-- page 46 (PDF 60): the footnote in § 18 defining the polar of a point with respect to a triangle; the footnote has no xml:id, so the link goes to § 18. -->).
                     </p>
                 </statement>
             </exercise>
@@ -1048,7 +1048,7 @@
             </md>
             are, by reference to equations <xref ref="ch7-eq-67-2" text="custom">(2)</xref>, transformed into points <m>x'</m> satisfying the equation
             <md>
-                <mrow>(A_{11}u_1 + A_{12}u_2 + A_{13}u_3)\, x_1' + (A_{21}u_1 + A_{22}u_2 + A_{23}u_3)\, x_2' \amp</mrow>
+                <mrow>(A_{11}u_1 + A_{12}u_2 + A_{13}u_3)\, x_1' \amp + (A_{21}u_1 + A_{22}u_2 + A_{23}u_3)\, x_2'</mrow>
                 <mrow>\amp + (A_{31}u_1 + A_{32}u_2 + A_{33}u_3)\, x_3' = 0,</mrow>
             </md>
             which is the equation of a line.
@@ -1159,7 +1159,7 @@
                 y_1 = x_1,\quad y_2 = x_2,\quad y_3 = x_3,
             </md>
             is projective.
-            It then follows, by an argument (cf. § 59, p. 166<!-- XREF: page 166 (PDF 180), ch6-sec-59 -->), which need not be repeated here, that any collineation between the two planes may be obtained as the resultant of a projectivity in the plane <m>\alpha</m>, which transforms a point <m>X</m>, say, into a point <m>X'</m>, and the projectivity <m>Y = X'</m> between the two planes.
+            It then follows, by an argument (cf. <xref ref="ch6-sec-59" text="custom">§ 59, p. 166</xref>), which need not be repeated here, that any collineation between the two planes may be obtained as the resultant of a projectivity in the plane <m>\alpha</m>, which transforms a point <m>X</m>, say, into a point <m>X'</m>, and the projectivity <m>Y = X'</m> between the two planes.
             <em>The analytic form of any projective collineation between the two planes is therefore:</em>
             <md>
                 <mrow>y_1 \amp = a_{11}x_1 + a_{12}x_2 + a_{13}x_3,</mrow>
@@ -1590,7 +1590,7 @@
                         Any point (plane) of a plane of points (bundle of planes) containing the noncollinear points <m>A</m>, <m>B</m>, <m>C</m> (planes <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>) may be represented by
                         <!-- Printed on one line, the full width of the page; here broken after the second coördinate so that no terms are lost at the page edge. -->
                         <md>
-                            <mrow>P = (\lambda_1a_1 + \lambda_2b_1 + \lambda_3c_1,\ \lambda_1a_2 + \lambda_2b_2 + \lambda_3c_2, \amp</mrow>
+                            <mrow>P = (\amp \lambda_1a_1 + \lambda_2b_1 + \lambda_3c_1,\ \lambda_1a_2 + \lambda_2b_2 + \lambda_3c_2,</mrow>
                             <mrow>\amp \lambda_1a_3 + \lambda_2b_3 + \lambda_3c_3,\ \lambda_1a_4 + \lambda_2b_4 + \lambda_3c_4).</mrow>
                         </md>
                     </p>
