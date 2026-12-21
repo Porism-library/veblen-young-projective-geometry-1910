@@ -9,19 +9,22 @@
     <section xml:id="ch3-sec-21">
         <title>The nine primitive geometric forms</title>
 
-        <!-- Original: two unnumbered Definitions set side by side, each headed DEFINITION, page 55 (PDF 69) -->
+        <!-- Original: two unnumbered dual Definitions set side by side in two columns, each headed DEFINITION, page 55 (PDF 69); here one after the other. -->
         <definition xml:id="ch3-definition-pencil-of-points">
             <statement>
-                <sidebyside widths="48% 48%" margins="0%">
-                    <p>
-                        A <em>pencil of points</em> or a <em>range</em> is the figure formed by the set of all points on the same line.
-                        The line is called the <em>axis</em> of the pencil.
-                    </p>
-                    <p>
-                        A <em>pencil of planes</em> or an <em>axial pencil</em><!-- Original: footnote * --><fn>The pencil of planes is also called by some writers a <em>sheaf</em>.</fn> is the figure formed by the set of all planes on the same line.
-                        The line is called the <em>axis</em> of the pencil.
-                    </p>
-                </sidebyside>
+                <p>
+                    A <em>pencil of points</em> or a <em>range</em> is the figure formed by the set of all points on the same line.
+                    The line is called the <em>axis</em> of the pencil.
+                </p>
+            </statement>
+        </definition>
+
+        <definition xml:id="ch3-definition-pencil-of-planes">
+            <statement>
+                <p>
+                    A <em>pencil of planes</em> or an <em>axial pencil</em><!-- Original: footnote * --><fn>The pencil of planes is also called by some writers a <em>sheaf</em>.</fn> is the figure formed by the set of all planes on the same line.
+                    The line is called the <em>axis</em> of the pencil.
+                </p>
             </statement>
         </definition>
 
@@ -86,7 +89,7 @@
         <title>Perspectivity and projectivity</title>
 
         <p>
-            In Chap. II, § 13<!-- XREF: ch2-sec-13 -->, we gave a definition of perspectivity.
+            In Chap. II, <xref ref="ch2-sec-13" text="custom">§ 13</xref>, we gave a definition of perspectivity.
             This definition we will now apply to the case of two primitive forms and will complete it where needed.
             We note first that, according to the definition referred to, two pencils of points in the same plane are perspective provided every two homologous points of the pencils are on a line of a flat pencil, for they then have the same projection from a point.
             Two planes of points (lines) are perspective, if every two homologous elements are on a line (plane) of a bundle of lines (planes).
@@ -173,15 +176,12 @@
             For example, it is proved later in this chapter that any four points <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> of a line can be projected into <m>B</m>, <m>A</m>, <m>D</m>, <m>C</m> respectively.
         </p>
 
-        <p>
+        <p xml:id="ch3-p-greek-letters">
             A projectivity establishes a one-to-one correspondence between the elements of two one-dimensional forms, which correspondence we may consider abstractly without direct reference to the sequence of perspectivities by which it is defined.
             Such a correspondence we denote by
             <md>
                 [\sigma] \barwedge [\sigma'].
             </md>
-        </p>
-
-        <p xml:id="ch3-p-greek-letters">
             Projectivities we will, in general, denote by letters of the Greek alphabet, such as <m>\pi</m>.
             If a projectivity <m>\pi</m> makes an element <m>\sigma</m> of a form homologous with an element <m>\sigma'</m> of another or the same form, we will sometimes denote this by the relation <m>\pi(\sigma) = \sigma'</m>.
             In this case we may say the projectivity <em>transforms</em> <m>\sigma</m> into <m>\sigma'</m>.
@@ -368,7 +368,7 @@
                 <p>
                     Let <m>O</m> be the common point of the lines <m>l</m>, <m>l'</m>, <m>l''</m>.
                     If <m>P_1</m>, <m>P_2</m>, <m>P_3</m> are three points of <m>[P]</m>, and <m>P_1'P_2'P_3'</m> and <m>P_1''P_2''P_3''</m> the corresponding points of <m>[P']</m>, <m>[P'']</m> (<xref ref="ch3-figure-24"/>), it is clear that the triangles <m>P_1P_1'P_1''</m>, <m>P_2P_2'P_2''</m>, <m>P_3P_3'P_3''</m> are perspective from <m>O</m>.<!-- Original: footnote * --><fn>If the points in each of these sets of three are collinear, the theorem is obvious and the three centers of perspectivity coincide.</fn>
-                    By Desargues's theorem (Theorem 1, Chap. II<!-- XREF: ch2, Theorem 1 (Desargues's theorem) -->) homologous sides of any pair of these three triangles meet in collinear points.
+                    By Desargues's theorem (<xref ref="ch2-theorem-1" text="custom">Theorem 1</xref>, Chap. II) homologous sides of any pair of these three triangles meet in collinear points.
                     The conclusion of the theorem then follows readily from the hypotheses.
                 </p>
             </proof>
@@ -407,7 +407,7 @@
                     Further, let <m>B_1</m>, <m>B_2</m>, <m>B_3</m>, <m>B_4</m> and <m>C_1</m>, <m>C_2</m>, <m>C_3</m>, <m>C_4</m> be any other two sequences of corresponding points in the perspectivities.
                     Let <m>S_{41}</m> be determined as the intersection of the lines <m>A_1A_4</m> and <m>B_1B_4</m>.
                     The two quadrangles <m>S_{12}S_{23}B_2C_2</m> and <m>S_{41}S_{34}B_4C_4</m> have five pairs of homologous sides meeting <m>l_1 = l_3</m> in the points <m>OA_1B_1B_3C_3</m>.
-                    Hence the side <m>S_{41}C_4</m> meets <m>l_1</m> in <m>C_1</m> (Theorem 3, Chap. II<!-- XREF: ch2, Theorem 3 -->).
+                    Hence the side <m>S_{41}C_4</m> meets <m>l_1</m> in <m>C_1</m> (<xref ref="ch2-theorem-3" text="custom">Theorem 3</xref>, Chap. II).
                 </p>
             </proof>
         </corollary>
@@ -563,7 +563,7 @@
         <p>
             In preparation for a more detailed study of projective (and other) correspondences, we will now develop certain general ideas applicable to
             <!-- page 65 (PDF 79) -->
-            all one-to-one reciprocal correspondences as defined in Chap. II, § 13, p. 35<!-- XREF: ch2-sec-13; page 35 (PDF 49) -->, and show in particular how these ideas may be conveniently represented in symbolic form.<!-- Original: footnote * --><fn>In this section we have followed to a considerable extent the treatment given by H. Wiener, <pubtitle>Berichte der K. sächsischen Gesellschaft der Wissenschaften, Leipzig</pubtitle>. Vol. XLII (1890), pp. 249<ndash/>252.</fn>
+            all one-to-one reciprocal correspondences as defined in Chap. II, <xref ref="ch2-sec-13" text="custom">§ 13</xref>, <xref ref="ch2-definition-correspondence" text="custom">p. 35</xref>, and show in particular how these ideas may be conveniently represented in symbolic form.<!-- Original: footnote * --><fn>In this section we have followed to a considerable extent the treatment given by H. Wiener, <pubtitle>Berichte der K. sächsischen Gesellschaft der Wissenschaften, Leipzig</pubtitle>. Vol. XLII (1890), pp. 249<ndash/>252.</fn>
             As previously indicated (<xref ref="ch3-p-greek-letters" text="custom">p. 58</xref>), we will represent such correspondences in general by the letters of the Greek alphabet, as <m>\mathrm{A}</m>, <m>\mathrm{B}</m>, <m>\Gamma</m>, <m>\cdots</m>.
             The totality of elements affected by the correspondences under consideration forms a <em>system</em> which we may denote by <m>\mathsf{S}</m>.
             If, as a result of replacing every element of a system <m>\mathsf{S}_1</m> by the element homologous to it in a correspondence <m>\mathrm{A}</m>, the system <m>\mathsf{S}_1</m> is transformed into a system <m>\mathsf{S}_2</m>, we express this by the relation <m>\mathrm{A}(\mathsf{S}_1) = \mathsf{S}_2</m>.
@@ -646,7 +646,7 @@
                     <title>IX</title>
                     <p>
                         If a correspondence <m>\mathrm{A}</m> is repeated <m>n</m> times, the resultant is written <m>\mathrm{AAA} \cdots = \mathrm{A}^n</m>.
-                        A correspondence <m>\mathrm{A}</m> is said to be <em>of period <m>n</m></em>, if <m>n</m> is the smallest positive integer for which the relation <m>\mathrm{A}^n = \mathbf{1}</m> is satisfied.
+                        A correspondence <m>\mathrm{A}</m> is said to be of <em>period <m>n</m></em>, if <m>n</m> is the smallest positive integer for which the relation <m>\mathrm{A}^n = \mathbf{1}</m> is satisfied.
                         When no such integer exists, the correspondence has no period; when it does exist, the correspondence is said to be <em>periodic</em> or <em>cyclic</em>.
                     </p>
                 </li>
@@ -878,7 +878,7 @@
                 The point <m>S_3</m> giving <m>A''</m> directly from <m>A</m> by a similar construction is then uniquely determined as the intersection of the lines <m>A''A_1</m>, <m>m</m>.
                 Let <m>B</m> be any other point of <m>l</m> distinct from <m>M</m>, <m>N</m>, and let <m>B' = \pi_1(B)</m> and <m>B'' = \pi_2(B')</m> be constructed; we must show that we have <m>B'' = \pi_3(B)</m>.
                 We recognize the quadrangular set <m>\mathsf{Q}(MB'A', NA''B'')</m> as defined by the quadrangle <m>SS_2B_2A_2</m>.
-                But of this quadrangular set all points except <m>B''</m> are also obtained from the quadrangle <m>S_1S_3B_1A_1</m>; whence the line <m>S_3B_1</m> determines the point <m>B''</m> (Theorem 3, Chap. II<!-- XREF: ch2, Theorem 3 -->).
+                But of this quadrangular set all points except <m>B''</m> are also obtained from the quadrangle <m>S_1S_3B_1A_1</m>; whence the line <m>S_3B_1</m> determines the point <m>B''</m> (<xref ref="ch2-theorem-3" text="custom">Theorem 3</xref>, Chap. II).
                 It is necessary further to show that the inverse of any projectivity in the set is in the set.
                 For this purpose we need simply determine <m>S_2</m> as the intersection of the line <m>AA_2</m> with <m>m</m> and repeat the former argument.
                 This is left as an exercise.
@@ -1094,8 +1094,8 @@
             <image source="ch3-figure-29" width="45%">
                 <description>
                     <p>
-                        A horizontal line carries the points A, O and A prime; the line o crosses it at the left.
-                        From the point C at the top, one line runs through B sub 1 down across o, one through B and A, and one through A prime down to B prime at the lower right.
+                        A horizontal line carries the points A, O and A prime.
+                        The axis o runs from the point C at the top through B sub 1 and crosses the horizontal line at the left; from C, a second line runs through B and A, and a third through A prime down to B prime at the lower right.
                         A line from B sub 1 passes through B and O to B prime.
                         The printed label Fig. 29 is below the drawing.
                     </p>
@@ -1486,7 +1486,7 @@
             <exercise xml:id="ch3-exercise-29-13">
                 <statement>
                     <p>
-                        Show that under certain conditions the configuration of two perspective tetrahedra is left invariant by 120 collineations (cf. Ex. 3, p. 47<!-- XREF: page 47 (PDF 61), Exercise 3 of Chap. II -->).
+                        Show that under certain conditions the configuration of two perspective tetrahedra is left invariant by 120 collineations (cf. <xref ref="ch2-exercise-18-3" text="custom">Ex. 3, p. 47</xref>).
                     </p>
                 </statement>
             </exercise>
