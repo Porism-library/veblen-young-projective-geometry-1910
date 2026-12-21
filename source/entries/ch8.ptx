@@ -26,8 +26,6 @@
                     <md>
                         MNAA' \perspby{A''} MQSS' \perspby{B''} MNBB'.
                     </md>
-                </p>
-                <p>
                     This proves the theorem, which may also be stated as follows:
                 </p>
             </proof>
@@ -821,7 +819,7 @@
                     <p>
                         Two conics tangent to a common line a at the point A.
                         A horizontal line a carries the point A, drawn as a small circle, and further right another small circle.
-                        Two ovals, C sub 1 squared, the larger, and C squared inside it, both touch the line a at A.
+                        Two ovals, C sub 1 squared, the larger, and C squared, drawn mostly within it, both touch the line a at A; toward the upper right the two curves cross.
                         From the small circle at the right of a, two tangents rise to the upper left: x, tangent to C squared, and x prime, tangent to C sub 1 squared.
                         The printed label Fig. 87 is inside the picture, below the drawing.
                     </p>
@@ -2244,6 +2242,7 @@
                         <md>
                             x_1' : x_2' : x_3' = \alpha^2x_1 + 2\alpha\beta x_2 + \beta^2x_3 : \alpha\gamma x_1 + (\alpha\delta + \beta\gamma)x_2 + \beta\delta x_3 : \gamma^2x_1 + 2\gamma\delta x_2 + \delta^2x_3.
                         </md>
+                        <!-- In the small exercise type the first coefficient here and in the Hint looks much like an italic a; read as alpha, beside beta, gamma, delta. -->
                         (<em>Hint.</em> Use the parametric representation of the conic and let the projectivity generated on the conic by the collineation be <m>\lambda_1' = \alpha\lambda_1 + \beta\lambda_2</m>, <m>\lambda_2' = \gamma\lambda_1 + \delta\lambda_2</m>.)
                     </p>
                 </statement>
