@@ -1,7 +1,154 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="preface" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Preface</title>
-    <p>
-        Not yet transcribed (printed pages iii-vi).
+    <!-- page iii (PDF 7) -->
+    <p xml:id="preface-p-1">
+        Geometry, which had been for centuries the most perfect example
+        of a deductive science, during the creative period of the nineteenth
+        century outgrew its old logical forms. The most recent period has
+        however brought a clearer understanding of the logical foundations
+        of mathematics and thus has made it possible for the exposition of
+        geometry to resume the purely deductive form. But the treatment
+        in the books which have hitherto appeared makes the work of laying
+        the foundations seem so formidable as either to require for itself
+        a separate treatise, or to be passed over without attention to more
+        than the outlines. This is partly due to the fact that in giving the
+        complete foundation for ordinary real or complex geometry, it is
+        necessary to make a study of linear order and continuity,<mdash/>a study
+        which is not only extremely delicate, but whose methods are those
+        of the theory of functions of a real variable rather than of elementary
+        geometry.
     </p>
+    <p xml:id="preface-p-2">
+        The present work, which is to consist of two volumes and is intended
+        to be available as a text in courses offered in American universities
+        to upper-class and graduate students, seeks to avoid this
+        difficulty by deferring the study of order and continuity to the second
+        volume. The more elementary part of the subject rests on a
+        very simple set of assumptions which characterize what may be
+        called <q>general projective geometry.</q> It will be found that the
+        theorems selected on this basis of logical simplicity are also elementary
+        in the sense of being easily comprehended and often used.
+    </p>
+    <p xml:id="preface-p-3">
+        Even the limited space devoted in this volume to the foundations
+        may seem a drawback from the pedagogical point of view of some
+        mathematicians. To this we can only reply that, in our opinion,
+        an adequate knowledge of geometry cannot be obtained without
+        attention to the foundations. We believe, moreover, that the
+        abstract treatment is peculiarly desirable in projective geometry,
+        because it is through the latter that the other geometric disciplines
+        are most readily coördinated. Since it is more natural to derive
+        <!-- page iv (PDF 8) -->
+        the geometrical disciplines associated with the names of Euclid,
+        Descartes, Lobatchewsky, etc., from projective geometry than it
+        is to derive projective geometry from one of them, it is natural to
+        take the foundations of projective geometry as the foundations of
+        all geometry.
+    </p>
+    <p xml:id="preface-p-4">
+        The deferring of linear order and continuity to the second volume
+        has necessitated the deferring of the discussion of the metric
+        geometries characterized by certain subgroups of the general projective
+        group. Such elementary applications as the metric properties
+        of conics will therefore be found in the second volume. This
+        will be a disadvantage if the present volume is to be used for a
+        short course in which it is desired to include metric applications.
+        But the arrangement of the material will make it possible, when
+        the second volume is ready, to pass directly from Chapter VIII<!-- XREF: ch8 --> of
+        the first volume to the study of order relations (which may themselves
+        be passed over without detailed discussion, if this is thought
+        desirable), and thence to the development of Euclidean metric
+        geometry. We think that much is to be gained pedagogically as
+        well as scientifically by maintaining the sharp distinction between
+        the projective and the metric.
+    </p>
+    <p xml:id="preface-p-5">
+        The introduction of analytic methods on a purely synthetic basis
+        in Chapter VI<!-- XREF: ch6 --> brings clearly to light the generality of the set of
+        assumptions used in this volume. What we call <q>general projective
+        geometry</q> is, analytically, the geometry associated with a general
+        number field. All the theorems of this volume are valid, not alone
+        in the ordinary real and the ordinary complex projective spaces, but
+        also in the ordinary rational space and in the finite spaces. The
+        bearing of this general theory once fully comprehended by the
+        student, it is hoped that he will gain a vivid conception of the
+        organic unity of mathematics, which recent developments of postulational
+        methods have so greatly emphasized.
+    </p>
+    <p xml:id="preface-p-6">
+        The form of exposition throughout the book has been conditioned
+        by the purpose of keeping to the fore such general ideas as
+        group, configuration, linear dependence, the correspondence between
+        and the logical interchangeability of analytic and synthetic
+        methods, etc. Between two methods of treatment we have chosen
+        the more conventional in all cases where a new method did not
+        seem to have unquestionable advantages. We have tried also to
+        <!-- page v (PDF 9) -->
+        avoid in general the introduction of new terminology. The use
+        of the word <em>on</em> in connection with duality was suggested by Professor
+        Frank Morley.
+    </p>
+    <p xml:id="preface-p-7">
+        We have included among the exercises many theorems which in
+        a larger treatise would naturally have formed part of the text.
+        The more important and difficult of these have been accompanied
+        by references to other textbooks and to journals, which it is hoped
+        will introduce the student to the literature in a natural way. There
+        has been no systematic effort, however, to trace theorems to their
+        original sources, so that the book may be justly criticized for not
+        always giving due credit to geometers whose results have been
+        used.
+    </p>
+    <p xml:id="preface-p-8">
+        Our cordial thanks are due to several of our colleagues and students
+        who have given us help and suggestions. Dr. H. H. Mitchell
+        has made all the drawings. The proof sheets have been read in whole
+        or in part by Professors Birkhoff, Eisenhart, and Wedderburn, of
+        Princeton University, and by Dr. R. L. Börger of the University
+        of Illinois. Finally, we desire to express to Ginn and Company our<!-- the u of "our" is worn on the page -->
+        sincere appreciation of the courtesies extended to us.
+    </p>
+    <!-- Signature and date: the names are set flush right in capitals, the date at the left in bold, below them. -->
+    <tabular>
+        <col halign="left"/>
+        <col halign="right"/>
+        <row>
+            <cell/>
+            <cell>O. VEBLEN</cell>
+        </row>
+        <row>
+            <cell/>
+            <cell>J. W. YOUNG</cell>
+        </row>
+        <row>
+            <cell>August, 1910</cell>
+            <cell/>
+        </row>
+    </tabular>
+    <p xml:id="preface-p-9">
+        In the second impression we have corrected a number of typographical
+        and other errors. We have also added (p. 343<!-- XREF: page 343 (PDF 357), notes-and-corrections -->) two
+        pages of <q>Notes and Corrections</q> dealing with inaccuracies or
+        obscurities which could not be readily dealt with in the text. We
+        wish to express our cordial thanks to those readers who have kindly
+        called our attention to errors and ambiguities.
+    </p>
+    <tabular>
+        <col halign="left"/>
+        <col halign="right"/>
+        <row>
+            <cell/>
+            <cell>O.V.</cell>
+        </row>
+        <row>
+            <cell/>
+            <cell>J.W.Y.</cell>
+        </row>
+        <row>
+            <cell>August, 1916</cell>
+            <cell/>
+        </row>
+    </tabular>
+    <!-- page vi (PDF 10) is blank -->
 </preface>
