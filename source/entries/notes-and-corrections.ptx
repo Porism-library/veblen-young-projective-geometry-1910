@@ -10,17 +10,17 @@
     </p>
 
     <p xml:id="notes-and-corrections-p34a">
-        Page 34.<!-- XREF: page 34 (PDF 48), definition of projection in ch2 -->
+        <xref ref="ch2-definition-projection" text="custom">Page 34</xref>.
         In the definition of <em>projection</em>, after <q><m>P</m>,</q> in the last line on the page, insert <q>, together with the lines and planes of <m>F</m> through <m>P</m>,</q>.
     </p>
 
     <p xml:id="notes-and-corrections-p34b">
-        Page 34.<!-- XREF: page 34 (PDF 48), definition of section in ch2 -->
+        <xref ref="ch2-definition-section" text="custom">Page 34</xref>.
         In the definition of <em>section</em>, after <q><m>\pi</m>,</q> in the last line on the page, insert <q>together with the lines and points of <m>F</m> on <m>\pi</m>,</q>.
     </p>
 
     <p xml:id="notes-and-corrections-p35">
-        Page 35.<!-- XREF: page 35 (PDF 49), definition of section of a plane figure by a line in ch2 -->
+        <xref ref="ch2-definition-section-by-line" text="custom">Page 35</xref>.
         In the definition of section of a plane figure <m>F</m> by a line <m>l</m>, the section should include also all the points of <m>F</m> that are on <m>l</m>.
     </p>
 
@@ -29,65 +29,65 @@
         The triple system referred to does not, of course, satisfy <m>E_3</m>.
         It is not difficult, however, to build up a system of triples which does satisfy all the assumptions <m>A</m> and <m>E</m>.
         Such a finite <m>S_3</m> would contain 15 <q>points</q> and 15 <q>planes</q> (of which the given triple system is one) and 35 <q>lines</q> (triples).
-        See Ex. 3, p. 25<!-- XREF: page 25 (PDF 39), Ex. 3 in ch1 -->, and Ex. 15, p. 203<!-- XREF: page 203 (PDF 217), Ex. 15 in ch7 -->.
+        See Ex. 3, p. 25<!-- XREF: page 25 (PDF 39), Ex. 3 in ch1 -->, and <xref ref="ch7-exercise-72-15" text="custom">Ex. 15, p. 203</xref>.
     </p>
 
     <p xml:id="notes-and-corrections-p47">
-        Page 47, Theorem 3.<!-- XREF: page 47 (PDF 61), Theorem 3 in ch2 -->
+        <xref ref="ch2-theorem-3" text="custom">Page 47, Theorem 3</xref>.
         Add the restriction that the line <m>l</m> must not contain a vertex of either quadrangle.
     </p>
 
     <p xml:id="notes-and-corrections-p49">
-        Page 49.<!-- XREF: page 49 (PDF 63), definition of quadrangular set in ch2 -->
+        <xref ref="ch2-definition-quadrangular-set" text="custom">Page 49</xref>.
         In the definition of <em>quadrangular set</em>, after <q>a line <m>l</m></q> insert <q>, not containing a vertex of the quadrangle,</q>.
     </p>
 
     <p xml:id="notes-and-corrections-p52">
-        Page 52, Ex. 1.<!-- XREF: page 52 (PDF 66), Ex. 1 in ch2 -->
+        <xref ref="ch2-exercise-20-1" text="custom">Page 52, Ex. 1</xref>.
         The latter part should read: <q><ellipsis/> of an edge joining two vertices of the five-point with the face containing the other three vertices?</q>
     </p>
 
     <p xml:id="notes-and-corrections-p53a">
-        Page 53, Exs. 14, 15, 16.<!-- XREF: page 53 (PDF 67), Exs. 14, 15, 16 in ch2 -->
+        Page 53, Exs. <xref ref="ch2-exercise-20-14" text="custom">14</xref>, <xref ref="ch2-exercise-20-15" text="custom">15</xref>, <xref ref="ch2-exercise-20-16" text="custom">16</xref>.
         The term <em>circumscribed</em> may be explicitly defined as follows: A simple <m>n</m>-point is said to be circumscribed to another simple <m>n</m>-point if there is a one-to-one reciprocal correspondence between the lines of the first <m>n</m>-point and the points of the second, such that each line passes through its corresponding point.
         The second <m>n</m>-point is then said to be <em>inscribed</em> in the first.
     </p>
 
     <p xml:id="notes-and-corrections-p53b">
-        Page 53, Ex. 16.<!-- XREF: page 53 (PDF 67), Ex. 16 in ch2 -->
+        <xref ref="ch2-exercise-20-16" text="custom">Page 53, Ex. 16</xref>.
         The theorem as stated is inaccurate.
         If <m>m</m> is the smallest exponent for which <m>2^m \equiv \pm 1</m>, mod. <m>n</m>, the vertices of the plane section may be divided into <m>\frac{n-1}{2}</m> simple <m>n</m>-points, which fall into <m>\frac{n-1}{2m}</m> cycles of <m>m</m> <m>n</m>-points each, such that the <m>n</m>-points of each cycle circumscribe each other cyclically.
         Thus, when <m>n = 17</m>, there are two cycles of 4 <m>n</m>-points, the <m>n</m>-points of each cycle circumscribing each other cyclically.
     </p>
 
     <p xml:id="notes-and-corrections-p85">
-        Page 85, Theorem 9.<!-- XREF: page 85 (PDF 99), Theorem 9 in ch4 -->
+        <xref ref="ch4-theorem-9" text="custom">Page 85, Theorem 9</xref>.
         If the quadrangular set contains one or two diagonal points of the determining quadrangle, these diagonal points must be among the five or four given points.
     </p>
 
     <p xml:id="notes-and-corrections-p88">
-        Page 88, Theorem 12.<!-- XREF: page 88 (PDF 102), Theorem 12 in ch4 -->
+        <xref ref="ch4-theorem-12" text="custom">Page 88, Theorem 12</xref>.
         To complete the proof of this theorem the perspectivity mentioned must be used in both directions<mdash/>i.e. it also makes the points of <m>R_1</m> or <m>R_2</m> perspective with the points of <m>R^2</m> on <m>l</m>.
     </p>
 
     <p xml:id="notes-and-corrections-p99">
-        Page 99, Theorem 22.<!-- XREF: page 99 (PDF 113), Theorem 22 in ch4 -->
+        <xref ref="ch4-theorem-22" text="custom">Page 99, Theorem 22</xref>.
         See note to <xref ref="notes-and-corrections-p53a" text="custom">p. 53, Exs. 14, 15, 16</xref>.
     </p>
 
     <p xml:id="notes-and-corrections-p108">
-        Page 108, Theorem 29.<!-- XREF: page 108 (PDF 122), Theorem 29 in ch4 -->
+        <xref ref="ch4-theorem-29" text="custom">Page 108, Theorem 29</xref>.
         Under Type III, the proviso should be added that the line <m>PQ</m> is not on the center of <m>\mathsf{F}</m> and the point <m>pq</m> is not on the axis of <m>\mathsf{F}</m>.
     </p>
 
     <p xml:id="notes-and-corrections-p119">
-        Page 119, Ex. 6.<!-- XREF: page 119 (PDF 133), Ex. 6 in ch5 -->
+        <xref ref="ch5-exercise-43-6" text="custom">Page 119, Ex. 6</xref>.
         The latter part of this exercise requires a quadratic construction.
         See <xref ref="ch9" text="custom">Chap. IX</xref>.
     </p>
 
     <p xml:id="notes-and-corrections-p137">
-        Page 137, Ex. 7 (Miscellaneous Exercises).<!-- XREF: page 137 (PDF 151), Miscellaneous Exercises, Ex. 7 in ch5 -->
+        <xref ref="ch5-exercise-misc-7" text="custom">Page 137, Ex. 7 (Miscellaneous Exercises)</xref>.
         The two points must not be collinear with a vertex; or, if collinear with a vertex, they must be harmonic with respect to the vertex and the opposite side.
     </p>
 
@@ -99,7 +99,7 @@
     </p>
 
     <p xml:id="notes-and-corrections-p168">
-        Page 168, Ex. 10.<!-- XREF: page 168 (PDF 182), Ex. 10 in ch6 -->
+        <xref ref="ch6-exercise-59-10" text="custom">Page 168, Ex. 10</xref>.
         The points <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> must be distinct.
     </p>
 
@@ -109,8 +109,8 @@
     </p>
 
     <p xml:id="notes-and-corrections-p186">
-        Page 186.<!-- XREF: page 186 (PDF 200), Theorem 7 in ch7 -->
-        While the second sentence of Theorem 7<!-- XREF: ch7, Theorem 7 --> is literally correct, it may easily be misunderstood.
+        <xref ref="ch7-theorem-7" text="custom">Page 186</xref>.
+        While the second sentence of <xref ref="ch7-theorem-7" text="custom">Theorem 7</xref> is literally correct, it may easily be misunderstood.
         If the left-hand member of the equation of one of the lines <m>m = 0</m>, <m>n = 0</m>, or <m>p = 0</m> be multiplied by a constant <m>p</m>, the value of <m>k</m> may be changed without changing the conic.
         In fact, by choosing <m>p</m> properly, <m>k</m> may be given an<!-- The page shows a speck after "an", like a comma; read as no punctuation. --> arbitrary value (<m>\neq 0</m>) for any conic.
     </p>
@@ -137,22 +137,22 @@
 
     <p xml:id="notes-and-corrections-p301b">
         Page 301.<!-- XREF: page 301 (PDF 315), sentence before Theorem 7 in ch11 -->
-        In the sentence before Theorem 7<!-- XREF: ch11, Theorem 7 --> the tangent lines referred to are not lines of the quadric surface.
+        In the sentence before <xref ref="ch11-theorem-7" text="custom">Theorem 7</xref> the tangent lines referred to are not lines of the quadric surface.
     </p>
 
     <p xml:id="notes-and-corrections-p303a">
-        Page 303, Ex. 5.<!-- XREF: page 303 (PDF 317), Ex. 5 in ch11 -->
+        <xref ref="ch11-exercise-104-5" text="custom">Page 303, Ex. 5</xref>.
         The tangent line must not be a line of the surface.
     </p>
 
     <p xml:id="notes-and-corrections-p303b">
-        Page 303, Ex. 7.<!-- XREF: page 303 (PDF 317), Ex. 7 in ch11 -->
+        <xref ref="ch11-exercise-104-7" text="custom">Page 303, Ex. 7</xref>.
         The line must not be a tangent line.
     </p>
 
     <p xml:id="notes-and-corrections-p304">
-        Page 304.<!-- XREF: page 304 (PDF 318), Theorem 11 in ch11 -->
-        Theorem 11<!-- XREF: ch11, Theorem 11 --> should read: <q><ellipsis/> form a regulus or a cone of lines, provided <ellipsis/></q>.
+        <xref ref="ch11-theorem-11" text="custom">Page 304</xref>.
+        <xref ref="ch11-theorem-11" text="custom">Theorem 11</xref> should read: <q><ellipsis/> form a regulus or a cone of lines, provided <ellipsis/></q>.
         In case the collineation between the planes of the conics leaves every point of <m>l</m> invariant, the lines joining corresponding points of the two conics form a cone of lines.
         In this case <m>\overline{A} = \overline{\overline{A}}</m> and <m>\overline{B} = \overline{\overline{B}}</m>, and the lines <m>a</m> and <m>b</m> intersect.
     </p>
@@ -163,7 +163,7 @@
     </p>
 
     <p xml:id="notes-and-corrections-p308">
-        Page 308, proof of Corollary 2.<!-- XREF: page 308 (PDF 322), proof of Corollary 2 in ch11 -->
+        <xref ref="ch11-corollary-11-2" text="custom">Page 308, proof of Corollary 2</xref>.
         Let <m>A_1^2</m> be the projection on <m>\alpha</m> of <m>B^2</m> from the point <m>M</m>.
         <m>A_1^2</m> might have double contact with <m>A^2</m> at <m>R</m> and <m>R'</m>, or might have contact of the second order at <m>R</m> or <m>R'</m>.
         However, if <m>C^2</m> is not degenerate, it is possible to choose <m>M</m> for which neither of these happens.
@@ -183,14 +183,14 @@
     </p>
 
     <p xml:id="notes-and-corrections-p319">
-        Page 319, Ex. 2.<!-- XREF: page 319 (PDF 333), Ex. 2 in ch11 -->
+        <xref ref="ch11-exercise-107-2" text="custom">Page 319, Ex. 2</xref>.
         If the two involutions have double points, the points on the lines joining the double points are to be excepted in the second sentence.
     </p>
 
     <!-- page 345 (PDF 359) -->
     <p xml:id="notes-and-corrections-p320">
-        Pages 320, 321.<!-- XREF: pages 320, 321 (PDF 334, 335), proof of Theorem 20 in ch11 -->
-        In the proof of Theorem 20<!-- XREF: ch11, Theorem 20 --> the possibility that three of the vertices of the simple pentagon may be collinear is overlooked.
+        <xref ref="ch11-theorem-20" text="custom">Pages 320, 321</xref>.
+        In the proof of <xref ref="ch11-theorem-20" text="custom">Theorem 20</xref> the possibility that three of the vertices of the simple pentagon may be collinear is overlooked.
         Therefore the third sentence of the last paragraph of page 320<!-- XREF: page 320 (PDF 334), last paragraph in ch11 --> and the third sentence of page 321<!-- XREF: page 321 (PDF 335) in ch11 --> are incorrect.
         It is not hard to restate the proof correctly, as all the facts needed are given in the text, but this restatement requires several verbal changes and is therefore left as an exercise to the reader.
     </p>

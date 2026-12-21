@@ -1,0 +1,237 @@
+entry: notes-and-corrections
+decisions:
+  # Codex's findings are all markup: chapters 2-11 are transcribed (only ch1 is still a
+  # placeholder), so the conventions' rule that printed numbers become xrefs applies.
+  # The printed words match the scan in every case (both reviewers agree). Where the target
+  # has an xml:id, the printed reference is now a custom-text xref, as ch5 does for "page 110".
+  # Where the target is a paragraph, proof line or footnote with no xml:id, an xref needs an
+  # id added in another entry, which this job cannot edit; those are questions.
+  - pdf_page: 357
+    where: "Page 34, projection note"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Page 34 now an xref to ch2-definition-projection; XREF comment removed"
+  - pdf_page: 357
+    where: "Page 34, section note"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "xref to ch2-definition-section"
+  - pdf_page: 357
+    where: "Page 35 note"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "xref to ch2-definition-section-by-line"
+  - pdf_page: 357
+    where: "Page 44, line 5 from bottom (heading)"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The target is the unnumbered paragraph on p. 44 (ch2.ptx, 'The assumptions A and E ... triple system (1), p. 3'), which has no xml:id. Decide whether to add an id in ch2 and link it; until then the words and XREF comment stay."
+  - pdf_page: 357
+    where: "Page 44 note, 'Ex. 15, p. 203'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "xref to ch7-exercise-72-15; 'Ex. 3, p. 25' keeps its XREF comment because ch1 is still a placeholder"
+  - pdf_page: 357
+    where: "Page 47, Theorem 3"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "xref to ch2-theorem-3"
+  - pdf_page: 357
+    where: "Page 49 note"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "xref to ch2-definition-quadrangular-set"
+  - pdf_page: 357
+    where: "Page 52, Ex. 1"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "xref to ch2-exercise-20-1"
+  - pdf_page: 357
+    where: "Page 53, Exs. 14, 15, 16"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "each exercise number is an xref (ch2-exercise-20-14/15/16)"
+  - pdf_page: 357
+    where: "Page 53, Ex. 16"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "xref to ch2-exercise-20-16"
+  - pdf_page: 357
+    where: "Page 85, Theorem 9"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "xref to ch4-theorem-9"
+  - pdf_page: 357
+    where: "Page 88, Theorem 12"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "xref to ch4-theorem-12"
+  - pdf_page: 357
+    where: "Page 99, Theorem 22"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "xref to ch4-theorem-22"
+  - pdf_page: 357
+    where: "Page 108, Theorem 29"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "xref to ch4-theorem-29"
+  - pdf_page: 357
+    where: "Page 119, Ex. 6"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "xref to ch5-exercise-43-6"
+  - pdf_page: 357
+    where: "Page 137, Ex. 7 (Miscellaneous Exercises)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "xref to ch5-exercise-misc-7"
+  - pdf_page: 358
+    where: "Page 165, last paragraph"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The target paragraph in ch6 (p. 165, 'We will close this section ...') has no xml:id. Decide whether to add one in ch6 and link it; XREF comment kept."
+  - pdf_page: 358
+    where: "Page 168, Ex. 10"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "xref to ch6-exercise-59-10"
+  - pdf_page: 358
+    where: "Page 182, bottom of page"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The target paragraph in ch7 ('In order to derive an analytic representation ...') has no xml:id. Decide whether to add one in ch7; XREF comment kept."
+  - pdf_page: 358
+    where: "Page 182 note, 'the footnote on p. 183'"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The ch7 footnote on p. 183 (determinant does not vanish) has no xml:id. Decide whether to add one; XREF comment kept."
+  - pdf_page: 358
+    where: "Page 186 (heading)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "xref to ch7-theorem-7, the subject of the note and the only theorem it names"
+  - pdf_page: 358
+    where: "Page 186 note, 'Theorem 7'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "xref to ch7-theorem-7"
+  - pdf_page: 358
+    where: "Page 301, first note (heading)"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The target is the first paragraph of p. 301 in ch11, which has no xml:id. Decide whether to add one; XREF comment kept."
+  - pdf_page: 358
+    where: "Page 301, second note (heading)"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The target is the ch11 paragraph before Theorem 7, which has no xml:id. Decide whether to add one; XREF comment kept."
+  - pdf_page: 358
+    where: "Page 301, second note, 'Theorem 7'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "xref to ch11-theorem-7"
+  - pdf_page: 358
+    where: "Page 303, Ex. 5"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "xref to ch11-exercise-104-5"
+  - pdf_page: 358
+    where: "Page 303, Ex. 7"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "xref to ch11-exercise-104-7"
+  - pdf_page: 358
+    where: "Page 304 (heading)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "xref to ch11-theorem-11, which the note corrects"
+  - pdf_page: 358
+    where: "Page 304 note, 'Theorem 11'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "xref to ch11-theorem-11"
+  - pdf_page: 358
+    where: "Page 306, line 7"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The target is a line in the proof of ch11 Theorem 11, and that proof has no xml:id. Decide whether to add one or link the theorem; XREF comment kept."
+  - pdf_page: 358
+    where: "Page 308, proof of Corollary 2"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "xref to ch11-corollary-11-2 (the proof sits inside it and has no id of its own)"
+  - pdf_page: 358
+    where: "Page 310, paragraph beginning 'Now if nine points ...'"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The ch11 paragraph has no xml:id. Decide whether to add one; XREF comment kept."
+  - pdf_page: 358
+    where: "Page 315, line 12 from bottom"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The target is an unnumbered paragraph in ch11 with no xml:id. Decide whether to add one; XREF comment kept."
+  - pdf_page: 358
+    where: "Page 319, Ex. 2"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "xref to ch11-exercise-107-2"
+  - pdf_page: 359
+    where: "Pages 320, 321 (heading)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "xref to ch11-theorem-20, whose proof the note discusses"
+  - pdf_page: 359
+    where: "Pages 320, 321 note, 'Theorem 20'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "xref to ch11-theorem-20"
+  - pdf_page: 359
+    where: "Pages 320, 321 note, 'page 320'"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The target is the last paragraph of p. 320, inside the proof of ch11 Theorem 20, which has no xml:id. Decide whether to add one; XREF comment kept."
+  - pdf_page: 359
+    where: "Pages 320, 321 note, 'page 321'"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The target is a sentence at the top of p. 321 in the same proof, which has no xml:id. Decide whether to add one; XREF comment kept."
+summary: "The text matches the scan (Claude reported nothing). Codex's missing-xref findings are right because chapters 2-11 are now transcribed: 27 references whose targets have xml:ids are now xrefs. 11 point to paragraphs, proof lines or a footnote with no xml:id, so they are left as questions; linking them needs ids added in ch2, ch6, ch7 and ch11."
