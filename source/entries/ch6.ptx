@@ -2,7 +2,1549 @@
 <!-- Original: VI. Algebra of points and one-dimensional coördinate systems -->
 <chapter xml:id="ch6" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Algebra of points and one-dimensional coördinate systems</title>
-    <p>
-        Not yet transcribed (printed pages 141-168).
-    </p>
+    <!-- page 141 (PDF 155) -->
+
+    <!-- Original: § 48 -->
+    <section xml:id="ch6-sec-48">
+        <title>Addition of points</title>
+
+        <p>
+            That analytic methods may be introduced into geometry on a strictly projective basis was first shown by von Staudt.<!-- Original: footnote * --><fn xml:id="ch6-fn-von-staudt">K. G. C. von Staudt (1798<ndash/>1867), <pubtitle>Beiträge zur Geometrie der Lage</pubtitle>, Heft 2 (1857), pp. 166 et seq. This book is concerned also with the related question of the interpretation of imaginary elements in geometry.</fn>
+            The point algebra on a line which is defined in this chapter without the use of any further assumptions than A, E, P is essentially equivalent to von Staudt's algebra of throws (p. 60<!-- XREF: page 60 (PDF 74), ch3-definition-throw -->), a brief account of which will be found in <xref ref="ch6-sec-55" text="custom">§ 55</xref>.
+            The original method of von Staudt has, however, been considerably clarified and simplified by modern researches on the foundations of geometry.<!-- Original: footnote † --><fn>Cf., for example, G. Hessenberg, Ueber einen Geometrischen Calcul, <pubtitle>Acta Mathematica</pubtitle>, Vol. XXIX, p. 1.</fn>
+            All the definitions and theorems of this chapter before <xref ref="ch6-theorem-6" text="custom">Theorem 6</xref> are independent of Assumption P.
+            Indeed, if desired, this part of the chapter may be read before taking up <xref ref="ch4" text="custom">Chap. IV</xref>.
+        </p>
+
+        <p>
+            Given a line <m>l</m>, and on <m>l</m> three distinct (arbitrary) fixed points which for convenience and suggestiveness we denote by <m>P_0</m>, <m>P_1</m>, <m>P_\infty</m>, we define two <em>one-valued operations</em><!-- Original: footnote ‡ --><fn>By a <em>one-valued operation</em> <m>\circ</m> on a pair of points <m>A</m>, <m>B</m> is meant any process whereby with every pair <m>A</m>, <m>B</m> is associated a point <m>C</m>, which is unique provided the order of <m>A</m>, <m>B</m> is given; in symbols <m>A \circ B = C</m>. Here <q>order</q> has no geometrical significance, but implies merely the formal difference of <m>A \circ B</m> and <m>B \circ A</m>. If <m>A \circ B = B \circ A</m>, the operation is <em>commutative;</em> if <m>(A \circ B) \circ C = A \circ (B \circ C)</m>, the operation is <em>associative.</em></fn> on pairs of points of <m>l</m> with reference to the <em>fundamental points</em> <m>P_0</m>, <m>P_1</m>, <m>P_\infty</m>.
+            The fundamental points are said to determine a <em>scale</em> on <m>l</m>.
+        </p>
+
+        <!-- Original: unnumbered Definition (of addition), page 141 (PDF 155) -->
+        <definition xml:id="ch6-definition-addition">
+            <statement>
+                <p>
+                    In any plane through <m>l</m> let <m>l_\infty</m> and <m>l_\infty'</m> be any two lines through <m>P_\infty</m>, and let <m>l_0</m> be any line through <m>P_0</m> meeting <m>l_\infty</m> and <m>l_\infty'</m> in points <m>A</m> and <m>A'</m> respectively (<xref ref="ch6-figure-71" text="custom">fig. 71</xref>).
+                    Let <m>P_x</m> and <m>P_y</m> be any two points of <m>l</m>, and let the lines <m>P_xA</m> and <m>P_yA'</m> meet <m>l_\infty'</m> and <m>l_\infty</m> in the points <m>X</m> and <m>Y</m> respectively.
+                    The point <m>P_{x+y}</m>, in which the line <m>XY</m> meets <m>l</m>, is called the <em>sum</em> of the points <m>P_x</m> and <m>P_y</m> (in symbols <m>P_x + P_y = P_{x+y}</m>) in
+                    <!-- page 142 (PDF 156) -->
+                    the scale <m>P_0</m>, <m>P_1</m>, <m>P_\infty</m>.
+                    The operation of obtaining the sum of two points is called <em>addition.</em><!-- Original: footnote * (its text holds Fig. 72, which is set below, after Corollary 2 of Theorem 1) --><fn xml:id="ch6-fn-addition-origin">The historical origin of this construction will be evident on inspection of the attached figure.<!-- The attached figure is Fig. 72 (ch6-figure-72), set below after Corollary 2 of Theorem 1. --> This is the figure which results, if we choose for <m>l_\infty'</m> the <q>line at infinity</q> in the plane in the sense of ordinary Euclidean geometry (cf. p. 8<!-- XREF: page 8 (PDF 22), Introduction § 3 -->). The construction is clearly equivalent to a translation of the vector <m>P_0P_y</m> along the line <m>l</m>, which brings its initial point into coincidence with the terminal point of the vector <m>P_0P_x</m>, which is the ordinary construction for the sum of two vectors on a line.</fn>
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: Fig. 71 -->
+        <figure xml:id="ch6-figure-71">
+            <caption/>
+            <image source="ch6-figure-71" width="85%">
+                <description>
+                    <p>
+                        The construction of the sum of two points.
+                        A horizontal line l carries, from left to right, the points P sub 0, P sub x, P sub y, P sub x plus y, P sub z, P sub x plus z and P sub infinity, drawn as small circles.
+                        Two lines, l sub infinity and l prime sub infinity, run down to P sub infinity from the upper left; a line l sub 0 rises from P sub 0 to the upper right, meeting l sub infinity in A and l prime sub infinity in A prime.
+                        A vertical line from P sub x meets l prime sub infinity in X; the line from P sub y through A prime meets l sub infinity in Y; the line X Y meets l in P sub x plus y.
+                        Two dashed lines from X and A prime run down to P sub z and P sub x plus z, through a further point on l sub infinity.
+                        The printed label Fig. 71 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Theorem 1 -->
+        <theorem xml:id="ch6-theorem-1">
+            <statement>
+                <p>
+                    If <m>P_x</m> and <m>P_y</m> are distinct from <m>P_0</m> and <m>P_\infty</m>, <m>\mathsf{Q}(P_\infty P_x P_0,\, P_\infty P_y P_{x+y})</m> is a necessary and sufficient condition for the equality <m>P_x + P_y = P_{x+y}</m>. (A, E)
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This follows immediately from the definition, <m>AXA'Y</m> being a quadrangle which determines the given quadrangular set.
+        </p>
+
+        <!-- Original: Corollary 1 (of Theorem 1) -->
+        <corollary xml:id="ch6-corollary-1-1">
+            <statement>
+                <p>
+                    If <m>P_x</m> is any point of <m>l</m>, we have <m>P_x + P_0 = P_0 + P_x = P_x</m>, and <m>P_x + P_\infty = P_\infty + P_x = P_\infty\, (P_x \neq P_\infty)</m>. (A, E)
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            This is also an immediate consequence of the definition.
+        </p>
+
+        <!-- Original: Corollary 2 (of Theorem 1) -->
+        <corollary xml:id="ch6-corollary-1-2">
+            <statement>
+                <p>
+                    The operation of addition is one-valued for every pair of points <m>P_x</m>, <m>P_y</m> of <m>l</m>, except for the pair <m>P_\infty</m>, <m>P_\infty</m>. (A, E)
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            This follows from the theorem above and the corollary of
+            <!-- page 143 (PDF 157) -->
+            Theorem 3, Chap. II<!-- XREF: ch2-corollary-3 -->, in case <m>P_x</m> and <m>P_y</m> are distinct from <m>P_0</m> and <m>P_\infty</m>.
+            If one of the points <m>P_x</m>, <m>P_y</m> coincides with <m>P_0</m> or <m>P_\infty</m>, it follows from <xref ref="ch6-corollary-1-1" text="custom">Corollary 1</xref>.
+        </p>
+
+        <!-- Original: Fig. 72, printed on page 142 (PDF 156) inside the footnote on "addition" in the definition above -->
+        <figure xml:id="ch6-figure-72">
+            <caption/>
+            <image source="ch6-figure-72" width="50%">
+                <description>
+                    <p>
+                        The Euclidean form of the construction of a sum, with l prime sub infinity taken as the line at infinity.
+                        A horizontal line carries the points P sub 0, P sub y, P sub x and P sub x plus y, drawn as small circles; above it, a parallel horizontal line l sub infinity carries the points A and Y.
+                        Two parallel lines rising to the right, l sub 0 through P sub 0 and A and another through P sub y and Y, are joined by a brace labelled A prime at their upper ends; two parallel lines falling to the right, one through A and P sub x and one through Y and P sub x plus y, are joined by a brace labelled X at their upper ends.
+                        A brace at the right joining the two horizontal lines is labelled P sub infinity.
+                        The printed label Fig. 72 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Corollary 3 (of Theorem 1) -->
+        <corollary xml:id="ch6-corollary-1-3">
+            <statement>
+                <p>
+                    The operation of addition is associative; i.e.
+                    <md>
+                        P_x + (P_y + P_z) = (P_x + P_y) + P_z
+                    </md>
+                    for any three points <m>P_x</m>, <m>P_y</m>, <m>P_z</m> for which the above expressions are defined. (A, E)
+                </p>
+            </statement>
+            <proof>
+                <!-- Original: "Proof (fig. 73)." -->
+                <p>
+                    (<xref ref="ch6-figure-73" text="custom">fig. 73</xref>).
+                    Let <m>P_x + P_y</m> be determined as in the definition by means of three lines <m>l_\infty</m>, <m>l_\infty'</m>, <m>l_0</m> and the line <m>XY</m>.
+                    Let the line <m>P_0Y</m> be denoted by <m>l_0'</m>, and by means of <m>l_\infty</m>, <m>l_\infty'</m>, <m>l_0'</m> construct the point <m>(P_x + P_y) + P_z</m>,
+                    <!-- Fig. 73 is printed here, across the page. -->
+                    which is determined by the line <m>XZ</m>, say.
+                    If now the point <m>P_y + P_z</m> be constructed by means of the lines <m>l_\infty</m>, <m>l_\infty'</m>, <m>l_0'</m>, and then the point <m>P_x + (P_y + P_z)</m> be constructed by means of the lines <m>l_\infty</m>, <m>l_\infty'</m>, <m>l_0</m>, it will be seen that the latter point is determined by the same line <m>XZ</m>.
+                </p>
+            </proof>
+        </corollary>
+
+        <!-- Original: Fig. 73 -->
+        <figure xml:id="ch6-figure-73">
+            <caption/>
+            <image source="ch6-figure-73" width="90%">
+                <description>
+                    <p>
+                        The associative law for addition.
+                        A horizontal line l carries, from left to right, the points P sub 0, P sub x, P sub y, P sub x plus y, P sub z, P sub y plus z, P sub x plus y plus z and P sub infinity, drawn as small circles.
+                        The lines l sub infinity and l prime sub infinity come down from the upper left to P sub infinity; l sub 0 and l prime sub 0 rise from P sub 0 to the upper right.
+                        l sub 0 meets l sub infinity in A and l prime sub infinity in A prime; X is on l prime sub infinity above P sub x; Y is on l sub infinity and on l prime sub 0; Z is on l sub infinity, on the line from P sub z.
+                        Lines from X pass through A and Y to P sub x and P sub x plus y, and through Z to P sub x plus y plus z; a dashed line from A prime through Z ends at P sub y plus z.
+                        The printed label Fig. 73 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Corollary 4 (of Theorem 1) -->
+        <corollary xml:id="ch6-corollary-1-4">
+            <statement>
+                <p>
+                    The operation of addition is commutative; i.e.
+                    <md>
+                        P_x + P_y = P_y + P_x
+                    </md>
+                    for every pair of points <m>P_x</m>, <m>P_y</m> for which the operation is defined. (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    By reference to the complete quadrangle <m>AXA'Y</m> (<xref ref="ch6-figure-71" text="custom">fig. 71</xref>) there appears the quadrangular set <m>\mathsf{Q}(P_\infty P_y P_0,\, P_\infty P_x P_{x+y})</m>, which by the theorem implies that <m>P_y + P_x = P_{x+y}</m>.
+                    But, by definition, <m>P_x + P_y = P_{x+y}</m>.
+                    Hence <m>P_y + P_x = P_x + P_y</m>.
+                </p>
+            </proof>
+        </corollary>
+
+        <!-- page 144 (PDF 158) -->
+        <!-- Original: Theorem 2 -->
+        <theorem xml:id="ch6-theorem-2">
+            <statement>
+                <p>
+                    Any three points <m>P_x</m>, <m>P_y</m>, <m>P_a\, (P_a \neq P_\infty)</m> satisfy the relation
+                    <md>
+                        P_\infty P_0 P_x P_y \barwedge P_\infty P_a P_{x+a} P_{y+a};
+                    </md>
+                    i.e. the correspondence established by making each point <m>P_x</m> of <m>l</m> correspond to <m>P_x' = P_x + P_a</m>, where <m>P_a\, (\neq P_\infty)</m> is any fixed point of <m>l</m>, is projective. (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    The definition of addition (<xref ref="ch6-figure-71" text="custom">fig. 71</xref>) gives this projectivity as the result of two perspectivities:<!-- Original: footnote * --><fn>To make <xref ref="ch6-figure-71" text="custom">fig. 71</xref> correspond to the notation of this theorem, <m>P_y</m> must be identified with <m>P_a</m>.<!-- The first word shows a mark like an accent over the o ("Tó"); a speck, read "To". --></fn>
+                    <md>
+                        [P_x] \perspby{A} [X] \perspby{Y} [P_x'].
+                    </md>
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Printed in small type. -->
+        <p>
+            The set of all projectivities determined by all possible choices of <m>P_a</m> in the formula <m>P_x' = P_x + P_a</m> is the group described in Example 2, p. 70<!-- XREF: ch3-example-2 -->.
+            The sum of two points <m>P_a</m> and <m>P_b</m> might indeed have been defined as the point into which <m>P_b</m> is transformed when <m>P_0</m> is transformed into <m>P_a</m> by a projectivity of this group.
+            The associative law for addition would thus appear as a special case of the associative law which holds for the composition of correspondences in general; and the commutative law for addition would be a consequence of the commutativity of this particular group.
+        </p>
+    </section>
+
+    <!-- Original: § 49 -->
+    <section xml:id="ch6-sec-49">
+        <title>Multiplication of points</title>
+
+        <!-- Original: unnumbered Definition (of multiplication), run in after the section heading, page 144 (PDF 158) -->
+        <definition xml:id="ch6-definition-multiplication">
+            <statement>
+                <p>
+                    In any plane through <m>l</m> let <m>l_0</m>, <m>l_1</m>, <m>l_\infty</m> be any three lines through <m>P_0</m>, <m>P_1</m>, <m>P_\infty</m> respectively, and let <m>l_1</m> meet <m>l_0</m> and <m>l_\infty</m> in points <m>A</m> and <m>B</m> respectively (<xref ref="ch6-figure-74" text="custom">fig. 74</xref>).
+                    Let <m>P_x</m>, <m>P_y</m> be any two points of <m>l</m>, and let the lines <m>P_xA</m> and <m>P_yB</m> meet <m>l_\infty</m> and <m>l_0</m> in the points <m>X</m> and <m>Y</m> respectively.
+                    The point <m>P_{xy}</m> in which the line <m>XY</m> meets <m>l</m> is
+                    <!-- page 145 (PDF 159) -->
+                    called the <em>product of <m>P_x</m> by <m>P_y</m></em> (in symbols <m>P_x \cdot P_y = P_{xy}</m>) in the scale <m>P_0</m>, <m>P_1</m>, <m>P_\infty</m> on <m>l</m>.
+                    The operation of obtaining the product of two points is called <em>multiplication.</em><!-- Original: footnote * (its text holds Fig. 75, which is set below, after Corollary 2 of Theorem 3) --><fn xml:id="ch6-fn-multiplication-origin">The origin of this construction may also be seen in a simple construction of metric Euclidean geometry, which results from the construction of the definition by letting the line <m>l_\infty</m> be the <q>line at infinity</q> (cf. p. 8<!-- XREF: page 8 (PDF 22), Introduction § 3 -->). In the attached figure<!-- Fig. 75 (ch6-figure-75), set below after Corollary 2 of Theorem 3. --> which gives this metric construction we have readily, from similar triangles, the proportions: <m>\dfrac{P_0P_1}{P_0P_y} = \dfrac{P_0A}{P_0Y} = \dfrac{P_0P_x}{P_0P_{xy}}</m>,<!-- The proportions are printed as a display; PreTeXt allows no display in a footnote. --> which, on taking the segment <m>P_0P_1 = 1</m>, gives the desired result <m>P_0P_{xy} = P_0P_x \cdot P_0P_y</m>.</fn>
+                    Each of the points <m>P_x</m>, <m>P_y</m> is called a <em>factor</em> of the product <m>P_x \cdot P_y</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: Fig. 74, printed on page 144 (PDF 158) above the heading of § 49 -->
+        <figure xml:id="ch6-figure-74">
+            <caption/>
+            <image source="ch6-figure-74" width="85%">
+                <description>
+                    <p>
+                        The construction of the product of two points.
+                        A horizontal line l carries, from left to right, the points P sub 0, P sub 1, P sub x, P sub y, P sub x y and, far to the right, P sub infinity, drawn as small circles.
+                        The line l sub infinity comes down from the upper left to P sub infinity; l sub 0 rises from P sub 0 to the upper right, and l sub 1 rises steeply from P sub 1.
+                        l sub 1 meets l sub 0 in A and l sub infinity in B.
+                        The line from P sub x through A meets l sub infinity in X; the line from P sub y through B meets l sub 0 in Y; the line X Y meets l in P sub x y.
+                        A further small circle marks where l sub 0 crosses l sub infinity.
+                        The printed label Fig. 74 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Theorem 3 -->
+        <theorem xml:id="ch6-theorem-3">
+            <statement>
+                <p>
+                    If <m>P_x</m> and <m>P_y</m> are any two points of <m>l</m> distinct from <m>P_0</m>, <m>P_1</m>, <m>P_\infty</m>, <m>\mathsf{Q}(P_0 P_x P_1,\, P_\infty P_y P_{xy})</m> is necessary and sufficient for the equality <m>P_x \cdot P_y = P_{xy}</m>. (A, E)
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This follows at once from the definition, <m>AXBY</m> being the defining quadrangle.
+        </p>
+
+        <!-- Original: Corollary 1 (of Theorem 3) -->
+        <corollary xml:id="ch6-corollary-3-1">
+            <statement>
+                <p>
+                    For any point <m>P_x\, (\neq P_\infty)</m> on <m>l</m> we have the relations <m>P_1 \cdot P_x = P_x \cdot P_1 = P_x;\ P_0 \cdot P_x = P_x \cdot P_0 = P_0;\ P_\infty P_x = P_x \cdot P_\infty = P_x\, (P_x \neq P_0)</m>.
+                    <!-- In "(≠ P_∞)" the subscript is worn to a blob; read as ∞, the reading the sense requires. In the last relation "P_∞ P_x" is printed with no dot, and the right-hand member is printed P_x (the subscript matches the x of the following "(P_x"), where the sense wants P_∞. Both kept as printed; see the notes. -->
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            This follows at once from the definition.
+        </p>
+
+        <!-- Original: Corollary 2 (of Theorem 3) -->
+        <corollary xml:id="ch6-corollary-3-2">
+            <statement>
+                <p>
+                    The operation of multiplication is one-valued for every pair of points <m>P_x</m>, <m>P_y</m> of <m>l</m>, except <m>P_0 \cdot P_\infty</m> and <m>P_\infty \cdot P_0</m>. (A, E)
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            This follows from <xref ref="ch6-corollary-3-1" text="custom">Corollary 1</xref>, if one of the points <m>P_x</m>, <m>P_y</m> coincides with <m>P_0</m>, <m>P_1</m>, or <m>P_\infty</m>.
+            Otherwise, it follows from the corollary, p. 50<!-- XREF: page 50 (PDF 64), ch2-corollary-3 -->, in connection with the above theorem.
+        </p>
+
+        <!-- Original: Fig. 75, printed on page 145 (PDF 159) inside the footnote on "multiplication" in the definition above -->
+        <figure xml:id="ch6-figure-75">
+            <caption/>
+            <image source="ch6-figure-75" width="80%">
+                <description>
+                    <p>
+                        The Euclidean form of the construction of a product, with l sub infinity taken as the line at infinity.
+                        A horizontal line, with an arrow at its right end pointing to the label P sub infinity, carries the points P sub 0, P sub 1, P sub x, P sub y and P sub x y, drawn as small circles.
+                        A line rises from P sub 0 to the upper right through A and Y.
+                        Two parallel steep lines through P sub 1 and P sub y, the first passing through A and the second through Y, are joined at their upper ends by a brace labelled B.
+                        Two parallel lines falling to the right, one through A to P sub x and one through Y to P sub x y, are joined at their upper ends by a brace labelled X.
+                        The printed label Fig. 75 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- page 146 (PDF 160) -->
+        <!-- Original: Corollary 3 (of Theorem 3) -->
+        <corollary xml:id="ch6-corollary-3-3">
+            <statement>
+                <p>
+                    The operation of multiplication is associative; i.e. we have <m>(P_x \cdot P_y) \cdot P_z = P_x \cdot (P_y \cdot P_z)</m> for every three points <m>P_x</m>, <m>P_y</m>, <m>P_z</m> for which these products are defined. (A, E)
+                </p>
+            </statement>
+            <proof>
+                <!-- Original: "Proof (fig. 76)." -->
+                <p>
+                    (<xref ref="ch6-figure-76" text="custom">fig. 76</xref>).
+                    The proof is entirely analogous to the proof for the associative law for addition.
+                    Let the point <m>P_x \cdot P_y</m> be constructed
+                    <!-- Fig. 76 is printed here, across the page. -->
+                    as in the definition by means of three fundamental lines <m>l_0</m>, <m>l_1</m>, <m>l_\infty</m>, the point <m>P_{xy}</m> being determined by the line <m>XY</m>.
+                    Denote the line <m>P_1Y</m> by <m>l_1'</m>, and construct the point <m>P_{xy} \cdot P_z = (P_x \cdot P_y) \cdot P_z</m>, using the lines <m>l_0</m>, <m>l_1'</m>, <m>l_\infty</m> as fundamental.
+                    Further, let the point <m>P_y \cdot P_z = P_{yz}</m> be constructed by means of the lines <m>l_0</m>, <m>l_1'</m>, <m>l_\infty</m>, and then let <m>P_x \cdot P_{yz} = P_x \cdot (P_y \cdot P_z)</m> be constructed by means of <m>l_0</m>, <m>l_1</m>, <m>l_\infty</m>.
+                    It is then seen that the points <m>P_x \cdot P_{yz}</m> and <m>P_{xy} \cdot P_z</m> are determined by the same line.
+                </p>
+            </proof>
+        </corollary>
+
+        <!-- Original: Fig. 76 -->
+        <figure xml:id="ch6-figure-76">
+            <caption/>
+            <image source="ch6-figure-76" width="90%">
+                <description>
+                    <p>
+                        The associative law for multiplication.
+                        A horizontal line l carries, from left to right, the points P sub 0, P sub 1, P sub x, P sub z, P sub y, P sub x y, P sub y z, a point labelled P sub (x y) z equals P sub x (y z), and P sub infinity, drawn as small circles.
+                        The line l sub infinity comes down from X at the upper left to P sub infinity; l sub 0 rises from P sub 0 to the upper right; l sub 1 and l prime sub 1 rise from P sub 1.
+                        l sub 1 meets l sub infinity in B and l sub 0 in A; Y lies on l sub 0 and on l prime sub 1, on a vertical line from P sub y through B; Z lies on the line from B to the right.
+                        Lines from X pass through A to P sub x, through Y to P sub x y, through Z to P sub y z, and to the point P sub (x y) z.
+                        The printed label Fig. 76 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            By analogy with <xref ref="ch6-corollary-1-4" text="custom">Theorem 1, Cor. 4</xref>, we should now prove that multiplication is also commutative.
+            It will, however, appear presently that the commutativity of multiplication cannot be proved without the use of Assumption P (or its equivalent).
+            It must indeed be clearly noted at this point that the definition of multiplication requires the first factor <m>P_x</m> in a product to form with <m>P_0</m> and <m>P_1</m> a <em>point triple</em> of the quadrangular set on <m>l</m> (cf. p. 49<!-- XREF: page 49 (PDF 63), ch2-definition-quadrangular-set -->); the construction of the product is therefore not independent of the order of the factors.
+            Moreover, the fact that in Theorem 3, Chap. II<!-- XREF: ch2-theorem-3 -->, the quadrangles giving the points of the set are similarly placed, was essential in the proof of that
+            <!-- page 147 (PDF 161) -->
+            theorem.
+            We cannot therefore use this theorem to prove the commutative law for multiplication as in the case of addition.
+        </p>
+
+        <p>
+            An important theorem analogous to <xref ref="ch6-theorem-2" text="custom">Theorem 2</xref> is, however, independent of Assumption P.
+            It is as follows:
+        </p>
+
+        <!-- Original: Theorem 4 -->
+        <theorem xml:id="ch6-theorem-4">
+            <statement>
+                <p>
+                    If the relation <m>P_x \cdot P_y = P_{xy}</m> holds between any three points <m>P_x</m>, <m>P_y</m>, <m>P_{xy}</m> on <m>l</m> distinct from <m>P_0</m>, we have <m>P_\infty P_0 P_1 P_x \barwedge P_\infty P_0 P_y P_{xy}</m> and also <m>P_\infty P_0 P_1 P_y \barwedge P_\infty P_0 P_x P_{xy}</m>; i.e. the correspondence established by making each point <m>P_x</m> of <m>l</m> correspond to <m>P_x' = P_x \cdot P_a</m> (or to <m>P_x' = P_a \cdot P_x</m>), where <m>P_a</m> is any fixed point of <m>l</m> distinct from <m>P_0</m>, is projective. (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    The definition of multiplication gives the first of the above projectivities as the result of two perspectivities (<xref ref="ch6-figure-76" text="custom">fig. 76</xref>):
+                    <md>
+                        [P_x] \perspby{A} [X] \perspby{Y} [P_{xy}].
+                    </md>
+                    The second one is obtained similarly.
+                    In <xref ref="ch6-figure-76" text="custom">fig. 76</xref> we have
+                    <md>
+                        [P_y] \perspby{B} [Y] \perspby{X} [P_{xy}].
+                    </md>
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Printed in small type. -->
+        <p>
+            The set of all projectivities determined by all choices of <m>P_a</m> in the formula <m>P_x' = P_x \cdot P_a</m> is the group described in Example 1, p. 69<!-- XREF: ch3-example-1 -->.
+            The properties of multiplication may be regarded as properties of that group in the same way that the properties of addition arise from the group described in Example 2, p. 70<!-- XREF: ch3-example-2 -->.
+            In particular, this furnishes a second proof of the associative law for multiplication.
+        </p>
+
+        <!-- Original: Theorem 5 -->
+        <theorem xml:id="ch6-theorem-5">
+            <statement>
+                <p>
+                    Multiplication is distributive with respect to addition; i.e. if <m>P_x</m>, <m>P_y</m>, <m>P_z</m> are any three points on <m>l</m> (for which the operations below are defined), we have
+                    <md>
+                        P_z \cdot (P_x + P_y) = P_z \cdot P_x + P_z \cdot P_y, \quad\text{and}\quad (P_x + P_y) \cdot P_z = P_x \cdot P_z + P_y \cdot P_z.
+                    </md>
+                    (A, E)<!-- The closing parenthesis is at the edge of the scan and does not show: the page prints "(A, E," at the end of the display line. -->
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Place
+                    <md>
+                        P_x + P_y = P_{x+y},\ P_z \cdot P_x = P_{zx},\ P_z \cdot P_y = P_{zy}, \text{ and } P_z \cdot P_{x+y} = P_{z(x+y)}.
+                    </md>
+                    By <xref ref="ch6-theorem-4" text="custom">Theorem 4</xref> we then have
+                    <md>
+                        P_\infty P_0 P_1 P_x P_y P_{x+y} \barwedge P_\infty P_0 P_z P_{zx} P_{zy} P_{z(x+y)}.
+                    </md>
+                    But by <xref ref="ch6-theorem-1" text="custom">Theorem 1</xref> we also have <m>\mathsf{Q}(P_\infty P_x P_0,\, P_\infty P_y P_{x+y})</m>.
+                    Hence, by Theorem 1, Cor., Chap. IV<!-- XREF: ch4-corollary-1 -->, we have <m>\mathsf{Q}(P_\infty P_{zx} P_0,\, P_\infty P_{zy} P_{z(x+y)})</m> which, by <xref ref="ch6-theorem-1" text="custom">Theorem 1</xref>, implies <m>P_{zx} + P_{zy} = P_{z(x+y)}</m>.
+                    The relation
+                    <md>
+                        (P_x + P_y) \cdot P_z = P_x \cdot P_z + P_y \cdot P_z
+                    </md>
+                    is proved similarly.
+                </p>
+            </proof>
+        </theorem>
+    </section>
+
+    <!-- page 148 (PDF 162) -->
+    <!-- Original: § 50 -->
+    <section xml:id="ch6-sec-50">
+        <title>The commutative law for multiplication</title>
+
+        <p>
+            With the aid of Assumption P we will now derive finally the commutative law for multiplication:
+        </p>
+
+        <!-- Original: Theorem 6 -->
+        <theorem xml:id="ch6-theorem-6">
+            <statement>
+                <p>
+                    The operation of multiplication is commutative; i.e. we have <m>P_x \cdot P_y = P_y \cdot P_x</m> for every pair of points <m>P_x</m>, <m>P_y</m> of <m>l</m> for which these two products are defined. (A, E, P)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let us place as before <m>P_x \cdot P_y = P_{xy}</m>, and <m>P_y \cdot P_x = P_{yx}</m>.
+                    Then, by the first relation of <xref ref="ch6-theorem-4" text="custom">Theorem 4</xref>, and interchanging the points <m>P_x</m>, <m>P_y</m>, we have
+                    <md>
+                        P_\infty P_0 P_1 P_y \barwedge P_\infty P_0 P_x P_{yx};
+                    </md>
+                    and from the second relation of the same theorem we have
+                    <md>
+                        P_\infty P_0 P_1 P_y \barwedge P_\infty P_0 P_x P_{xy}.
+                    </md>
+                    By Theorem 17, Chap. IV<!-- XREF: ch4-theorem-17 -->, this requires <m>P_{yx} = P_{xy}</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <p>
+            In view of the fact already noted, that the fundamental theorem of projective geometry (Theorem 17, Chap. IV<!-- XREF: ch4-theorem-17 -->) is equivalent to Assumption P, it follows (cf. § 3, Vol. II) that:
+        </p>
+
+        <!-- Original: Theorem 7 -->
+        <theorem xml:id="ch6-theorem-7">
+            <statement>
+                <p>
+                    Assumption P is necessary and sufficient for the commutative law for multiplication.<!-- Original: footnote * --><fn>The existence of algebras in which multiplication is not commutative is then sufficient to establish the fact that Assumption P is independent of the previous Assumptions A and E. For in order to construct a system (cf. p. 6<!-- XREF: page 6 (PDF 20), Introduction § 2 -->) which satisfies Assumptions A and E without satisfying Assumption P, we need only construct an analytic geometry of three dimensions (as described in a later chapter) and use as a basis a noncommutative number system, e.g. the system of quaternions. That the fundamental theorem of projective geometry is equivalent to the commutative law for multiplication was first established by Hilbert, who, in his <pubtitle>Foundations of Geometry</pubtitle>, showed that the commutative law is equivalent to the theorem of Pappus (Theorem 21, Chap. IV<!-- XREF: ch4-theorem-21 -->). The latter is easily seen to be equivalent to the fundamental theorem.</fn> (A, E)
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 51 -->
+    <section xml:id="ch6-sec-51">
+        <title>The inverse operations</title>
+
+        <!-- Original: unnumbered Definition (of subtraction), run in after the section heading, page 148 (PDF 162) -->
+        <definition xml:id="ch6-definition-subtraction">
+            <statement>
+                <p>
+                    Given two points <m>P_a</m>, <m>P_b</m> on <m>l</m>, the operation determining a point <m>P_x</m> satisfying the relation <m>P_a + P_x = P_b</m> is called <em>subtraction;</em> in symbols <m>P_b - P_a = P_x</m>.
+                    The point <m>P_x</m> is called the <em>difference</em> of <m>P_b</m> from <m>P_a</m>.
+                    Subtraction is the <em>inverse</em> of addition.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            The construction for addition may readily be reversed to give a construction for subtraction.
+            The preceding theorems on addition then give:
+        </p>
+
+        <!-- Original: Theorem 8 -->
+        <theorem xml:id="ch6-theorem-8">
+            <statement>
+                <p>
+                    Subtraction is a one-valued operation for every pair of points <m>P_a</m>, <m>P_b</m> on <m>l</m>, except the pair <m>P_\infty</m>, <m>P_\infty</m>. (A, E)
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Corollary (of Theorem 8) -->
+        <corollary xml:id="ch6-corollary-8">
+            <statement>
+                <p>
+                    We have in particular <m>P_a - P_a = P_0</m> for every point <m>P_a\, (\neq P_\infty)</m> on <m>l</m>. (A, E)
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- page 149 (PDF 163) -->
+        <!-- Original: unnumbered Definition (of division), page 149 (PDF 163) -->
+        <definition xml:id="ch6-definition-division">
+            <statement>
+                <p>
+                    Given two points <m>P_a</m>, <m>P_b</m> on <m>l</m>; the point <m>P_x</m> determined by the relation <m>P_a \cdot P_x = P_b</m> is called the <em>quotient</em> of <m>P_b</m> by <m>P_a</m> (also the <em>ratio</em> of <m>P_b</m> to <m>P_a</m>); in symbols <m>P_b / P_a = P_x</m>, or <m>P_b : P_a = P_x</m>.
+                    The operation determining <m>P_b / P_a</m> is called <em>division;</em> it is the inverse of multiplication.<!-- Original: footnote * --><fn>What we have defined is more precisely <em>right-handed division.</em> The left-handed quotient is defined similarly as the point <m>P_x</m> determined by the relation <m>P_x \cdot P_a = P_b</m>. In a commutative algebra they are of course equivalent.</fn>
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            The construction for multiplication may also be reversed to give a construction for division.
+            The preceding theorems on multiplication then give readily:
+        </p>
+
+        <!-- Original: Theorem 9 -->
+        <theorem xml:id="ch6-theorem-9">
+            <statement>
+                <p>
+                    Division is a one-valued operation for every pair of points <m>P_a</m>, <m>P_b</m> on <m>l</m> except the pairs <m>P_0</m>, <m>P_0</m> and <m>P_\infty</m>, <m>P_\infty</m>. (A, E)
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Corollary (of Theorem 9) -->
+        <corollary xml:id="ch6-corollary-9">
+            <statement>
+                <p>
+                    We have in particular <m>P_a / P_a = P_1</m>, <m>P_0 / P_a = P_0</m>, <m>P_a / P_0 = P_\infty</m>, etc., for every point <m>P_a</m> on <m>l</m> distinct from <m>P_0</m> and <m>P_\infty</m>. (A, E)
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            Addition, subtraction, multiplication, and division are known as the four <em>rational</em> operations.
+        </p>
+    </section>
+
+    <!-- Original: § 52 -->
+    <section xml:id="ch6-sec-52">
+        <title>The abstract concept of a number system. Isomorphism</title>
+
+        <p>
+            The relation of the foregoing discussion of the algebra of points on a line to the foundations of analysis must now be briefly considered.
+            With the aid of the notion of a group (cf. Chap. III, p. 66<!-- XREF: page 66 (PDF 80), ch3-definition-group -->), the general concept of a number system is described simply as follows:
+        </p>
+
+        <!-- Original: unnumbered Definition (of a number system), page 149 (PDF 163) -->
+        <definition xml:id="ch6-definition-number-system">
+            <statement>
+                <p>
+                    A set <m>\mathsf{N}</m> of elements is said to form a <em>number system,</em> provided two distinct operations, which we will denote by <m>\oplus</m> and <m>\odot</m> respectively, exist and operate on pairs of elements of <m>\mathsf{N}</m> under the following conditions:
+                    <ol marker="1.">
+                        <li>
+                            <p>
+                                The set <m>\mathsf{N}</m> forms a group with respect to <m>\oplus</m>.
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                The set <m>\mathsf{N}</m> forms a group with respect to <m>\odot</m>, except that if <m>i_+</m> is the identity element of <m>\mathsf{N}</m> with respect to <m>\oplus</m>, no inverse with respect to <m>\odot</m> exists for <m>i_+</m>.<!-- Original: footnote † --><fn>The identity element <m>i_+</m> in a number system is usually denoted by 0 (zero).</fn>
+                                If <m>a</m> is any element of <m>\mathsf{N}</m>, <m>a \odot i_+ = i_+ \odot a = i_+</m>.
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                Any three elements <m>a</m>, <m>b</m>, <m>c</m> of <m>\mathsf{N}</m> satisfy the relations <m>a \odot (b \oplus c) = (a \odot b) \oplus (a \odot c)</m> and <m>(b \oplus c) \odot a = (b \odot a) \oplus (c \odot a)</m>.
+                            </p>
+                        </li>
+                    </ol>
+                </p>
+                <p>
+                    The elements of a number system are called <em>numbers;</em> the two operations <m>\oplus</m> and <m>\odot</m> are called <em>addition</em> and <em>multiplication</em> respectively.
+                    If a number system forms commutative groups with respect to both addition and multiplication, the numbers are said to form a <em>field.</em><!-- Original: footnote ‡ --><fn>The class of all ordinary rational numbers forms a field; also the class of real numbers; and the class of all integers reduced modulo <m>p</m> (<m>p</m> a prime), etc.</fn>
+                </p>
+            </statement>
+        </definition>
+        <!-- Judgment: the paragraph "The elements of a number system are called numbers; ..." (indented, after condition 3) is taken as the end of the definition, since it defines "numbers", "addition", "multiplication" and "field". -->
+
+        <!-- page 150 (PDF 164) -->
+        <p>
+            On the basis of this definition may be developed all the theory relating to the rational operations<mdash/>i.e. addition, multiplication, subtraction, and division<mdash/>in a number system.
+            The ordinary algebra of the rational operations applying to the set of ordinary rational or ordinary real or complex numbers is a special case of such a theory.
+            <em>The whole terminology of this algebra, in so far as it is definable in terms of the four rational operations, will in the future be assumed as defined.</em>
+            We shall not, therefore, stop to define such terms as <em>reciprocal of a number</em>, <em>exponent</em>, <em>equation</em>, <em>satisfy</em>, <em>solution</em>, <em>root</em>, etc.
+            The element of a number system represented by a letter as <m>a</m> will be spoken of as the <em>value</em> of <m>a</m>.
+            A letter which represents any one of a set of numbers is called a <em>variable;</em> variables will usually be denoted by the last letters of the alphabet.
+        </p>
+
+        <p>
+            Before applying the general definition above to our algebra of points on a line, it is desirable to introduce the notion of the abstract equivalence or isomorphism between two number systems.
+        </p>
+
+        <!-- Original: unnumbered Definition (of isomorphism), page 150 (PDF 164) -->
+        <definition xml:id="ch6-definition-isomorphic">
+            <statement>
+                <p>
+                    If two number systems are such that a one-to-one reciprocal correspondence exists between the numbers of the two systems, such that to the sum of any two numbers of one system there corresponds the sum of the two corresponding numbers of the other system; and that to the product of any two numbers of one there corresponds the product of the corresponding numbers of the other, the two systems are said to be <em>abstractly equivalent</em> or (simply) <em>isomorphic.</em><!-- Original: footnote * --><fn>For the general idea of the isomorphism between groups, see Burnside's <pubtitle>Theory of Groups</pubtitle>, p. 22.</fn>
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            When two number systems are isomorphic, if any series of operations is performed on numbers of one system and the same series of operations is performed on the corresponding numbers of the other, the resulting numbers will correspond.
+        </p>
+    </section>
+
+    <!-- Original: § 53 -->
+    <section xml:id="ch6-sec-53">
+        <title>Nonhomogeneous coördinates</title>
+
+        <p>
+            By comparing the corollaries of <xref ref="ch6-theorem-1" text="custom">Theorem 1</xref> with the definition of group (p. 66<!-- XREF: page 66 (PDF 80), ch3-definition-group -->), it is at once seen that the set of points of a line on which a scale has been established, forms a group with respect to addition, provided the point <m>P_\infty</m> be excluded from the set.
+            In this group <m>P_0</m> is the identity element, and the existence of an inverse for every element follows from <xref ref="ch6-theorem-8" text="custom">Theorem 8</xref>.
+            In the same way it is seen that the set of points on a line on which a scale has been established, and from which the
+            <!-- page 151 (PDF 165) -->
+            point <m>P_\infty</m> has been excluded, forms a group with respect to multiplication, except that no inverse with respect to multiplication exists for <m>P_0</m>; <m>P_1</m> is the identity element in this group, and <xref ref="ch6-theorem-9" text="custom">Theorem 9</xref> insures the existence of an inverse for every point except <m>P_0</m>.
+            These considerations show that the first two conditions in the definition of a number system are satisfied by the points of a line, if the operations <m>\oplus</m> and <m>\odot</m> are identified with addition and multiplication as defined in §§ <xref ref="ch6-sec-48" text="custom">48</xref> and <xref ref="ch6-sec-49" text="custom">49</xref>.
+            The third condition in the definition of a number system is also satisfied in view of <xref ref="ch6-theorem-5" text="custom">Theorem 5</xref>.
+            Finally, in view of <xref ref="ch6-corollary-1-4" text="custom">Theorem 1, Cor. 4</xref>, and <xref ref="ch6-theorem-6" text="custom">Theorem 6</xref>, this number system of points on a line is commutative with respect to both addition and multiplication.
+            This gives then:
+        </p>
+
+        <!-- Original: Theorem 10 -->
+        <theorem xml:id="ch6-theorem-10">
+            <statement>
+                <p>
+                    The set of all points on a line on which a scale has been established, and from which the point <m>P_\infty</m> is excluded, forms a field with respect to the operations of addition and multiplication previously defined. (A, E, P)
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This provides a new way of regarding a point, viz., that of <em>regarding a point as a number of a number system.</em>
+            This conception of a point will apply to any point of a line except the one chosen as <m>P_\infty</m>.
+            It is desirable, however, both on account of the presence of such an exceptional point and also for other reasons, to keep the notion of point distinct from the notion of number, at least nominally.
+            This we do by introducing <em>a field of numbers <m>a, b, c, \cdots, l, k, \cdots, x, y, z, \cdots</m> which is isomorphic with the field of points on a line.</em>
+            The numbers of the number field may, as we have seen, be the points of the line, or they may be mere symbols which combine according to the conditions specified in the definition of a number system; or they may be elements defined in some way in terms of points, lines, etc.<!-- Original: footnote * --><fn>See, for example, <xref ref="ch6-sec-55" text="custom">§ 55</xref>, on von Staudt's algebra of throws, where the numbers are thought of as sets of four points.</fn>
+        </p>
+
+        <p>
+            In any number system the identity element with respect to addition is called <em>zero</em> and denoted by 0, and the identity element with respect to multiplication is called <em>one</em> or <em>unity,</em> and is denoted by 1.
+            We shall, moreover, denote the numbers <m>1 + 1</m>, <m>1 + 1 + 1</m>, <m>\cdots</m>, <m>0 - a</m>, <m>\cdots</m> by the usual symbols 2, 3, <m>\cdots</m>, <m>-a</m>, <m>\cdots</m>.<!-- Original: footnote † --><fn>Cf., however, in this connection <xref ref="ch6-sec-57" text="custom">§ 57</xref> below.</fn>
+            In the isomorphism of our system of numbers with the set of points on a line, the point <m>P_0</m> must correspond to 0, the point <m>P_1</m> to the number 1; and, in general, to every
+            <!-- page 152 (PDF 166) -->
+            point will correspond a number (except to <m>P_\infty</m>), and to every number of the field will correspond a point.
+            In this way every point of the line (except <m>P_\infty</m>) is <em>labeled</em> by a number.
+            This number is called the (nonhomogeneous) <em>coördinate</em> of the point, to which it corresponds.
+            This enables us to express relations between points by means of equations between their coördinates.
+            The coördinates of points, or the points themselves when we think of them as numbers of a number system, we will denote by the small letters of the alphabet (or by numerals), and we shall frequently use the phrase <q>the point <m>x</m></q> in place of the longer phrase <q>the point whose coördinate is <m>x</m>.</q>
+            It should be noted that this representation of the points of a line by numbers of a number system is not in any way dependent on the commutativity of multiplication; i.e. it holds in the general geometries for which Assumption P is not assumed.
+        </p>
+
+        <p>
+            Before leaving the present discussion it seems desirable to point out that the algebra of points on a line is merely representative, under the principle of duality, of the <em>algebra of the elements of any one-dimensional primitive form.</em>
+            Thus three lines <m>l_0</m>, <m>l_1</m>, <m>l_\infty</m> of a flat pencil determine a scale in the pencil of lines; and three planes <m>\alpha_0</m>, <m>\alpha_1</m>, <m>\alpha_\infty</m> of an axial pencil determine a scale in this pencil of planes; to each corresponds the same algebra.
+        </p>
+    </section>
+
+    <!-- Original: § 54 -->
+    <section xml:id="ch6-sec-54">
+        <title>The analytic expression for a projectivity in a one-dimensional primitive form</title>
+
+        <p>
+            Let a scale be established on a line <m>l</m> by choosing three arbitrary points for <m>P_0</m>, <m>P_1</m>, <m>P_\infty</m>; and let the resulting field of points on a line be made isomorphic with a field of numbers 0, 1, <m>a</m>, <m>\cdots</m>, so that <m>P_0</m> corresponds to 0, <m>P_1</m> to 1, and, in general, <m>P_a</m> to <m>a</m>.
+            For the exceptional point <m>P_\infty</m>, let us introduce a special symbol <m>\infty</m> with exceptional properties, which will be assigned to it as the need arises.
+            It should be noted here, however, that this new symbol <m>\infty</m> does not represent a number of a field as defined on <xref ref="ch6-definition-number-system" text="custom">p. 149</xref>.
+        </p>
+
+        <p>
+            We may now derive the analytic relation between the coördinates of the points on <m>l</m>, which expresses a projective correspondence between these points.
+            Let <m>x</m> be the coördinate of any point of <m>l</m>.
+            We have seen that if the point whose coördinate is <m>x</m> is made to correspond to either of the points
+            <md>
+                <mrow xml:id="ch6-eq-I">x' = x + a, \qquad (a \neq \infty) \tag{I}</mrow>
+            </md>
+            or
+            <md>
+                <mrow xml:id="ch6-eq-II">x' = ax, \qquad (a \neq 0) \tag{II}</mrow>
+            </md>
+            <!-- page 153 (PDF 167) -->
+            where <m>a</m> is the coördinate of any given point on <m>l</m>, each of the resulting correspondences is projective (<xref ref="ch6-theorem-2" text="custom">Theorem 2</xref> and <xref ref="ch6-theorem-4" text="custom">Theorem 4</xref>).
+            It is readily seen, moreover, that if <m>x</m> is made to correspond to
+            <md>
+                <mrow xml:id="ch6-eq-III">x' = \frac{1}{x}, \tag{III}</mrow>
+            </md>
+            the resulting correspondence is likewise projective.
+            For we clearly have the following construction for the point <m>1/x</m> (<xref ref="ch6-figure-77" text="custom">fig. 77</xref>): With the same notation as before for the construction of the product of two numbers, let the line <m>xA</m> meet <m>l_\infty</m> in <m>X</m>.
+            If <m>Y</m> is determined as the intersection of <m>1X</m> with <m>l_0</m>, the line <m>BY</m> determines on <m>l</m> a point <m>x'</m>, such that <m>xx' = 1</m>, by definition.
+            We now have
+            <md>
+                [x] \perspby{A} [X] \perspby{1} [Y] \perspby{B} [x'].
+            </md>
+        </p>
+
+        <!-- Original: Fig. 77 -->
+        <figure xml:id="ch6-figure-77">
+            <caption/>
+            <image source="ch6-figure-77" width="85%">
+                <description>
+                    <p>
+                        The construction of the reciprocal of a number.
+                        A horizontal line l carries, from left to right, the points 0, x prime equals 1 over x, 1, x and, far to the right, infinity, drawn as small circles.
+                        The line l sub infinity comes down from the upper left to the point infinity; l sub 0 rises from 0 to the upper right; l sub 1 rises steeply from 1.
+                        l sub 1 meets l sub infinity in B and l sub 0 in A.
+                        The line from x through A meets l sub infinity in X; the line from X to the point 1 meets l sub 0 in Y; the line from B through Y meets l in x prime.
+                        The printed label Fig. 77 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            The three projectivities <xref ref="ch6-eq-I" text="custom">(I)</xref>, <xref ref="ch6-eq-II" text="custom">(II)</xref>, and <xref ref="ch6-eq-III" text="custom">(III)</xref> are of fundamental importance, as the next theorem will show.
+            It is therefore desirable to consider their properties briefly; we will thus be led to define the behavior of the exceptional symbol <m>\infty</m> with respect to the operations of addition, subtraction, multiplication, and division.
+        </p>
+
+        <p>
+            The projectivity <m>x' = x + a</m>, from its definition, leaves the point <m>P_\infty</m>, which we associated with <m>\infty</m>, invariant.
+            We therefore place <m>\infty + a = \infty</m> for all values of <m>a\, (a \neq \infty)</m>.
+            This projectivity, moreover, can have no other invariant point unless it leaves every point invariant; for the equation <m>x = x + a</m> gives at once <m>a = 0</m>, if <m>x \neq \infty</m>.
+            Further, by properly choosing <m>a</m>, any point <m>x</m> can be made to correspond to any point <m>x'</m>;
+            <!-- page 154 (PDF 168) -->
+            but when one such pair of homologous points is assigned in addition to the double point <m>\infty</m>, the projectivity is completely determined.
+            The resultant or product of any two projectivities <m>x' = x + a</m> and <m>x' = x + b</m> is clearly <m>x' = x + (a + b)</m>.
+            Two such projectivities are therefore commutative.
+        </p>
+
+        <p>
+            The projectivity <m>x' = ax</m>, from its definition, leaves the points 0 and <m>\infty</m> invariant, and by the fundamental theorem (Theorem 17, Chap. IV<!-- XREF: ch4-theorem-17 -->) cannot leave any other point invariant without reducing to the identical projectivity.
+            As another property of the symbol <m>\infty</m> we have therefore <m>\infty = a \infty\, (a \neq 0)</m>.
+            Here, also, by properly choosing <m>a</m>, any point <m>x</m> can be made to correspond to any point <m>x'</m>, but then the projectivity is completely determined.
+            The fundamental theorem in this case shows, moreover, that any projectivity with the double points 0, <m>\infty</m> can be represented by this equation.
+            The product of two projectivities <m>x' = ax</m> and <m>x' = bx</m> is clearly <m>x' = (ab)\, x</m>, so that any two projectivities of this type are also commutative (<xref ref="ch6-theorem-6" text="custom">Theorem 6</xref>).
+        </p>
+
+        <p>
+            Finally, the projectivity <m>x' = 1/x</m>, by its definition, makes the point <m>\infty</m> correspond to 0 and the point 0 to <m>\infty</m>.
+            We are therefore led to assign to the symbol <m>\infty</m> the following further properties: <m>1/\infty = 0</m>, and <m>1/0 = \infty</m>.
+            This projectivity leaves 1 and <m>-1</m> (defined as <m>0 - 1</m>) invariant.
+            Moreover, it is an involution because the resultant of two applications of this projectivity is clearly the identity; i.e. if the projectivity is denoted by <m>\pi</m>, it satisfies the relation <m>\pi^2 = \mathbf{1}</m>.<!-- The 1 is printed bold (the identity). -->
+        </p>
+
+        <!-- Original: Theorem 11 -->
+        <theorem xml:id="ch6-theorem-11">
+            <statement>
+                <p>
+                    Any projectivity on a line is the product of projectivities of the three types <xref ref="ch6-eq-I" text="custom">(I)</xref>, <xref ref="ch6-eq-II" text="custom">(II)</xref>, and <xref ref="ch6-eq-III" text="custom">(III)</xref>, and may be expressed in the form
+                    <md>
+                        <mrow xml:id="ch6-eq-54-1">x' = \frac{ax + b}{cx + d}. \tag{1}</mrow>
+                    </md>
+                    Conversely, every equation of this form represents a projectivity, if <m>ad - bc \neq 0</m>. (A, E, P)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    We will prove the latter part of the theorem first.
+                    If we suppose first that <m>c \neq 0</m>, we may write the equation of the given transformation in the form
+                    <md>
+                        <mrow xml:id="ch6-eq-54-2">x' = \frac{a}{c} + \frac{b - \dfrac{ad}{c}}{cx + d}. \tag{2}</mrow>
+                    </md>
+                    This shows first that the determinant <m>ad - bc</m> must be different from 0; otherwise the second term on the right of <xref ref="ch6-eq-54-2" text="custom">(2)</xref> would vanish, which
+                    <!-- page 155 (PDF 169) -->
+                    would make every <m>x</m> correspond to the same point <m>a/c</m>, while a projectivity is a one-to-one correspondence.
+                    Equation <xref ref="ch6-eq-54-1" text="custom">(1)</xref>, moreover, shows at once that the correspondence established by it is the resultant of the five:
+                    <md>
+                        x_1 = cx, \quad x_2 = x_1 + d, \quad x_3 = \frac{1}{x_2}, \quad x_4 = \left(b - \frac{ad}{c}\right) x_3, \quad x' = x_4 + \frac{a}{c}.
+                    </md>
+                    If <m>c = 0</m>, and <m>ad \neq 0</m>, this argument is readily modified to show that the transformation of the theorem is the resultant of projectivities of the types <xref ref="ch6-eq-I" text="custom">(<m>I</m>)</xref> and <xref ref="ch6-eq-II" text="custom">(<m>II</m>)</xref>.<!-- The numerals are printed italic here. -->
+                    Since the resultant of any series of projectivities is a projectivity, this proves the last part of the theorem.
+                </p>
+                <p>
+                    It remains to show that every projectivity can indeed be represented by an equation <m>x' = \frac{ax + b}{cx + d}</m>.
+                    To do this simply, it is desirable to determine first what point is made to correspond to the point <m>\infty</m> by this projectivity.
+                    If we follow the course of this point through the five projectivities into which we have just resolved this transformation, it is seen that the first two leave it invariant, the third transforms it into 0, the fourth leaves 0 invariant, and the fifth transforms it into <m>a/c</m>; the point <m>\infty</m> is then transformed by <xref ref="ch6-eq-54-1" text="custom">(1)</xref> into the point <m>a/c</m>.
+                    <em>This leads us to attribute a further property to the symbol <m>\infty</m>,</em> viz.,
+                    <md>
+                        \frac{ax + b}{cx + d} = \frac{a}{c}, \quad \textit{when}\quad x = \infty.
+                    </md>
+                </p>
+                <p>
+                    According to the fundamental theorem (Theorem 17, Chap. IV<!-- XREF: ch4-theorem-17 -->), a projectivity is completely determined when any three pairs of homologous points are assigned.
+                    Suppose that in a given projectivity the points 0, 1, <m>\infty</m> are transformed into the points <m>p</m>, <m>q</m>, <m>r</m> respectively.
+                    Then the transformation
+                    <md>
+                        x' = \frac{r(q - p)\, x + p(r - q)}{(q - p)\, x + (r - q)}
+                    </md>
+                    clearly transforms 0 into <m>p</m>, 1 into <m>q</m>, and, by virtue of the relation just developed for <m>\infty</m>, it also transforms <m>\infty</m> into <m>r</m>.
+                    It is, moreover, of the form of <xref ref="ch6-eq-54-1" text="custom">(1)</xref>.
+                    The determinant <m>ad - bc</m> is in this case <m>(q - p)(r - q)(r - p)</m>, which is clearly different from zero, if <m>p</m>, <m>q</m>, <m>r</m> are all distinct.
+                    This transformation is therefore the given projectivity.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Corollary 1 (of Theorem 11) -->
+        <corollary xml:id="ch6-corollary-11-1">
+            <statement>
+                <p>
+                    The projectivity <m>x' = a/x\, (a \neq 0, \text{ or } \infty)</m> transforms 0 into <m>\infty</m> and <m>\infty</m> into 0. (A, E, P)
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- page 156 (PDF 170) -->
+        <p>
+            For it is the resultant of the two projectivities, <m>x_1 = 1/x</m> and <m>x' = ax_1</m>, of which the first interchanges 0 and <m>\infty</m>, while the second leaves them both invariant.
+            <em>We are therefore led to define the symbols <m>a/0</m> and <m>a/\infty</m> as equal to <m>\infty</m> and 0 respectively, when <m>a</m> is neither 0 nor <m>\infty</m>.</em>
+        </p>
+
+        <!-- Original: Corollary 2 (of Theorem 11) -->
+        <corollary xml:id="ch6-corollary-11-2">
+            <statement>
+                <p>
+                    Any projectivity leaving the point <m>\infty</m> invariant may be expressed in the form <m>x' = ax + b</m>. (A, E, P)
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 3 (of Theorem 11) -->
+        <corollary xml:id="ch6-corollary-11-3">
+            <statement>
+                <p>
+                    Any projectivity may be expressed analytically by the bilinear equation <m>cxx' + dx' - ax - b = 0</m>; and conversely, any bilinear equation defines a projective correspondence between its two variables, provided <m>ad - bc \neq 0</m>. (A, E, P)
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 4 (of Theorem 11) -->
+        <corollary xml:id="ch6-corollary-11-4">
+            <statement>
+                <p>
+                    If a projectivity leaves any points invariant, the coördinates of these double points satisfy the quadratic equation <m>cx^2 + (d - a)\, x - b = 0</m>. (A, E, P)
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: unnumbered Definition (of a matrix), page 156 (PDF 170) -->
+        <definition xml:id="ch6-definition-matrix">
+            <statement>
+                <p>
+                    A system of <m>mn</m> numbers arranged in a rectangular array of <m>m</m> rows and <m>n</m> columns is called a <em>matrix.</em>
+                    If <m>m = n</m>, it is called a <em>square matrix of order <m>n</m>.</em><!-- Original: footnote * --><fn>For a development of the principal properties of matrices, cf. Bôcher, <pubtitle>Introduction to Higher Algebra</pubtitle>, pp. 20 ff.</fn>
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            The coefficients <m>\begin{pmatrix} a \amp b \\ c \amp d \end{pmatrix}</m> of the projective transformation <xref ref="ch6-eq-54-1" text="custom">(1)</xref> form a square matrix of the second order, which may be conveniently used to denote the transformation.
+            Two matrices <m>\begin{pmatrix} a \amp b \\ c \amp d \end{pmatrix}</m> and <m>\begin{pmatrix} a' \amp b' \\ c' \amp d' \end{pmatrix}</m> represent the same transformation, if and only if <m>a : a' = b : b' = c : c' = d : d'</m>.
+        </p>
+
+        <p>
+            The product of two projectivities
+            <md>
+                x' = \pi(x) = \frac{ax + b}{cx + d} \quad\text{and}\quad x'' = \pi_1(x') = \frac{a'x' + b'}{c'x' + d'}
+            </md>
+            is given by the equation
+            <md>
+                x'' = \pi_1 \pi(x) = \frac{(aa' + cb')\, x + ba' + db'}{(ac' + cd')\, x + bc' + dd'}.
+            </md>
+            This leads at once to the rule for the multiplication of matrices, which is similar to that for determinants.
+        </p>
+
+        <!-- Original: unnumbered Definition (of the product of matrices), page 156 (PDF 170) -->
+        <definition xml:id="ch6-definition-product-of-matrices">
+            <statement>
+                <p>
+                    The <em>product</em> of two matrices is defined by the equation
+                    <md>
+                        \begin{pmatrix} a' \amp b' \\ c' \amp d' \end{pmatrix} \begin{pmatrix} a \amp b \\ c \amp d \end{pmatrix} = \begin{pmatrix} aa' + cb' \amp ba' + db' \\ ac' + cd' \amp bc' + dd' \end{pmatrix}.
+                    </md>
+                </p>
+            </statement>
+        </definition>
+
+        <!-- page 157 (PDF 171) -->
+        <p>
+            This gives, in connection with the result just derived,
+        </p>
+
+        <!-- Original: Theorem 12 -->
+        <theorem xml:id="ch6-theorem-12">
+            <statement>
+                <p>
+                    The product of two projectivities
+                    <md>
+                        \pi = \begin{pmatrix} a \amp b \\ c \amp d \end{pmatrix} \quad\textit{and}\quad \pi_1 = \begin{pmatrix} a' \amp b' \\ c' \amp d' \end{pmatrix}
+                    </md>
+                    is represented by the product of their matrices; in symbols,
+                    <md>
+                        \pi_1 \pi = \begin{pmatrix} a' \amp b' \\ c' \amp d' \end{pmatrix} \begin{pmatrix} a \amp b \\ c \amp d \end{pmatrix}.
+                    </md>
+                    (A, E, P)<!-- Printed on the line of the display, at its right. -->
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Corollary 1 (of Theorem 12) -->
+        <corollary xml:id="ch6-corollary-12-1">
+            <statement>
+                <p>
+                    The determinant of the product of two projectivities is equal to the product of their determinants. (A, E, P)
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 2 (of Theorem 12) -->
+        <corollary xml:id="ch6-corollary-12-2">
+            <statement>
+                <p>
+                    The inverse of the projectivity <m>\pi = \begin{pmatrix} a \amp b \\ c \amp d \end{pmatrix}</m> is given by <m>\pi^{-1} = \begin{pmatrix} d \amp -b \\ -c \amp a \end{pmatrix} = \begin{pmatrix} A \amp C \\ B \amp D \end{pmatrix}</m>, where <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> are the cofactors of <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> respectively in the determinant <m>\begin{vmatrix} a \amp b \\ c \amp d \end{vmatrix}</m>. (A, E, P)
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            This follows at once from <xref ref="ch6-corollary-11-3" text="custom">Corollary 3</xref> of the last theorem by interchanging <m>x</m>, <m>x'</m>.
+            We may also verify the relation by forming the product <m>\pi^{-1}\pi = \begin{pmatrix} ad - bc \amp 0 \\ 0 \amp ad - bc \end{pmatrix}</m>, which transformation is equivalent to <m>\begin{pmatrix} 1 \amp 0 \\ 0 \amp 1 \end{pmatrix}</m>.
+            The latter is called the <em>identical matrix.</em>
+        </p>
+
+        <!-- Original: Corollary 3 (of Theorem 12) -->
+        <corollary xml:id="ch6-corollary-12-3">
+            <statement>
+                <p>
+                    Any involution is represented by <m>\begin{pmatrix} a \amp b \\ c \amp -a \end{pmatrix}</m>, that is by <m>x' = \frac{ax + b}{cx - a}</m>, with the condition that <m>a^2 + bc \neq 0</m>. (A, E, P)
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 55 -->
+    <section xml:id="ch6-sec-55">
+        <title>Von Staudt's algebra of throws</title>
+
+        <p>
+            We will now consider the number system of points on a line from a slightly different point of view.
+            On p. 60<!-- XREF: page 60 (PDF 74), ch3-definition-throw --> we defined a throw as consisting of two ordered pairs of points on a line; and defined two throws as equal when they are projective.
+            The class of all throws which are projective (i.e. equal) to a given throw constitutes a class which we shall call a <em>mark.</em>
+            Every throw determines one and only one mark, but each mark determines a whole class of throws.
+        </p>
+
+        <p>
+            According to the fundamental theorem (Theorem 17, Chap. IV<!-- XREF: ch4-theorem-17 -->), if three elements <m>A</m>, <m>B</m>, <m>C</m> of a throw and their places in the symbol <m>\mathsf{T}(AB,\, CD)</m> are given, the throw is completely determined by the mark to which it belongs.
+            A given mark can be denoted by the symbol of any one of the (projective) throws which define it.
+            We shall also denote marks by the small letters of the alphabet.
+            And so, since the equality sign (=) indicates that the two symbols between
+            <!-- page 158 (PDF 172) -->
+            which it stands denote the same thing, we may write <m>\mathsf{T}(AB,\, CD) = a = b</m>, if <m>a</m>, <m>b</m>, <m>\mathsf{T}(AB,\, CD)</m> are notations for the same mark.
+            Thus <m>\mathsf{T}(AB,\, CD) = \mathsf{T}(BA,\, DC) = \mathsf{T}(CD,\, AB) = \mathsf{T}(DC,\, BA)</m> are all symbols denoting the same mark (Theorem 2, Chap. III<!-- XREF: ch3-theorem-2 -->).
+        </p>
+
+        <p>
+            According to the original definition of a throw the four elements which compose it must be distinct.
+            The term is now to be extended to include the following sets of two ordered pairs, where <m>A</m>, <m>B</m>, <m>C</m> are distinct.
+            The set of all throws of the type <m>\mathsf{T}(AB,\, CA)</m> is called a mark and denoted by <m>\infty</m>; the set of all throws of the type <m>\mathsf{T}(AB,\, CB)</m> is called a mark and is denoted by 0; the set of all throws of the type <m>\mathsf{T}(AB,\, CC)</m> is a mark and is denoted by 1.
+            It is readily seen that if <m>P_0</m>, <m>P_1</m>, <m>P_\infty</m> are any three points of a line, there exists for every point <m>P</m> of the line a unique throw <m>\mathsf{T}(P_\infty P_0,\, P_1 P)</m> of the line; and conversely, for every mark there is a unique point <m>P</m>.
+            The mark <m>\infty</m>, by what precedes, corresponds to the point <m>P_\infty</m>; the mark 0 to <m>P_0</m>; and the mark 1 to <m>P_1</m>.
+        </p>
+
+        <!-- Original: unnumbered Definition (of the sum and product of marks), page 158 (PDF 172) -->
+        <definition xml:id="ch6-definition-sum-product-of-marks">
+            <statement>
+                <p>
+                    Let <m>\mathsf{T}(AB,\, CD_1)</m> be a throw of the mark <m>a</m>, and let <m>\mathsf{T}(AB,\, CD_2)</m> be a throw of the mark <m>b</m>; then, if <m>D_3</m> is determined by <m>\mathsf{Q}(AD_1B,\, AD_2D_3)</m>, the mark <m>c</m> of the throw <m>\mathsf{T}(AB,\, CD_3)</m> is called the <em>sum</em> of the marks <m>a</m> and <m>b</m>, and is denoted by <m>a + b</m>; in symbols, <m>a + b = c</m>.
+                    Also, the point <m>D_3'</m> determined by <m>\mathsf{Q}(AD_1C,\, BD_2D_3')</m> determines a mark with the symbol <m>\mathsf{T}(AB,\, CD_3') = c'</m> (say), which is called the <em>product</em> of the marks <m>a</m> and <m>b</m>; in symbols, <m>ab = c'</m>.
+                    As to the marks 0 and 1, to which these two definitions do not apply, we define further: <m>a + 0 = 0 + a = a</m>, <m>a \cdot 0 = 0 \cdot a = 0</m>, and <m>a \cdot 1 = 1 \cdot a = a</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Since any three distinct points <m>A</m>, <m>B</m>, <m>C</m> may be projected into a fixed triple <m>P_\infty</m>, <m>P_1</m>, <m>P_0</m>, it follows that the operation of adding or multiplying marks may be performed on their representative throws of the form <m>\mathsf{T}(P_\infty P_0,\, P_1 P)</m>.
+            By reference to Theorems <xref ref="ch6-theorem-1" text="custom">1</xref> and <xref ref="ch6-theorem-3" text="custom">3</xref> it is then clear that the class of all marks on a line (except <m>\infty</m>) forms a number system, with respect to the operations of addition and multiplication just defined, which is isomorphic with the number system of points previously developed.
+        </p>
+
+        <p>
+            This is, in brief, the method used by von Staudt to introduce analytic methods into geometry on a purely geometric basis.<!-- Original: footnote * --><fn>Cf. reference on <xref ref="ch6-fn-von-staudt" text="custom">p. 141</xref>. Von Staudt used the notion of an involution on a line in defining addition and multiplication; the definition in terms of quadrangular sets is, however, essentially the same as his by virtue of Theorem 27, Chap. IV<!-- XREF: ch4-theorem-27 -->.</fn>
+            We have
+            <!-- page 159 (PDF 173) -->
+            given it here partly on account of its historical importance; partly because it gives a concrete example of a number system isomorphic with the points of a line<!-- Original: footnote * --><fn>Cf. <xref ref="ch6-sec-53" text="custom">§ 53</xref>. Here, with every point of a line on which a scale has been established, is associated a mark which is the coördinate of the point.</fn>; and partly because it gives a natural introduction to the fundamental concept of the cross ratio of four points.
+            This we proceed to derive in the next section.
+        </p>
+    </section>
+
+    <!-- Original: § 56 -->
+    <section xml:id="ch6-sec-56">
+        <title>The cross ratio</title>
+
+        <p>
+            We have seen in the preceding section that it is possible to associate a number with every throw of four points on a line.
+            By duality all the developments of this section apply also to the other one-dimensional primitive forms, i.e. the pencil of lines and the pencil of planes.
+            With every throw of four elements of any one-dimensional primitive form there may be associated a definite number, which must be the same for every throw projective with the first, and is therefore an invariant under any projective transformation, i.e. a property of the throw that is not changed when the throw is replaced by any projective throw.
+            This number is called the <em>cross ratio</em> of the throw.
+            It is also called the <em>double ratio</em> or the <em>anharmonic ratio.</em>
+            The reason for these names will appear presently.
+        </p>
+
+        <p>
+            In general, <em>four given points give rise to six different cross ratios.</em>
+            For the 24 possible permutations of the letters in the symbol <m>\mathsf{T}(AB,\, CD)</m> fall into sets of four which, by virtue of Theorem 2, Chap. III<!-- XREF: ch3-theorem-2 -->, have the same cross ratios.
+            In the array below, the permutations in any line are projective with each other, two permutations of different lines being in general not projective:
+            <md>
+                \begin{array}{llll}
+                AB,\, CD \qquad \amp BA,\, DC \qquad \amp DC,\, BA \qquad \amp CD,\, AB \\
+                AB,\, DC \amp BA,\, CD \amp CD,\, BA \amp DC,\, AB \\
+                AC,\, BD \amp CA,\, DB \amp DB,\, CA \amp BD,\, AC \\
+                AC,\, DB \amp CA,\, BD \amp BD,\, CA \amp DB,\, AC \\
+                AD,\, BC \amp DA,\, CB \amp CB,\, DA \amp BC,\, AD \\
+                AD,\, CB \amp DA,\, BC \amp BC,\, DA \amp CB,\, AD
+                \end{array}
+            </md>
+        </p>
+
+        <p>
+            If, however, the four points form a harmonic set <m>\mathsf{H}(AB,\, CD)</m>, the throws <m>\mathsf{T}(AB,\, CD)</m> and <m>\mathsf{T}(AB,\, DC)</m> are projective (Theorem 5, Cor. 2, Chap. IV<!-- XREF: ch4-corollary-5-2 -->).
+            In this case the permutations in the first two rows of the array just given are all projective and hence have the same cross ratio.
+            <em>The four elements of a harmonic set, therefore, give rise to only three cross ratios.</em>
+            The values of these cross ratios are readily seen
+            <!-- page 160 (PDF 174) -->
+            to be <m>-1</m>, <m>\frac{1}{2}</m>, 2 respectively, for the constructions of our number system give at once <m>\mathsf{H}(P_\infty P_0,\, P_1 P_{-1})</m>, <m>\mathsf{H}(P_\infty P_{\frac{1}{2}},\, P_0 P_1)</m>, and <m>\mathsf{H}(P_\infty P_1,\, P_0 P_2)</m>.
+        </p>
+
+        <p>
+            We now proceed to develop an analytic expression for the cross ratio <m>\crossratio(x_1x_2,\, x_3x_4)</m> of any four points on a line (or, in general, of any four elements of any one-dimensional primitive form) whose coördinates in a given scale are given.
+            It seems desirable to precede this derivation by an explicit definition of this cross ratio, which is independent of von Staudt's algebra of throws.
+        </p>
+
+        <!-- Original: unnumbered Definition (of the cross ratio), page 160 (PDF 174) -->
+        <definition xml:id="ch6-definition-cross-ratio">
+            <statement>
+                <p>
+                    The <em>cross ratio</em> <m>\crossratio(x_1x_2,\, x_3x_4)</m> of elements <m>x_1</m>, <m>x_2</m>, <m>x_3</m>, <m>x_4</m> of any one-dimensional form is, if <m>x_1</m>, <m>x_2</m>, <m>x_3</m> are distinct, the coördinate <m>\lambda</m> of the element of the form into which <m>x_4</m> is transformed by the projectivity which transforms <m>x_1</m>, <m>x_2</m>, <m>x_3</m> into <m>\infty</m>, 0, 1 respectively; i.e. the number, <m>\lambda</m>, defined by the projectivity <m>x_1x_2x_3x_4 \barwedge \infty 0 1 \lambda</m>.
+                    If two of the elements <m>x_1</m>, <m>x_2</m>, <m>x_3</m> coincide and <m>x_4</m> is distinct from all of them, we define <m>\crossratio(x_1x_2,\, x_3x_4)</m> as that one of <m>\crossratio(x_2x_1,\, x_4x_3)</m>, <m>\crossratio(x_3x_4,\, x_1x_2)</m>, <m>\crossratio(x_4x_3,\, x_2x_1)</m>, for which the first three elements are distinct.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: Theorem 13 -->
+        <theorem xml:id="ch6-theorem-13">
+            <statement>
+                <p>
+                    The cross ratio <m>\crossratio(x_1x_2,\, x_3x_4)</m> of the four elements whose coördinates are respectively <m>x_1</m>, <m>x_2</m>, <m>x_3</m>, <m>x_4</m> is given by the relation
+                    <md>
+                        \lambda = \crossratio(x_1x_2,\, x_3x_4) = \frac{(x_1 - x_3)}{(x_1 - x_4)} : \frac{(x_2 - x_3)}{(x_2 - x_4)}.
+                    </md>
+                    (A, E, P)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    The transformation
+                    <md>
+                        x' = \frac{x_1 - x_3}{x_1 - x} : \frac{x_2 - x_3}{x_2 - x}
+                    </md>
+                    is evidently a projectivity, since it is reducible to the form of a linear fractional transformation, viz.,
+                    <md>
+                        x' = \frac{-(x_1 - x_3)\, x + x_2(x_1 - x_3)}{-(x_2 - x_3)\, x + x_1(x_2 - x_3)}
+                    </md>
+                    in which the determinant <m>(x_1 - x_3)(x_2 - x_3)(x_2 - x_1)</m> is not zero, provided the points <m>x_1</m>, <m>x_2</m>, <m>x_3</m> are distinct.
+                    This projectivity transforms <m>x_1</m>, <m>x_2</m>, <m>x_3</m> into <m>\infty</m>, 0, 1 respectively.
+                    By definition, therefore, this projectivity transforms <m>x_4</m> into the point whose coördinate is the cross ratio in question, i.e. into the expression given in the theorem.
+                    If <m>x_1</m>, <m>x_2</m>, <m>x_3</m> are not all distinct, replace the symbol <m>\crossratio(x_1x_2,\, x_3x_4)</m> by one of its equal cross ratios <m>\crossratio(x_2x_1,\, x_4x_3)</m>, etc.; one of these must have the first three elements of the symbol distinct, since in a cross ratio of four points at least three must be distinct (def.).
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- page 161 (PDF 175) -->
+        <!-- Original: Corollary 1 (of Theorem 13) -->
+        <corollary xml:id="ch6-corollary-13-1">
+            <statement>
+                <p>
+                    We have in particular
+                    <md>
+                        \crossratio(x_1x_2,\, x_3x_1) = \infty, \quad \crossratio(x_1x_2,\, x_3x_2) = 0, \quad\textit{and}\quad \crossratio(x_1x_2,\, x_3x_3) = 1,
+                    </md>
+                    if <m>x_1</m>, <m>x_2</m>, <m>x_3</m> are any three distinct elements of the form. (A, E)
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 2 (of Theorem 13) -->
+        <corollary xml:id="ch6-corollary-13-2">
+            <statement>
+                <p>
+                    The cross ratio of a harmonic set <m>\mathsf{H}(x_1x_2,\, x_3x_4)</m> is <m>\crossratio(x_1x_2,\, x_3x_4) = -1</m>, for we have <m>\mathsf{H}(\infty\, 0,\, 1\, {-1})</m>. (A, E, P)
+                    <!-- From "R(x_1x_2, x_3x_4) = -1" on, the words are printed upright, not italic. -->
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 3 (of Theorem 13) -->
+        <corollary xml:id="ch6-corollary-13-3">
+            <statement>
+                <p>
+                    If <m>\crossratio(x_1x_2,\, x_3x_4) = \lambda</m>, the other five cross ratios of the throws composed of the four elements <m>x_1</m>, <m>x_2</m>, <m>x_3</m>, <m>x_4</m> are
+                    <md>
+                        \begin{array}{ll}
+                        \crossratio(x_1x_2,\, x_4x_3) = \dfrac{1}{\lambda}, \qquad \amp \crossratio(x_1x_4,\, x_2x_3) = \dfrac{\lambda - 1}{\lambda}, \\[1.5ex]
+                        \crossratio(x_1x_3,\, x_2x_4) = 1 - \lambda, \amp \crossratio(x_1x_4,\, x_3x_2) = \dfrac{\lambda}{\lambda - 1}. \\[1.5ex]
+                        \crossratio(x_1x_3,\, x_4x_2) = \dfrac{1}{1 - \lambda}, \amp
+                        \end{array}
+                    </md>
+                    (A, E, P)
+                    <!-- Set in two columns, three in the left and two in the right; the right column's second entry stands between the left column's second and third. -->
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            The proof is left as an exercise.
+        </p>
+
+        <!-- Original: Corollary 4 (of Theorem 13) -->
+        <corollary xml:id="ch6-corollary-13-4">
+            <statement>
+                <p>
+                    If <m>x_1</m>, <m>x_2</m>, <m>x_3</m>, <m>x_4</m> form a harmonic set <m>\mathsf{H}(x_1x_2,\, x_3x_4)</m>, we have
+                    <md>
+                        \frac{2}{x_2 - x_1} = \frac{1}{x_3 - x_1} + \frac{1}{x_4 - x_1}.
+                    </md>
+                    (A, E, P)
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            The proof is left as an exercise.
+        </p>
+
+        <!-- Original: Corollary 5 (of Theorem 13) -->
+        <corollary xml:id="ch6-corollary-13-5">
+            <statement>
+                <p>
+                    If <m>a</m>, <m>b</m>, <m>c</m> are any three distinct elements of a one-dimensional primitive form, and <m>a'</m>, <m>b'</m>, <m>c'</m> are any three other distinct elements of the same form, then the correspondence established by the relation <m>\crossratio(ab,\, cx) = \crossratio(a'b',\, c'x')</m> is projective. (A, E, P)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Analytically this relation gives
+                    <md>
+                        \frac{a - c}{a - x} \cdot \frac{b - x}{b - c} = \frac{a' - c'}{a' - x'} \cdot \frac{b' - x'}{b' - c'},
+                    </md>
+                    which, when expanded, evidently leads to a bilinear equation in the variables <m>x</m>, <m>x'</m>, which defines a projective correspondence by <xref ref="ch6-corollary-11-3" text="custom">Theorem 11, Cor. 3</xref>.
+                </p>
+            </proof>
+        </corollary>
+
+        <!-- Printed in small type. -->
+        <p>
+            That the cross ratio
+            <md>
+                \frac{x_1 - x_3}{x_1 - x_4} : \frac{x_2 - x_3}{x_2 - x_4}
+            </md>
+            is invariant under any projective transformation may also be verified directly by observing that each of the three types <xref ref="ch6-eq-I" text="custom">(I)</xref>, <xref ref="ch6-eq-II" text="custom">(II)</xref>, <xref ref="ch6-eq-III" text="custom">(III)</xref> of projectivities on pp. <xref ref="ch6-eq-I" text="custom">152</xref>, <xref ref="ch6-eq-III" text="custom">153</xref> leaves it invariant.
+            That every projectivity leaves it invariant then follows from <xref ref="ch6-theorem-11" text="custom">Theorem 11</xref>.
+        </p>
+    </section>
+
+    <!-- page 162 (PDF 176) -->
+    <!-- Original: § 57 -->
+    <section xml:id="ch6-sec-57">
+        <title>Coördinates in a net of rationality on a line</title>
+
+        <p>
+            We now consider the numbers associated with the points of a net of rationality on a line.
+            The connection between the developments of this chapter and the notion of a linear net of rationality is contained in the following theorem:
+        </p>
+
+        <!-- Original: Theorem 14 -->
+        <theorem xml:id="ch6-theorem-14">
+            <statement>
+                <p>
+                    The coördinates of the points of the net of rationality <m>\mathsf{R}(P_0P_1P_\infty)</m> form a number system, or field, which consists of all numbers each of which can be obtained by a finite number of rational algebraic operations on 0 and 1, and only these. (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    By Theorem 14, Chap. IV<!-- XREF: ch4-theorem-14 -->, the linear net is a line of the rational space constituted by the points of a three-dimensional net of rationality.
+                    By Theorem 20, Chap. IV<!-- XREF: ch4-theorem-20 -->, this three-dimensional net is a properly projective space.
+                    Hence, by <xref ref="ch6-theorem-10" text="custom">Theorem 10</xref> of the present chapter, the numbers associated with <m>\mathsf{R}(01\infty)</m> form a field.
+                </p>
+                <p>
+                    All numbers obtainable from 0 and 1 by the operations of addition, subtraction, multiplication, and division are in <m>\mathsf{R}(01\infty)</m>, because (Theorem 9, Chap. IV<!-- XREF: ch4-theorem-9 -->) whenever <m>x</m> and <m>y</m> are in <m>\mathsf{R}(01\infty)</m> the quadrangular sets determining <m>x + y</m>, <m>xy</m>, <m>x - y</m>, <m>x/y</m> have five out of six elements in <m>\mathsf{R}(01\infty)</m>.
+                    On the other hand, every number of <m>\mathsf{R}(01\infty)</m> can be obtained by a finite number of these operations.
+                    This follows from the fact that the harmonic conjugate of any point <m>a</m> in <m>\mathsf{R}(01\infty)</m> with respect to two others, <m>b</m>, <m>c</m>, can be obtained by a finite number of rational operations on <m>a</m>, <m>b</m>, <m>c</m>.
+                    This fact is a consequence of <xref ref="ch6-corollary-13-2" text="custom">Theorem 13, Cor. 2</xref>, which shows that <m>x</m> is connected with <m>a</m>, <m>b</m>, <m>c</m> by the relation
+                    <md>
+                        (x - b)(a - c) + (x - c)(a - b) = 0.
+                    </md>
+                    Solving this equation for <m>x</m>, we have
+                    <md>
+                        x = -\frac{2\,bc - ab - ac}{2\,a - b - c},
+                    </md>
+                    a number<!-- Original: footnote * --><fn>The expression for <m>x</m> cannot be indeterminate unless <m>b = c</m>.</fn> which is clearly the result of a finite number of rational operations on <m>a</m>, <m>b</m>, <m>c</m>.
+                    This completes the proof of the theorem.
+                    We have here the reason for the term <em>net of rationality.</em>
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Printed in small type. -->
+        <p>
+            It is well to recall at this point that our assumptions are not yet sufficient to identify the numbers associated with a net of rationality with the system of all ordinary rational numbers.
+            We need only recall the example of the miniature geometry described in the Introduction, § 2<!-- XREF: introduction-sec-2 -->, which contained only
+            <!-- page 163 (PDF 177) -->
+            three points on a line.
+            If in that triple-system geometry we perform the construction for the number <m>1 + 1</m> on any line in which we have assigned the numbers 0, 1, <m>\infty</m> to the three points of the line in any way, it will be found that this construction yields the point 0.
+            This is due to the fact previously noted that in that geometry the diagonal points of a complete quadrangle are collinear.
+            In every geometry to which Assumptions A, E, P apply we may construct the points <m>1 + 1</m>, <m>1 + 1 + 1</m>, <m>\cdots</m>, thus forming a sequence of points which, with the usual notation for these sums, we may denote by 0, 1, 2, 3, 4, <m>\cdots</m>.
+            Two possibilities then present themselves: either the points thus obtained are all distinct, in which case the net <m>\mathsf{R}(01\infty)</m> contains all the ordinary rational numbers; or some point of this sequence coincides with one of the preceding points of the sequence, in which case the number of points in a net of rationality is finite.
+            We shall consider this situation in detail in a later chapter, and will then add further assumptions.
+            Here it should be emphasized that our results hitherto, and all subsequent results depending only on Assumptions A, E, P, are valid not only in the ordinary real or complex geometries, but in a much more general class of spaces, which are characterized merely by the fact that the coördinates of the points on a line are the numbers of a field, finite or infinite.
+        </p>
+    </section>
+
+    <!-- Original: § 58 -->
+    <section xml:id="ch6-sec-58">
+        <title>Homogeneous coördinates on a line</title>
+
+        <p>
+            The exceptional character of the point <m>P_\infty</m>, as the coördinate of which we introduced a symbol <m>\infty</m> with exceptional properties, often proves troublesome, and is, moreover, contrary to the spirit of projective geometry in which the points of a line are all equivalent; indeed, the choice of the point <m>P_\infty</m> was entirely arbitrary.
+            It is exceptional only in its relation to the operations of addition, multiplication, etc., which we have defined in terms of it.
+            In this section we will describe another method of denoting points on a line by numbers, whereby it is not necessary to use any exceptional symbol.
+        </p>
+
+        <p>
+            As before, let a scale be established on a line by choosing any three points to be the points <m>P_0</m>, <m>P_1</m>, <m>P_\infty</m>; and let each point of the line be denoted by its (nonhomogeneous) coördinate in a number system isomorphic with the points of the line.
+            We will now associate with every point a <em>pair of numbers</em> <m>(x_1,\, x_2)</m> of this system in a given order, such that if <m>x</m> is the (nonhomogeneous) coördinate of any point distinct from <m>P_\infty</m>, the pair <m>(x_1,\, x_2)</m> associated with the point <m>x</m> satisfies the relation <m>x = x_1/x_2</m>.
+            With the point <m>P_\infty</m> we associate any pair of the form <m>(k,\, 0)</m>, where <m>k</m> is any number <m>(k \neq 0)</m> of the number system isomorphic with the line.
+            <em>To every point of the line corresponds a pair of numbers, and to every pair of numbers in the field, except the pair
+            <!-- page 164 (PDF 178) -->
+            <m>(0,\, 0)</m>, corresponds a unique point of the line.</em>
+            These two numbers are called <em>homogeneous coördinates</em> of the point with which they are associated, and the pair of numbers is said to represent the point.
+            This representation of points on a line by pairs of numbers is not unique, since only the ratio of the two coördinates is determined; i.e. the pairs <m>(x_1,\, x_2)</m> and <m>(mx_1,\, mx_2)</m> represent the same point for all values of <m>m</m> different from 0.
+            The point <m>P_0</m> is characterized by the fact that <m>x_1 = 0</m>; the point <m>P_\infty</m> by the fact that <m>x_2 = 0</m>; and the point <m>P_1</m> by the fact that <m>x_1 = x_2</m>.
+        </p>
+
+        <!-- Original: Theorem 15 -->
+        <theorem xml:id="ch6-theorem-15">
+            <statement>
+                <p>
+                    In homogeneous coördinates a projectivity on a line is represented by a linear homogeneous transformation in two variables,
+                    <md>
+                        <mrow xml:id="ch6-eq-58-1">\begin{aligned} \rho x_1' \amp = ax_1 + bx_2, \\ \rho x_2' \amp = cx_1 + dx_2, \end{aligned} \qquad (ad - bc \neq 0) \tag{1}</mrow>
+                    </md>
+                    where <m>\rho</m> is an arbitrary factor of proportionality. (A, E, P)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    By division, this clearly leads to the transformation
+                    <md>
+                        <mrow xml:id="ch6-eq-58-2">x' = \frac{ax + b}{cx + d}, \tag{2}</mrow>
+                    </md>
+                    provided <m>x_2'</m> and <m>x_2</m> are both different from 0.
+                    If <m>x_2 = 0</m>, the transformation <xref ref="ch6-eq-58-1" text="custom">(1)</xref> gives the point <m>(x_1',\, x_2') = (a,\, c)</m>; i.e. the point <m>P_\infty = (1,\, 0)</m> is transformed by <xref ref="ch6-eq-58-1" text="custom">(1)</xref> into the point whose nonhomogeneous coördinate is <m>a/c</m>.
+                    And if <m>x_2' = 0</m>, we have in <xref ref="ch6-eq-58-1" text="custom">(1)</xref> <m>(x_1,\, x_2) = (d,\, -c)</m>; i.e. <xref ref="ch6-eq-58-1" text="custom">(1)</xref> transforms the point whose nonhomogeneous coördinate is <m>-d/c</m> into the point <m>P_\infty</m>.
+                    By reference to <xref ref="ch6-theorem-11" text="custom">Theorem 11</xref> the validity of the theorem is therefore established.
+                </p>
+            </proof>
+        </theorem>
+
+        <p>
+            As before, the matrix <m>\begin{pmatrix} a \amp b \\ c \amp d \end{pmatrix}</m> of the coefficients may conveniently be used to represent the projectivity.
+            The double points of the projectivity, if existent, are obtained in homogeneous coördinates as follows: The coördinates of a double point <m>(x_1,\, x_2)</m> must satisfy the equations
+            <md>
+                <mrow>\rho x_1 \amp = ax_1 + bx_2,</mrow>
+                <mrow>\rho x_2 \amp = cx_1 + dx_2.</mrow>
+            </md>
+            These equations are compatible only if the determinant of the system
+            <md>
+                <mrow xml:id="ch6-eq-58-3">\begin{aligned} (a - \rho)\, x_1 + bx_2 \amp = 0, \\ cx_1 + (d - \rho)\, x_2 \amp = 0, \end{aligned} \tag{3}</mrow>
+            </md>
+            vanishes.
+            This leads to the equation
+            <md>
+                \begin{vmatrix} a - \rho \amp b \\ c \amp d - \rho \end{vmatrix} = 0
+            </md>
+            <!-- page 165 (PDF 179) -->
+            for the determination of the factor of proportionality <m>\rho</m>.
+            This equation is called the <em>characteristic equation</em> of the matrix representing the projectivity.
+            Every value of <m>\rho</m> satisfying this equation then leads to a double point when substituted in one of the equations <xref ref="ch6-eq-58-3" text="custom">(3)</xref>; viz., if <m>\rho_1</m> be a solution of the characteristic equation, the point
+            <md>
+                (x_1,\, x_2) = (-b,\, a - \rho_1) = (d - \rho_1,\, -c)
+            </md>
+            is a double point.<!-- Original: footnote * --><fn>This point is indeterminate only if <m>b = c = 0</m> and <m>a = d</m>. The projectivity is then the identity.</fn>
+        </p>
+
+        <p>
+            In homogeneous coördinates the cross ratio <m>\crossratio(AB,\, CD)</m> of four points <m>A = (a_1,\, a_2)</m>, <m>B = (b_1,\, b_2)</m>, <m>C = (c_1,\, c_2)</m>, <m>D = (d_1,\, d_2)</m> is given by
+            <md>
+                \crossratio(AB,\, CD) = \frac{(ac)}{(ad)} : \frac{(bc)}{(bd)},
+            </md>
+            where the expressions <m>(ac)</m>, etc., are used as abbreviations for <m>a_1c_2 - a_2c_1</m>, etc.
+            This statement is readily verified by writing down the above ratio in terms of the nonhomogeneous coördinates of the four points.
+        </p>
+
+        <p>
+            We will close this section by giving to the two homogeneous coördinates of a point on a line an explicit geometrical significance.
+            In view of the fact that the coördinates of such a point are not uniquely determined, a factor of proportionality being entirely arbitrary, there may be many such interpretations.
+            On account of the existence of this arbitrary factor, we may impose a further condition on the coördinates <m>(x_1,\, x_2)</m> of a point, in addition to the defining relation <m>x_1/x_2 = x</m>, where <m>x</m> is the nonhomogeneous coördinate of the point in question.
+            We choose the relation <m>x_1 + x_2 = 1</m>.
+            If this relation is satisfied,
+            <md>
+                <mrow>x_1 = \frac{\begin{vmatrix} 1 \amp -1 \\ 1 \amp 0 \end{vmatrix}}{\begin{vmatrix} 1 \amp -1 \\ x_1 \amp x_2 \end{vmatrix}} : \frac{\begin{vmatrix} 0 \amp 1 \\ 1 \amp 0 \end{vmatrix}}{\begin{vmatrix} 0 \amp 1 \\ x_1 \amp x_2 \end{vmatrix}} = \crossratio(-1\, 0,\, \infty\, x),</mrow>
+                <mrow>x_2 = \frac{\begin{vmatrix} 1 \amp -1 \\ 0 \amp 1 \end{vmatrix}}{\begin{vmatrix} 1 \amp -1 \\ x_1 \amp x_2 \end{vmatrix}} : \frac{\begin{vmatrix} 1 \amp 0 \\ 0 \amp 1 \end{vmatrix}}{\begin{vmatrix} 1 \amp 0 \\ x_1 \amp x_2 \end{vmatrix}} = \crossratio(-1\, \infty,\, 0\, x).</mrow>
+            </md>
+            <!-- Judgment: this paragraph is left as the book prints it; the Notes and corrections (p. 344) remark that the point (−1, 1) is an exception here. -->
+        </p>
+
+        <p>
+            Thus homogeneous coördinates subject to the condition <m>x_1 + x_2 = 1</m> can be defined by choosing three points <m>A</m>, <m>B</m>, <m>C</m> arbitrarily, and letting <m>x_1 = \crossratio(AB,\, CX)</m> and <m>x_2 = \crossratio(AC,\, BX)</m>.
+            The ordinary homogeneous coördinates would then be defined as any two numbers proportional to these two cross ratios.
+        </p>
+    </section>
+
+    <!-- page 166 (PDF 180) -->
+    <!-- Original: § 59 -->
+    <section xml:id="ch6-sec-59">
+        <title>Projective correspondence between the points of two different lines</title>
+
+        <p>
+            Hitherto we have confined ourselves, in the development of analytic methods, to the points of a single line, or, under duality, to the elements of a single one-dimensional primitive form.
+            Suppose now that we have two lines <m>l</m> and <m>m</m> with a scale on each, and let the nonhomogeneous coördinate of any point of <m>l</m> be represented by <m>x</m>, and that of any point of <m>m</m> by <m>y</m>.
+            The question then arises as to how a projective correspondence between the point <m>x</m> and the point <m>y</m> may be expressed analytically.
+            It is necessary, first of all, to give a meaning to the equation <m>y = x</m>.
+            In other words: What is meant by saying that two points<mdash/><m>x</m> on <m>l</m>, and <m>y</m> on <m>m</m><mdash/>have the same coördinate?
+            The coördinate <m>x</m> is a number of a field and corresponds to the point of which it is the coördinate in an isomorphism of this field with the field of points on the line <m>l</m>.
+            We may think of this same field of numbers as isomorphic with the field of points on the line <m>m</m>.
+            In bringing about this isomorphism nothing has been specified except that the fundamental points <m>P_0</m>, <m>P_1</m>, <m>P_\infty</m> determining the scale on <m>m</m> must correspond to the numbers 0, 1 and the symbol <m>\infty</m> respectively.
+            If the correspondence between the points of the line and the numbers of the field were entirely determined by the respective correspondences of the points <m>P_0</m>, <m>P_1</m>, <m>P_\infty</m> just mentioned, then we should know precisely what points on the two lines <m>l</m> and <m>m</m> have the same coördinates.
+            It is not true of all fields, however, that this correspondence is uniquely determined when the points corresponding to 0, 1, <m>\infty</m> are assigned.<!-- Original: footnote * --><fn>This is shown by the fact that the field of all ordinary complex numbers can be isomorphic with itself not only by making each number correspond to itself, but also by making each number <m>a + ib</m> correspond to its conjugate <m>a - ib</m>.</fn>
+            It is necessary, therefore, to specify more definitely how the isomorphism between the points of <m>m</m> and the numbers of the field is brought about.
+            One way to bring it about is to make use of the projectivity which carries the fundamental points 0, 1, <m>\infty</m> of <m>l</m> into the fundamental points 0, 1, <m>\infty</m> of <m>m</m>, and to assign the coördinate <m>x</m> of any point <m>A</m> of <m>l</m> to that point of <m>m</m> into which <m>A</m> is transformed by this projectivity.
+            In this projectivity pairs of homologous points will then have the same coördinates.
+            That the field of points and the field of numbers are indeed made <em>isomorphic</em> by this process follows directly from Theorems <xref ref="ch6-theorem-1" text="custom">1</xref> and <xref ref="ch6-theorem-3" text="custom">3</xref> in connection with Theorem 1, Cor., Chap. IV<!-- XREF: ch4-corollary-1 -->.
+            We may now readily prove the following theorem:
+        </p>
+
+        <!-- page 167 (PDF 181) -->
+        <!-- Original: Theorem 16 -->
+        <theorem xml:id="ch6-theorem-16">
+            <statement>
+                <p>
+                    Any projective correspondence between the points <m>[x]</m> and <m>[y]</m> of two distinct lines may be represented analytically by the relation <m>y = x</m> by properly choosing the coördinates on the two lines.
+                    If the coördinates on the two lines are so related that the relation <m>y = x</m> represents a projective correspondence, then any projective correspondence between the points of the two lines is given by a relation
+                    <md>
+                        y = \frac{ax + b}{cx + d}, \qquad (ad - bc \neq 0).
+                    </md>
+                    (A, E, P)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    The first part of the theorem follows at once from the preceding discussion, since any projectivity is determined by three pairs of homologous points, and any three points of either line may be chosen for the fundamental points.
+                    In fact, we may represent any projectivity between the points of the two lines by the relation <m>y = x</m>, by choosing the fundamental points on <m>l</m> arbitrarily; the fundamental points on <m>m</m> are then uniquely determined.
+                    To prove the second part of the theorem, let <m>\pi</m> be any given projective transformation of the points of the line <m>l</m> into those of <m>m</m>, and let <m>\pi_0</m> be the projectivity <m>y = x</m>, regarded as a transformation from <m>m</m> to <m>l</m>.
+                    The resultant <m>\pi_0 \pi = \pi_1</m> is a projectivity on <m>l</m>, and may therefore be represented by <m>x' = (ax + b)/(cx + d)</m>.
+                    Since <m>\pi = \pi_0^{-1} \pi_1</m>, this gives readily the result that <m>\pi</m> may be represented by the relation given in the theorem.
+                </p>
+            </proof>
+        </theorem>
+
+        <exercises xml:id="ch6-exercises-59">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch6-exercise-59-1">
+                <statement>
+                    <p>
+                        Give constructions for subtraction and division in the algebra of points on a line.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch6-exercise-59-2">
+                <statement>
+                    <p>
+                        Give constructions for the sum and the product of two lines of a pencil of lines in which a scale has been established.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch6-exercise-59-3">
+                <statement>
+                    <p>
+                        Develop the point algebra on a line by using the properties expressed in Theorems <xref ref="ch6-theorem-2" text="custom">2</xref> and <xref ref="ch6-theorem-4" text="custom">4</xref> as the definitions of addition and multiplication respectively.
+                        Is it necessary to use Assumption P from the beginning?
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch6-exercise-59-4">
+                <statement>
+                    <p>
+                        Using Cor. 3 of Theorem 9, Chap. III<!-- XREF: ch3-corollary-9-3 -->, show that addition and multiplication may be defined as follows: As before, choose three points <m>P_0</m>, <m>P_1</m>, <m>P_\infty</m> on a line <m>l</m> as fundamental points, and let any line through <m>P_\infty</m> be labeled <m>l_\infty</m>.
+                        Then the sum of two numbers <m>P_x</m> and <m>P_y</m> is the point <m>P_{x+y}</m> into which <m>P_y</m> is transformed by the elation with axis <m>l_\infty</m> and center <m>P_\infty</m> which transforms <m>P_0</m> into <m>P_x</m>; and the product <m>P_x \cdot P_y</m> is the point <m>P_{xy}</m> into which <m>P_y</m> is transformed by the homology with axis <m>l_\infty</m> and center <m>P_0</m> which transforms <m>P_1</m> into <m>P_x</m>.
+                        Develop the point algebra on this basis without using Assumption P, except in the proof of the commutativity of multiplication.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- page 168 (PDF 182) -->
+            <!-- Original: Exercise 5 -->
+            <exercise xml:id="ch6-exercise-59-5">
+                <statement>
+                    <p>
+                        If the relation <m>ax = by</m> holds between four points <m>a</m>, <m>b</m>, <m>x</m>, <m>y</m> of a line, show that we have <m>\mathsf{Q}(0ba,\, \infty yx)</m>.
+                        Is Assumption P necessary for this result?
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 6 -->
+            <exercise xml:id="ch6-exercise-59-6">
+                <statement>
+                    <p>
+                        Prove by direct computation that the expression <m>\frac{x_1 - x_3}{x_1 - x_4} : \frac{x_2 - x_3}{x_2 - x_4}</m> is unchanged in value when the four points <m>x_1</m>, <m>x_2</m>, <m>x_3</m>, <m>x_4</m> are subjected to any linear fractional transformation <m>x' = \frac{ax + b}{cx + d}</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 7 -->
+            <exercise xml:id="ch6-exercise-59-7">
+                <statement>
+                    <p>
+                        Prove that the transformations
+                        <md>
+                            \lambda' = \lambda, \quad \lambda' = \frac{1}{\lambda}, \quad \lambda' = 1 - \lambda, \quad \lambda' = \frac{1}{1 - \lambda}, \quad \lambda' = \frac{\lambda}{\lambda - 1}, \quad \lambda' = \frac{\lambda - 1}{\lambda}
+                        </md>
+                        form a group.
+                        What are the periods of the various transformations of this group?
+                        (Cf. <xref ref="ch6-corollary-13-3" text="custom">Theorem 13, Cor. 3</xref>.)
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 8 -->
+            <exercise xml:id="ch6-exercise-59-8">
+                <statement>
+                    <p>
+                        If <m>A</m>, <m>B</m>, <m>C</m>, <m>P_1</m>, <m>P_2</m>, <m>\cdots</m>, <m>P_n</m> are any <m>n + 3</m> points of a line, show that every cross ratio of any four of these points can be expressed rationally in terms of the <m>n</m> cross ratios <m>\lambda_i = \crossratio(AB,\, CP_i)</m>, <m>i = 1, 2, \cdots, n</m>.
+                        When <m>n = 1</m> this reduces to <xref ref="ch6-corollary-13-3" text="custom">Theorem 13, Cor. 3</xref>.
+                        Discuss in detail the case <m>n = 2</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 9 -->
+            <exercise xml:id="ch6-exercise-59-9">
+                <statement>
+                    <p>
+                        If <m>\crossratio(x_1x_2,\, x_3x_4) = \lambda</m>, show that
+                        <md>
+                            \frac{1 - \lambda}{x_3 - x_4} = \frac{1}{x_3 - x_2} - \frac{\lambda}{x_3 - x_1}.
+                        </md>
+                        The relation of <xref ref="ch6-corollary-13-3" text="custom">Cor. 3 of Theorem 13</xref> is a special case of this relation.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 10 -->
+            <exercise xml:id="ch6-exercise-59-10">
+                <statement>
+                    <p>
+                        Show that if <m>\crossratio(AB,\, CD) = \crossratio(AB,\, DC)</m>, the points form a harmonic set <m>\mathsf{H}(AB,\, CD)</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 11 -->
+            <exercise xml:id="ch6-exercise-59-11">
+                <statement>
+                    <p>
+                        If the cross ratio <m>\crossratio(AB,\, CD) = \lambda</m> satisfies the equation <m>\lambda^2 - \lambda + 1 = 0</m>,
+                        <md>
+                            <mrow>\text{then} \qquad \amp \crossratio(AB,\, CD) = \crossratio(AC,\, DB) = \crossratio(AD,\, BC) = \lambda,</mrow>
+                            <mrow>\text{and} \qquad \amp \crossratio(AB,\, DC) = \crossratio(AC,\, BD) = \crossratio(AD,\, CB) = -\lambda^2.</mrow>
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 12 -->
+            <exercise xml:id="ch6-exercise-59-12">
+                <statement>
+                    <p>
+                        If <m>A</m>, <m>B</m>, <m>X</m>, <m>Y</m>, <m>Z</m> are any five distinct points on a line, show that
+                        <md>
+                            \crossratio(AB,\, XY) \cdot \crossratio(AB,\, YZ) \cdot \crossratio(AB,\, ZX) = 1.
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 13 -->
+            <exercise xml:id="ch6-exercise-59-13">
+                <statement>
+                    <p>
+                        State the corollaries of <xref ref="ch6-theorem-11" text="custom">Theorem 11</xref> in homogeneous coördinates.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 14 -->
+            <exercise xml:id="ch6-exercise-59-14">
+                <statement>
+                    <p>
+                        By direct computation show that the two methods of determining the double points of a projectivity described in §§ <xref ref="ch6-sec-54" text="custom">54</xref> and <xref ref="ch6-sec-58" text="custom">58</xref> are equivalent.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 15 -->
+            <exercise xml:id="ch6-exercise-59-15">
+                <statement>
+                    <p>
+                        If <m>\mathsf{Q}(ABC,\, XYZ)</m>, then
+                        <md>
+                            \crossratio(AX,\, YC) + \crossratio(BY,\, ZA) + \crossratio(CZ,\, XB) = 1.
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 16 -->
+            <exercise xml:id="ch6-exercise-59-16">
+                <statement>
+                    <p>
+                        If <m>M_1</m>, <m>M_2</m>, <m>M_3</m> are any three points in the plane of a line <m>l</m> but not on <m>l</m>, the cross ratios of the lines <m>l</m>, <m>PM_1</m>, <m>PM_2</m>, <m>PM_3</m> are different for any two points <m>P</m> on <m>l</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 17 -->
+            <exercise xml:id="ch6-exercise-59-17">
+                <statement>
+                    <p>
+                        If <m>A</m>, <m>B</m> are any two fixed points on a line <m>l</m>, and <m>X</m>, <m>Y</m> are two variable points such that <m>\crossratio(AB,\, XY)</m> is constant, the set <m>[X]</m> is projective with the set <m>[Y]</m>.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
 </chapter>
