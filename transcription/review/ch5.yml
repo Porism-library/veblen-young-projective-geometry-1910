@@ -1,0 +1,144 @@
+entry: ch5
+decisions:
+  - pdf_page: 123
+    where: "chapter heading CHAPTER V*, footnote callout"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt allows no footnote in a title; the footnote hangs on the first word of the Definition, and a comment says so (same as ch11)."
+  - pdf_page: 123
+    where: "§ 41, Fig. 49 description"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Zoomed: the oval carries nine points (two solid, seven open), not eleven."
+  - pdf_page: 123
+    where: "§ 41, footnote †, \"Chap. XI\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Chapter XI is transcribed (ch11); the XREF comment became <xref ref=\"ch11\" text=\"custom\">Chap. XI</xref>."
+  - pdf_page: 124
+    where: "§ 41, \"(Theorem 17, Chap. IV)\" and \"(Theorem 23, Chap. IV)\""
+    pdf_pages: [124]
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Both references are now xrefs to ch4-theorem-17 and ch4-theorem-23, with the printed words as their text."
+  - pdf_page: 125
+    where: "§ 41, PASCAL'S THEOREM.* heading callout"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt allows no footnote in a block title; the footnote hangs on the statement's first word, and a comment records this."
+  - pdf_page: 125
+    where: "§ 41, footnote *, \"Theorem 3 ... Theorem 3′\""
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Printed numbered references; they are now xrefs to ch5-theorem-3 and ch5-theorem-3prime."
+  - pdf_page: 125
+    where: "§ 41, end of Theorem 3′, second † mark"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "A doubled footnote mark is settled by the standing rule: one footnote, on Theorem 3, and the comment at Theorem 3′ records the second mark."
+  - pdf_page: 129
+    where: "§ 42, \"Hence we have the following theorem:\""
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Zoomed: the line is indented like the other paragraph openings, so per conventions it starts a new p after the display."
+  - pdf_page: 131
+    where: "§ 43, proof of Theorem 11, display (p_2p_3)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Zoomed: there is a small speck after p_2, but no line p_2′ exists in the proof and the projectivity needs (p_2p_3). The existing comment already records the speck."
+  - pdf_page: 131
+    where: "§ 43, proof of Theorem 11, two references to Theorem 28, Chap. IV"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "These are now xrefs to ch4-corollary-28 (\"corollary of Theorem 28, Chap. IV\") and ch4-theorem-28."
+  - pdf_page: 134
+    where: "§ 44, Theorems 13 and 13′ in two columns"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "A sidebyside cannot hold theorem blocks; they are set one after the other with a comment, as in ch4 (Theorems 28/28′)."
+  - pdf_page: 135
+    where: "§ 44, \"(Theorem 6, Chap. IV)\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "This is now an xref to ch4-theorem-6."
+  - pdf_page: 135
+    where: "§ 44, polar/pole definitions, Theorems 14/14′, 15/15′ in two columns"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Definition and theorem blocks cannot stand in a sidebyside; they are set one after the other with comments, the same treatment as in ch4."
+  - pdf_page: 140
+    where: "§ 45, \"Theorem 21, Chap. IV (cf. in particular the corollary)\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "This is now an xref to ch4-theorem-21, with \"corollary\" linked to ch4-corollary-21."
+  - pdf_page: 140
+    where: "§ 45, \"(cf. the definition, p. 84, Ex. 7)\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "\"p. 84, Ex. 7\" is now an xref to ch4-exercise-31-7, where the definition is."
+  - pdf_page: 143
+    where: "§ 47, Type I definitions, Theorems 22/22′, corollaries in two columns"
+    pdf_pages: [143, 144, 148]
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Same on pp. 143, 144 (Type II, Theorems 23/23′) and 148 (Type III, Theorems 26/26′): a sidebyside cannot hold definition, theorem or corollary blocks, so they are sequential with comments."
+  - pdf_page: 143
+    where: "§ 47, Fig. 63 description"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Zoomed: two conics pass through the three solid points, not three; the description now says two."
+  - pdf_page: 145
+    where: "§ 47, EXERCISES heading over Exs. 1–7"
+    pdf_pages: [145, 149]
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The section continues after the exercises, so they are inline exercises, which take no group heading. The heading is recorded in a comment, as in ch2 and ch4. Same for Exs. 1–2 on p. 149."
+  - pdf_page: 145
+    where: "§ 47, footnote * printed before \"The pencils and ranges\""
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The fn is attached right after the first word, with a comment saying the mark precedes it; nothing is lost."
+  - pdf_page: 146
+    where: "§ 47, proof of Theorem 25, \"(Theorem 9, Chap. III)\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "This is now an xref to ch3-theorem-9."
+  - pdf_page: 147
+    where: "§ 47, proof of Theorem 25, \"Theorem 23, Cor., Chap. IV\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "This is now an xref to ch4-corollary-23."
+  - pdf_page: 152
+    where: "Misc. Ex. 18, \"(cf. Ex. 8, p. 105, ...)\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "\"Ex. 8, p. 105\" is now an xref to ch4-exercise-39-8."
+  - pdf_page: 153
+    where: "Misc. Ex. 24, * after (Reye-Holgate, p. 111)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "A doubled footnote mark is settled by the standing rule: the one footnote is on Ex. 22, and a comment at Ex. 24 records the second mark."
+summary: "Fixed eleven references into the now-transcribed Chapters III, IV and XI (turned into xrefs), the Theorem 3/3′ references in Pascal's footnote, a paragraph break on p. 129, and the Fig. 49 and Fig. 63 descriptions. The rest were rejected: two-column theorem pairs and mid-section EXERCISES headings that PreTeXt cannot express, doubled footnote marks, footnotes on titles, and a stray speck on p. 131. The Chap. VIII reference keeps its XREF comment because that chapter is still a placeholder."

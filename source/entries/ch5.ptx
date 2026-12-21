@@ -2,7 +2,2498 @@
 <!-- Original: V. Conic sections -->
 <chapter xml:id="ch5" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Conic sections</title>
-    <p>
-        Not yet transcribed (printed pages 109-140).
-    </p>
+    <!-- page 109 (PDF 123) -->
+    <!-- The heading CHAPTER V carries the footnote mark *; PreTeXt allows no footnote in a title, so the footnote hangs on the first word of the Definition of § 41. -->
+
+    <!-- Original: § 41 -->
+    <section xml:id="ch5-sec-41">
+        <title>Definitions. Pascal's and Brianchon's theorems</title>
+
+        <!-- Original: unnumbered Definition, page 109 (PDF 123) -->
+        <definition xml:id="ch5-definition-point-conic">
+            <statement>
+                <p>
+                    The<!-- Original: footnote * on the chapter heading --><fn>All the developments of this chapter are on the basis of Assumptions A, E, P, and <m>\mathrm{H}_0</m>.</fn> set of all points of intersection of homologous lines of two projective, nonperspective flat pencils which are on the same plane but not on the same point is called a <em>point conic</em> (<xref ref="ch5-figure-49"/>).
+                    The plane dual of a point conic is called a <em>line conic</em> (<xref ref="ch5-figure-50"/>).
+                    The space dual of a point conic is called a <em>cone of planes</em>; the space dual of a line conic is called a <em>cone of lines</em>.
+                    The point through which pass all the lines (or planes) of a cone of lines (or planes) is called the <em>vertex</em> of the cone.
+                    The point conic, line conic, cone of planes, and cone of lines are called <em>one-dimensional forms of the second degree</em>.<!-- Original: footnote † --><fn>A fifth one-dimensional form<mdash/>a self-dual form of lines in space called the <em>regulus</em><mdash/>will be defined in <xref ref="ch11" text="custom">Chap. XI</xref>. This definition of the first four one-dimensional forms of the second degree is due to Jacob Steiner (1796<ndash/>1863). Attention will be called to other methods of definition in the sequel.</fn>
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: Fig. 49 (set on page 109, PDF 123, to the left of Fig. 50, inside the Definition) -->
+        <figure xml:id="ch5-figure-49">
+            <caption/>
+            <image source="ch5-figure-49" width="41%">
+                <description>
+                    <p>
+                        A dashed oval carries nine marked points.
+                        Two of them, one at the right end of the oval and one at the bottom, are drawn as solid dots; the others are small open circles.
+                        Straight lines join each of the two solid dots to the open points, so that two pencils of lines meet in the points of the oval.
+                        The printed label Fig. 49 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Fig. 50 (set on page 109, PDF 123, to the right of Fig. 49) -->
+        <figure xml:id="ch5-figure-50">
+            <caption/>
+            <image source="ch5-figure-50" width="56%">
+                <description>
+                    <p>
+                        Two straight lines meet at the lower left, one horizontal and one rising to the upper right; each carries a row of small open circles.
+                        Lines join the points of the two rows in pairs, and together they envelop a curve that bends from the rising line down to the horizontal line.
+                        The printed label Fig. 50 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            The following theorem is an immediate consequence of this definition.
+        </p>
+
+        <!-- Original: Theorem 1 -->
+        <theorem xml:id="ch5-theorem-1">
+            <statement>
+                <p>
+                    The section of a cone of lines by a plane not on the vertex of the cone is a point conic.
+                    The section of a cone of planes by a plane not on the vertex is a line conic.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Now let <m>A_1</m> and <m>B_1</m> be the centers of two flat pencils defining a point conic.
+            They are themselves, evidently, points of the conic, for the line <m>A_1B_1</m> regarded as a line of the pencil on <m>A_1</m> corresponds to some other line through <m>B_1</m> (since the pencils are, by hypothesis, projective
+            <!-- page 110 (PDF 124) -->
+            but not perspective), and the intersection of these homologous lines is <m>B_1</m>.
+            The conic is clearly determined by any other three of its points, say <m>A_2</m>, <m>B_2</m>, <m>C_2</m>, because the projectivity of the pencils is then determined by
+            <md>
+                A_1(A_2B_2C_2) \barwedge B_1(A_2B_2C_2)
+            </md>
+            (<xref ref="ch4-theorem-17" text="custom">Theorem 17, Chap. IV</xref>).
+        </p>
+
+        <p>
+            Let us now see how to determine a sixth point of the conic on a line through one of the given points, say on a line <m>l</m> through <m>B_2</m>.
+            If the line <m>l</m> is met by the lines <m>A_1A_2</m>, <m>A_1C_2</m>, <m>B_1A_2</m>, <m>B_1C_2</m> in the points <m>S</m>, <m>T</m>, <m>U</m>, <m>A</m> respectively (<xref ref="ch5-figure-51"/>), we have, by hypothesis, <m>SB_2T \barwedge UB_2A</m>.
+            The other double point of this projectivity, which we will call <m>C_1</m>, is given by the quadrangular set <m>\mathsf{Q}(B_2ST, C_1AU)</m> (<xref ref="ch4-theorem-23" text="custom">Theorem 23, Chap. IV</xref>).
+            A quadrangle which determines it may be obtained as follows: Let the lines <m>A_2B_1</m> and <m>A_1B_2</m> meet in a point <m>C</m>, and the lines <m>AC</m> and <m>A_1C_2</m> in a point <m>B</m>; then the required quadrangle is <m>A_1A_2CB</m>, and <m>C_1</m> is determined as the intersection of <m>A_2B</m> with <m>l</m>.
+        </p>
+
+        <!-- Original: Fig. 51 (set on page 110, PDF 124, inside the preceding paragraph) -->
+        <figure xml:id="ch5-figure-51">
+            <caption/>
+            <image source="ch5-figure-51" width="100%">
+                <description>
+                    <p>
+                        A dashed oval, the conic, carries the solid points A sub 1 at the top, B sub 1 and C sub 1 on the left, C sub 2 at the bottom, B sub 2 at the lower right and A sub 2 on the right.
+                        A long line l falls from the upper left to the lower right through the open point U, then C sub 1, the open points A and T, then B sub 2, and the open point S at the far right.
+                        Lines join A sub 1 to B sub 2 and to C sub 2, B sub 1 to A sub 2 and to C sub 2, and C sub 1 to A sub 2.
+                        The open point C is where A sub 1 B sub 2 meets B sub 1 A sub 2, and the open point B lies on A sub 1 C sub 2 and on C sub 1 A sub 2; a dashed line runs through A, B and C.
+                        The printed label Fig. 51 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Printed in small type. -->
+        <p xml:id="ch5-p-line-meeting-conic-once">
+            <m>C_1</m> will coincide with <m>B_2</m>, if and only if <m>B</m> is on <m>A_2B_2</m> (<xref ref="ch5-figure-52"/>).
+            This means that <m>AC</m>, <m>A_1C_2</m>, and <m>A_2B_2</m> are concurrent in <m>B</m>.
+            In other words, <m>A</m> must be the point of intersection of <m>B_1C_2</m> with the line joining <m>C = (A_2B_1)(A_1B_2)</m> and <m>B = (A_1C_2)(A_2B_2)</m>, and <m>l</m> must be the line joining <m>B_2</m> and <m>A</m>.
+            This gives, then, <em>a construction for a line which meets a given conic in only one point.</em>
+        </p>
+
+        <p>
+            The result of the preceding discussion may be summarized as follows: <em>The four points <m>A_2</m>, <m>B_2</m>, <m>C_2</m>, <m>C_1</m> are points of a point conic
+            <!-- page 111 (PDF 125) -->
+            determined by two projective pencils on <m>A_1</m> and <m>B_1</m>, if and only if the three points <m>C = (A_1B_2)(A_2B_1)</m>, <m>B = (A_1C_2)(A_2C_1)</m>, <m>A = (B_1C_2)(B_2C_1)</m> are collinear.</em>
+            The three points in question are clearly the intersections of pairs of opposite sides of the simple hexagon <m>A_1B_2C_1A_2B_1C_2</m>.
+        </p>
+
+        <p>
+            Since <m>A_1</m>, <m>B_1</m>, <m>C_1</m> may be interchanged with <m>A_2</m>, <m>B_2</m>, <m>C_2</m> respectively in the above statement, it follows that <m>A_1</m>, <m>B_1</m>, <m>C_1</m>, <m>C_2</m> are points of a conic determined by projective pencils on <m>A_2</m> and <m>B_2</m>.
+            Thus, if <m>C_1</m> is any point of the first conic, it is also a point of the second conic, and vice versa.
+            Hence we have established the following theorem:
+        </p>
+
+        <!-- Original: Theorem 2 -->
+        <theorem xml:id="ch5-theorem-2">
+            <title>Steiner's theorem</title>
+            <statement>
+                <p>
+                    If <m>A</m> and <m>B</m> are any two given points of a conic, and <m>P</m> is a variable point of this conic, we have <m>A[P] \barwedge B[P]</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            In view of this theorem the six points in the discussion may be regarded as any six points of a conic, and hence we have
+        </p>
+
+        <!-- Original: Theorem 3 -->
+        <!-- The heading PASCAL'S THEOREM carries the footnote mark *; PreTeXt allows no footnote in a block title, so it hangs on the first word of the statement. -->
+        <theorem xml:id="ch5-theorem-3">
+            <title>Pascal's theorem</title>
+            <statement>
+                <p>
+                    The<!-- Original: footnote * on the heading PASCAL'S THEOREM --><fn><xref ref="ch5-theorem-3" text="custom">Theorem 3</xref> was proved by B. Pascal in 1640 when only sixteen years of age. He proved it first for the circle and then obtained it for any conic by projection and section. This is one of the earliest applications of this method. <xref ref="ch5-theorem-3prime" text="custom">Theorem 3<prime/></xref> was first given by C. J. Brianchon in 1806 (<pubtitle>Journal de l'École Polytechnique</pubtitle>, Vol. VI, p. 301).</fn> necessary and sufficient condition that six points, no three of which are collinear, be points of the same conic is that the three pairs of opposite sides of a simple hexagon of which they are vertices shall meet in collinear points.<!-- Original: footnote † --><fn>The line thus determined by the intersections of the pairs of opposite sides of any simple hexagon whose vertices are points of a point conic is called the <em>Pascal line</em> of the hexagon. The dual construction gives rise to the <em>Brianchon point</em> of a hexagon whose sides belong to a line conic.</fn>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The plane dual of this theorem is
+        </p>
+
+        <!-- Original: Theorem 3' -->
+        <theorem xml:id="ch5-theorem-3prime">
+            <title>Brianchon's theorem</title>
+            <statement>
+                <p>
+                    The necessary and sufficient condition that six lines, no three of which are concurrent, be lines of a line conic is that the lines joining the three pairs of opposite vertices of any simple hexagon of which the given lines are sides, shall be concurrent.<!-- The page prints the footnote mark † here as well as at the end of Theorem 3; the one footnote † is attached to Theorem 3. -->
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            As corollaries of these theorems we have
+        </p>
+
+        <!-- Original: Corollary 1 (of Theorems 3, 3') -->
+        <corollary xml:id="ch5-corollary-3-1">
+            <statement>
+                <p>
+                    A line in the plane of a point conic cannot have more than two points in common with the conic.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 1' (of Theorems 3, 3') -->
+        <corollary xml:id="ch5-corollary-3-1prime">
+            <statement>
+                <p>
+                    A point in the plane of a line conic cannot be on more than two lines of the conic.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- page 112 (PDF 126) -->
+        <p>
+            Also as immediate corollaries of these theorems we have
+        </p>
+
+        <!-- Original: Theorem 4 -->
+        <theorem xml:id="ch5-theorem-4">
+            <statement>
+                <p>
+                    There is one and only one point conic containing five given points of a plane no three of which are collinear.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Theorem 4' -->
+        <theorem xml:id="ch5-theorem-4prime">
+            <statement>
+                <p>
+                    There is one and only one line conic containing five given lines of a plane no three of which are concurrent.
+                </p>
+            </statement>
+        </theorem>
+
+        <exercises xml:id="ch5-exercises-41">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch5-exercise-41-1">
+                <statement>
+                    <p>
+                        What are the space duals of the above theorems?
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch5-exercise-41-2">
+                <statement>
+                    <p>
+                        Prove Brianchon's theorem without making use of the principle of duality.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch5-exercise-41-3">
+                <statement>
+                    <p>
+                        A necessary and sufficient condition that six points, no three of which are collinear, be points of a point conic, is that they be the points of intersection <m>(ab')</m>, <m>(bc')</m>, <m>(ca')</m>, <m>(ba')</m>, <m>(cb')</m>, <m>(ac')</m> of the sides <m>a</m>, <m>b</m>, <m>c</m> and <m>a'</m>, <m>b'</m>, <m>c'</m> of two perspective triangles, in which <m>a</m> and <m>a'</m>, <m>b</m> and <m>b'</m>, <m>c</m> and <m>c'</m> are homologous.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 42 -->
+    <section xml:id="ch5-sec-42">
+        <title>Tangents. Points of contact</title>
+
+        <!-- Original: unnumbered Definition, run in after the section heading, page 112 (PDF 126) -->
+        <definition xml:id="ch5-definition-tangent">
+            <statement>
+                <p>
+                    A line <m>p</m> in the plane of a point conic which meets the point conic in one and only one point <m>P</m> is called a <em>tangent</em> to the point conic at <m>P</m>.
+                    A point <m>P</m> in the plane of a line conic through which passes one and only one line <m>p</m> of the line conic is called a <em>point of contact</em> of the line conic on <m>p</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: Theorem 5 -->
+        <theorem xml:id="ch5-theorem-5">
+            <statement>
+                <p>
+                    Through any point of a point conic there is one and only one tangent to the point conic.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    If <m>P_0</m> is the given point of the point conic and <m>P_1</m> is any other point of the point conic, while <m>P</m> is a variable point of this conic, we have, by <xref ref="ch5-theorem-2" text="custom">Theorem 2</xref>,
+                    <md>
+                        P_0[P] \barwedge P_1[P].
+                    </md>
+                    Any line through <m>P_0</m> meets its homologous line of the pencil on <m>P_1</m> in a point distinct from <m>P_0</m>, except when its homologous line is <m>P_1P_0</m>.
+                    Since a projectivity is a one-to-one correspondence, there is only one line on <m>P_0</m> which has <m>P_1P_0</m> as its homologous line.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Theorem 5' -->
+        <theorem xml:id="ch5-theorem-5prime">
+            <statement>
+                <p>
+                    On any line of a line conic there is one and only one point of contact of the line conic.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This is the plane dual of the preceding theorem.
+        </p>
+
+        <!-- Original: EXERCISE (one unnumbered exercise), page 112 (PDF 126); the section continues after it, so it is an inline exercise, not an exercises division. -->
+        <exercise xml:id="ch5-exercise-42-a">
+            <title>Exercise</title>
+            <statement>
+                <p>
+                    Give the space duals of the preceding definitions and theorems.
+                </p>
+            </statement>
+        </exercise>
+
+        <p>
+            Returning now to the construction in the preceding section for the points of a point conic containing five given points, we recall that
+            <!-- page 113 (PDF 127) -->
+            the point of intersection <m>C_1</m> of a line <m>l</m> through <m>B_2</m> was determined by the quadrangular set <m>\mathsf{Q}(B_2ST, C_1AU)</m>.
+            The points <m>B_2</m> and <m>C_1</m> can, by the preceding theorem, coincide on one and only one of the lines through <m>B_2</m>.<!-- Original: footnote * --><fn>As explained in the fine print on <xref ref="ch5-p-line-meeting-conic-once" text="custom">page 110</xref>, this occurs when <m>l</m> passes through the point of intersection of <m>B_1C_2</m> with the line joining <m>C = (A_1B_2)(A_2B_1)</m> and <m>B = (A_1C_2)(A_2B_2)</m>.</fn>
+            For this particular line <m>l</m>, <m>A</m> becomes the intersection of the tangent at <m>B_2</m> with <m>B_1C_2</m>, and the collinearity of the points <m>A</m>, <m>B</m>, <m>C</m> may be stated as follows:
+        </p>
+
+        <!-- Original: Fig. 52 (set on page 113, PDF 127, inside the preceding paragraph) -->
+        <figure xml:id="ch5-figure-52">
+            <caption/>
+            <image source="ch5-figure-52" width="93%">
+                <description>
+                    <p>
+                        A dashed oval, the conic, carries the solid points A sub 1 at the top, B sub 1 on the left, C sub 2 at the lower left, A sub 2 on the right, and a point at the bottom labelled B sub 2 = C sub 1.
+                        A horizontal line touches the oval at B sub 2 = C sub 1 and carries the open points T and A to its left and S and U to its right.
+                        Lines join A sub 1 to C sub 2 and to B sub 2, B sub 1 to A sub 2 and to C sub 2, and B sub 2 to A sub 2, the last continued down to the open point B below the horizontal line.
+                        The open point C is where A sub 1 B sub 2 meets B sub 1 A sub 2; a dashed line runs from B through A and C.
+                        The printed label Fig. 52 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Theorem 6 -->
+        <theorem xml:id="ch5-theorem-6">
+            <statement>
+                <p>
+                    If the vertices of a simple plane five-point are points of a point conic, the tangent to the point conic at one of the vertices meets the opposite side in a point collinear with the points of intersection of the other two pairs of nonadjacent sides.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This theorem, by its derivation, is a degenerate case of Pascal's theorem.
+            It may also be regarded as a degenerate case in its statement, if the tangent be thought of as taking the place of one side of the simple hexagon.
+        </p>
+
+        <!-- Printed in small type. -->
+        <p>
+            It should be clearly understood that the theorem has been obtained by specializing the figure of <xref ref="ch5-theorem-3" text="custom">Theorem 3</xref>, and not by a continuity argument.
+            The latter would be clearly impossible, since our assumptions do not require the conic to contain more than a finite number of points.
+        </p>
+
+        <p>
+            <xref ref="ch5-theorem-6" text="custom">Theorem 6</xref> may be applied to the construction of a tangent to a point conic at any one of five given points <m>P_1</m>, <m>P_2</m>, <m>P_3</m>, <m>P_4</m>, <m>P_5</m> of the point conic (<xref ref="ch5-figure-53"/>).
+            By this theorem the tangent <m>p_1</m> at <m>P_1</m> must be
+            <!-- page 114 (PDF 128) -->
+            such that the points <m>p_1(P_3P_4) = A</m>, <m>(P_1P_2)(P_4P_5) = B</m>, and <m>(P_2P_3)(P_5P_1) = C</m> are collinear.
+            But <m>B</m> and <m>C</m> are determined by <m>P_1</m>, <m>P_2</m>, <m>P_3</m>, <m>P_4</m>, <m>P_5</m>, and hence <m>p_1</m> is the line joining <m>P_1</m> to the intersection of the lines <m>BC</m> and <m>P_3P_4</m>.
+        </p>
+
+        <!-- Original: Fig. 53 -->
+        <figure xml:id="ch5-figure-53">
+            <caption/>
+            <image source="ch5-figure-53" width="100%">
+                <description>
+                    <p>
+                        A dashed oval, the conic, carries the solid points P sub 1 at the top, P sub 2 on the right, P sub 3 at the lower right, P sub 4 at the bottom and P sub 5 on the left.
+                        The tangent p sub 1 at P sub 1 runs to the left to the open point A, where it meets the line through P sub 3 and P sub 4.
+                        The line P sub 1 P sub 2 and the line P sub 4 P sub 5 meet in the open point B; the line P sub 2 P sub 3 and the line P sub 5 P sub 1 meet in the open point C at the top right.
+                        A dashed line runs from A through B to C.
+                        The printed label Fig. 53 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            In like manner, if <m>P_1</m>, <m>P_2</m>, <m>P_3</m>, <m>P_4</m>, and <m>p_1</m> are given, to construct the point <m>P_5</m> on any line <m>l</m> through <m>P_4</m> of a point conic containing <m>P_1</m>, <m>P_2</m>, <m>P_3</m>, <m>P_4</m> and of which <m>p_1</m> is the tangent at <m>P_1</m>, we need only determine the points <m>A = p_1(P_3P_4)</m>, <m>B = l(P_1P_2)</m>, and <m>C = (AB)(P_2P_3)</m>; then <m>P_1C</m> meets <m>l</m> in <m>P_5</m> (<xref ref="ch5-figure-53"/>).
+        </p>
+
+        <!-- Original: Fig. 54 -->
+        <figure xml:id="ch5-figure-54">
+            <caption/>
+            <image source="ch5-figure-54" width="95%">
+                <description>
+                    <p>
+                        A dashed oval, the conic, carries the solid points P sub 2 at the upper right, P sub 3 at the upper left, P sub 1 at the left and P sub 4 at the bottom.
+                        The tangent p sub 1 at P sub 1 runs up to the open point A at the top left, where it meets the line through P sub 3 and P sub 4.
+                        The tangent p sub 4 at P sub 4 runs down to the left to the open point B, which lies on the line P sub 1 P sub 2.
+                        The lines P sub 1 P sub 4 and P sub 2 P sub 3 meet in the open point C on the left.
+                        A dashed line runs from A down through C to B.
+                        The printed label Fig. 54 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            In case <m>l</m> is the tangent <m>p_4</m> at <m>P_4</m>, <m>P_5</m> coincides with <m>P_4</m> and the following points are collinear (<xref ref="ch5-figure-54"/>):
+            <md>
+                A = p_1(P_3P_4), \quad B = p_4(P_1P_2), \quad C = (P_1P_4)(P_2P_3).
+            </md>
+        </p>
+        <!-- page 115 (PDF 129) -->
+        <p>
+            Hence we have the following theorem:
+        </p>
+
+        <!-- Original: Theorem 7 -->
+        <theorem xml:id="ch5-theorem-7">
+            <statement>
+                <p>
+                    If the vertices <m>P_1</m>, <m>P_2</m>, <m>P_3</m>, <m>P_4</m> of a simple quadrangle are points of a point conic, the tangent at <m>P_1</m> and the side <m>P_3P_4</m>, the tangent at <m>P_4</m> and the side <m>P_1P_2</m>, and the pair of sides <m>P_1P_4</m> and <m>P_2P_3</m> meet in three collinear points.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            If <m>P_1</m>, <m>P_2</m>, <m>P_3</m>, <m>P_5</m> and the tangent <m>p_1</m> at <m>P_1</m> are given, the construction determined by <xref ref="ch5-theorem-6" text="custom">Theorem 6</xref> for a point <m>P_4</m> of the point conic on a line <m>l</m> through <m>P_3</m> is as follows (<xref ref="ch5-figure-53"/>): Determine <m>C = (P_1P_5)(P_2P_3)</m>, <m>A = p_1l</m>, and <m>B = (AC)(P_1P_2)</m>; then <m>P_5B</m> meets <m>l</m> in <m>P_4</m>.
+        </p>
+
+        <p>
+            In case <m>l</m> is the tangent at <m>P_3</m>, <m>P_4</m> coincides with <m>P_3</m> and we have the result that <m>C = (P_1P_5)(P_2P_3)</m>, <m>A = p_1p_3</m>, <m>B = (P_1P_2)(P_5P_3)</m> are collinear points, which gives
+        </p>
+
+        <!-- Original: Fig. 55 -->
+        <figure xml:id="ch5-figure-55">
+            <caption/>
+            <image source="ch5-figure-55" width="100%">
+                <description>
+                    <p>
+                        A dashed oval, the conic, carries four solid points: P sub 3 at the upper left, P sub 4 at the upper right, P sub 2 at the lower left and P sub 1 at the lower right.
+                        Lines from the open point A at the far left run through P sub 3 to P sub 4 and through P sub 2 to P sub 1.
+                        The diagonals P sub 3 P sub 1 and P sub 2 P sub 4 cross at the open point C.
+                        Short lines through P sub 3 and through P sub 2, the tangents there, cross at the open point B.
+                        A horizontal dashed line runs through A, B and C.
+                        The printed label Fig. 55 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Theorem 8 -->
+        <theorem xml:id="ch5-theorem-8">
+            <statement>
+                <p>
+                    If the vertices of a complete quadrangle are points of a point conic, the tangents at a pair of vertices meet in a point of the line joining the diagonal points of the quadrangle which are not on the side joining the two vertices (<xref ref="ch5-figure-55"/>).
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The last two theorems lead to the construction for a point conic of which there are given three points and the tangents at two of them.
+            Reverting to the notation of <xref ref="ch5-theorem-7" text="custom">Theorem 7</xref> (<xref ref="ch5-figure-54"/>), let the given points be <m>P_4</m>, <m>P_1</m>, <m>P_3</m> and the given tangents be <m>p_4</m>, <m>p_1</m>.
+            Let <m>l</m> be any line through <m>P_3</m>.
+            If <m>P_2</m> is the other point in which <m>l</m> meets the point conic, the points <m>A = p_1(P_3P_4)</m>, <m>B = p_4(P_1P_2)</m>, and <m>C = (P_2P_3)(P_4P_1)</m> are collinear.
+            Hence, if <m>C = l(P_1P_4)</m> and <m>B = p_4(AC)</m>, then <m>P_2</m> is the intersection of <m>l</m> with <m>BP_1</m>.
+        </p>
+
+        <p>
+            In case <m>l</m> is the tangent <m>p_3</m> at <m>P_3</m>, the points <m>P_2</m> and <m>P_3</m> coincide, and the points
+            <md>
+                p_1(P_3P_4), \quad p_3(P_1P_4), \quad p_4(P_1P_3)
+            </md>
+            <!-- page 116 (PDF 130) -->
+            are collinear.
+            Hence the two triangles <m>P_1P_3P_4</m> and <m>p_1p_3p_4</m> are perspective, and we obtain as a last specialization of Pascal's theorem (<xref ref="ch5-figure-56"/>)
+        </p>
+
+        <!-- Original: Theorem 9 -->
+        <theorem xml:id="ch5-theorem-9">
+            <statement>
+                <p>
+                    A triangle whose vertices are points of a point conic is perspective with the triangle formed by the tangents at these points, the tangent at any vertex being homologous with the side of the first triangle which does not contain this vertex.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Corollary (of Theorem 9) -->
+        <corollary xml:id="ch5-corollary-9">
+            <statement>
+                <p>
+                    If <m>P_1</m>, <m>P_3</m>, <m>P_4</m> are three points of a point conic, the lines <m>P_3P_1</m>, <m>P_3P_4</m> are harmonic with the tangent at <m>P_3</m> and the line joining <m>P_3</m> to the intersection of the tangents at <m>P_1</m> and <m>P_4</m>.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    This follows from the definition of a harmonic set of lines, on considering the quadrilateral <m>P_1A</m>, <m>AB</m>, <m>BP_4</m>, <m>P_4P_1</m> (<xref ref="ch5-figure-56"/>).
+                </p>
+            </proof>
+        </corollary>
+
+        <!-- Original: Fig. 56 -->
+        <figure xml:id="ch5-figure-56">
+            <caption/>
+            <image source="ch5-figure-56" width="75%">
+                <description>
+                    <p>
+                        A dashed oval, the conic, carries the solid points P sub 1 at the left, P sub 3 at the top and P sub 4 at the right.
+                        The tangents p sub 1 and p sub 4 at P sub 1 and P sub 4 rise to meet above the conic; the tangent p sub 3 runs through P sub 3 from the left.
+                        The open point A is on p sub 1, where the line P sub 4 P sub 3 extended meets it, and the open point B is on p sub 4, where the line P sub 1 P sub 3 extended meets it.
+                        The line P sub 1 P sub 4, extended to the left, and a dashed line through A and B meet in the open point C at the far left.
+                        The printed label Fig. 56 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+    </section>
+
+    <!-- Original: § 43 -->
+    <section xml:id="ch5-sec-43">
+        <title>The tangents to a point conic form a line conic</title>
+
+        <p>
+            If <m>P_1</m>, <m>P_2</m>, <m>P_3</m>, <m>P_4</m> are points of a point conic and <m>p_1</m>, <m>p_2</m>, <m>p_3</m>, <m>p_4</m> are the tangents to the conic at these points respectively, then (by <xref ref="ch5-theorem-8" text="custom">Theorem 8</xref>) the line joining the diagonal points <m>(P_1P_2)(P_3P_4)</m> and <m>(P_1P_4)(P_2P_3)</m> contains the intersection of the tangents <m>p_1</m>, <m>p_3</m> and also the intersection of <m>p_2</m>, <m>p_4</m>.
+            This line is a diagonal line not only of the quadrangle <m>P_1P_2P_3P_4</m>, but also of the quadrilateral <m>p_1p_2p_3p_4</m>.
+            <xref ref="ch5-theorem-8" text="custom">Theorem 8</xref> may therefore be stated in the form:
+        </p>
+
+        <!-- Original: Theorem 10 -->
+        <theorem xml:id="ch5-theorem-10">
+            <statement>
+                <p>
+                    The complete quadrangle formed by four points of a point conic and the complete quadrilateral of the tangents at these points have the same diagonal triangle.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Looked at from a slightly different point of view, <xref ref="ch5-theorem-8" text="custom">Theorem 8</xref> gives also
+        </p>
+
+        <!-- Original: Theorem 11 -->
+        <theorem xml:id="ch5-theorem-11">
+            <statement>
+                <p>
+                    The tangents to a point conic form a line conic.
+                </p>
+            </statement>
+            <proof>
+                <!-- page 117 (PDF 131) -->
+                <p>
+                    Let <m>P_1</m>, <m>P_2</m>, <m>P_3</m> be any three fixed points on a conic, and let <m>P</m> be a variable point of this conic.
+                    Let <m>p_1</m>, <m>p_2</m>, <m>p_3</m>, <m>p</m> be respectively the tangents at these points (<xref ref="ch5-figure-57"/>).
+                    By the <xref ref="ch4-corollary-28" text="custom">corollary of Theorem 28, Chap. IV</xref>, <m>P_1P_2</m> is the axis of homology of the projectivity between the pencils of points on <m>p_1</m> and <m>p_2</m> defined by
+                    <md>
+                        P_1(p_1p_2)(p_1p_3) \barwedge (p_2p_1)P_2(p_2p_3).
+                    </md>
+                    <!-- A speck above and between p_2 and p_3 at the end of the display is not a prime: the display reads (p_2p_3). -->
+                    But by <xref ref="ch5-theorem-10" text="custom">Theorem 10</xref>, if <m>Q = (P_1P_2)(P_3P)</m>, the points <m>pp_2</m>, <m>p_1p_3</m>, and <m>Q</m> are collinear.
+                    For the same reason the points <m>p_2p_3</m>, <m>pp_1</m>, <m>Q</m> are collinear.
+                    It follows, by <xref ref="ch4-theorem-28" text="custom">Theorem 28, Chap. IV</xref>, that the homolog of the variable point <m>p_1p</m> is <m>p_2p</m>; i.e. <m>p</m> is the line joining pairs of homologous points on the two lines <m>p_1</m>, <m>p_2</m>, so that the totality of the lines <m>p</m> satisfies the definition of a line conic.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 57 (set on page 117, PDF 131, inside the proof of Theorem 11) -->
+        <figure xml:id="ch5-figure-57">
+            <caption/>
+            <image source="ch5-figure-57" width="100%">
+                <description>
+                    <p>
+                        An oval conic carries the solid points P at the top, P sub 1 at the left, P sub 2 at the bottom and P sub 3 at the right.
+                        The tangents at these points are drawn and labelled p, p sub 1, p sub 2 and p sub 3; they form a large triangle with further open points where they cross.
+                        The open point Q, at the lower right of the conic, lies on the line P sub 1 P sub 2 extended and on the line P P sub 3 extended; lines also run to Q from the crossings of the tangents.
+                        The printed label Fig. 57 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Corollary (of Theorem 11) -->
+        <corollary xml:id="ch5-corollary-11">
+            <statement>
+                <p>
+                    The center of homology of the projectivity <m>P_1[P] \barwedge P_2[P]</m> determined by the points <m>P</m> of a point conic containing <m>P_1</m>, <m>P_2</m> is the intersection of the tangents at <m>P_1</m>, <m>P_2</m>.
+                    The axis of homology of the projectivity <m>p_1[p] \barwedge p_2[p]</m> determined by the lines <m>p</m> of a line conic containing the lines <m>p_1</m>, <m>p_2</m> is the line joining the points of contact of <m>p_1</m>, <m>p_2</m>.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Theorem 12 -->
+        <theorem xml:id="ch5-theorem-12">
+            <statement>
+                <p>
+                    If <m>P_1</m> is a fixed and <m>P</m> a variable point of a point conic, and <m>p_1</m>, <m>p</m> are the tangents at these two points respectively, then we have <m>P_1[P] \barwedge p_1[p]</m>.
+                </p>
+            </statement>
+            <proof>
+                <!-- page 118 (PDF 132) -->
+                <p>
+                    Using the notation of the proof of <xref ref="ch5-theorem-11" text="custom">Theorem 11</xref> (<xref ref="ch5-figure-57"/>), we have
+                    <md>
+                        P_1[P] \barwedge P_3[P] \persp [Q],
+                    </md>
+                    where <m>Q</m> is always on <m>P_1P_2</m>.
+                    But we also have
+                    <md>
+                        [Q] \perspby{p_1p_3} p_2[p],
+                    </md>
+                    and, by <xref ref="ch5-theorem-11" text="custom">Theorem 11</xref>,
+                    <md>
+                        p_2[p] \barwedge p_1[p].
+                    </md>
+                    <!-- The page sets "and, by Theorem 11," on the line of this display, to its left. -->
+                </p>
+                <p>
+                    Combining these projectivities, we have
+                    <md>
+                        P_1[P] \barwedge p_1[p].
+                    </md>
+                </p>
+            </proof>
+        </theorem>
+
+        <p>
+            The plane dual of <xref ref="ch5-theorem-11" text="custom">Theorem 11</xref> states that <em>the points of contact of a line conic form a point conic.</em>
+            In view of these two theorems and their space duals we now make the following
+        </p>
+
+        <!-- Original: unnumbered Definition, page 118 (PDF 132) -->
+        <definition xml:id="ch5-definition-conic">
+            <statement>
+                <p>
+                    A <em>conic section</em> or a <em>conic</em> is the figure formed by a point conic and its tangents.
+                    A <em>cone</em> is the figure formed by a cone of lines and its tangent planes.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            The figure formed by a line conic and its points of contact is then likewise a conic as defined above; i.e. a conic (and also a cone) is a <em>self-dual</em> figure.
+        </p>
+
+        <p>
+            The duals of Pascal's theorem and its special cases now give us a set of theorems of the same consequence for point conics as for line conics.
+            We content ourselves with restating Brianchon's theorem (<xref ref="ch5-theorem-3prime" text="custom">Theorem 3<prime/></xref>) from this point of view.
+        </p>
+
+        <!-- Original: unnumbered restatement, BRIANCHON'S THEOREM, page 118 (PDF 132) -->
+        <theorem xml:id="ch5-theorem-brianchon-restated">
+            <title>Brianchon's theorem</title>
+            <statement>
+                <p>
+                    If the sides of a simple hexagon are tangents to a conic, the lines joining opposite vertices are concurrent; and conversely.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            It follows from the preceding discussion that in forming the plane duals of theorems concerning conics, the word <em>conic</em> is left unchanged, while the words <em>point</em> (of a conic) and <em>tangent</em> (of a conic) are interchanged.
+            We shall also, in the future, make use of the phrase a conic <em>passes through</em> a point <m>P</m>, and <m>P</m> <em>is on</em> the conic, when <m>P</m> is a point of a conic, etc.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 118 (PDF 132) -->
+        <definition xml:id="ch5-definition-inscribed">
+            <statement>
+                <p>
+                    If the points of a plane figure are on a conic, the figure is said to be <em>inscribed</em> in the conic; if the lines of a plane figure are tangent to a conic, the figure is said to be <em>circumscribed</em> about the conic.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- page 119 (PDF 133) -->
+        <exercises xml:id="ch5-exercises-43">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch5-exercise-43-1">
+                <statement>
+                    <p>
+                        State the plane and space duals of the special cases of Pascal's theorem.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch5-exercise-43-2">
+                <statement>
+                    <p>
+                        Construct a conic, given (1) five tangents, (2) four tangents and the point of contact of one of them, (3) three tangents and the points of contact of two of them.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch5-exercise-43-3">
+                <statement>
+                    <p>
+                        <m>ABX</m> is a triangle whose vertices are on a conic, and <m>a</m>, <m>b</m>, <m>x</m> are the tangents at <m>A</m>, <m>B</m>, <m>X</m> respectively.
+                        If <m>A</m>, <m>B</m> are given points and <m>X</m> is variable, determine the locus of (1) the center of perspectivity of the triangles <m>ABX</m> and <m>abx</m>; (2) the axis of perspectivity.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch5-exercise-43-4">
+                <statement>
+                    <p>
+                        <m>X</m>, <m>Y</m>, <m>Z</m> are the vertices of a variable triangle, such that <m>X</m>, <m>Y</m> are always on two given lines <m>a</m>, <m>b</m> respectively, while the sides <m>XY</m>, <m>ZX</m>, <m>ZY</m> always pass through three given points <m>P</m>, <m>A</m>, <m>B</m> respectively.
+                        Show that the locus of the point <m>Z</m> is a point conic containing <m>A</m>, <m>B</m>, <m>D = (ab)</m>, <m>M = (AP)b</m>, and <m>N = (BP)a</m> (Maclaurin's theorem).
+                        Dualize.
+                        (The plane dual of this theorem is known as the theorem of Braikenridge.)
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 5 -->
+            <exercise xml:id="ch5-exercise-43-5">
+                <statement>
+                    <p>
+                        If a simple plane <m>n</m>-point varies in such a way that its sides always pass through <m>n</m> given points, while <m>n - 1</m> of its vertices are always on <m>n - 1</m> given lines, the <m>n</m>th vertex describes a conic (Poncelet).
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 6 -->
+            <exercise xml:id="ch5-exercise-43-6">
+                <statement>
+                    <p>
+                        If the vertices of two triangles are on a conic, the six sides of these two triangles are tangents of a second conic; and conversely.
+                        Corresponding to every point of the first conic there exists a triangle having this point as a vertex, whose other two vertices are also on the first conic and whose sides are tangents to the second conic.
+                        Dualize.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 7 -->
+            <exercise xml:id="ch5-exercise-43-7">
+                <statement>
+                    <p>
+                        If two triangles in the same plane are perspective, the points in which the sides of one triangle meet the nonhomologous sides of the other are on the same conic; and the lines joining the vertices of one triangle to the nonhomologous vertices of the other are tangents to another conic.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 8 -->
+            <exercise xml:id="ch5-exercise-43-8">
+                <statement>
+                    <p>
+                        If <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> be the vertices of a complete quadrangle, whose sides <m>AB</m>, <m>AC</m>, <m>AD</m>, <m>BC</m>, <m>BD</m>, <m>CD</m> are cut by a line in the points <m>P</m>, <m>Q</m>, <m>R</m>, <m>S</m>, <m>T</m>, <m>V</m> respectively, and if <m>E</m>, <m>F</m>, <m>G</m>, <m>K</m>, <m>L</m>, <m>M</m> are respectively the harmonic conjugates of these points with respect to the pairs of vertices of the quadrangle so that we have <m>\mathsf{H}(AB, PE)</m>, <m>\mathsf{H}(AC, QF)</m>, etc., then the six points <m>E</m>, <m>F</m>, <m>G</m>, <m>K</m>, <m>L</m>, <m>M</m> are on a conic which also passes through the diagonal points of the quadrangle (Holgate, <pubtitle>Annals of Mathematics</pubtitle>, Ser. 1, Vol. VII (1893), p. 73).
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 9 -->
+            <exercise xml:id="ch5-exercise-43-9">
+                <statement>
+                    <p>
+                        If a plane <m>\alpha</m> cut the six edges of a tetrahedron in six distinct points, and the harmonic conjugates of each of these points with respect to the two vertices of the tetrahedron that lie on the same edge are determined, then the lines joining the latter six points to any point <m>O</m> of the plane <m>\alpha</m> are on a cone, on which are also the lines through <m>O</m> and meeting a pair of opposite edges of the tetrahedron (Holgate, <pubtitle>Annals of Mathematics</pubtitle>, Ser. 1, Vol. VII (1893), p. 73).
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 10 -->
+            <exercise xml:id="ch5-exercise-43-10">
+                <statement>
+                    <p>
+                        Given four points of a conic and the tangent at one of them, construct the tangents at the other three points.
+                        Dualize.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 11 -->
+            <exercise xml:id="ch5-exercise-43-11">
+                <statement>
+                    <p>
+                        <m>A</m>, <m>A'</m>, <m>B</m>, <m>B'</m> are the vertices of a quadrangle, and <m>m</m>, <m>n</m> are two lines in the plane of the quadrangle which meet on <m>AA'</m>.
+                        <m>M</m> is a variable point
+                        <!-- page 120 (PDF 134) -->
+                        on <m>m</m>, the lines <m>BM</m>, <m>B'M</m> meet <m>n</m> in the points <m>N</m>, <m>N'</m> respectively; the lines <m>AN</m>, <m>A'N'</m> meet in a point <m>P</m>.
+                        Show that the locus of the lines <m>PM</m> is a line conic, which contains the lines <m>m</m>, <m>p = P(n, BB')</m>, and also the lines <m>AA'</m>, <m>BB'</m>, <m>A'B'</m>, <m>AB</m> (Amodeo, <pubtitle>Lezioni di Geometria Projettiva</pubtitle>, Naples (1905), p. 331).
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 12 -->
+            <exercise xml:id="ch5-exercise-43-12">
+                <statement>
+                    <p>
+                        Use the result of <xref ref="ch5-exercise-43-11" text="custom">Ex. 11</xref> to give a construction of a line conic determined by five given lines, and show that by means of this construction it is possible to obtain two lines of the conic at the same time (Amodeo, loc. cit.).
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 13 -->
+            <exercise xml:id="ch5-exercise-43-13">
+                <statement>
+                    <p>
+                        If <m>a</m>, <m>b</m>, <m>c</m> are the sides of a triangle whose vertices are on a conic, and <m>m</m>, <m>m'</m> are two lines meeting on the conic which meet <m>a</m>, <m>b</m>, <m>c</m> in the points <m>A</m>, <m>B</m>, <m>C</m> and <m>A'</m>, <m>B'</m>, <m>C'</m> respectively, and which meet the conic again in <m>N</m>, <m>N'</m> respectively, we have <m>ABCN \barwedge A'B'C'N'</m> (cf. <xref ref="ch5-exercise-43-6" text="custom">Ex. 6</xref>).
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 14 -->
+            <exercise xml:id="ch5-exercise-43-14">
+                <statement>
+                    <p>
+                        If <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> are points on a conic and <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> are the tangents to the conic at these points, the four diagonals of the simple quadrangle <m>ABCD</m> and the simple quadrilateral <m>abcd</m> are concurrent.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 44 -->
+    <section xml:id="ch5-sec-44">
+        <title>The polar system of a conic</title>
+
+        <!-- Original: Theorems 13 and 13' set side by side in two columns, page 120 (PDF 134); here one after the other. -->
+        <!-- Original: Theorem 13 -->
+        <theorem xml:id="ch5-theorem-13">
+            <statement>
+                <p>
+                    If <m>P</m> is a point in the plane of a conic, but not on the conic, the points of intersection of the tangents to the conic at all the pairs of points which are collinear with <m>P</m> are on a line, which also contains the harmonic conjugates of <m>P</m> with respect to these pairs of points.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Theorem 13' -->
+        <theorem xml:id="ch5-theorem-13prime">
+            <statement>
+                <p>
+                    If <m>p</m> is a line in the plane of a conic, but not tangent to the conic, the lines joining the points of contact of pairs of tangents to the conic which meet on <m>p</m> pass through a point <m>P</m>, through which pass also the harmonic conjugates of <m>p</m> with respect to these pairs of tangents.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Fig. 58 -->
+        <figure xml:id="ch5-figure-58">
+            <caption/>
+            <image source="ch5-figure-58" width="100%">
+                <description>
+                    <p>
+                        A conic carries the solid points P sub 1, P sub 3 at its upper end and P sub 2, P sub 4 at its lower end; the open point P lies above, on the lines P sub 2 P sub 1 and P sub 4 P sub 3.
+                        The tangents p sub 1 and p sub 2 at P sub 1 and P sub 2 meet in the open point Q.
+                        The lines P sub 1 P sub 3 and P sub 2 P sub 4 meet far to the left in the open point D sub 2; the diagonals P sub 1 P sub 4 and P sub 2 P sub 3 cross in the open point D sub 1.
+                        The line through D sub 2, Q, P prime and D sub 1 crosses the conic; P prime is on the chord P sub 1 P sub 2.
+                        Dashed lines run to an open point at the right from P sub 3 and from P sub 4.
+                        The printed label Fig. 58 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- The proof of Theorems 13 and 13' follows the two columns and the figure, so it is a proof standing apart, referring to Theorem 13. -->
+        <proof ref="ch5-theorem-13">
+        <p>
+            Let <m>P_1</m>, <m>P_2</m> and <m>P_3</m>, <m>P_4</m> be two pairs of points on the conic which are collinear with <m>P</m>, and let <m>p_1</m>, <m>p_2</m> be the tangents to the conic at <m>P_1</m>, <m>P_2</m> respectively (<xref ref="ch5-figure-58"/>).
+            If <m>D_1</m>, <m>D_2</m> are the points <m>(P_1P_4)(P_2P_3)</m> and <m>(P_1P_3)(P_2P_4)</m>
+            <!-- page 121 (PDF 135) -->
+            respectively, the line <m>D_1D_2</m> passes through the intersection <m>Q</m> of <m>p_1</m>, <m>p_2</m> (<xref ref="ch5-theorem-8" text="custom">Theorem 8</xref>).
+            Moreover, the point <m>P'</m> in which <m>D_1D_2</m> meets <m>P_1P_2</m> is the harmonic conjugate of <m>P</m> with respect to <m>P_1</m>, <m>P_2</m> (<xref ref="ch4-theorem-6" text="custom">Theorem 6, Chap. IV</xref>).
+            This shows that the line <m>D_1D_2 = QP'</m> is completely determined by the pair of points <m>P_1</m>, <m>P_2</m>.
+            Hence the same line <m>QP'</m> is obtained by replacing <m>P_3</m>, <m>P_4</m> by any other pair of points on the conic collinear with <m>P</m>, and distinct from <m>P_1</m>, <m>P_2</m>.
+            This proves <xref ref="ch5-theorem-13" text="custom">Theorem 13</xref>.
+            <xref ref="ch5-theorem-13prime" text="custom">Theorem 13<prime/></xref> is the plane dual of <xref ref="ch5-theorem-13" text="custom">Theorem 13</xref>.
+        </p>
+        </proof>
+
+        <!-- Original: two dual Definitions set side by side in two columns, page 121 (PDF 135); here one after the other. -->
+        <definition xml:id="ch5-definition-polar">
+            <statement>
+                <p>
+                    The line thus associated with any point <m>P</m> in the plane of a conic, but not on the conic, is called the <em>polar</em> of <m>P</m> with respect to the conic.
+                    If <m>P</m> is a point on the conic, the <em>polar</em> is defined as the tangent at <m>P</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <definition xml:id="ch5-definition-pole">
+            <statement>
+                <p>
+                    The point thus associated with any line <m>p</m> in the plane of a conic, but not tangent to the conic, is called the <em>pole</em> of <m>p</m> with respect to the conic.
+                    If <m>p</m> is a tangent to the conic, the <em>pole</em> is defined as the point of contact of <m>P</m>.<!-- As printed: capital P (italic), where the sense calls for the line p; confirmed on a zoom of PDF 135. -->
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: Theorems 14 and 14' set side by side in two columns, page 121 (PDF 135); here one after the other. -->
+        <!-- Original: Theorem 14 -->
+        <theorem xml:id="ch5-theorem-14">
+            <statement>
+                <p>
+                    The line joining two diagonal points of any complete quadrangle whose vertices are points of a conic is the polar of the other diagonal point with respect to the conic.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Theorem 14' -->
+        <theorem xml:id="ch5-theorem-14prime">
+            <statement>
+                <p>
+                    The point of intersection of two diagonal lines of any complete quadrilateral whose sides are tangent to a conic is the pole of the other diagonal line with respect to the conic.
+                </p>
+            </statement>
+        </theorem>
+
+        <proof ref="ch5-theorem-14">
+            <p>
+                <xref ref="ch5-theorem-14" text="custom">Theorem 14</xref> follows immediately from the proof of <xref ref="ch5-theorem-13" text="custom">Theorem 13</xref>.
+                <xref ref="ch5-theorem-14prime" text="custom">Theorem 14<prime/></xref> is the plane dual of <xref ref="ch5-theorem-14" text="custom">Theorem 14</xref><!-- As printed: no period at the end of the sentence. -->
+            </p>
+        </proof>
+
+        <!-- Original: Theorems 15 and 15' set side by side in two columns, page 121 (PDF 135); here one after the other. -->
+        <!-- Original: Theorem 15 -->
+        <theorem xml:id="ch5-theorem-15">
+            <statement>
+                <p>
+                    The polar of a point <m>P</m> with respect to a conic passes through the points of contact of the tangents to the conic through <m>P</m>, if such tangents exist.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Theorem 15' -->
+        <theorem xml:id="ch5-theorem-15prime">
+            <statement>
+                <p>
+                    The pole of a line <m>p</m> with respect to a conic is on the tangents to the conic at the points in which <m>p</m> meets the conic, if such points exist.
+                </p>
+            </statement>
+        </theorem>
+
+        <proof ref="ch5-theorem-15">
+        <p>
+            Let <m>P_1</m> be the point of contact of a tangent through <m>P</m>, and let <m>P_2</m>, <m>P_3</m> be any pair of distinct points of the conic collinear with <m>P</m>.
+            The line through <m>P_1</m> and the intersection of the tangents at <m>P_2</m>, <m>P_3</m> meets the line <m>P_3P_2</m> in the harmonic conjugate of <m>P</m> with respect to <m>P_3</m>, <m>P_2</m> (<xref ref="ch5-corollary-9" text="custom">Theorem 9, Cor.</xref>).
+            But the line thus determined is the polar of <m>P</m> (<xref ref="ch5-theorem-13" text="custom">Theorem 13</xref>).
+            This proves <xref ref="ch5-theorem-15" text="custom">Theorem 15</xref>.
+            <xref ref="ch5-theorem-15prime" text="custom">Theorem 15<prime/></xref> is its plane dual.
+        </p>
+        </proof>
+
+        <!-- Original: Theorem 16 -->
+        <theorem xml:id="ch5-theorem-16">
+            <statement>
+                <p>
+                    If <m>p</m> is the polar of a point <m>P</m> with respect to a conic, <m>P</m> is the pole of <m>p</m> with respect to the same conic.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- page 122 (PDF 136) -->
+        <p>
+            If <m>P</m> is not on the conic, this follows at once by comparing <xref ref="ch5-theorem-13" text="custom">Theorem 13</xref> with <xref ref="ch5-theorem-13prime" text="custom">Theorem 13<prime/></xref>.
+            If <m>P</m> is on the conic, it follows immediately from the definition.
+        </p>
+
+        <!-- Original: Theorem 17 -->
+        <theorem xml:id="ch5-theorem-17">
+            <statement>
+                <p>
+                    If the polar of a point <m>P</m> passes through a point <m>Q</m>, the polar of <m>Q</m> passes through <m>P</m>.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    If <m>P</m> or <m>Q</m> is on the conic, the theorem is equivalent to <xref ref="ch5-theorem-15" text="custom">Theorem 15</xref>.
+                    If neither <m>P</m> nor <m>Q</m> is on the conic, let <m>PP_1</m> be a line meeting the conic in two points, <m>P_1</m>, <m>P_2</m>.
+                    If one of the lines <m>P_1Q</m>, <m>P_2Q</m> is a tangent to the conic, the other is also a tangent (<xref ref="ch5-theorem-13" text="custom">Theorem 13</xref>); the line <m>P_1P_2 = P_1P</m> is then the polar of <m>Q</m>, which proves the theorem under this hypothesis.
+                    If, on the other hand, the lines <m>P_1Q</m>, <m>P_2Q</m> meet the conic again in the points <m>P_3</m>, <m>P_4</m> respectively (<xref ref="ch5-figure-59"/>), the point <m>(P_1P_2)(P_3P_4)</m> is on the polar of <m>Q</m> (<xref ref="ch5-theorem-14" text="custom">Theorem 14</xref>).
+                    By Theorems <xref ref="ch5-theorem-13" text="custom">13</xref> and <xref ref="ch5-theorem-14" text="custom">14</xref> the polar of <m>(P_1P_2)(P_3P_4)</m> contains the intersection of the tangents at <m>P_1</m>, <m>P_2</m> and the point <m>Q</m>.
+                    By hypothesis, however, and <xref ref="ch5-theorem-13" text="custom">Theorem 13</xref>, the polar of <m>P</m> contains these points also.
+                    Hence we have <m>(P_1P_2)(P_3P_4) = P</m>, which proves the theorem.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 59 (set on page 122, PDF 136, inside the proof of Theorem 17) -->
+        <figure xml:id="ch5-figure-59">
+            <caption/>
+            <image source="ch5-figure-59" width="85%">
+                <description>
+                    <p>
+                        An oval conic carries the solid points P sub 1 and P sub 4 at the top, P sub 3 at the right and P sub 2 at the lower left.
+                        The open point P above the conic lies on the lines P sub 2 P sub 1 and P sub 3 P sub 4.
+                        The lines P sub 1 P sub 3 and P sub 2 P sub 4 cross at the open point Q inside the conic, and a long line through Q crosses the whole conic.
+                        The printed label Fig. 59 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Corollary 1 (of Theorem 17) -->
+        <corollary xml:id="ch5-corollary-17-1">
+            <statement>
+                <p>
+                    If two vertices of a triangle are the poles of their opposite sides with respect to a conic, the third vertex is the pole of its opposite side.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: unnumbered Definition, page 122 (PDF 136) -->
+        <definition xml:id="ch5-definition-conjugate">
+            <statement>
+                <p>
+                    Any point on the polar of a point <m>P</m> is said to be <em>conjugate</em> to <m>P</m> with regard to the conic; and any line on the pole
+                    <!-- page 123 (PDF 137) -->
+                    of a line <m>p</m> is said to be conjugate to <m>p</m> with regard to the conic.
+                    The figure obtained from a given figure in the plane of a conic by constructing the polar of every point and the pole of every line of the given figure with regard to the conic is called the <em>polar</em> or <em>polar reciprocal</em> of the given figure with regard to the conic.<!-- Original: footnote * --><fn>It was by considering the polar reciprocal of Pascal's theorem that Brianchon derived the theorem named after him. This method was fully developed by Poncelet and Gergonne in the early part of the last century in connection with the principle of duality.</fn>
+                    A triangle, of which each vertex is the pole of the opposite side, is said to be <em>self-polar</em> or <em>self-conjugate</em> with regard to the conic.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: Corollary 2 (of Theorem 17) -->
+        <corollary xml:id="ch5-corollary-17-2">
+            <statement>
+                <p>
+                    The diagonal triangle of a complete quadrangle whose vertices are on a conic, or of a complete quadrilateral whose sides are tangent to a conic, is self-polar with regard to the conic; and, conversely, every self-polar triangle is the diagonal triangle of a complete quadrangle whose points are on the conic, and of a complete quadrilateral whose sides are tangent to the conic.
+                    Corresponding to a given self-polar triangle, one vertex or side of such a quadrangle or quadrilateral may be chosen arbitrarily on the conic.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            <xref ref="ch5-theorem-17" text="custom">Theorem 17</xref> may also be stated as follows: If <m>P</m> is a variable point on a line <m>q</m>, its polar <m>p</m> is a variable line through the pole <m>Q</m> of <m>q</m>.
+            In the special case where <m>q</m> is a tangent to the conic, we have already seen (<xref ref="ch5-theorem-12" text="custom">Theorem 12</xref>) that we have
+            <md>
+                [P] \barwedge [p].
+            </md>
+        </p>
+
+        <p>
+            If <m>Q</m> is not on <m>q</m>, let <m>A</m> (<xref ref="ch5-figure-60"/>) be a fixed point on the conic, <m>a</m> the tangent at <m>A</m>, <m>X</m> the point (distinct from <m>A</m>, if <m>AP</m> is not tangent) in which <m>AP</m> meets the conic, and <m>x</m> the tangent at <m>X</m>.
+            We then have, by <xref ref="ch5-theorem-12" text="custom">Theorem 12</xref>,
+            <md>
+                [P] \persp A[X] \barwedge a[x] \persp Q[(ax)].
+            </md>
+            By <xref ref="ch5-theorem-13" text="custom">Theorem 13</xref>, <m>(ax)</m> is on <m>p</m>, and hence <m>p = Q(ax)</m>.
+            Hence we have
+            <md>
+                [P] \barwedge [p].
+            </md>
+            If <m>P'</m> is the point <m>pq</m>, this gives
+            <md>
+                [P] \barwedge [P'].
+            </md>
+            But since the polar of <m>P'</m> also passes through <m>P</m>, this projectivity is an involution.
+            The result of this discussion may then be stated as follows:
+        </p>
+
+        <!-- page 124 (PDF 138) -->
+        <!-- Original: Theorem 18 -->
+        <theorem xml:id="ch5-theorem-18">
+            <statement>
+                <p>
+                    On any line not a tangent to a given conic the pairs of conjugate points are pairs of an involution.
+                    If the line meets the conic in two points, these points are the double points of the involution.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Corollary (of Theorem 18) -->
+        <corollary xml:id="ch5-corollary-18">
+            <statement>
+                <p>
+                    As a point <m>P</m> varies over a pencil of points, its polar with respect to any conic varies over a projective pencil of lines.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Fig. 60 -->
+        <figure xml:id="ch5-figure-60">
+            <caption/>
+            <image source="ch5-figure-60" width="98%">
+                <description>
+                    <p>
+                        An oval conic carries the solid points A on the left and X on the right.
+                        The tangent a at A and the tangent x at X meet in an open point above the conic; the line through that point and the open point Q, below it, is drawn.
+                        The line A X is continued to the right to the open point P, which lies on the line q; q runs up to the open point P prime at the top, which is also on the line through Q.
+                        The printed label Fig. 60 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: unnumbered Definition, page 124 (PDF 138) -->
+        <definition xml:id="ch5-definition-polar-system">
+            <statement>
+                <p>
+                    The pairing of the points and lines of a plane brought about by associating with every point its polar and with every line its pole with respect to a given conic in the plane is called a <em>polar system</em>.
+                </p>
+            </statement>
+        </definition>
+
+        <exercises xml:id="ch5-exercises-44">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch5-exercise-44-1">
+                <statement>
+                    <p>
+                        If in a polar system two points are conjugate to a third point <m>A</m>, the line joining them is the polar of <m>A</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch5-exercise-44-2">
+                <statement>
+                    <p>
+                        State the duals of the last two theorems.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch5-exercise-44-3">
+                <statement>
+                    <p>
+                        If <m>a</m> and <m>b</m> are two nonconjugate lines in a polar system, every point <m>A</m> of <m>a</m> has a conjugate point <m>B</m> on <m>b</m>.
+                        The pencils of points <m>[A]</m> and <m>[B]</m> are projective; they are perspective if and only if <m>a</m> and <m>b</m> intersect on the conic of the polar system.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch5-exercise-44-4">
+                <statement>
+                    <p>
+                        Let <m>A</m> be a point and <m>b</m> a line not the polar of <m>A</m> with respect to a given conic, but in the plane of the conic.
+                        If on any line <m>l</m> through <m>A</m> we determine that point <m>P</m> which is conjugate with the point <m>lb</m>, the locus of <m>P</m> is a conic passing through <m>A</m> and the pole <m>B</m> of <m>b</m>, unless the line <m>AB</m> is tangent to the
+                        <!-- page 125 (PDF 139) -->
+                        conic, in which case the locus of <m>P</m> is a line.
+                        If <m>AB</m> is not tangent to the conic, the locus of <m>P</m> also passes through the points in which <m>b</m> meets the given conic (if such points exist), and also through the points of contact of the tangents to the given conic through <m>A</m> (if such tangents exist).
+                        Dualize (Reye-Holgate, <pubtitle>Geometry of Position</pubtitle>, p. 106).
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 5 -->
+            <exercise xml:id="ch5-exercise-44-5">
+                <statement>
+                    <p>
+                        If the vertices of a triangle are on a given conic, any line conjugate to one side meets the other two sides in a pair of conjugate points.
+                        Conversely, a line meeting two sides of the triangle in conjugate points passes through the pole of the third side (von Staudt).
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 6 -->
+            <exercise xml:id="ch5-exercise-44-6">
+                <statement>
+                    <p>
+                        If two lines conjugate with respect to a conic meet the conic in two pairs of points, these pairs are projected from any point on the conic by a harmonic set of lines, and the tangents at these pairs of points meet any tangent in a harmonic set of points.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 7 -->
+            <exercise xml:id="ch5-exercise-44-7">
+                <statement>
+                    <p>
+                        With a given point not on a given conic as center and the polar of this point as axis, the conic is transformed into itself by a homology of period two.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 8 -->
+            <exercise xml:id="ch5-exercise-44-8">
+                <statement>
+                    <p>
+                        The Pascal line of any simple hexagon whose vertices are on a conic is the polar with respect to the conic of the Brianchon point of the simple hexagon whose sides are the tangents to the conic at the vertices of the first hexagon.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 9 -->
+            <exercise xml:id="ch5-exercise-44-9">
+                <statement>
+                    <p>
+                        If the line joining two points <m>A</m>, <m>B</m>, conjugate with respect to a conic, meets the conic in two points, these two points are harmonic with <m>A</m>, <m>B</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 10 -->
+            <exercise xml:id="ch5-exercise-44-10">
+                <statement>
+                    <p>
+                        If in a plane there are given two conics <m>C_1^2</m> and <m>C_2^2</m>, and the polars of all the points of <m>C_1^2</m> with respect to <m>C_2^2</m> are determined, these polars are the tangents of a third conic.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 11 -->
+            <exercise xml:id="ch5-exercise-44-11">
+                <statement>
+                    <p>
+                        If the tangents to a given conic meet a second conic in pairs of points, the tangents at these pairs of points meet on a third conic.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 12 -->
+            <exercise xml:id="ch5-exercise-44-12">
+                <statement>
+                    <p>
+                        Given five points of a conic (or four points and the tangent through one of them, or any one of the other conditions determining a conic), show how to construct the polar of a given point with respect to the conic.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 13 -->
+            <exercise xml:id="ch5-exercise-44-13">
+                <statement>
+                    <p>
+                        If two pairs of opposite sides of a complete quadrangle are pairs of conjugate lines with respect to a conic, the third pair of opposite sides are conjugate with respect to the conic (von Staudt).
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 14 -->
+            <exercise xml:id="ch5-exercise-44-14">
+                <statement>
+                    <p>
+                        If each of two triangles in a plane is the polar of the other with respect to a conic, they are perspective, and the axis of perspectivity is the polar of the center of perspectivity (Chasles).
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 15 -->
+            <exercise xml:id="ch5-exercise-44-15">
+                <statement>
+                    <p>
+                        Two triangles that are self-polar with respect to the same conic have their six vertices on a second conic and their six sides tangent to a third conic (Steiner).
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 16 -->
+            <exercise xml:id="ch5-exercise-44-16">
+                <statement>
+                    <p>
+                        Regarding the Desargues configuration as composed of a quadrangle and a quadrilateral mutually inscribed (cf. <xref ref="ch2-sec-18" text="custom">§ 18</xref>, Chap. II), show that the diagonal triangle of the quadrangle is perspective with the diagonal triangle of the quadrilateral.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 17 -->
+            <exercise xml:id="ch5-exercise-44-17">
+                <statement>
+                    <p>
+                        Let <m>A</m>, <m>B</m> be any two conjugate points with respect to a conic, and let the lines <m>AM</m>, <m>BM</m> joining them to an arbitrary point of the conic meet the latter again in the points <m>C</m>, <m>D</m> respectively.
+                        The lines <m>AD</m>, <m>BC</m> will then meet on the conic, and the lines <m>CD</m> and <m>AB</m> are conjugate.
+                        Dualize.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- page 126 (PDF 140) -->
+    <!-- Original: § 45 -->
+    <section xml:id="ch5-sec-45">
+        <title>Degenerate conics</title>
+
+        <p>
+            For a variety of reasons it is desirable to regard two coplanar lines or one line (thought of as two coincident lines) as degenerate cases of a point conic; and dually to regard two points or one point (thought of as two coincident points) as degenerate cases of a line conic.
+            This conception makes it possible to leave out the restriction as to the plane of section in <xref ref="ch5-theorem-1" text="custom">Theorem 1</xref>.
+            For the section of a cone of lines by a plane through the vertex of the cone consists evidently of two (distinct or coincident) lines, i.e. of a degenerate point conic; and the section of a cone of planes by a plane through the vertex of the cone is the figure formed by some or all the lines of a flat pencil, i.e. a degenerate line conic.
+        </p>
+
+        <!-- Original: EXERCISE (one unnumbered exercise), page 126 (PDF 140); the section continues after it, so it is an inline exercise, not an exercises division. -->
+        <exercise xml:id="ch5-exercise-45-a">
+            <title>Exercise</title>
+            <statement>
+                <p>
+                    Dualize in all possible ways the degenerate and nondegenerate cases of <xref ref="ch5-theorem-1" text="custom">Theorem 1</xref>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Printed in small type. -->
+        <p>
+            Historically, the first definition of a conic section was given by the ancient Greek geometers (e.g. Menæchmus, about 350 B.C.), who defined them as the plane sections of a <q>right circular cone.</q>
+            In a later chapter we will show that in the <q>geometry of reals</q> any nondegenerate point conic is projectively equivalent to a circle, and thus that for the ordinary geometry the modern projective definition given in <xref ref="ch5-sec-41" text="custom">§ 41</xref> is equivalent to the old definition.
+            We are here using one of the modern definitions because it can be applied before developing the Euclidean metric geometry.
+        </p>
+
+        <p>
+            Degenerate conics would be included in our definition (<xref ref="ch5-definition-point-conic" text="custom">p. 109</xref>), if we had not imposed the restriction on the generating projective pencils that they be nonperspective; for the locus of the point of intersection of pairs of homologous lines in two perspective flat pencils in the same plane consists of the axis of perspectivity and the line joining the centers of the pencils.
+        </p>
+
+        <p>
+            It will be seen, as we progress, that many theorems regarding nondegenerate conics apply also when the conics are degenerate.
+            For example, Pascal's theorem (<xref ref="ch5-theorem-3" text="custom">Theorem 3</xref>) becomes, for the case of a degenerate conic consisting of two distinct lines, the theorem of Pappus already proved as <xref ref="ch4-theorem-21" text="custom">Theorem 21, Chap. IV</xref> (cf. in particular the <xref ref="ch4-corollary-21" text="custom">corollary</xref>).
+            The polar of a point with regard to a degenerate conic consisting of two lines is the harmonic conjugate of the point with respect to the two lines (cf. the definition, <xref ref="ch4-exercise-31-7" text="custom">p. 84, Ex. 7</xref>).
+            Hence the polar system of a degenerate conic of two lines (and dually of two points) determines an involution at a point (on a line).
+        </p>
+
+        <!-- page 127 (PDF 141) -->
+        <exercises xml:id="ch5-exercises-45">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch5-exercise-45-1">
+                <statement>
+                    <p>
+                        State Brianchon's theorem (<xref ref="ch5-theorem-3prime" text="custom">Theorem 3<prime/></xref>) for the case of a degenerate line conic consisting of two points.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch5-exercise-45-2">
+                <statement>
+                    <p>
+                        Examine all the theorems of the preceding sections with reference to their behavior when the conic in question becomes degenerate.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 46 -->
+    <section xml:id="ch5-sec-46">
+        <title>Desargues's theorem on conics</title>
+        <!-- The reader's pencil circling of this heading and underlining of Theorem 19 on PDF 141 are not transcribed. -->
+
+        <!-- Original: Theorem 19 -->
+        <theorem xml:id="ch5-theorem-19">
+            <statement>
+                <p>
+                    If the vertices of a complete quadrangle are on a conic which meets a line in two points, the latter are a pair in the involution determined on the line by the pairs of opposite sides of the quadrangle.<!-- Original: footnote * --><fn>First given by Desargues in 1639; cf. <pubtitle>Œuvres</pubtitle>, Paris, Vol. I (1864), p. 188.</fn>
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Reverting to the proof of <xref ref="ch5-theorem-2" text="custom">Theorem 2</xref> (<xref ref="ch5-figure-51"/>), let the line meet the conic in the points <m>B_2</m>, <m>C_1</m> and let the vertices of the quadrangle be <m>A_1</m>, <m>A_2</m>, <m>B_1</m>, <m>C_2</m>.
+                    This quadrangle determines on the line an involution in which <m>S</m>, <m>A</m> and <m>T</m>, <m>U</m> are conjugate pairs.
+                    But in the proof of <xref ref="ch5-theorem-2" text="custom">Theorem 2</xref> we saw that the quadrangle <m>A_1A_2BC</m> determines <m>\mathsf{Q}(B_2ST, C_1AU)</m>.
+                    Hence the two quadrangles determine the same involution on the line, and therefore <m>B_2</m>, <m>C_1</m> are a pair of the involution determined by the quadrangle <m>A_1A_2B_1C_2</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <p>
+            Since the quadrangles <m>A_1A_2B_1C_2</m> and <m>A_1A_2BC</m> determine the same involution on the line when the latter is a tangent to the conic, we have as a special case of the above theorem:
+        </p>
+
+        <!-- Original: Corollary (of Theorem 19) -->
+        <corollary xml:id="ch5-corollary-19">
+            <statement>
+                <p>
+                    If the vertices of a complete quadrangle are on a conic, the pairs of opposite sides meet the tangent at any other point in pairs of an involution of which the point of contact of the tangent is a double point.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Printed in small type. -->
+        <p>
+            The Desargues theorem leads to a slightly different form of statement for the construction of a conic through five given points: On any line through one of the points the complete quadrangle of the other four determine an involution; the conjugate in this involution of the given point on the line is a sixth point on the conic.
+        </p>
+
+        <p>
+            As the Desargues theorem is related to the theorem of Pascal, so are certain degenerate cases of the Desargues theorem related to the degenerate cases of the theorem of Pascal (Theorems <xref ref="ch5-theorem-6" text="custom">6</xref>, <xref ref="ch5-theorem-7" text="custom">7</xref>, <xref ref="ch5-theorem-8" text="custom">8</xref>, <xref ref="ch5-theorem-9" text="custom">9</xref>).
+            Thus in <xref ref="ch5-figure-53"/> we see (by <xref ref="ch5-theorem-6" text="custom">Theorem 6</xref>) that the quadrangle <m>BCP_2P_5</m> determines on the line <m>P_3P_4</m> an involution in which the points <m>P_3</m>, <m>P_4</m> of the conic are one pair, while the points determined by <m>p_1</m>, <m>P_2P_5</m> and those
+            <!-- page 128 (PDF 142) -->
+            determined by <m>P_1P_2</m>, <m>P_1P_5</m> are two other pairs.
+            This gives the following special case of the theorem of Desargues:
+        </p>
+
+        <!-- Original: Theorem 20 -->
+        <theorem xml:id="ch5-theorem-20">
+            <statement>
+                <p>
+                    If the vertices of a triangle are on a conic, and a line <m>l</m> meets the conic in two points, the latter are a pair of the involution determined on <m>l</m> by the pair of points in which two sides of the triangle meet <m>l</m>, and the pair in which the third side and the tangent at the opposite vertex meet <m>l</m>.
+                    In case <m>l</m> is a tangent to the conic, the point of contact is a double point of this involution.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Printed in small type. -->
+        <p>
+            In terms of this theorem we may state the construction of a conic through four points and tangent to a line through one of them as follows: On any line through one of the points which is not on the tangent an involution is determined in which the tangent and the line passing through the other two points determine one pair, and the lines joining the point of contact to the other two points determine another pair.
+            The conjugate of the given point on the line in this involution is a point of the conic.
+        </p>
+
+        <p>
+            A further degenerate case is derived either from <xref ref="ch5-theorem-7" text="custom">Theorem 7</xref> or <xref ref="ch5-theorem-8" text="custom">Theorem 8</xref>.
+            In <xref ref="ch5-figure-54"/> (<xref ref="ch5-theorem-7" text="custom">Theorem 7</xref>) let <m>l</m> be the line <m>P_2P_3</m>.
+            The quadrangle <m>ABP_1P_4</m> determines on <m>l</m> an involution in which <m>P_2</m>, <m>P_3</m> are one pair, in which the tangents at <m>P_1</m>, <m>P_4</m> determine another pair, and in which the line <m>P_1P_4</m> determines a double point.
+            Hence we have
+        </p>
+
+        <!-- Original: Theorem 21 -->
+        <theorem xml:id="ch5-theorem-21">
+            <statement>
+                <p>
+                    If a line <m>l</m> meets a conic in two points and <m>P_1</m>, <m>P_4</m> are any other two points on the conic, the points in which <m>l</m> meets the conic are a pair of an involution through a double point of which passes the line <m>P_1P_4</m> and through a pair of conjugate points of which pass the tangents at <m>P_1</m>, <m>P_4</m>.
+                    If <m>l</m> is tangent to the conic, the point of contact is the second double point of this involution.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Printed in small type. -->
+        <p>
+            The construction of the conic corresponding to this theorem may be stated as follows: Given two tangents and their points of contact and one other point of the conic.
+            On any line <m>l</m> through the latter point is determined an involution of which one double point is the intersection with <m>l</m> of the line joining the two points of contact, and of which one pair is the pair of intersections with <m>l</m> of the two tangents.
+            The conjugate in this involution of the given point of the conic on <m>l</m> is a point of the conic.
+        </p>
+
+        <exercises xml:id="ch5-exercises-46">
+            <title>Exercise</title>
+            <!-- Original: EXERCISE (one unnumbered exercise), page 128 (PDF 142), at the end of the section -->
+            <exercise xml:id="ch5-exercise-46-a">
+                <statement>
+                    <p>
+                        State the duals of the theorems in this section.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 47 -->
+    <section xml:id="ch5-sec-47">
+        <title>Pencils and ranges of conics. Order of contact</title>
+
+        <p>
+            The theorems of the last section and their plane duals determine the properties of certain systems of conics which we now proceed to discuss briefly.
+        </p>
+
+        <!-- page 129 (PDF 143) -->
+        <!-- Original: two dual Definitions set side by side in two columns, page 129 (PDF 143); here one after the other. -->
+        <definition xml:id="ch5-definition-pencil-type-1">
+            <statement>
+                <p>
+                    The set of all conics through the vertices of a complete quadrangle is called a <em>pencil of conics of Type I</em> (<xref ref="ch5-figure-61"/>).
+                </p>
+            </statement>
+        </definition>
+
+        <definition xml:id="ch5-definition-range-type-1">
+            <statement>
+                <p>
+                    The set of all conics tangent to the sides of a complete quadrilateral is called a <em>range of conics of Type I</em> (<xref ref="ch5-figure-62"/>).
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            <xref ref="ch5-theorem-19" text="custom">Theorem 19</xref> and its plane dual give at once:
+        </p>
+
+        <!-- Original: Theorems 22 and 22' set side by side in two columns, page 129 (PDF 143); here one after the other. -->
+        <!-- Original: Theorem 22 -->
+        <theorem xml:id="ch5-theorem-22">
+            <statement>
+                <p>
+                    Any line (not through a vertex of the determining quadrangle) is met by the conics of a pencil of Type I in the pairs of an involution.<!-- Original: footnote * --><fn>This form of Desargues's theorem is due to Ch. Sturm, <pubtitle>Annales de Mathématiques</pubtitle>, Vol. XVII (1826), p. 180.</fn>
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Theorem 22' -->
+        <theorem xml:id="ch5-theorem-22prime">
+            <statement>
+                <p>
+                    The tangents through any point (not on a side of the determining quadrilateral) to the conics of a range of Type I are the pairs of an involution.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Figs. 61-64, set in two rows of two on page 129 (PDF 143) -->
+        <!-- Original: Fig. 61 -->
+        <figure xml:id="ch5-figure-61">
+            <caption/>
+            <image source="ch5-figure-61" width="46%">
+                <description>
+                    <p>
+                        Two conics, a wide oval and a taller one, pass through the same four solid points, the vertices of a complete quadrangle.
+                        The six sides of the quadrangle are drawn, and the three diagonal points are marked as open circles, two of them joined to the third by dashed lines.
+                        The printed label Fig. 61 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Fig. 62 -->
+        <figure xml:id="ch5-figure-62">
+            <caption/>
+            <image source="ch5-figure-62" width="50%">
+                <description>
+                    <p>
+                        Two conics, a slanting oval above and a wide oval below, are tangent to the same four lines, the sides of a complete quadrilateral.
+                        The vertices of the quadrilateral are marked as open circles, and dashed lines join opposite vertices; their crossings are also marked.
+                        The printed label Fig. 62 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Fig. 63 -->
+        <figure xml:id="ch5-figure-63">
+            <caption/>
+            <image source="ch5-figure-63" width="49%">
+                <description>
+                    <p>
+                        Two conics pass through the three solid vertices of a triangle and are both tangent, at the top vertex, to one line through it.
+                        That tangent line runs down to the right to an open point on the extended base of the triangle.
+                        The printed label Fig. 63 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Fig. 64 -->
+        <figure xml:id="ch5-figure-64">
+            <caption/>
+            <image source="ch5-figure-64" width="52%">
+                <description>
+                    <p>
+                        Two conics are inscribed in a triangle whose vertices are open circles, and both touch the base at the same solid point.
+                        A dashed line joins that point to the top vertex.
+                        The printed label Fig. 64 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: two Corollaries (of Theorems 22 and 22') set side by side in two columns, page 129 (PDF 143); here one after the other. -->
+        <!-- Original: Corollary (of Theorem 22) -->
+        <corollary xml:id="ch5-corollary-22">
+            <statement>
+                <p>
+                    Through a general<!-- Original: footnote † --><fn>The vertices of the quadrangle are regarded as exceptional points.</fn> point in the plane there is one and only one, and tangent to a general line there are two or no conics of a given pencil of Type I.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary (of Theorem 22') -->
+        <corollary xml:id="ch5-corollary-22prime">
+            <statement>
+                <p>
+                    Tangent to a general line in the plane there is one and only one, and through a general point there are two or no conics of a given range of Type I.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- page 130 (PDF 144) -->
+        <!-- Original: two dual Definitions set side by side in two columns, page 130 (PDF 144); here one after the other. -->
+        <definition xml:id="ch5-definition-pencil-type-2">
+            <statement>
+                <p>
+                    The set of all conics through the vertices of a triangle and tangent to a fixed line through one vertex is called a <em>pencil of conics of Type II</em> (<xref ref="ch5-figure-63"/>).
+                </p>
+            </statement>
+        </definition>
+
+        <definition xml:id="ch5-definition-range-type-2">
+            <statement>
+                <p>
+                    The set of all conics tangent to the sides of a triangle and passing through a fixed point on one side is called a <em>range of conics of Type II</em> (<xref ref="ch5-figure-64"/>).
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            <xref ref="ch5-theorem-20" text="custom">Theorem 20</xref> and its plane dual then give at once:
+        </p>
+
+        <!-- Original: Theorems 23 and 23' set side by side in two columns, page 130 (PDF 144); here one after the other. -->
+        <!-- Original: Theorem 23 -->
+        <theorem xml:id="ch5-theorem-23">
+            <statement>
+                <p>
+                    Any line in the plane of a pencil of conics of Type II (which does not pass through a vertex of the determining triangle) is met by the conics of the pencil in the pairs of an involution.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Theorem 23' -->
+        <theorem xml:id="ch5-theorem-23prime">
+            <statement>
+                <p>
+                    The tangents through any point in the plane of a range of conics of Type II (which is not on a side of the determining triangle) to the conics of the range are the pairs of an involution.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: two Corollaries (of Theorems 23 and 23') set side by side in two columns, page 130 (PDF 144); here one after the other. -->
+        <!-- Original: Corollary (of Theorem 23) -->
+        <corollary xml:id="ch5-corollary-23">
+            <statement>
+                <p>
+                    Through a general point in the plane there is one and only one conic of the pencil; and tangent to a general line in the plane there are two or no conics of the pencil.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary (of Theorem 23') -->
+        <corollary xml:id="ch5-corollary-23prime">
+            <statement>
+                <p>
+                    Tangent to a general line in the plane there is one and only one conic of the range; and through a general point in the plane there are two or no conics of the range.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: unnumbered Definition, page 130 (PDF 144) -->
+        <definition xml:id="ch5-definition-type-4">
+            <statement>
+                <p>
+                    The set of all conics through two given points and tangent to two given lines through these points respectively is called a <em>pencil or range of conics of Type IV</em><!-- Original: footnote * --><fn>The classification of pencils and ranges of conics into types corresponds to the classification of the corresponding plane collineations (cf. Exs. <xref ref="ch5-exercise-47-2" text="custom">2</xref>, <xref ref="ch5-exercise-47-4" text="custom">4</xref>, <xref ref="ch5-exercise-47-7" text="custom">7</xref>, below).</fn> (<xref ref="ch5-figure-65"/>).
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: Fig. 65 (set on page 130, PDF 144, to the left of the Definition and Theorem 24) -->
+        <figure xml:id="ch5-figure-65">
+            <caption/>
+            <image source="ch5-figure-65" width="47%">
+                <description>
+                    <p>
+                        Two lines meet at an open point at the top and run down to two solid points, which are joined by a horizontal line.
+                        Several conics pass through both solid points, each tangent there to the two lines.
+                        The printed label Fig. 65 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            <xref ref="ch5-theorem-21" text="custom">Theorem 21</xref> now gives at once:
+        </p>
+
+        <!-- Original: Theorem 24 -->
+        <theorem xml:id="ch5-theorem-24">
+            <statement>
+                <p>
+                    Any line in the plane of a pencil of conics of Type IV (which does not pass through either of the points common to all the conics of the pencil) is met by the conics of the pencil in the pairs of an involution.
+                    Through any point in the plane (not on either of the lines that are tangent to all the conics of the pencil) the tangents to the conics of the pencil are the pairs of an involution.
+                    The line joining the two points common to all the conics of the pencil meets
+                    <!-- page 131 (PDF 145) -->
+                    any line in a double point of the involution determined on that line.
+                    And the point of intersection of the common tangents is joined to any point by a double line of the involution determined at that point.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Corollary (of Theorem 24) -->
+        <corollary xml:id="ch5-corollary-24">
+            <statement>
+                <p>
+                    Through any general<!-- The a of "general" is damaged on the page. --> point or tangent to any general line in the plane there is one and only one conic of the pencil.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: EXERCISES 1-7, page 131 (PDF 145); the section continues after them, so they are inline exercises, not an exercises division. -->
+        <!-- Original: Exercise 1 -->
+        <exercise xml:id="ch5-exercise-47-1">
+            <statement>
+                <p>
+                    What are the degenerate conics of a pencil or range of Type <em>I</em>?
+                    The diagonal triangle of the fundamental quadrangle (quadrilateral) of the pencil (range) is the only triangle which is self-polar with respect to two conics of the pencil (range).
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 2 -->
+        <exercise xml:id="ch5-exercise-47-2">
+            <statement>
+                <p>
+                    Let <m>A^2</m> and <m>B^2</m> be any two conics of a pencil of Type <em>I</em>, and let <m>P</m> be any point in the plane of the pencil.
+                    If <m>p</m> is the polar of <m>P</m> with respect to <m>A^2</m>, and <m>P'</m> is the pole of <m>p</m> with respect to <m>B^2</m>, the correspondence thus established between <m>[P]</m> and <m>[P']</m> is a projective collineation of Type <em>I</em>, whose invariant triangle is the diagonal triangle of the fundamental quadrangle.
+                    Do all projective collineations thus determined by a pencil of conics of Type <em>I</em> form a group?
+                    Dualize.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 3 -->
+        <exercise xml:id="ch5-exercise-47-3">
+            <statement>
+                <p>
+                    What are the degenerate conics of a pencil or range of Type <em>II</em>?
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 4 -->
+        <exercise xml:id="ch5-exercise-47-4">
+            <statement>
+                <p>
+                    Let a pencil of conics of Type <em>II</em> be determined by a triangle <m>ABC</m> and a tangent <m>a</m> through <m>A</m>.
+                    Further, let <m>a'</m> be the harmonic conjugate of <m>a</m> with respect to <m>AB</m> and <m>AC</m>, and let <m>A'</m> be the intersection of <m>a</m> and <m>BC</m>.
+                    Then <m>A</m>, <m>a</m> and <m>A'</m>, <m>a'</m> are pole and polar with respect to every conic of the pencil; and no pair of conics of the pencil have the same polars with regard to any other points than <m>A</m> and <m>A'</m>.
+                    Dualize, and show that all the collineations determined as in <xref ref="ch5-exercise-47-2" text="custom">Ex. 2</xref> are in this case of Type <em>II</em>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 5 -->
+        <exercise xml:id="ch5-exercise-47-5">
+            <statement>
+                <p>
+                    What are the degenerate conics of a pencil or range of Type <em>IV</em>?
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 6 -->
+        <exercise xml:id="ch5-exercise-47-6">
+            <statement>
+                <p>
+                    Show that any point on the line joining the two points common to all the conics of a pencil of Type <em>IV</em> has the same polar with respect to all the conics of the pencil, and that these all pass through the point of intersection of the two common tangents.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 7 -->
+        <exercise xml:id="ch5-exercise-47-7">
+            <statement>
+                <p>
+                    Show that the collineations determined by a pencil of Type <em>IV</em> by the method of <xref ref="ch5-exercise-47-2" text="custom">Ex. 2</xref> are all homologies (i.e. of Type <em>IV</em><!-- The V of this IV is worn on the page (PDF 145). -->).
+                </p>
+            </statement>
+        </exercise>
+
+        <p>
+            The<!-- Original: footnote * printed before the first word of the paragraph --><fn>The remainder of this section may be omitted on a first reading.</fn> pencils and ranges of conics thus far considered have in common the properties (1) that the pencil (range) is completely defined as soon as two conics of the pencil (range) are given; (2) the conics of the pencil (range) determine an involution on any line (point) in the plane (with the exception of the lines (points) on the determining points (lines) of the pencil (range)).
+            Three other systems of conics may be defined which likewise have these properties.
+            These new systems
+            <!-- page 132 (PDF 146) -->
+            may be regarded as degenerate cases of the pencils and ranges already defined.
+            Their existence is established by the theorems given below, which, together with their corollaries, may be regarded as degenerate cases of the theorem of Desargues.
+            We shall need the following
+        </p>
+
+        <!-- Original: Lemma (unnumbered) -->
+        <lemma xml:id="ch5-lemma-collineation-conic">
+            <statement>
+                <p>
+                    Any conic is transformed by a projective collineation in the plane of the conic into a conic such that the tangents at homologous points are homologous.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    This follows almost directly from the definition of a conic.
+                    Two projective flat pencils are transformed by a projective collineation into two projective flat pencils.
+                    The intersections of pairs of homologous lines of one pencil are therefore transformed into the intersections of the corresponding pairs of homologous lines of the transformed pencils.
+                    If any line meets the first conic in a point <m>P</m>, the transformed line will meet the transformed conic in the point homologous with <m>P</m>.
+                    Therefore a tangent at a point of the first conic must be transformed into the tangent at the corresponding point of the second conic.
+                </p>
+            </proof>
+        </lemma>
+
+        <!-- Original: Theorem 25 -->
+        <theorem xml:id="ch5-theorem-25">
+            <statement>
+                <p>
+                    If a line <m>p_0</m> is a tangent to a conic <m>A^2</m> at a point <m>P_0</m>, and <m>Q</m> is any point of <m>A^2</m>, then through any point on the plane of <m>A^2</m> but not on <m>A^2</m> or <m>p_0</m>, there is one and only one conic <m>B^2</m> through <m>P_0</m> and <m>Q</m>, tangent to <m>p_0</m>, and such that there is no point of <m>p_0</m>, except <m>P_0</m>, having the same polar with regard to both <m>A^2</m> and <m>B^2</m>.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    If <m>P'</m> is any point of the plane not on <m>p_0</m> or <m>A^2</m>, let <m>P</m> be the second point in which <m>P_0P'</m> meets <m>A^2</m> (<xref ref="ch5-figure-66"/>).
+                    There is one and only one elation with center <m>P_0</m> and axis <m>P_0Q</m> changing <m>P</m> into <m>P'</m> (<xref ref="ch3-theorem-9" text="custom">Theorem 9, Chap. III</xref>).
+                    This elation (by the lemma above) changes <m>A^2</m> into another conic <m>B^2</m> through the points <m>P_0</m> and <m>Q</m> and tangent to <m>p_0</m>.
+                    The lines through <m>P_0</m> are unchanged by the elation, whereas their poles (on <m>p_0</m>) are subjected to a parabolic projectivity.
+                    Hence no point on <m>p_0</m> (distinct from <m>P_0</m>) has the same polar with regard to <m>A^2</m> as with regard to <m>B^2</m>.
+                    Since <m>A^2</m> is transformed into <m>B^2</m> by an elation, the two conics can have no other points in common than <m>P_0</m> and <m>Q</m>.
+                </p>
+                <!-- page 133 (PDF 147) -->
+                <p>
+                    That there is only one conic <m>B^2</m> through <m>P'</m> satisfying the conditions of the theorem is to be seen as follows: Let <m>QP</m> meet <m>p_0</m> in <m>S</m>, and <m>QP'</m> meet <m>p_0</m> in <m>S'</m> (<xref ref="ch5-figure-66"/>).
+                    The point <m>S</m> has the same polar with regard to <m>A^2</m> as <m>S'</m> with regard to any conic <m>B^2</m>, since this polar must be the harmonic conjugate of <m>p_0</m> with regard to <m>P_0Q</m> and <m>P_0P</m>.
+                    Let <m>p</m> be the tangent to <m>A^2</m> at <m>P</m> and <m>p'</m> be the tangent to <m>B^2</m> at <m>P'</m>, and let <m>p</m> and <m>p'</m> meet <m>p_0</m> in <m>T</m> and <m>T'</m> respectively.
+                    The points <m>T</m> and <m>T'</m> have the same polar, namely <m>P_0P</m>, with regard to <m>A^2</m> and any conic <m>B^2</m>.
+                    By the conditions of the theorem the projectivity
+                    <md>
+                        P_0ST \barwedge P_0S'T'
+                    </md>
+                    must be parabolic.
+                    Hence, by <xref ref="ch4-corollary-23" text="custom">Theorem 23, Cor., Chap. IV</xref>,
+                    <md>
+                        \mathsf{Q}(P_0ST, P_0T'S').
+                    </md>
+                    Hence <m>p</m> and <m>p'</m> must meet on <m>P_0Q</m> in a point <m>R</m> so as to form the quadrangle <m>RQPP'</m>.
+                    This determines the elements <m>P_0</m>, <m>Q</m>, <m>P'</m>, <m>p_0</m>, <m>p'</m> of <m>B^2</m>, and hence there is only one possible conic <m>B^2</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 66 (set on page 132, PDF 146, to the left of the end of the statement of Theorem 25) -->
+        <figure xml:id="ch5-figure-66">
+            <caption/>
+            <image source="ch5-figure-66" width="68%">
+                <description>
+                    <p>
+                        A horizontal line p sub 0 carries the solid point P sub 0 at its left end and the open points T, S, T prime and S prime.
+                        Two lines rise from P sub 0: the upper one through the solid point Q to the open point R, the lower one through the solid points P and P prime.
+                        The line Q P runs down to S, and the line Q P prime down to S prime.
+                        The line p through P and R meets p sub 0 at T, and the line p prime through P prime and R meets it at T prime.
+                        The printed label Fig. 66 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Fig. 67 (set on page 133, PDF 147, inside the proof of Theorem 25) -->
+        <figure xml:id="ch5-figure-67">
+            <caption/>
+            <image source="ch5-figure-67" width="100%">
+                <description>
+                    <p>
+                        Two conics, A squared and B squared, touch the horizontal line p sub 0 at the solid point P sub 0; A squared also passes through the solid point Q above.
+                        A line l crosses the figure from upper left to lower right, meeting A squared in N and N sub 1, B squared in L and L sub 1, the line P sub 0 Q in the open point M, and p sub 0 in the open point M sub 1.
+                        The points K and K sub 1 on A squared lie on the lines P sub 0 L and P sub 0 L sub 1 and are collinear with M.
+                        The open point R on p sub 0 is joined by a dashed line to the open point S at the upper left; lines also run from S through N and K.
+                        The printed label Fig. 67 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Corollary 1 (of Theorem 25) -->
+        <corollary xml:id="ch5-corollary-25-1">
+            <statement>
+                <p>
+                    The conics <m>A^2</m> and <m>B^2</m> can have no other points in common than <m>P_0</m> and <m>Q</m>.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 2 (of Theorem 25) -->
+        <corollary xml:id="ch5-corollary-25-2">
+            <statement>
+                <p>
+                    Any line <m>l</m> not on <m>P_0</m> or <m>Q</m> which meets <m>A^2</m> and <m>B^2</m> meets them in pairs of an involution in which the points of intersection of <m>l</m> with <m>P_0Q</m> and <m>p_0</m> are conjugate.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let <m>l</m> meet <m>A^2</m> in <m>N</m> and <m>N_1</m>, <m>B^2</m> in <m>L</m> and <m>L_1</m>, <m>P_0Q</m> in <m>M</m>, and <m>p_0</m> in <m>M_1</m> (<xref ref="ch5-figure-67"/>).
+                    Let <m>K</m> and <m>K_1</m> be the points of <m>A^2</m> which are transformed by the elation into <m>L</m> and <m>L_1</m> respectively.
+                    By the definition of an elation <m>K</m> and <m>K_1</m> are collinear with <m>M</m>, while <m>K</m> is on the line <m>LP_0</m> and <m>K_1</m> on <m>L_1P_0</m>.
+                    Let <m>KN_1</m> meet <m>p_0</m> in <m>R</m>, and <m>NP_0</m> meet <m>KK_1</m> in <m>S</m>.
+                    <!-- page 134 (PDF 148) -->
+                    Then, since <m>N</m>, <m>K</m>, <m>N_1</m>, <m>K_1</m> are on the conic to which <m>p_0</m> is tangent at <m>P_0</m>, we have, by <xref ref="ch5-theorem-6" text="custom">Theorem 6</xref>, applied to the degenerate hexagon <m>P_0P_0K_1KN_1N</m>, that <m>S</m>, <m>L_1</m>, and <m>R</m> are collinear.
+                    Hence the complete quadrilateral <m>SR</m>, <m>KN_1</m>, <m>KK_1</m>, <m>l</m> has pairs of opposite vertices on <m>P_0M</m> and <m>P_0M_1</m>, <m>P_0N</m> and <m>P_0N_1</m>, <m>P_0L</m> and <m>P_0L_1</m>.
+                    Hence <m>Q(MNL, M_1N_1L_1)</m>.<!-- As printed: an italic serif Q here, where the quadrangular set is elsewhere a sans-serif Q (PDF 148). --><!-- Original: footnote * --><fn>This argument has implicitly proved that three pairs of points of a conic, as <m>KK_1</m>, <m>NN_1</m>, <m>P_0Q</m>, such that the lines joining them meet in a point <m>M</m>, are projected from any point of the conic by a quadrangular set of lines (Theorem 16, Chap. VIII<!-- XREF: ch8, Theorem 16 -->).</fn>
+                </p>
+            </proof>
+        </corollary>
+
+        <!-- Original: two dual Definitions set side by side in two columns, page 134 (PDF 148); here one after the other. -->
+        <definition xml:id="ch5-definition-pencil-type-3">
+            <statement>
+                <p>
+                    The set of all conics through a point <m>Q</m> and tangent to a line <m>p_0</m> at a point <m>P_0</m>, and such that no point of <m>p_0</m> except <m>P_0</m> has the same polar with regard to two conics of the set, is called a <em>pencil of conics of Type III</em> (<xref ref="ch5-figure-68"/>).
+                </p>
+            </statement>
+        </definition>
+
+        <definition xml:id="ch5-definition-range-type-3">
+            <statement>
+                <p>
+                    The set of all conics tangent to a line <m>q</m> and tangent to a line <m>p_0</m> at a point <m>P_0</m>, and such that no line on <m>P</m><!-- As printed: P with no subscript, where the sense calls for P_0; confirmed on a zoom of PDF 148. --> except <m>p_0</m> has the same pole with regard to two conics of the set, is called a <em>range of conics of Type III</em> (<xref ref="ch5-figure-69"/>).
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: Fig. 68 -->
+        <figure xml:id="ch5-figure-68">
+            <caption/>
+            <image source="ch5-figure-68" width="43%">
+                <description>
+                    <p>
+                        Two conics pass through a solid point at the upper left and touch a slanting line, and each other, at a second solid point below.
+                        The printed label Fig. 68 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Fig. 69 -->
+        <figure xml:id="ch5-figure-69">
+            <caption/>
+            <image source="ch5-figure-69" width="59%">
+                <description>
+                    <p>
+                        Two overlapping conics are both tangent to a line across the top, and both touch a lower slanting line, and each other, at the same solid point.
+                        The printed label Fig. 69 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Two conics of such a pencil (range) are said to have <em>contact of the second order</em>, or to <em>osculate</em>, at <m>P_0</m>.
+        </p>
+
+        <p>
+            <xref ref="ch5-corollary-25-2" text="custom">Corollary 2 of Theorem 25</xref> now gives at once:
+        </p>
+
+        <!-- Original: Theorems 26 and 26' set side by side in two columns, page 134 (PDF 148); here one after the other. -->
+        <!-- Original: Theorem 26 -->
+        <theorem xml:id="ch5-theorem-26">
+            <statement>
+                <p>
+                    Any line in the plane of a pencil of conics of Type III, which is not on either of the common points of the pencil, is met by the conics of the pencil in the pairs of an involution.
+                    Through any point in the plane except the common points there is one and only one conic of the pencil; and tangent to any line not through either of the common points there are two or no conics of the pencil.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Theorem 26' -->
+        <theorem xml:id="ch5-theorem-26prime">
+            <statement>
+                <p>
+                    Through any point in the plane of a range of conics of Type III, which is not on either of the common tangents of the range, the tangents to the conics of the pencil are the pairs of an involution.
+                    Tangent to any line in the plane except the common tangents there is one and only one conic of the range; and through any point not on either of the common tangents there are two or no conics of the range.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- page 135 (PDF 149) -->
+        <!-- Original: two paragraphs set side by side in two columns, page 135 (PDF 149) -->
+        <sidebyside widths="48% 48%" margins="0%">
+            <p>
+                The pencil is determined by the two common points, the common tangent, and one conic of the pencil.
+            </p>
+            <p>
+                The range is determined by the two common tangents, the common point, and one conic of the range.
+            </p>
+        </sidebyside>
+
+        <!-- Original: EXERCISES 1-2, page 135 (PDF 149); the section continues after them, so they are inline exercises, not an exercises division. -->
+        <!-- Original: Exercise 1 -->
+        <exercise xml:id="ch5-exercise-47b-1">
+            <statement>
+                <p>
+                    What are the degenerate conics of this pencil and range?
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 2 -->
+        <exercise xml:id="ch5-exercise-47b-2">
+            <statement>
+                <p>
+                    Show that the collineation obtained by making correspond to any point <m>P</m> the point <m>P'</m> which has the same polar <m>p</m> with regard to one given conic of the pencil (range) that <m>P</m> has with regard to another given conic of the pencil (range) is of Type <em>III</em>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Theorem 27 -->
+        <theorem xml:id="ch5-theorem-27">
+            <statement>
+                <p>
+                    If a line <m>p_0</m> is tangent to a conic <m>A^2</m> at a point <m>P_0</m>, there is one and only one conic tangent to <m>p_0</m> at <m>P_0</m> and passing through any other point <m>P'</m> of the plane of <m>A^2</m> not on <m>p_0</m> or <m>A^2</m> which determines for every point of <m>p_0</m> the same polar line as does <m>A^2</m>.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let <m>P</m> be the second point in which <m>P_0P'</m> meets <m>A^2</m> (<xref ref="ch5-figure-70"/>).
+                    There is one and only one elation of which <m>P_0</m> is center and <m>p_0</m> axis, changing <m>P</m> to <m>P'</m>.
+                    This elation changes <m>A^2</m> into a conic <m>B^2</m> through <m>P'</m>, and is such that if <m>q</m> is any tangent to <m>A^2</m> at a point <m>Q</m>, then <m>q</m> is transformed to a tangent <m>q'</m> of <m>B^2</m> passing through <m>qp_0</m>, and <m>Q</m> is transformed into the point of contact <m>Q'</m> of <m>q'</m>, collinear with <m>Q</m> and <m>P_0</m>.
+                    Hence there is one conic of the required type through <m>P'</m>.
+                </p>
+                <p>
+                    That there is only one is evident, because if <m>l</m> is any line through <m>P'</m>, any conic <m>B^2</m> must pass through the fourth harmonic of <m>P'</m> with regard to <m>lp_0</m> and the polar of <m>lp_0</m> as to <m>A^2</m> (<xref ref="ch5-theorem-13" text="custom">Theorem 13</xref>).
+                    By considering two lines <m>l</m> we thus determine enough points to fix <m>B^2</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 70 (set on page 135, PDF 149, inside the proof of Theorem 27) -->
+        <figure xml:id="ch5-figure-70">
+            <caption/>
+            <image source="ch5-figure-70" width="99%">
+                <description>
+                    <p>
+                        Two conics, A squared and the larger B squared, touch the horizontal line p sub 0 at the solid point P sub 0.
+                        The line from P sub 0 through the solid point P on A squared reaches the solid point P prime on B squared, and the line from P sub 0 through Q on A squared reaches Q prime on B squared.
+                        The tangents q at Q and q prime at Q prime meet p sub 0 at the same open point on the left; the tangents p at P and p prime at P prime meet it at the same open point on the right.
+                        A line l through P prime meets p sub 0 in a third open point.
+                        The printed label Fig. 70 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Corollary 1 (of Theorem 27) -->
+        <corollary xml:id="ch5-corollary-27-1">
+            <statement>
+                <p>
+                    By duality there is one and only one conic <m>B^2</m> tangent to any line not passing through <m>P_0</m>.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- page 136 (PDF 150) -->
+        <!-- Original: Corollary 2 (of Theorem 27) -->
+        <corollary xml:id="ch5-corollary-27-2">
+            <statement>
+                <p>
+                    Any line <m>l</m> not on <m>P_0</m> which meets <m>A^2</m> and <m>B^2</m> meets them in pairs of an involution one double point of which is <m>lp_0</m>, and the other the point of <m>l</m> conjugate to <m>lp_0</m> with respect to <m>A^2</m>.
+                    A dual statement holds for any point <m>L</m> not on <m>p_0</m>.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 3 (of Theorem 27) -->
+        <corollary xml:id="ch5-corollary-27-3">
+            <statement>
+                <p>
+                    The conics <m>A^2</m> and <m>B^2</m> can have no other point in common than <m>P_0</m> and no other tangent in common than <m>p_0</m>.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    If they had one other point <m>P</m> in common, they would have in common the conjugate of <m>P</m> in the involution determined on any line through <m>P</m> according to <xref ref="ch5-corollary-27-2" text="custom">Corollary 2</xref>.
+                </p>
+            </proof>
+        </corollary>
+
+        <!-- Original: unnumbered Definition, page 136 (PDF 150) -->
+        <definition xml:id="ch5-definition-type-5">
+            <statement>
+                <p>
+                    The set of all conics tangent to a given line <m>p_0</m> at a given point <m>P_0</m>, and such that each point on <m>p_0</m> has the same polar with regard to all conics of the set, is called a <em>pencil</em> or <em>range of conics of Type V</em>.
+                    Two conics of such a pencil are said to have <em>contact of the third order</em>, or to <em>hyperosculate</em> at <m>P_0</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            <xref ref="ch5-theorem-27" text="custom">Theorem 27</xref> and its first two corollaries now give at once:
+        </p>
+
+        <!-- Original: Theorem 28 -->
+        <theorem xml:id="ch5-theorem-28">
+            <statement>
+                <p>
+                    Any line <m>l</m> not on the common point of a pencil of Type V is met by the conics of the pencil in pairs of an involution one double point of which is the intersection of <m>l</m> with the common tangent.
+                    Through any point <m>L</m> not on the common tangent the pairs of tangents to the conics of the pencil form an involution one double line of which is the line joining <m>L</m> to the common point.
+                    There is one conic of the set through each point of the plane not on the common tangent, and one conic tangent to each line not on the common point.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The pencil or range is determined by the common point, the common tangent, and one conic of the set.
+        </p>
+
+        <exercises xml:id="ch5-exercises-47">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch5-exercise-47c-1">
+                <statement>
+                    <p>
+                        What are the degenerate conics of a pencil of Type <em>V</em>?
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch5-exercise-47c-2">
+                <statement>
+                    <p>
+                        Show that the collineation obtained by making correspond to any point <m>P</m> the point <m>Q</m> which has the same pole <m>p</m> with regard to one conic of a pencil of Type <em>V</em> that <m>P</m> has with regard to another conic of the pencil is an elation.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch5-exercise-47c-3">
+                <statement>
+                    <p>
+                        The lines polar to a point <m>A</m> with regard to all the conics of a pencil of any of the five types pass through a point <m>A'</m>.
+                        The points <m>A</m> and <m>A'</m> are double points of the involution determined by the pencil on the line <m>AA'</m>.
+                        Construct <m>A'</m>.
+                        Dualize.
+                        Derive a theorem on the complete quadrangle as a special case of this one.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch5-exercise-47c-4">
+                <statement>
+                    <p>
+                        Construct the polar line of a point <m>A</m> with regard to a conic <m>C^2</m> being given four points of <m>C^2</m> and a conjugate of <m>A</m> with regard to <m>C^2</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- page 137 (PDF 151) -->
+            <!-- Original: Exercise 5 -->
+            <exercise xml:id="ch5-exercise-47c-5">
+                <statement>
+                    <p>
+                        Given an involution <m>\mathrm{I}</m> on a line <m>l</m>, a pair of points <m>A</m> and <m>A'</m> on <m>l</m> not conjugate in <m>\mathrm{I}</m>, and any other point <m>B</m> on <m>l</m>, construct a point <m>B'</m> such that <m>A</m> and <m>A'</m> and <m>B</m> and <m>B'</m> are pairs of an involution <m>\mathrm{I}'</m> whose double points are a pair in <m>\mathrm{I}</m>.
+                        The involution <m>\mathrm{I}'</m> may also be described as one which is commutative with <m>\mathrm{I}</m>, or such that the product of <m>\mathrm{I}</m> and <m>\mathrm{I}'</m> is an involution.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 6 -->
+            <exercise xml:id="ch5-exercise-47c-6">
+                <statement>
+                    <p>
+                        There is one and only one conic through three points and having a given point <m>P</m> and line <m>p</m> as pole and polar.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 7 -->
+            <exercise xml:id="ch5-exercise-47c-7">
+                <statement>
+                    <p>
+                        The conics through three points and having a given pair of points as conjugate points form a pencil of conics.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: MISCELLANEOUS EXERCISES, pages 137-140 (PDF 151-154), printed at the end of § 47 under their own heading -->
+    <exercises xml:id="ch5-exercises-miscellaneous">
+        <title>Miscellaneous exercises</title>
+
+        <!-- Original: Exercise 1 -->
+        <exercise xml:id="ch5-exercise-misc-1">
+            <statement>
+                <p>
+                    If <m>O</m> and <m>o</m> are pole and polar with regard to a conic, and <m>A</m> and <m>B</m> are two points of the conic collinear with <m>O</m>, then the conic is generated by the two pencils <m>A[P]</m> and <m>B[P']</m> where <m>P</m> and <m>P'</m> are paired in the involution on <m>o</m> of conjugates with regard to the conic.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 2 -->
+        <exercise xml:id="ch5-exercise-misc-2">
+            <statement>
+                <p>
+                    Given a complete plane five-point <m>ABCDE</m>.
+                    The locus of all points <m>X</m> such that
+                    <md>
+                        X(BCDE) \barwedge A(BCDE)
+                    </md>
+                    is a conic.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 3 -->
+        <exercise xml:id="ch5-exercise-misc-3">
+            <statement>
+                <p>
+                    Given two projective nonperspective pencils, <m>[p]</m> and <m>[q]</m>.
+                    Every line <m>l</m> upon which the projectivity <m>l[p] \barwedge l[q]</m> is involutoric passes through a fixed point <m>O</m>.
+                    The point <m>O</m> is the pole of the line joining the centers of the pencils with respect to the conic generated by them.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 4 -->
+        <exercise xml:id="ch5-exercise-misc-4">
+            <statement>
+                <p>
+                    If two complete quadrangles have the same diagonal points, their eight vertices lie on a conic (Cremona, <pubtitle>Projective Geometry</pubtitle> (Oxford, 1885), Chap. XX).
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 5 -->
+        <exercise xml:id="ch5-exercise-misc-5">
+            <statement>
+                <p>
+                    If two conics intersect in four points, the eight tangents to them at these points are on the same line conic.
+                    Dualize and extend to the cases where the conics are in pencils of Types <em>II</em><ndash/><em>V</em>.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 6 -->
+        <exercise xml:id="ch5-exercise-misc-6">
+            <statement>
+                <p>
+                    All conics with respect to which a given triangle is self-conjugate, and which pass through a fixed point, also pass through three other fixed points.
+                    Dualize.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 7 -->
+        <exercise xml:id="ch5-exercise-misc-7">
+            <statement>
+                <p>
+                    Construct a conic through two given points and with a given self-conjugate triangle.
+                    Dualize.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 8 -->
+        <exercise xml:id="ch5-exercise-misc-8">
+            <statement>
+                <p>
+                    If the sides of a triangle are tangent to a conic, the lines joining two of its vertices to any point conjugate with regard to the conic to the third vertex are conjugate with regard to the conic.
+                    Dualize.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 9 -->
+        <exercise xml:id="ch5-exercise-misc-9">
+            <statement>
+                <p>
+                    If two points <m>P</m> and <m>Q</m> on a conic are joined to two conjugate points <m>P'</m>, <m>Q'</m> on a line conjugate to <m>PQ</m>, then <m>PP'</m> and <m>QQ'</m> meet on the conic.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 10 -->
+        <exercise xml:id="ch5-exercise-misc-10">
+            <statement>
+                <p>
+                    If a simple quadrilateral is circumscribed to a conic, and if <m>l</m> is any transversal through the intersection of its diagonals, <m>l</m> will meet the conic and the pairs of opposite sides in conjugate pairs of an involution.
+                    Dualize.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 11 -->
+        <exercise xml:id="ch5-exercise-misc-11">
+            <statement>
+                <p>
+                    Given a conic and three fixed collinear points <m>A</m>, <m>B</m>, <m>C</m>.
+                    There is a fourth point <m>D</m> on the line <m>AB</m> such that if three sides of a simple quadrangle inscribed in the conic pass through <m>A</m>, <m>B</m>, and <m>C</m> respectively, the fourth passes through <m>D</m> (Cremona, Chap. XVII).
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 138 (PDF 152) -->
+        <!-- Original: Exercise 12 -->
+        <exercise xml:id="ch5-exercise-misc-12">
+            <statement>
+                <p>
+                    If a variable simple <m>n</m>-line (<m>n</m> even) is inscribed in a conic in such a way that <m>n - 1</m> of its sides pass through <m>n - 1</m> fixed collinear points, then the other side passes through another fixed point of the same line.
+                    Dualize this theorem.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 13 -->
+        <exercise xml:id="ch5-exercise-misc-13">
+            <statement>
+                <p>
+                    If two conics intersect in two points <m>A</m>, <m>B</m> (or are tangent at a point <m>A</m>) and two lines through <m>A</m> and <m>B</m> respectively (or through the point of contact <m>A</m>) meet the conics again in <m>O</m>, <m>O'</m> and <m>L</m>, <m>L'</m>, then the lines <m>OL</m> and <m>O'L'</m> meet on the line joining the remaining points of intersection (if existent) of the two conics.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 14 -->
+        <exercise xml:id="ch5-exercise-misc-14">
+            <statement>
+                <p>
+                    If a conic <m>C^2</m> passes through the vertices of a triangle which is self-polar with respect to another conic <m>K^2</m>, there is a triangle inscribed in <m>C^2</m> and self-polar with regard to <m>K^2</m>, and having one vertex at any point of <m>C^2</m>.
+                    The lines which cut <m>C^2</m> and <m>K^2</m> in two pairs of points which are harmonically conjugate to one another constitute a line conic <m>C_2^2</m>, which is the polar reciprocal of <m>C^2</m> with regard to <m>K^2</m> (Cremona, Chap. XXII).
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 15 -->
+        <exercise xml:id="ch5-exercise-misc-15">
+            <statement>
+                <p>
+                    If a variable triangle is such that two of its sides pass respectively through two fixed points <m>O'</m> and <m>O</m> lying on a given conic, and the vertices opposite them lie respectively on two fixed lines <m>u</m> and <m>u'</m>, while the third vertex lies always on the given conic, then the third side touches a fixed conic, which touches the lines <m>u</m> and <m>u'</m>.
+                    Dualize (Cremona, Chap. XXII).
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 16 -->
+        <exercise xml:id="ch5-exercise-misc-16">
+            <statement>
+                <p>
+                    If <m>P</m> is a variable point on a conic containing <m>A</m>, <m>B</m>, <m>C</m>, and <m>l</m> is a variable line through <m>P</m> such that all throws <m>\mathsf{T}(PA, PB; PC, l)</m> are projective, then all lines <m>l</m> meet in a point of the conic (Schröter, <pubtitle>Journal für die reine und angewandte Mathematik</pubtitle>, Vol. LXII, p. 222).
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 17 -->
+        <exercise xml:id="ch5-exercise-misc-17">
+            <statement>
+                <p>
+                    Given a fixed conic and a fixed line, and three fixed points <m>A</m>, <m>B</m>, <m>C</m> on the conic, let <m>P</m> be a variable point on the conic and let <m>PA</m>, <m>PB</m>, <m>PC</m> meet the fixed line in <m>A'</m>, <m>B'</m>, <m>C'</m>.
+                    If <m>O</m> is a fixed point of the plane and <m>(OA', PB') = K</m> and <m>(KC') = l</m>, then <m>K</m> describes a conic and <m>l</m> a pencil of lines whose center is on the conic described by <m>K</m> (Schröter, loc. cit.).
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 18 -->
+        <exercise xml:id="ch5-exercise-misc-18">
+            <statement>
+                <p>
+                    Two triangles <m>ABC</m> and <m>PQR</m> are perspective in four ways.
+                    Show that if <m>ABC</m> and the point <m>P</m> are fixed and <m>Q</m>, <m>R</m> are variable, the locus of each of the latter points is a conic (cf. <xref ref="ch4-exercise-39-8" text="custom">Ex. 8, p. 105</xref>, and Schröter, <pubtitle>Mathematische Annalen</pubtitle>, Vol. II (1870), p. 553).
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 19 -->
+        <exercise xml:id="ch5-exercise-misc-19">
+            <statement>
+                <p>
+                    Given six points on a conic.
+                    By taking these in all possible orders 60 different simple hexagons inscribed in the conic are obtained.
+                    Each of these simple hexagons gives rise to a Pascal line.
+                    The figure thus associated with any six points of a conic is called the <em>hexagrammum mysticum</em>.<!-- Original: footnote * --><fn>On the Pascal hexagram cf. Steiner-Schröter, <pubtitle>Vorlesungen über Synthetische Geometrie</pubtitle>, Vol. II, § 28; Salmon, <pubtitle>Conic Sections</pubtitle> in the Notes; Christine Ladd, <pubtitle>American Journal of Mathematics</pubtitle>, Vol. II (1879), p. 1.</fn>
+                    Prove the following properties of the hexagrammum mysticum:
+                    <ol marker="i.">
+                        <li>
+                            <p>
+                                The Pascal lines of the three hexagons <m>P_1P_2P_3P_4P_5P_6</m>, <m>P_1P_4P_3P_6P_5P_2</m>, and <m>P_1P_6P_3P_2P_5P_4</m> are concurrent.
+                                The point thus associated with such a set of three hexagons is called a <em>Steiner point</em>.
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                There are in all 20 Steiner points.
+                            </p>
+                        </li>
+                        <li>
+                            <!-- page 139 (PDF 153) -->
+                            <p>
+                                From a given simple hexagon five others are obtained by permuting in all possible ways a set of three vertices no two of which are adjacent.
+                                The Pascal lines of these six hexagons pass through two Steiner points, which are called <em>conjugate</em> Steiner points.
+                                The 20 Steiner points fall into ten pairs of conjugates.
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                The 20 Steiner points lie by fours on 15 lines called <em>Steiner lines</em>.
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                What is the symbol of the configuration composed of the 20 Steiner points and the 15 Steiner lines?
+                            </p>
+                        </li>
+                    </ol>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 20 -->
+        <exercise xml:id="ch5-exercise-misc-20">
+            <statement>
+                <p>
+                    Discuss the problem corresponding to that of <xref ref="ch5-exercise-misc-19" text="custom">Ex. 19</xref> for all the special cases of Pascal's theorem.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 21 -->
+        <exercise xml:id="ch5-exercise-misc-21">
+            <statement>
+                <p>
+                    State the duals of the last two exercises.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 22 -->
+        <exercise xml:id="ch5-exercise-misc-22">
+            <statement>
+                <p>
+                    If in a plane there are given two conics, any point <m>A</m> has a polar with respect to each of them.
+                    If these polars intersect in <m>A'</m>, the points <m>A</m>, <m>A'</m> are conjugate with respect to both conics.
+                    The polars of <m>A'</m> likewise meet in <m>A</m>.
+                    In this way every point in the plane is paired with a unique other point.
+                    By the dual process every line in the plane is paired with a unique line to which it is conjugate with respect to both conics.
+                    Show that in this correspondence the points of a line correspond in general to the points of a conic.
+                    All such conics which correspond to lines of the plane have in common a set of at most three points.
+                    The polars of every such common point coincide, so that to each of them is made to correspond all the points of a line.
+                    They form the exceptional elements of the correspondence.
+                    Dualize (Reye-Holgate, p. 110).<!-- Original: footnote * --><fn>The correspondences defined in Exs. <xref ref="ch5-exercise-misc-22" text="custom">22</xref> and <xref ref="ch5-exercise-misc-24" text="custom">24</xref> are examples of so-called <em>quadratic correspondences</em>.</fn>
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 23 -->
+        <exercise xml:id="ch5-exercise-misc-23">
+            <statement>
+                <p>
+                    If in the last exercise the two given conics pass through the vertices of the same quadrangle, the diagonal points of this quadrangle are the <q>common points</q> mentioned in the preceding exercise (Reye-Holgate, p. 110).
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 24 -->
+        <exercise xml:id="ch5-exercise-misc-24">
+            <statement>
+                <p>
+                    Given a cone of lines with vertex <m>O</m> and a line <m>u</m> through <m>O</m>.
+                    Then a one-to-one correspondence may be established among the lines through <m>O</m> by associating with every such line <m>a</m> its conjugate <m>a'</m> with respect to the cone lying in the plane <m>au</m>.
+                    If, then, <m>a</m> describes a plane <m>\pi</m>, <m>a'</m> will describe a cone of lines passing through <m>u</m> and through the polar line of <m>\pi</m>, and which has in common with the given cone any lines common to it and to the given cone and the polar plane of <m>u</m> (Reye-Holgate, p. 111).<!-- The page prints the footnote mark * here as well as at the end of Ex. 22; the one footnote, which names both exercises, is attached to Ex. 22. -->
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 25 -->
+        <exercise xml:id="ch5-exercise-misc-25">
+            <statement>
+                <p>
+                    Two conics are determined by the two sets of five points <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>, <m>E</m> and <m>A</m>, <m>B</m>, <m>C</m>, <m>H</m>, <m>K</m>.
+                    Construct the fourth point of intersection of the two conics (Castelnuovo, <pubtitle>Lezioni di Geometria</pubtitle>, p. 391).
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 26 -->
+        <exercise xml:id="ch5-exercise-misc-26">
+            <statement>
+                <p>
+                    Apply the result of the preceding Exercise to construct the point <m>P</m> such that the set of lines <m>P(A, B, C, D, E)</m> joining <m>P</m> to the vertices of any given complete plane five-point be projective with any given set of five points on a line (Castelnuovo, loc. cit.).
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 27 -->
+        <exercise xml:id="ch5-exercise-misc-27">
+            <statement>
+                <p>
+                    Given any plane quadrilateral, construct a line which meets the sides of the quadrilateral in a set of four points projective with any given set of four collinear points.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- page 140 (PDF 154) -->
+        <!-- Original: Exercise 28 -->
+        <exercise xml:id="ch5-exercise-misc-28">
+            <statement>
+                <p>
+                    Two sets of five points <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>, <m>E</m> and <m>A</m>, <m>B</m>, <m>H</m>, <m>K</m>, <m>L</m> determine two conics which intersect again in two points <m>X</m>, <m>Y</m>.
+                    Construct the line <m>XY</m> and show that the points <m>X</m>, <m>Y</m> are the double points of a certain involution (Castelnuovo, loc. cit.).
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 29 -->
+        <exercise xml:id="ch5-exercise-misc-29">
+            <statement>
+                <p>
+                    If three conics pass through two given points <m>A</m>, <m>B</m> and the three pairs of conics cut again in three pairs of points, show that the three lines joining these pairs of points are concurrent (Castelnuovo, loc. cit.).
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 30 -->
+        <exercise xml:id="ch5-exercise-misc-30">
+            <statement>
+                <p>
+                    Prove the converse of the second theorem of Desargues: The conics passing through three fixed points and meeting a given line in the pairs of an involution pass through a fourth fixed point.
+                    This theorem may be used to construct a conic, given three of its points and a pair of points conjugate with respect to the conic.
+                    Dualize (Castelnuovo, loc. cit.).
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 31 -->
+        <exercise xml:id="ch5-exercise-misc-31">
+            <statement>
+                <p>
+                    The poles of a line with respect to all the conics of a pencil of conics of Type <em>I</em> are on a conic which passes through the diagonal points of the quadrangle defining the pencil.
+                    This conic cuts the given line in the points in which the latter is tangent to conics of the pencil.
+                    Dualize.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 32 -->
+        <exercise xml:id="ch5-exercise-misc-32">
+            <statement>
+                <p>
+                    Let <m>p</m> be the polar of a point <m>P</m> with regard to a triangle <m>ABC</m>.
+                    If <m>P</m> varies on a conic which passes through <m>A</m>, <m>B</m>, <m>C</m>, then <m>p</m> passes through a fixed point <m>Q</m> (Cayley, <pubtitle>Collected Works</pubtitle>, Vol. I, p. 361).
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 33 -->
+        <exercise xml:id="ch5-exercise-misc-33">
+            <statement>
+                <p>
+                    If two conics are inscribed in a triangle, the six points of contact are on a third conic.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: Exercise 34 -->
+        <exercise xml:id="ch5-exercise-misc-34">
+            <statement>
+                <p>
+                    Any two vertices of a triangle circumscribed to a conic are separated harmonically by the point of contact of the side containing them and the point where this side meets the line joining the points of contact of the other sides.
+                </p>
+            </statement>
+        </exercise>
+    </exercises>
 </chapter>
