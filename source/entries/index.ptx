@@ -1,7 +1,553 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="book-index" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Index</title>
+    <!-- page 335 (PDF 349) -->
+    <!-- The index is set in two columns, its entries alphabetical, with a blank line between the letters and no letter headings. -->
+    <!-- Each letter's group is a list in two columns; each printed entry (with its run-over lines) is one item. -->
+    <!-- The page numbers are the printed page numbers of the original (PDF page = printed page + 14); they are kept as printed text, not links. -->
     <p>
-        Not yet transcribed (printed pages 335-342).
+        The numbers refer to pages
+    </p>
+
+    <!-- A -->
+    <p>
+        <ul marker="" cols="2">
+            <li>Abelian group, 67</li>
+            <li>Abscissa, 170</li>
+            <li>Abstract science, 2</li>
+            <li>Addition, of points, 142, 231; theorems on, 142<ndash/>144; other definitions of, 167, Exs. 3, 4</li>
+            <li>Adjacent sides or vertices of simple <m>n</m>-line, 37</li>
+            <li>Algebraic curve, 259</li>
+            <li>Algebraic problem, 238</li>
+            <li>Algebraic surface, 259</li>
+            <li>Alignment, assumptions of, 16; consistency of assumptions of, 17; theorems of, for the plane, 17<ndash/>20; theorems of, for 3-space, 20<ndash/>24; theorems of, for 4-space, 25, Ex. 4; theorems of, for <m>n</m>-space, 29<ndash/>33</li>
+            <li>Amodeo, F., 120, 294</li>
+            <li>Anharmonic ratio, 159</li>
+            <li>Apollonius, 286</li>
+            <li>Associative law, for correspondences, 66; for addition of points, 143; for multiplication of points, 146</li>
+            <li>Assumption, <m>\mathrm{H}_0</m>, 45; <m>\mathrm{H}_0</m>, rôle of, 81, 261; of projectivity, 95; of projectivity, alternative forms of, 105, 106, Exs. 10<ndash/>12; 298</li>
+            <li>Assumptions, are necessary, 2; examples of, for a mathematical science, 2; consistency of, 3; independence of, 6; categoricalness of, 6; of alignment, 16; of alignment, consistency of, 17; of extension, 18, 24; of closure, 24; for an <m>n</m>-space, 33</li>
+            <li>Axial pencil, 55</li>
+            <li>Axial perspectivity, 57</li>
+            <li>Axis, of perspectivity, 36; of pencil, 55; of perspective collineation, 72; of homology, 104; of coördinates, 169, 191; of projectivity on conic, 218</li>
+        </ul>
+    </p>
+
+    <!-- B -->
+    <p>
+        <ul marker="" cols="2">
+            <li>Base, of plane of points or lines, 55; of pencil of complexes, 332</li>
+            <li>Bilinear equation, binary, represents projectivity on a line, 156; ternary, represents correlation in a plane, 267</li>
+            <li>Binary form, 251, 252, 254</li>
+            <li>Bôcher, M., 156, 272, 289, 330</li>
+            <li>Braikenridge, 119</li>
+            <li>Brianchon point, 111</li>
+            <li>Brianchon's theorem, 111</li>
+            <li>Bundle, of planes or lines, 27, 55; of conics, 297, Exs. 9<ndash/>12; of quadrics, 311; of complexes, 334, Ex. 7</li>
+            <li>Burnside, W., 150</li>
+            <li>Bussey, W. H., 202</li>
+        </ul>
+    </p>
+
+    <!-- C -->
+    <p>
+        <ul marker="" cols="2">
+            <li>Canonical forms, of collineations in plane, 274<ndash/>276; of correlations in a plane, 281; of pencils of conics, 287<ndash/>293</li>
+            <li>Castelnuovo, G., 139, 140, 237, 297</li>
+            <li>Categorical set of assumptions, 6</li>
+            <li>Cayley, A., 52, 140</li>
+            <li>Center, of perspectivity, 36; of flat pencil, 55; of bundle, 55; of perspective collineation in plane, 72; of perspective collineation in space, 75; of homology, 104; of coördinates, 170; of projectivity on conic, 218</li>
+            <li>Central perspectivity, 57</li>
+            <li>Characteristic constant of parabolic projectivity, 207</li>
+            <li>Characteristic equation of matrix, 165</li>
+            <li>Characteristic throw and cross ratio, of one-dimensional projectivity, 205, 211, Exs. 2, 3, 4; 212, Exs. 5, 7; of involution, 206; of parabolic projectivity, 206</li>
+            <li>Chasles, 125</li>
+            <li>Class, notion of, 2; elements of, 2; relation of belonging to a, 2; subclass of a, 2; undefined, 15; notation for, 57</li>
+            <li>Clebsch, A., 289</li>
+            <li>Cogredient <m>n</m>-line, 84, Ex. 13</li>
+            <li>Cogredient triangle, 84, Exs. 7, 10</li>
+            <li>Collineation, defined, 71; perspective, in plane, 72; perspective, in space, 75; transforming a quadrangle into a quadrangle, 74; transforming a five-point into a five-point, 77; transforming a conic into a conic, 132; in plane, analytic form of, 189, 190, 268; between two planes, analytic form of, 190; in space, analytic form of, 200; leaving conic invariant, 214, 220, 235, Ex. 2; is the product of two polarities, 265; which is the product of two reflections, 282, Ex. 5; double elements of, in plane, 271; characteristic equation of, 272; invariant figure of, is self-dual, 272</li>
+            <!-- page 336 (PDF 350) -->
+            <li>Collineations, types of, in plane, 106, 273; associated with two conics of a pencil, 131, Exs. 2, 4, 6; 135, Ex. 2; 136, Ex. 2; group of, in plane, 268; represented by matrices, 268<ndash/>270; two, not in general commutative, 268; canonical forms of, 274<ndash/>276</li>
+            <li>Commutative correspondence, 66</li>
+            <li>Commutative group, 67, 70, Ex. 1; 228</li>
+            <li>Commutative law of multiplication, 148</li>
+            <li>Commutative projectivities, 70, 210, 228</li>
+            <li>Compass, constructions with, 246</li>
+            <li>Complete <m>n</m>-line, in plane, 37; on point, 38</li>
+            <li>Complete <m>n</m>-plane, in space, 37; on point, 38</li>
+            <li>Complete <m>n</m>-point, in space, 36; in plane, 37</li>
+            <li>Complete quadrangle and quadrilateral, 44</li>
+            <li>Complex, linear, 312; determined by skew pentagon, 319; general and special, 320; determined by two projective flat pencils, 323; determined by five independent lines, 324; determined by correspondence between points and planes of space, 324; null system of, 324; generated by involution on regulus, 326, Ex. 5; equation of, 329, 331</li>
+            <li>Complexes, pencil of, 332; in involution, 333; bundle of, 334, Ex. 7</li>
+            <li>Concrete representation or application of an abstract science, 2</li>
+            <li>Concurrent, 16</li>
+            <li>Cone, 118; of lines, 109; of planes, 109; section of, by plane, is conic, 109; as degenerate case of quadric, 308</li>
+            <li>Configuration, 38; symbol of, 38; of Desargues, 40, 51; quadrangle-quadrilateral, 44; of Pappus, 98, 249; of Möbius, 326, Ex. 9</li>
+            <!-- A speck stands before "complexes" in the entry below; it is not a character. -->
+            <li>Congruence, linear, 312; elliptic, hyperbolic, parabolic, degenerate, 315; determined by four independent lines, 317; determined by projective planes, 317; determined by two complexes, 325; equation of, 329, 330</li>
+            <li>Conic, 109, 118; theorems on, 109<ndash/>140; polar system of, 120<ndash/>124; equation of, 185, 245; projectivity on, 217; intersection of line with, 240, 242, 246; through four points and tangent to line, 250, Ex. 8; through three points and tangent to two lines, 250, Ex. 9; through four points and meeting given line in two points harmonic with two given points, 250, Ex. 10; determined by conjugate points, 293, Ex. 2; 294, Exs. 3, 4</li>
+            <li>Conic section, 118</li>
+            <li>Conics, pencils and ranges of, 128<ndash/>136, 287<ndash/>293; projective, 212, 304</li>
+            <li>Conjugate groups, 209</li>
+            <li>Conjugate pair of involution, 102</li>
+            <li>Conjugate points (lines), with regard to conic, 122; on line (point), form involution, 124; with regard to a pencil of conics, 136, Ex. 3; 140, Ex. 31; 293, Ex. 1</li>
+            <li>Conjugate projectivities, 208; conditions for, 208, 209</li>
+            <li>Conjugate subgroups, 211</li>
+            <li>Consistency, of a set of assumptions, 3; of notion of elements at infinity, 9; of assumptions of alignment, 17</li>
+            <li>Construct, 45</li>
+            <li>Constructions, linear (first degree), 236; of second degree, 245, 249<ndash/>250, Exs.; of third and fourth degrees, 294<ndash/>296</li>
+            <li>Contact, point of, of line of line conic, 112; of second order between two conics, 134; of third order between two conics, 136</li>
+            <li>Conwell, G. M., 204</li>
+            <li>Coördinates, nonhomogeneous, of points on line, 152; homogeneous, of points on line, 163; nonhomogeneous, of points in plane, 169; nonhomogeneous, of lines in plane, 170; homogeneous, of points and lines in plane, 174; in a bundle, 179, Ex. 3; of quadrangle-quadrilateral configuration, 181, Ex. 2; nonhomogeneous, in space, 190; homogeneous, in space, 194; Plücker's line, 327; Klein's line, 333</li>
+            <li>Coplanar, 24</li>
+            <li>Copunctal, 16</li>
+            <li>Correlation, between two-dimensional forms, 262, 263; induced, 262; between two-dimensional forms determined by four pairs of homologous elements, 264; which interchanges vertices and sides of triangle is polarity, 264; between two planes, analytic representation of, 266, 267; represented by ternary bilinear form, 267; represented by matrices, 270; double pairs of a, 278<ndash/>281</li>
+            <li>Correlations and duality, 268</li>
+            <li>Correspondence, as a logical term, 5; perspective, 12; (1, 1) of two figures, 35; general theory of, 64<ndash/>66; identical, 65; inverse of, 65; period of, 66; periodic or cyclic, 66; involutoric or reflexive, 66; perspective between two planes, 71; quadratic, 139, Exs. 22, 24; 293, Ex. 1</li>
+            <li>Correspondences, resultant or product of two, 65; associative law for, 66; commutative, 66; groups of, 67; leaving a figure invariant form a group, 68</li>
+            <!-- page 337 (PDF 351) -->
+            <li>Corresponding elements, 35; doubly, 102</li>
+            <li>Covariant, 257; example of, 258</li>
+            <li>Cremona, L., 137, 138</li>
+            <li>Cross ratio, 159; of harmonic set, 159, 161; definition of, 160; expression for, 160; in homogeneous coördinates, 165; theorems on, 167, 168, Exs.; characteristic, of projectivity, 205; characteristic, of involution, 206; as an invariant of two quadratic binary forms, 254, Ex. 1; of four complexes, 332</li>
+            <!-- A speck stands over the i of "six" in the entry below. -->
+            <li>Cross ratios, the six, defined by four elements, 161</li>
+            <li>Curve, of third order, 217, Exs. 7, 8, 9; algebraic, 259</li>
+            <li>Cyclic correspondence, 66</li>
+        </ul>
+    </p>
+
+    <!-- D -->
+    <p>
+        <ul marker="" cols="2">
+            <li>Darboux, G., 95</li>
+            <li>Degenerate conics, 126</li>
+            <li>Degenerate regulus, 311</li>
+            <li>Degree of geometric problem, 236</li>
+            <li>Derivative, 255</li>
+            <li>Desargues, configuration of, 40, 51; theorem on perspective triangles, 41, 180; theorem on conics, 127, 128</li>
+            <li>Descartes, R., 285</li>
+            <li>Diagonal point (line), of complete quadrangle (quadrilateral), 44; of complete <m>n</m>-point (<m>n</m>-line) in plane, 44</li>
+            <li>Diagonal triangle of quadrangle (quadrilateral), 44</li>
+            <li>Dickson, L. E., 66</li>
+            <li>Difference of two points, 148</li>
+            <li>Differential operators, 256</li>
+            <li>Dimensions, space of three, 20; space of <m>n</m>, 30; assumptions for space of <m>n</m>, 33; space of five, 331</li>
+            <li>Directrices, of a regulus, 299; of a congruence, 315; of a special complex, 324</li>
+            <li>Distributive law for multiplication with respect to addition, 147</li>
+            <li>Division of points, 149</li>
+            <li>Domain of rationality, 238</li>
+            <li>Double element (point, line, plane) of correspondence, 68</li>
+            <li>Double pairs of a correlation, 97</li>
+            <li>Double points, of a projectivity on a line satisfy a quadratic equation, 156; of projectivity on a line, homogeneous coördinates of, 164; of projectivity always exist in extended space, 242; of projectivity on a line, construction of, 246; of involution determined by covariant, 258; and lines of collineation in plane, 271, 295</li>
+            <li>Double ratio, 159</li>
+            <li>Doubly parabolic point, 274</li>
+            <li>Duality, in three-space, 28; in plane, 29; at a point, 29; in four-space, 29, Ex.; a consequence of existence of correlations, 268</li>
+        </ul>
+    </p>
+
+    <!-- E -->
+    <p>
+        <ul marker="" cols="2">
+            <li>Edge of <m>n</m>-point or <m>n</m>-plane, 36, 37</li>
+            <li>Elation, in plane, 72; in space, 75</li>
+            <li>Element, undefined, 1; of a figure, 1; fundamental, 1; ideal, 7; simple, of space, 34; invariant, or double, or fixed, 68; lineal, 107</li>
+            <li>Eleven-point, plane section of, 53, Ex. 15</li>
+            <li>Enriques, F., 56, 286</li>
+            <li>Equation, of line (point), 174; of conic, 185, 245; of plane (point), 193, 198; reducible, irreducible, 239; quadratic, has roots in extended space, 242</li>
+            <li>Equivalent number systems, 150</li>
+            <li>Extended space, 242, 255</li>
+            <li>Extension, assumptions of, 18, 24</li>
+        </ul>
+    </p>
+
+    <!-- F -->
+    <p>
+        <ul marker="" cols="2">
+            <li>Face of <m>n</m>-point or <m>n</m>-plane, 36, 37</li>
+            <li>Fermat, P., 285</li>
+            <li>Field, 149; points on a line form a, 151; finite, modular, 201; extended, in which any polynomial is reducible, 260</li>
+            <li>Figure, 34</li>
+            <li>Fine, H. B., 255, 260, 261, 289</li>
+            <li>Finite spaces, 201</li>
+            <li>Five-point, plane section of, in space, 39; in space may be transformed into any other by projective collineation, 77; diagonal points, lines, and planes of, in space, 204, Exs. 16, 17, 18; simple, in space determines linear congruence, 319</li>
+            <li>Five-points, perspective, in four-space, 54, Ex. 25</li>
+            <li>Fixed element of correspondence, 68</li>
+            <li>Flat pencil, 55</li>
+            <li>Forms, primitive geometric, of one, two, and three dimensions, 55; one-dimensional, of second degree, 109; linear binary, 251; quadratic binary, 252; of <m>n</m>th degree, 254; polar forms, 256; ternary bilinear, represents correlation in plane, 267</li>
+            <li>Four-space, 25, Ex. 4</li>
+            <li>Frame of reference, 174</li>
+            <li>Fundamental elements, 1</li>
+            <li>Fundamental points of a scale, 141, 231</li>
+            <li>Fundamental propositions, 1</li>
+            <li>Fundamental theorem of projectivity, 94<ndash/>97, 213, 264</li>
+        </ul>
+    </p>
+
+    <!-- G -->
+    <p>
+        <ul marker="" cols="2">
+            <li>General point, 129</li>
+            <li>Geometry, object of, 1; starting point of, 1; distinction between projective and metric, 12; finite, 201; associated with a group, 259</li>
+            <li>Gergonne, J. D., 29, 123</li>
+            <li>Grade, geometric forms of first, second, third, 55</li>
+            <!-- The page prints "209 :" at the foot of p. 337, a semicolon whose tail is worn or a colon; read as the semicolon used everywhere else. -->
+            <li>Group, 66; of correspondences, 67; general projective, on line, 68, 209; <!-- page 338 (PDF 352) -->examples of, 69, 70; commutative, 70; general projective, in plane, 268</li>
+        </ul>
+    </p>
+
+    <!-- H -->
+    <p>
+        <ul marker="" cols="2">
+            <li><m>\mathrm{H}_0</m>, assumption, 45; rôle of, 81, 261</li>
+            <li>Harmonic conjugate, 80</li>
+            <li>Harmonic homology, 223</li>
+            <li>Harmonic involutions, 224</li>
+            <li>Harmonic set, 80<ndash/>82; exercises on, 83, 84; cross ratio of, 159</li>
+            <li>Harmonic transformations, 230</li>
+            <li>Harmonically related, 84</li>
+            <li>Hesse, 125</li>
+            <li>Hessenberg, G., 141</li>
+            <li>Hexagon, simple, inscribed in two intersecting lines, 99; simple, inscribed in three concurrent lines, 250, Ex. 5; simple, inscribed in conic, 110, 111</li>
+            <li>Hexagram, of Pascal (<em>hexagramma mysticum</em>), 138, Exs. 19<ndash/>21; 304, Ex. 16</li>
+            <li>Hilbert, D., 3, 95, 148</li>
+            <li>Holgate, T. F., 119, 125, 139</li>
+            <li>Homogeneous coördinates in plane, 174</li>
+            <li>Homogeneous coördinates, in space, 11, 194; on line, 163; geometrical significance of, 165</li>
+            <li>Homogeneous forms, 254</li>
+            <li>Homologous elements, 35</li>
+            <li>Homology, in plane, 72; in space, 75; axis and center of, 104; harmonic, 223, 275; canonical form of, in plane, 274, 275</li>
+            <li>Hyperosculate, applied to two conics, 136</li>
+        </ul>
+    </p>
+
+    <!-- I -->
+    <p>
+        <ul marker="" cols="2">
+            <li>Ideal elements, 7</li>
+            <li>Ideal points, 8</li>
+            <li>Identical correspondence, 65</li>
+            <li>Identical matrix, 157, 269</li>
+            <li>Identity (correspondence), 65; element of group, 67</li>
+            <li>Improper elements, 239, 241, 242, 255</li>
+            <li>Improper transformation, 242</li>
+            <li>Improperly projective, 97</li>
+            <li>Independence, of assumptions, 6; necessary for distinction between assumption and theorem, 7</li>
+            <li>Index, of subgroup, 271; of group of collineations in general projective group in plane, 271</li>
+            <li>Induced correlation in planar field, 262</li>
+            <li>Infinity, points, lines, and planes at, 8</li>
+            <li>Inscribed and circumscribed triangles, 98, 250, Ex. 4</li>
+            <li>Inscribed figure, in a conic, 118</li>
+            <li>Invariant, of two linear binary forms, 252; of quadratic binary forms, 252<ndash/>254, Ex. 1; of binary form of <m>n</m>th degree, 257</li>
+            <li>Invariant element, 68</li>
+            <li>Invariant figure, under a correspondence, 67; of collineation is self-dual, 272</li>
+            <li>Invariant subgroup, 211</li>
+            <li>Invariant triangle of collineation, relation between projectivities on, 274, 276, Ex. 5</li>
+            <li>Inverse, of a correspondence, 65; of element in group, 67; of projectivity is a projectivity, 68; of projectivity, analytic expression for, 157</li>
+            <li>Inverse operations (subtraction, division), 148, 149</li>
+            <li>Involution, 102; theorems on, 102, 103, 124, 127<ndash/>131, 133, 134, 136, 206, 209, 221<ndash/>229, 242<ndash/>243; analytic expression for, 157, 222, 254, Ex. 2; characteristic cross ratio of, 206; on conic, 222<ndash/>230; belonging to a projectivity, 226; double points of, in extended space, 242; condition for, 254, Ex. 2; double points of, determined by covariant, 258; complexes in, 333</li>
+            <li>Involutions, any projectivity is product of two, 223; harmonic, 224; pencil of, 225; two, have pair in common, 243; two, on distinct lines are perspective, 243</li>
+            <li>Involutoric correspondence, 66</li>
+            <li>Irreducible equation, 239</li>
+            <li>Isomorphism, 6; between number systems, 150; simple, 220</li>
+        </ul>
+    </p>
+
+    <!-- J -->
+    <p>
+        <ul marker="" cols="2">
+            <!-- The page shows "D.. 282", a second dot where the comma stands in every other entry; read as a comma whose tail did not print. -->
+            <li>Jackson, D., 282</li>
+            <li>Join, 16</li>
+        </ul>
+    </p>
+
+    <!-- K -->
+    <p>
+        <ul marker="" cols="2">
+            <li>Kantor, S., 250</li>
+            <li>Klein, F., 95, 333, 334</li>
+        </ul>
+    </p>
+
+    <!-- L -->
+    <p>
+        <ul marker="" cols="2">
+            <li>Ladd, C., 138</li>
+            <li>Lage, Geometrie der, 14</li>
+            <li>Lennes, N. J., 24</li>
+            <li>Lindemann, F., 289</li>
+            <li>Line, at infinity, 8; as undefined class of points, 15; and plane on the same three-space intersect, 22; equation of, 174; and conic, intersection of, 240, 246</li>
+            <li>Line conic, 109</li>
+            <li>Line coördinates, in plane, 171; in space, 327, 333</li>
+            <li>Lineal element, 107</li>
+            <li>Linear binary forms, 251; invariant of, 251</li>
+            <li>Linear dependence, of points, 30; of lines, 311</li>
+            <li>Linear fractional transformation, 152</li>
+            <li>Linear net, 84</li>
+            <li>Linear operations, 236</li>
+            <li>Linear transformations, in plane, 187; in space, 199</li>
+            <li>Lines, two, in same plane intersect, 18</li>
+            <li>Lüroth, J., 95</li>
+        </ul>
+    </p>
+
+    <!-- page 339 (PDF 353) -->
+    <!-- M -->
+    <p>
+        <ul marker="" cols="2">
+            <li>Maclaurin, C., 119</li>
+            <li>MacNeish, H. F., 46</li>
+            <li>Mathematical science, 2</li>
+            <li>Matrices, product of, 156, 268; determinant of product of two, 269</li>
+            <li>Matrix, as symbol for configuration, 38; definition, 156; used to denote projectivity, 156; identical, 157, 269; characteristic equation of, 165, 272; conjugate, transposed, adjoint, 269; as operator, 270</li>
+            <li>Menæchmus, 126</li>
+            <li>Metric geometry, 12</li>
+            <li>Midpoint of pair of points, 230, Ex. 6</li>
+            <li>Möbius tetrahedra, 105, Ex. 6; 326, Ex. 9</li>
+            <li>Multiplication of points, 145, 231; theorems on, 145<ndash/>148; commutative law of, is equivalent to Assumption P, 148; other definitions of, 167, Exs. 3, 4</li>
+        </ul>
+    </p>
+
+    <!-- N -->
+    <p>
+        <ul marker="" cols="2">
+            <li><m>n</m>-line, complete or simple, 37, 38; inscribed in conic, 138, Ex. 12</li>
+            <li><m>n</m>-plane, complete in space, 37; on point, 38; simple in space, 37</li>
+            <li><m>n</m>-point, complete, in space, 36; complete, in a plane, 37; simple, in space, 37; simple, in a plane, 37; plane section of, in space, 53, Exs. 13, 16; 54, Ex. 18; <m>m</m>-space section of, in <m>(n + 1)</m>-space, 54, Ex. 19; section by three-space of, in four-space, 54, Ex. 21; inscribed in conic, 119, Ex. 5; 250, Ex. 7</li>
+            <li><m>n</m>-points, in different planes and perspective from a point, 42, Ex. 2; in same plane and perspective from a line, 42, Ex. 4; two complete, in a plane, 53, Ex. 7; two perspective, in <m>(n - 1)</m>-space, theorem on, 54, Ex. 26; mutually inscribed and circumscribed, 250, Ex. 6</li>
+            <li>Net of rationality, on line (linear net), 84; theorems on, 85; in plane, 86; theorems on, 87, 88, Exs. 92, 93; in space, 89; theorems on, 89<ndash/>92, Exs. 92, 93; in plane (space) left invariant by perspective collineation, 93, Exs. 9, 10; in space is properly projective, 97; coördinates in, 162</li>
+            <li>Newson, H. B., 274</li>
+            <li>Nonhomogeneous coördinates, on a line, 152; in plane, 169; in space, 190</li>
+            <li>Null system, 324</li>
+            <li>Number system, 149</li>
+        </ul>
+    </p>
+
+    <!-- O -->
+    <p>
+        <ul marker="" cols="2">
+            <li>On, 7, 8, 15</li>
+            <li>Operation, one-valued, commutative, associative, 141; geometric, 236; linear, 236</li>
+            <li>Operator, differential, 256; represented by matrix, 270; polar, 284</li>
+            <!-- A speck follows "44" in the entry below; it is not a character. -->
+            <li>Opposite sides of complete quadrangle, 44</li>
+            <li>Opposite vertex and side of simple <m>n</m>-point, 37</li>
+            <li>Opposite vertices, of complete quadrilateral, 44; of simple <m>n</m>-point, 37</li>
+            <li>Oppositely placed quadrangles, 50</li>
+            <li>Order, 60</li>
+            <li>Ordinate, 170</li>
+            <li>Origin of coördinates, 169</li>
+            <li>Osculate, applied to two conics, 134</li>
+        </ul>
+    </p>
+
+    <!-- P -->
+    <p>
+        <ul marker="" cols="2">
+            <li>Padoa, A., 3</li>
+            <li>Papperitz, E., 309</li>
+            <li>Pappus, configuration of, 98, 99, 100, 126, 148</li>
+            <li>Parabolic congruence, 315</li>
+            <li>Parabolic point of collineation in plane, 274</li>
+            <li>Parabolic projectivities, any two, are conjugate, 209</li>
+            <li>Parabolic projectivity, 101; characteristic cross ratio of, 206; analytic expression for, 207; characteristic constants, 207; gives <m>H(MA', AA'')</m>, 207</li>
+            <li>Parametric representation, of points (lines) of pencil, 182; of conic, 234; of regulus, congruence, complex, 330, 331</li>
+            <li>Pascal, B., 36, 99, 111<ndash/>116, 123, 126, 127, 138, 139</li>
+            <li>Pencil, of points, planes, lines, 55; of conics, 129<ndash/>136, 287<ndash/>293; of points (lines), coördinates of, 181; parametric representation of, 182; base points of, 182; of involutions, 225; of complexes, 332</li>
+            <li>Period of correspondence, 66</li>
+            <li>Perspective collineation, in plane, 71; in space, 75; in plane defined when center, axis, and one pair of homologous points are given, 72; leaving <m>R^2</m> (<m>R^3</m>) invariant, 93, Exs. 9, 10</li>
+            <li>Perspective conic and pencil of lines (points), 215</li>
+            <li>Perspective correspondence, 12, 13; between two planes, 71, 277, Ex. 20</li>
+            <li>Perspective figures, from a point or from a plane, 35; from a line, 36; if <m>A, B, C</m> and <m>A', B', C'</m> on two coplanar lines are perspective, the points <m>(AB', BA')</m>, <m>(AC', CA')</m>, and <m>(BC', CB')</m> are collinear, 52, Ex. 3</li>
+            <li>Perspective geometric forms, 56</li>
+            <li>Perspective <m>n</m>-lines, theorems on, 84, Exs. 13, 14; five-points in four-space, 54, Ex. 25</li>
+            <li>Perspective <m>(n + 1)</m>-points in <m>n</m>-space, 54, Exs. 20, 26</li>
+            <li>Perspective tetrahedra, 43</li>
+            <li>Perspective triangles, theorems on, 41, 53, Exs. 9, 10, 11; 54, Ex. 23; 84, Exs. 7, 10, 11; 246; sextuply, 246</li>
+            <!-- page 340 (PDF 354) -->
+            <li>Perspectivity, center of, plane of, axis of, 36; notation for, 57; central and axial, 57; between conic and pencil of lines (points), 215</li>
+            <li>Pieri, M., 95</li>
+            <li>Planar field, 55</li>
+            <li>Planar net, 86</li>
+            <li>Plane, at infinity, 8; defined, 17; determined uniquely by three noncollinear points, or a point and line, or two intersecting lines, 20; and line on same three-space are on common point, 22; of perspectivity, 36, 75; of points, 55; of lines, 55; equation of, 193, 198</li>
+            <li>Plane figure, 34</li>
+            <li>Plane section, 34</li>
+            <li>Planes, two, on two points <m>A</m>, <m>B</m> are on all points of line <m>AB</m>, 20; two, on same three-space are on a common line, and conversely, 22; three, on a three-space and not on a common line are on a common point, 23</li>
+            <li>Plücker's line coördinates, 327</li>
+            <li>Point, at infinity, 8; as undefined element, 15; and line determine plane, 17, 20; equation of, 174, 193, 198; of contact of a line with a conic, 112</li>
+            <li>Point conic, 109</li>
+            <li>Point figure, 34</li>
+            <li>Points, three, determine plane, 17, 20</li>
+            <li>Polar, with respect to triangle, 46; equation of, 181, Ex. 3; with respect to two lines, 52, Exs. 3, 5; 84, Exs. 7, 9; with respect to triangle, theorems on, 54, Ex. 22; 84, Exs. 10, 11; with respect to <m>n</m>-line, 84, Exs. 13, 14; with respect to conic, 120<ndash/>125, 284, 285</li>
+            <li>Polar forms, 256; with respect to set of <m>n</m>-points, 256; with respect to regulus, 302; with respect to linear complex, 324</li>
+            <li>Polar reciprocal figures, 123</li>
+            <li>Polarity, in planar field, 263, 279, 282, 283; in space, 302; null, 324</li>
+            <li>Pole, with respect to triangle, 46; with respect to two lines, 52, Ex. 3; with respect to conic, 120; with respect to regulus, 302; with respect to null system, 324</li>
+            <li>Poncelet, J. V., 29, 36, 58, 119, 123</li>
+            <li>Problem, degree of, 236, 238; algebraic, transcendental, 238; of second degree, 245; of projectivity, 250, Ex. 14</li>
+            <li>Product, of two correspondences, 65; of points, 145, 231</li>
+            <!-- A speck stands between "Project," and "a" in the entry below; it is not a character. -->
+            <li>Project, a figure from a point, 36; an element into, 58; <m>ABC</m> can be projected into <m>A'B'C'</m>, 59</li>
+            <li>Projection, of a figure from a point, 34</li>
+            <li>Projective collineation, 71</li>
+            <li>Projective conics, 212, 304</li>
+            <li>Projective correspondence or transformation, 13, 58; general group on line, 68; in plane, 268; of two- or three-dimensional forms, 71, 152</li>
+            <li>Projective geometry distinguished from metric, 12</li>
+            <li>Projective pencils of points on skew lines are axially perspective, 64</li>
+            <li>Projective projectivities, 208</li>
+            <li>Projective space, 97</li>
+            <!-- A speck stands between "for," and "164" in the entry below; it is not a character.  The final period after "Ex. 14" is printed. -->
+            <li>Projectivity, definition and notation for, 58; <m>ABC \barwedge A'B'C'</m>, 59; <m>ABCD \barwedge BADC</m>, 60; in one-dimensional forms is the result of two perspectivities, 63; if <m>H(12, 34)</m>, then <m>1234 \barwedge 1243</m>, 82; fundamental theorem of, for linear net, 94; fundamental theorem of, for line, 95; assumption of, 95; fundamental theorem of, for plane, 96; for space, 97; principle of, 97; necessary and sufficient condition for <m>MNAB \barwedge MNA'B'</m> is <m>Q(MAB, NB'A')</m>, 100; necessary and sufficient condition for <m>MMAB \barwedge MMA'B'</m> is <m>Q(MAB, MB'A')</m>, 101; parabolic, 101; <m>ABCD \barwedge ABDC</m> implies <m>H(AB, CD)</m>, 103; nonhomogeneous analytic expression for, 154<ndash/>157, 206; homogeneous analytic expression for, 164; analytic expression for, between points of different lines, 167; analytic expression for, between pencils in plane, 183; between two conics, 212<ndash/>216; on conic, 217<ndash/>221; axis (center) of, on conic, 218; involution belonging to, 226; problem of, 250, Ex. 14.</li>
+            <li>Projectivities, commutative, example of, 70; on sides of invariant triangle of collineation, 274, 276, Ex. 5</li>
+            <li>Projector, 35</li>
+            <li>Properly projective, 97; spatial net is, 97</li>
+        </ul>
+    </p>
+
+    <!-- Q -->
+    <p>
+        <ul marker="" cols="2">
+            <li>Quadrangle, complete, 44; quadrangle-quadrilateral configuration, 46; simple, theorem on, 52, Ex. 6; complete, and quadrilateral, theorem on, 53, Ex. 8; any complete, may be transformed into any other by projective collineation, 74; opposite sides of, meet line in pairs of an involution, 103; conics through vertices of, meet line in pairs of an involution, 127; inscribed in conic, 137, Ex. 11</li>
+            <li>Quadrangles, if two, correspond so that five pairs of homologous sides meet on a line <m>l</m>, the sixth pair meets on <m>l</m>, 47; perspective, theorem on, 53, Ex. 12; if two, have same diagonal triangle, their eight vertices are on conic, 137, Ex. 4</li>
+            <li>Quadrangular set, 49, 79; of lines, 79; of planes, 79</li>
+            <!-- page 341 (PDF 355) -->
+            <!-- In the two Q(...) of points below, the first subscript of each is a small worn glyph, read as the infinity sign (the points P_infinity, P_0, P_1 of the scale); the point after P_0 in the first is read as a comma. -->
+            <li>Quadrangular section by transversal of quadrangular set of lines is a quadrangular set of points, 79; of elements projective with quadrangular set is a quadrangular set, 80; <m>Q(MAB, NB'A')</m> is the condition for <m>MNAB \barwedge MNA'B'</m>, 100; <m>Q(MAB, MB'A')</m> is the condition for <m>MMAB \barwedge MMA'B'</m>, 101; <m>Q(ABC, A'B'C')</m> implies <m>Q(A'B'C', ABC)</m>, 101; <m>Q(ABC, A'B'C')</m> is the condition that <m>AA'</m>, <m>BB'</m>, <m>CC'</m> are in involution, 103; <m>Q(P_\infty P_x P_0, P_\infty P_y P_{x+y})</m> is necessary and sufficient for <m>P_x + P_y = P_{x+y}</m>, 142; <m>Q(P_\infty P_x P_1, P_0 P_y P_{xy})</m> is necessary and sufficient for <m>P_x \cdot P_y = P_{xy}</m>, 145</li>
+            <li>Quadrangularly related, 86</li>
+            <li>Quadratic binary form, 252; invariant of, 252</li>
+            <li>Quadratic correspondence, 139, Exs. 22, 24</li>
+            <li>Quadric spread in <m>\mathsf{S}_5</m>, 331</li>
+            <li>Quadric surface, 301; degenerate, 308; determined by nine points, 311</li>
+            <li>Quadrilateral, complete, 44; if two quadrilaterals correspond so that five of the lines joining pairs of homologous vertices pass through a point <m>P</m>, the line joining the sixth pair of vertices will also pass through <m>P</m>, 49</li>
+            <li>Quantic, 254</li>
+            <li>Quaternary forms, 258</li>
+            <li>Quotient of points, 149</li>
+        </ul>
+    </p>
+
+    <!-- R -->
+    <p>
+        <ul marker="" cols="2">
+            <li>Range, of points, 55; of conics, 128<ndash/>136</li>
+            <li>Ratio, of points, 149</li>
+            <li>Rational operations, 149</li>
+            <li>Rational space, 98</li>
+            <li>Rationality, net of, on line, 84, 85; planar net of, 86<ndash/>88; spatial net of, 89<ndash/>93; domain of, 238</li>
+            <li>Rationally related, 86, 89</li>
+            <li>Reducible equation, 239</li>
+            <li>Reflection, point-line, projective, 223</li>
+            <li>Reflexive correspondence, 66</li>
+            <li>Regulus, determined by three lines, 298; directrices of, 299; generators or rulers of, 299; conjugate, 299; generated by projective ranges or axial pencils, 299; generated by projective conics, 304, 307; polar system of, 300; picture of, 300; degenerate cases, 311; of a congruence, 318</li>
+            <li>Related figures, 35</li>
+            <li>Resultant, of two correspondences, 65; equal, 65; of two projectivities is a projectivity, 68</li>
+            <li>Reye, T., 125, 139</li>
+            <li>Rohn, K., 309</li>
+        </ul>
+    </p>
+
+    <!-- S -->
+    <p>
+        <ul marker="" cols="2">
+            <li>Salmon, G., 138</li>
+            <li>Sannia, A., 304</li>
+            <li>Scale, defined by three points, 141, 231; on a conic, 231</li>
+            <li>Schröter, H., 138, 281</li>
+            <li>Schur, F., 95</li>
+            <li>Science, abstract mathematical, 2; concrete application or representation of, 2</li>
+            <li>Scott, C. A., 203</li>
+            <li>Section, of figure by plane, 34; of plane figure by line, 35; conic section, 109</li>
+            <li>Segre, C., 230</li>
+            <li>Self-conjugate subgroup, 211</li>
+            <li>Self-conjugate triangle with respect to conic, 123</li>
+            <li>Self-polar triangle with respect to conic, 123</li>
+            <li>Set, synonymous with class, 2; quadrangular, 49, 79; of elements projective with quadrangular set is quadrangular, 80; harmonic, 80; theorems on harmonic sets, 81</li>
+            <li>Seven-point, plane section of, 53, Ex. 14</li>
+            <li>Seydewitz, F., 281</li>
+            <li>Sheaf of planes, 55</li>
+            <li>Side, of <m>n</m>-point, 37; false, of complete quadrangle, 44</li>
+            <li>Similarly placed quadrangles, 50</li>
+            <li>Simple element of space, 39</li>
+            <li>Simple <m>n</m>-point, <m>n</m>-line, <m>n</m>-plane, 37</li>
+            <li>Singly parabolic point, 274</li>
+            <li>Singular point and line in nonhomogeneous coördinates, 171</li>
+            <li>Six-point, plane section of, 54, Ex. 17; in four-space section by three-space, 54, Ex. 24</li>
+            <li>Skew lines, 24; projective pencils on, are perspective, 105, Ex. 2; four, are met by two lines, 250, Ex. 13</li>
+            <li>Space, analytic projective, 11; of three dimensions, 20; theorem of duality for, of three dimensions, 28; <m>n</m>-, 30; assumption for, of <m>n</m> dimensions, 33; as equivalent of three-space, 34; properly or improperly projective, 97; rational, 98; finite, 201, 202; extended, 242</li>
+            <li>Spatial net, 89; theorems on, 89<ndash/>92; is properly projective, 97</li>
+            <li>von Staudt, K. G. C., 14, 95, 125, 141, 151, 158, 160, 286</li>
+            <li>Steiner, J., 109, 111, 125, 138, 139, 285, 286</li>
+            <li>Steiner point and line, 138, Ex. 19</li>
+            <li>Steinitz, E., 261</li>
+            <li>Sturm, Ch., 129</li>
+            <li>Sturm, R., 231, 250, 287</li>
+            <li>Subclass, 2</li>
+            <li>Subgroup, 68</li>
+            <li>Subtraction of points, 148</li>
+            <li>Sum of two points, 141, 231</li>
+            <li>Surface, algebraic, 259; quadric, 301</li>
+            <li>Sylvester, J. J., 323</li>
+            <li>System affected by a correspondence, 65</li>
+        </ul>
+    </p>
+
+    <!-- page 342 (PDF 356) -->
+    <!-- T -->
+    <p>
+        <ul marker="" cols="2">
+            <li>Tangent, to conic, 112</li>
+            <li>Tangents to a point conic form a line conic, 116; analytic proof, 187</li>
+            <li>Taylor's theorem, 255</li>
+            <li>Ternary forms, 258; bilinear, represent correlation in a plane, 267</li>
+            <li>Tetrahedra, perspective, 43, 44; configuration of perspective, as section of six-point in four-space, 54, Ex. 24; Möbius, 105, Ex. 6; 326, Ex. 9</li>
+            <li>Tetrahedron, 37; four planes joining line to vertices of, projective with four points of intersection of line with faces, 71, Ex. 5</li>
+            <li>Three-space, 20; determined uniquely by four points, by a plane and a point, by two nonintersecting lines, 23; theorem of duality for, 28</li>
+            <li>Throw, definition of, 60; algebra of, 141, 157; characteristic, of projectivity, 205</li>
+            <li>Throws, two, sum and product of, 158</li>
+            <li>Trace, 35</li>
+            <li>Transform, of one projectivity by another, 208; of a group, 209</li>
+            <li>Transform, to, 58</li>
+            <li>Transformation, perspective, 13; projective, 13; of one-dimensional forms, 58; of two- and three-dimensional forms, 71</li>
+            <li>Transitive group, 70, 212, Ex. 6</li>
+            <li>Triangle, 37; diagonal, of quadrangle (quadrilateral), 44; whose sides pass through three given collinear points and whose vertices are on three given lines, 102, Ex. 2; of reference of system of homogeneous coördinates in plane, 174; invariant, of collineation, relation between projectivities on sides of, 274, 276, Ex. 5</li>
+            <li>Triangles, perspective, from point are perspective from line, 41; axes of perspectivity of three, in plane perspective from same point, are concurrent, 42, Ex. 6; perspective, theorems on, 53, Exs. 9, 10, 11; 105, Ex. 9; 116, 247; mutually inscribed and circumscribed, 99; perspective, from two centers, 100, Exs. 1, 2, 3; from four centers, 105, Ex. 8; 138, Ex. 18; from six centers, 246<ndash/>248; inscribed and circumscribed, 250, Ex. 4</li>
+            <li>Triple, point, of lines of a quadrangle, 49; of points of a quadrangular set, 49</li>
+            <li>Triple, triangle, of lines of a quadrangle, 49; of points of a quadrangular set, 49</li>
+            <li>Triple system, 3</li>
+        </ul>
+    </p>
+
+    <!-- U -->
+    <p>
+        <ul marker="" cols="2">
+            <li>Undefined elements in geometry, 1</li>
+            <li>United position, 15</li>
+            <li>Unproved propositions in geometry, 1</li>
+        </ul>
+    </p>
+
+    <!-- V -->
+    <p>
+        <ul marker="" cols="2">
+            <li>Variable, 58, 150</li>
+            <li>Veblen, O., 202</li>
+            <li>Veronese, G., 52, 53</li>
+            <li>Vertex, of <m>n</m>-points, 36, 37; of <m>n</m>-planes, 37; of flat pencil, 55; of cone, 109; false, of complete quadrangle, 44</li>
+        </ul>
+    </p>
+
+    <!-- W -->
+    <p>
+        <ul marker="" cols="2">
+            <li>Wiener, H., 65, 95, 230</li>
+        </ul>
+    </p>
+
+    <!-- Z -->
+    <p>
+        <ul marker="" cols="2">
+            <li>Zeuthen, H. G., 95</li>
+        </ul>
     </p>
 </appendix>
