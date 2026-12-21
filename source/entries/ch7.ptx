@@ -2,7 +2,1963 @@
 <!-- Original: VII. Coördinate systems in two- and three-dimensional forms -->
 <chapter xml:id="ch7" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Coördinate systems in two- and three-dimensional forms</title>
-    <p>
-        Not yet transcribed (printed pages 169-204).
-    </p>
+    <!-- page 169 (PDF 183) -->
+    <!-- The heading (THREE-DIMENSIONAL*) carries the footnote mark *; PreTeXt allows no footnote in a title, so the footnote hangs on the first words of § 60. -->
+
+    <!-- Original: § 60 -->
+    <section xml:id="ch7-sec-60">
+        <title>Nonhomogeneous coördinates in a plane</title>
+
+        <p>
+            In order<!-- Original: footnote * on the chapter heading --><fn>All the developments of this chapter are on the basis of Assumptions A, E, P.</fn> to represent the points and lines of a plane analytically we proceed as follows: Choose any two distinct lines of the plane, which we will call the <em>axes of coördinates</em>, and determine on each a scale (§ 48<!-- XREF: ch6-sec-48 -->) arbitrarily, except that the point of intersection <m>O</m> of the lines shall be the 0-point on each scale (<xref ref="ch7-figure-78" text="custom">fig. 78</xref>).
+            This point we call the <em>origin</em>.
+            Denote the fundamental points on one of the lines, which we call the <em><m>x</m>-axis</em>, by <m>0_x</m>, <m>1_x</m>, <m>\infty_x</m>; and on the other line, which we will call the <em><m>y</m>-axis</em>, by <m>0_y</m>, <m>1_y</m>, <m>\infty_y</m>.
+            Let the line <m>\infty_x\infty_y</m> be denoted by <m>l_\infty</m>.
+        </p>
+
+        <!-- Original: Fig. 78 (set on page 169, PDF 183, to the right of the paragraph above) -->
+        <figure xml:id="ch7-figure-78">
+            <caption/>
+            <image source="ch7-figure-78" width="75%">
+                <description>
+                    <p>
+                        Two lines, the axes, meet at the lower left in a solid point labelled O = 0 sub x = 0 sub y.
+                        The horizontal line, the x-axis, carries the solid points 1 sub x and infinity sub x and, between them, the open point a.
+                        The line rising to the upper right, the y-axis, carries the solid points 1 sub y and infinity sub y and, between them, the open point b.
+                        The line l sub infinity joins infinity sub y and infinity sub x.
+                        The line from a to infinity sub y and the line from b to infinity sub x meet in the open point P.
+                        The printed label Fig. 78 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Now let <m>P</m> be any point in the plane not on <m>l_\infty</m>.
+            Let the lines <m>P\infty_y</m> and <m>P\infty_x</m> meet the <m>x</m>-axis and the <m>y</m>-axis in points whose nonhomogeneous coördinates are <m>a</m> and <m>b</m> respectively, in the scales just established.
+            The two numbers <m>a</m>, <m>b</m> uniquely determine and are uniquely determined by the point <m>P</m>.
+            Thus every point in the plane not on <m>l_\infty</m> is represented by a pair of numbers; and, conversely, every pair of numbers of which one belongs to the scale on the <m>x</m>-axis and the other to the scale on the <m>y</m>-axis determines a point in the plane (the pair of symbols <m>\infty_x</m>, <m>\infty_y</m> being excluded).
+            The exceptional character of the points on <m>l_\infty</m> will be removed presently (<xref ref="ch7-sec-63" text="custom">§ 63</xref>) by considerations similar to those used to remove the exceptional character of
+            <!-- page 170 (PDF 184) -->
+            the point <m>\infty</m> in the case of the analytic treatment of the points of a line (§ 58<!-- XREF: ch6-sec-58 -->).
+            The two numbers just described, determining the point <m>P</m>, are called the <em>nonhomogeneous coördinates</em> of <m>P</m> with reference to the two scales on the <m>x</m>- and the <m>y</m>-axes.
+            The point <m>P</m> is then represented analytically by the symbol <m>(a, b)</m>.
+            The number <m>a</m> is called the <em><m>x</m>-coördinate</em> or the <em>abscissa</em> of the point, and is always written first in the symbol representing the point; the number <m>b</m> is called the <em><m>y</m>-coördinate</em> or the <em>ordinate</em> of the point, and is always written last in this symbol.
+        </p>
+
+        <!-- Original: Fig. 79 (set on page 170, PDF 184, inside the paragraph above) -->
+        <figure xml:id="ch7-figure-79">
+            <caption/>
+            <image source="ch7-figure-79" width="100%">
+                <description>
+                    <p>
+                        A horizontal line, labelled infinity sub v, joins the solid point P sub infinity at the left to the solid point V at the right.
+                        A line labelled infinity sub u rises from P sub infinity to the solid point U at the upper right.
+                        The line from U to V is labelled o = 0 sub u = 0 sub v.
+                        Further lines through U are labelled m and 1 sub u, and further lines through V are labelled n and 1 sub v.
+                        A line l, nearly vertical, passes through the open point where the line m meets the horizontal line and through the open point where the line n meets the line infinity sub u.
+                        The printed label Fig. 79 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            The plane dual of the process just described leads to the corresponding analytic representation of a line in the plane.
+            For this purpose, choose any two distinct points in the plane, which we will call the <em>centers of coördinates</em>; and in each of the pencils of lines with these centers determine a scale arbitrarily, except that the line <m>o</m> joining the two points shall be the 0-line in each scale.
+            This line we call the <em>origin</em>.
+            Denote the fundamental lines on one of the points, which we will call the <em><m>u</m>-center</em>, by <m>0_u</m>, <m>1_u</m>, <m>\infty_u</m>; and on the other point, which we will call the <em><m>v</m>-center</em>, by <m>0_v</m>, <m>1_v</m>, <m>\infty_v</m>.
+            Let the point of intersection of the lines <m>\infty_u</m>, <m>\infty_v</m> be denoted by <m>P_\infty</m> (<xref ref="ch7-figure-79" text="custom">fig. 79</xref>).
+        </p>
+
+        <p>
+            Now let <m>l</m> be any line in the plane not on <m>P_\infty</m>.
+            Let the points <m>l\infty_v</m> and <m>l\infty_u</m> be on the lines of the <m>u</m>-center and the <m>v</m>-center, whose nonhomogeneous coördinates are <m>m</m> and <m>n</m> respectively in the scales just established.
+            The two numbers <m>m</m>, <m>n</m> uniquely determine and are uniquely determined by the line <m>l</m>.
+            Thus every line in the plane not on <m>P_\infty</m> is represented by a pair of numbers; and, conversely, every pair of numbers of which one belongs to the scale on the <m>u</m>-center and the other to the scale on the <m>v</m>-center determines a line in the plane (the pair of symbols <m>\infty_u</m>, <m>\infty_v</m> being excluded).
+            The exceptional character
+            <!-- page 171 (PDF 185) -->
+            of the lines on <m>P_\infty</m> will also be removed presently.
+            The two numbers just described, determining the line <m>l</m>, are called the <em>nonhomogeneous coördinates</em> of <m>l</m> with reference to the two scales on the <m>u</m>- and <m>v</m>-centers.
+            The line <m>l</m> is then represented analytically by the symbol <m>[m, n]</m>.
+            The number <m>m</m> is called the <em><m>u</m>-coördinate</em> of the line, and is always written first in the symbol just given; the number <m>n</m> is called the <em><m>v</m>-coördinate</em> of the line, and is always written second in this symbol.
+            A variable point of the plane will frequently be represented by the symbol <m>(x, y)</m>; a variable line by the symbol <m>[u, v]</m>.
+            The coördinates of a point referred to two axes are called <em>point coördinates</em>; the coördinates of a line referred to two centers are called <em>line coördinates</em>.
+            The line <m>l_\infty</m> and the point <m>P_\infty</m> are called the <em>singular line</em> and the <em>singular point</em> respectively.
+        </p>
+    </section>
+
+    <!-- Original: § 61 -->
+    <section xml:id="ch7-sec-61">
+        <title>Simultaneous point and line coördinates</title>
+
+        <p>
+            In developing further our analytic methods we must agree upon a convenient relation between the axes and centers of the point and line coördinates respectively.
+            Let us consider any triangle in the plane, say with vertices <m>O</m>, <m>U</m>, <m>V</m>.
+            Let the lines <m>OU</m> and <m>OV</m> be the <m>y</m>- and <m>x</m>-axes respectively, and in establishing the scales on these axes let the points <m>U</m>, <m>V</m> be the points <m>\infty_y</m>, <m>\infty_x</m> respectively (<xref ref="ch7-figure-80" text="custom">fig. 80</xref>).
+            Further, let the points <m>U</m>, <m>V</m> be the <m>u</m>-center and the <m>v</m>-center respectively, and in establishing the
+            <!-- page 172 (PDF 186) -->
+            scales on these centers let the lines <m>UO</m>, <m>VO</m> be the lines <m>\infty_u</m>, <m>\infty_v</m> respectively.
+            The scales are now established except for the choice of the 1 points or lines in each scale.
+            Let us choose arbitrarily a point <m>1_x</m> on the <m>x</m>-axis and a point <m>1_y</m> on the <m>y</m>-axis (distinct, of course, from the points <m>O</m>, <m>U</m>, <m>V</m>).
+            The scales on the axes now being determined, we determine the scales on the centers as follows: Let the line on <m>U</m> and the point <m>-1_x</m> on the <m>x</m>-axis be the line <m>1_u</m>; and let the line on <m>V</m> and the point <m>-1_y</m> on the <m>y</m>-axis be the line <m>1_v</m>.
+            All the scales are now fixed.
+            Let <m>\pi</m> be the projectivity (§ 59, Chap. VI<!-- XREF: ch6-sec-59 -->) between the points of the <m>x</m>-axis and the lines of the <m>u</m>-center in which points and lines correspond when their <m>x</m>- and <m>u</m>-coördinates respectively are the same.
+            If <m>\pi'</m> is the perspectivity in which every line on the <m>u</m>-center corresponds to the point in which it meets the <m>x</m>-axis, the product <m>\pi'\pi</m> transforms the <m>x</m>-axis into itself and interchanges <m>O</m> and <m>\infty_x</m>, and <m>1_x</m> and <m>-1_x</m>.
+            Hence <m>\pi'\pi</m> is the involution <m>x' = -1/x</m>.
+            Hence it follows that <em>the line on <m>U</m> whose coördinate is <m>u</m> is on the point of the <m>x</m>-axis whose coördinate is <m>-1/u</m></em>; and <em>the point on the <m>x</m>-axis whose coördinate is <m>x</m> is on the line of the <m>u</m>-center whose coördinate is <m>-1/x</m></em>.
+            This is the relation between the scales on the <m>x</m>-axis and the <m>u</m>-center.
+        </p>
+
+        <!-- Original: Fig. 80 (set on page 171, PDF 185, inside the paragraph above) -->
+        <figure xml:id="ch7-figure-80">
+            <caption/>
+            <image source="ch7-figure-80" width="100%">
+                <description>
+                    <p>
+                        A triangle with solid vertices O = 0 sub x = 0 sub y near the middle, U = infinity sub y at the top and V = infinity sub x at the right.
+                        The x-axis runs from the left through the solid point minus 1 sub x (at the far left, on the part labelled infinity sub v), then O, the solid point 1 sub x and an open point a, to V.
+                        The y-axis runs from the solid point minus 1 sub y below O, through O, the solid point 1 sub y and an open point a, up to U; its part from O to U is labelled infinity sub u.
+                        Lines through U are labelled 1 sub u (to minus 1 sub x), minus 1 over a (to the open point a on the x-axis), and o = 0 sub u = 0 sub v (the line UV).
+                        Lines through V are labelled 1 sub v (to minus 1 sub y) and minus 1 over a (to the open point a on the y-axis).
+                        Three dashed lines, from minus 1 sub x, from 1 sub y and from the open point a on the y-axis, run down to the lower right and meet in an open point on the line UV produced.
+                        The printed label Fig. 80 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Similar considerations with reference to the <m>y</m>-axis and the <m>v</m>-center lead to the corresponding result in this case: <em>The line on <m>V</m> whose coördinate is <m>v</m> is on that point of the <m>y</m>-axis whose coördinate is <m>-1/v</m></em>; and <em>the point of the <m>y</m>-axis whose coördinate is <m>y</m> is on that line of the <m>v</m>-center whose coördinate is <m>-1/y</m></em>.
+        </p>
+    </section>
+
+    <!-- Original: § 62 -->
+    <section xml:id="ch7-sec-62">
+        <title>Condition that a point be on a line</title>
+
+        <p>
+            Suppose that, referred to a system of point-and-line coördinates described above, a point <m>P</m> has coördinates <m>(a, b)</m> and a line <m>l</m> has coördinates <m>[m, n]</m>.
+            The condition that <m>P</m> be on <m>l</m> is now readily obtainable.
+            Let us suppose, first, that none of the coördinates <m>a</m>, <m>b</m>, <m>m</m>, <m>n</m> are zero.
+            We may proceed in either one of two dual ways.
+            Adopting one of these, we know from the results of the preceding section that the line <m>[m, n]</m> meets the <m>x</m>-axis in a point whose <m>x</m>-coördinate is <m>-1/m</m>, and meets the <m>y</m>-axis in a point whose <m>y</m>-coördinate is <m>-1/n</m> (<xref ref="ch7-figure-81" text="custom">fig. 81</xref>).
+            Also, by definition, the line joining <m>P = (a, b)</m> to <m>U</m> meets the <m>x</m>-axis in a point whose <m>x</m>-coördinate is <m>a</m>; and the line joining <m>P</m> to <m>V</m> meets the <m>y</m>-axis in a point whose <m>y</m>-coördinate is <m>b</m>.
+            If <m>P</m> is on <m>l</m>, we clearly have the following perspectivity:
+            <!-- page 173 (PDF 187) -->
+            <!-- Original: (1) -->
+            <md xml:id="ch7-eq-62-1">
+                -\frac{1}{m}\, Oa\infty_x \perspby{P} -\frac{1}{n}\, O\infty_y b. \tag{1}
+            </md>
+            Hence we have
+            <!-- Original: (2) -->
+            <md xml:id="ch7-eq-62-2">
+                \crossratio\left(-\frac{1}{m}\, O,\, a\infty_x\right) = \crossratio\left(-\frac{1}{n}\, O,\, \infty_y b\right), \tag{2}
+            </md>
+            which, when expanded (Theorem 13, Chap. VI<!-- XREF: ch6, Theorem 13 -->), gives for the desired condition
+            <!-- Original: (3) -->
+            <md xml:id="ch7-eq-62-3">
+                ma + nb + 1 = 0. \tag{3}
+            </md>
+            This condition has been shown to be necessary.
+            It is also sufficient, for, if it is satisfied, relation <xref ref="ch7-eq-62-2" text="custom">(2)</xref> must hold, and hence would follow (Theorem 13, Cor. 5, Chap. VI<!-- XREF: ch6, Theorem 13, Corollary 5 -->)
+            <md>
+                -\frac{1}{m}\, Oa\infty_x \barwedge -\frac{1}{n}\, O\infty_y b.
+            </md>
+            But since this projectivity has the self-corresponding element <m>O</m>, it is a perspectivity which leads to relation <xref ref="ch7-eq-62-1" text="custom">(1)</xref>.
+            But this implies that <m>P</m> is on <m>l</m>.
+        </p>
+
+        <!-- Original: Fig. 81 (set on page 173, PDF 187) -->
+        <figure xml:id="ch7-figure-81">
+            <caption/>
+            <image source="ch7-figure-81" width="100%">
+                <description>
+                    <p>
+                        A triangle with solid vertices O = 0 sub x = 0 sub y on a horizontal line at the lower left, U (also labelled infinity sub y) at the top and V (also labelled infinity sub x) at the lower right.
+                        On the horizontal line OV lie the open points minus 1 over m, to the left of O, and a, to the right of O.
+                        On the line OU lie the open points minus 1 over n and b.
+                        The line l passes through minus 1 over m and minus 1 over n and rises to the upper right.
+                        The line from U through a and the line from V through b meet in the open point P, which lies on l.
+                        The printed label Fig. 81 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            If now <m>a = 0</m> <m>(b \neq 0)</m>, we have at once <m>b = -1/n</m>; and if <m>b = 0</m> <m>(a \neq 0)</m>, we have likewise <m>a = -1/m</m> for the condition that <m>P</m> be on <m>l</m>.
+            But each of these relations is equivalent to <xref ref="ch7-eq-62-3" text="custom">(3)</xref> when <m>a = 0</m> and <m>b = 0</m> respectively.
+            The combination <m>a = 0</m>, <m>b = 0</m> gives the origin 0<!-- The page prints a roman 0 here, not the italic O used for the origin elsewhere. --> which is never on a line <m>[m, n]</m> where <m>m \neq \infty \neq n</m>.
+            It follows in the same way directly from the definition that relation <xref ref="ch7-eq-62-3" text="custom">(3)</xref> gives the desired condition, if we have either <m>m = 0</m> or <m>n = 0</m>.
+            The condition <xref ref="ch7-eq-62-3" text="custom">(3)</xref> is then valid for all cases, and we have
+        </p>
+
+        <!-- page 174 (PDF 188) -->
+        <!-- Original: Theorem 1 -->
+        <theorem xml:id="ch7-theorem-1">
+            <statement>
+                <p>
+                    The necessary and sufficient condition that a point <m>P = (a, b)</m> be on a line <m>l = [m, n]</m> is that the relation <m>ma + nb + 1 = 0</m> be satisfied.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: two dual Definitions set side by side in two columns, page 174 (PDF 188); here one after the other. -->
+        <definition xml:id="ch7-definition-point-equation-line">
+            <statement>
+                <p>
+                    The equation which is satisfied by the coördinates of all the points on a given line and no others is called the <em>point equation of the line</em>.
+                </p>
+            </statement>
+        </definition>
+
+        <definition xml:id="ch7-definition-line-equation-point">
+            <statement>
+                <p>
+                    The equation which is satisfied by the coördinates of all the lines on a given point and no others is called the <em>line equation of the point</em>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: Corollaries 1 and 1' set side by side in two columns, page 174 (PDF 188); here one after the other. -->
+        <!-- Original: Corollary 1 -->
+        <corollary xml:id="ch7-corollary-1-1">
+            <statement>
+                <p>
+                    The point equation of the line <m>[m, n]</m> is
+                    <md>
+                        mx + ny + 1 = 0.
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 1' -->
+        <corollary xml:id="ch7-corollary-1-1prime">
+            <statement>
+                <p>
+                    The line equation of the point <m>(a, b)</m> is
+                    <md>
+                        au + bv + 1 = 0.
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+
+        <exercises xml:id="ch7-exercises-62">
+            <title>Exercise</title>
+            <!-- Original: EXERCISE (one unnumbered exercise), page 174 (PDF 188), at the end of the section -->
+            <exercise xml:id="ch7-exercise-62-a">
+                <statement>
+                    <p>
+                        Derive the condition of <xref ref="ch7-theorem-1" text="custom">Theorem 1</xref> by dualizing the proof given.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 63 -->
+    <section xml:id="ch7-sec-63">
+        <title>Homogeneous coördinates in the plane</title>
+
+        <p>
+            In the analytic representation of points and lines developed in the preceding sections the points on the line <m>UV = o</m> and the lines on the point <m>O</m> were left unconsidered.
+            To remove the exceptional character of these points and lines, we may recall that in the case of a similar problem in the analytic representation of the elements of a one-dimensional form we found it convenient to replace the nonhomogeneous coördinate <m>x</m> of a point on a line by a pair of numbers <m>x_1</m>, <m>x_2</m> whose ratio <m>x_1/x_2</m> was equal to <m>x\ (x \neq \infty)</m>, and such that <m>x_2 = 0</m> when <m>x = \infty</m>.
+        </p>
+
+        <p>
+            A similar system of <em>homogeneous coördinates</em> can be established for the plane.
+            Denote the vertices <m>O</m>, <m>U</m>, <m>V</m> of any triangle, which we will call the <em>triangle of reference</em>, by the <q>coördinates</q> <m>(0, 0, 1)</m>, <m>(0, 1, 0)</m>, <m>(1, 0, 0)</m> respectively, and an arbitrary point <m>T</m>, not on a side of the triangle of reference, by <m>(1, 1, 1)</m>.
+            The complete quadrangle <m>OUVT</m> is called the <em>frame of reference</em><!-- Original: footnote * --><fn><em>Frame of reference</em> is a general term that may be applied to the fundamental elements of any coördinate system.</fn> of the system of coördinates to be established.
+            The three lines <m>UT</m>, <m>VT</m>, <m>OT</m> meet the other sides of the triangle of reference in points which we denote by <m>1_x = (1, 0, 1)</m>, <m>1_y = (0, 1, 1)</m>, <m>1_z = (1, 1, 0)</m> respectively (<xref ref="ch7-figure-82" text="custom">fig. 82</xref>).
+        </p>
+
+        <p>
+            We will now show how it is possible to denote every point in the plane by a set of coördinates <m>(x_1, x_2, x_3)</m>.
+            Observe first that we have thus far determined three points on each of the sides of the triangle
+            <!-- page 175 (PDF 189) -->
+            of reference, viz.: <m>(0, 0, 1)</m>, <m>(0, 1, 1)</m>, <m>(0, 1, 0)</m> on <m>OU</m>; <m>(0, 0, 1)</m>, <m>(1, 0, 1)</m>, <m>(1, 0, 0)</m> on <m>OV</m>; and <m>(0, 1, 0)</m>, <m>(1, 1, 0)</m>, <m>(1, 0, 0)</m> on <m>UV</m>.
+            The coördinates which we have assigned to these points are all of the form <m>(x_1, x_2, x_3)</m>.
+            The three points on <m>OU</m> are characterized by the fact that <m>x_1 = 0</m>.
+            Fixing attention on the remaining coördinates, we choose the points <m>(0, 0, 1)</m>, <m>(0, 1, 1)</m>, <m>(0, 1, 0)</m> as the fundamental points <m>(0, 1)</m>, <m>(1, 1)</m>, <m>(1, 0)</m> of a system of homogeneous coördinates on the line <m>OU</m>.
+            If in this system a point has coördinates <m>(l, m)</m>, we denote it in our planar system by <m>(0, l, m)</m>.
+            In like manner, to the points of the other two sides of the triangle of reference may be assigned coördinates of the form <m>(k, 0, m)</m> and <m>(k, l, 0)</m> respectively.
+            We have thus assigned coördinates of the form <m>(x_1, x_2, x_3)</m> to all the points of the sides of the triangle of reference.
+            Moreover, the coördinates of every point on these sides satisfy one of the three relations <m>x_1 = 0</m>, <m>x_2 = 0</m>, <m>x_3 = 0</m>.
+        </p>
+
+        <p>
+            Now let <m>P</m> be any point in the plane not on a side of the triangle of reference.
+            <m>P</m> is uniquely determined if the coördinates of its projections from any two of the vertices of the triangle of reference on the opposite sides are known.
+            Let its projections from <m>U</m> and <m>V</m> on the sides <m>OV</m> and <m>OU</m> be <m>(k, 0, n)</m> and <m>(0, l', n')</m> respectively.
+            Since under the hypothesis none of the numbers <m>k</m>, <m>n</m>, <m>l'</m>, <m>n'</m> is zero, it is clearly possible to choose three numbers <m>(x_1, x_2, x_3)</m> such that <m>x_1 : x_3 = k : n</m>, and <m>x_2 : x_3 = l' : n'</m>.
+            We may then denote <m>P</m> by the coördinates <m>(x_1, x_2, x_3)</m>.
+            To make this system of coördinates effective, however, we must show that the same set of three numbers <m>(x_1, x_2, x_3)</m> can be obtained by projecting <m>P</m> on any other pair of sides of the triangle of reference.
+            In other words, we must show that the projection of <m>P = (x_1, x_2, x_3)</m> from <m>O</m> on the line <m>UV</m> is the point <m>(x_1, x_2, 0)</m>.
+            Since this is clearly true of the point <m>T = (1, 1, 1)</m>, we assume <m>P</m> distinct from <m>T</m>.
+            Since the numbers <m>x_1</m>, <m>x_2</m>, <m>x_3</m> are all different from 0, let us place <m>x_1 : x_3 = x</m>, and <m>x_2 : x_3 = y</m>, so that <m>x</m> and <m>y</m> are the nonhomogeneous coördinates of <m>(x_1, 0, x_3)</m> and <m>(0, x_2, x_3)</m> respectively in the scales on <m>OV</m> and <m>OU</m> defined by <m>O = 0_x</m>, <m>1_x</m>, <m>V = \infty_x</m> and <m>O = 0_y</m>, <m>1_y</m>, <m>U = \infty_y</m>.
+            Finally, let <m>OP</m> meet <m>UV</m> in the point whose nonhomogeneous coördinate in the scale defined by <m>U = 0_z</m>, <m>1_z</m>, <m>V = \infty_z</m> is <m>z</m>; and let <m>OP</m> meet the line <m>1_xU</m> in <m>A</m>.
+            We now have
+            <md>
+                \infty_z 0_z 1_z z \perspby{O} 1_x 0_z T A \perspby{V} 0_y \infty_y 1_y C,
+            </md>
+            <!-- page 176 (PDF 190) -->
+            where <m>C</m> is the point in which <m>VA</m> meets <m>OU</m>.
+            This projectivity between the lines <m>UV</m> and <m>OU</m> transforms <m>0_z</m> into <m>\infty_y</m>, <m>\infty_z</m> into <m>0_y</m>, and <m>1_z</m> into <m>1_y</m>.
+            It follows that <m>C</m> has the coördinate <m>1/z</m> in the scale on <m>OU</m>.
+            We have also
+            <md>
+                \infty_x 0_x 1_x x \perspby{U} z 0_x A P \perspby{V} \infty_y 0_y \frac{1}{z}\, y,
+            </md>
+            which gives
+            <md>
+                x = \crossratio(\infty_x 0_x,\, 1_x x) = \crossratio\left(\infty_y 0_y,\, \frac{1}{z}\, y\right) = zy.
+            </md>
+            Substituting <m>x = x_1 : x_3</m>, and <m>y = x_2 : x_3</m>, this gives the desired relation <m>z = x_1 : x_2</m>.
+            The results of this discussion may be summarized as follows:
+        </p>
+
+        <!-- Original: Fig. 82 (set on page 176, PDF 190) -->
+        <figure xml:id="ch7-figure-82">
+            <caption/>
+            <image source="ch7-figure-82" width="100%">
+                <description>
+                    <p>
+                        The triangle of reference with open vertices O = (0 0 1), also labelled 0 sub x = 0 sub y, at the lower left; U = (0 1 0) = 0 sub z, also labelled infinity sub y, at the top; and V = (1 0 0) = infinity sub z, also labelled infinity sub x, at the lower right.
+                        On the side OV lie the open points 1 sub x = (1 0 1) and x; on the side OU lie 1 sub y = (0 1 1), C = 1 over z and y; on the side UV lie z and 1 sub z = (1 1 0).
+                        The point T = (1 1 1) is where U joined to 1 sub x, V joined to 1 sub y and O joined to 1 sub z meet.
+                        The line from O through P meets UV in z; the line from U through x and the line from V through y meet in P.
+                        The line from U to 1 sub x carries the open points A, where it meets OP, and B; the line from V through A meets OU in C.
+                        The printed label Fig. 82 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Theorem 2. Definition. -->
+        <theorem xml:id="ch7-theorem-2">
+            <title>Definition</title>
+            <statement>
+                <p>
+                    If <m>P</m> is any point not on a side of the triangle of reference <m>OUV</m>, there exist three numbers <m>x_1</m>, <m>x_2</m>, <m>x_3</m> (all different from 0) such that the projections of <m>P</m> from the vertices <m>O</m>, <m>U</m>, <m>V</m> on the opposite sides have coördinates <m>(x_1, x_2, 0)</m>, <m>(x_1, 0, x_3)</m>, <m>(0, x_2, x_3)</m> respectively.
+                    These three numbers are called the <em>homogeneous coördinates</em> of <m>P</m>, and <m>P</m> is denoted by <m>(x_1, x_2, x_3)</m>.
+                    Any set of three numbers (not all equal to 0) determine uniquely a point whose (homogeneous) coördinates they are.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The truth of the last sentence in the above theorem follows from the fact that, if one of the coördinates is 0, they determine uniquely a point on one of the sides of the triangle of reference; whereas, if none is equal to 0, the lines joining <m>U</m> to <m>(x_1, 0, x_3)</m> and <m>V</m> to <m>(0, x_2, x_3)</m> meet in a point whose coördinates by the reasoning above are <m>(x_1, x_2, x_3)</m>.
+        </p>
+
+        <!-- page 177 (PDF 191) -->
+        <!-- Original: Corollary (of Theorem 2) -->
+        <corollary xml:id="ch7-corollary-2">
+            <statement>
+                <p>
+                    The coördinates <m>(x_1, x_2, x_3)</m> and <m>(kx_1, kx_2, kx_3)</m> determine the same point, if <m>k</m> is not 0.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            Homogeneous line coördinates arise by dualizing the above discussion in the plane.
+            Thus we choose any quadrilateral in the plane as frame of reference, denoting the sides by <m>[1, 0, 0]</m>, <m>[0, 1, 0]</m>, <m>[0, 0, 1]</m>, <m>[1, 1, 1]</m> respectively.
+            The points of intersection with <m>[1, 1, 1]</m> of the lines <m>[1, 0, 0]</m>, <m>[0, 1, 0]</m>, <m>[0, 0, 1]</m> are joined to the vertices of the triangle of reference opposite to <m>[1, 0, 0]</m>, <m>[0, 1, 0]</m>, <m>[0, 0, 1]</m> respectively by lines that are denoted by <m>[0, 1, 1]</m>, <m>[1, 0, 1]</m>, <m>[1, 1, 0]</m>.
+            The three lines <m>[1, 0, 0]</m>, <m>[1, 1, 0]</m>, <m>[0, 1, 0]</m> are then taken as the fundamental lines <m>[1, 0]</m>, <m>[1, 1]</m>, <m>[0, 1]</m> of a homogeneous system of coördinates in a flat pencil.
+            If in this system a line is denoted by <m>[u_1, u_2]</m>, it is denoted in the planar system by <m>[u_1, u_2, 0]</m>.
+            In like manner, to the lines on the other vertices are assigned coördinates of the forms <m>[0, u_2, u_3]</m> and <m>[u_1, 0, u_3]</m> respectively.
+            As the plane dual of the theorem and definition above we then have at once
+        </p>
+
+        <!-- Original: Theorem 2'. Definition. -->
+        <theorem xml:id="ch7-theorem-2prime">
+            <title>Definition</title>
+            <statement>
+                <p>
+                    If <m>l</m> is any line not on a vertex of the triangle of reference, there exist three numbers <m>u_1</m>, <m>u_2</m>, <m>u_3</m> all different from zero, such that the traces of <m>l</m> on the three sides of the triangle of reference are projected from the respective opposite vertices by the lines <m>[u_1, u_2, 0]</m>, <m>[u_1, 0, u_3]</m>, <m>[0, u_2, u_3]</m>.
+                    These three numbers are called the <em>homogeneous coördinates</em> of <m>l</m>, and <m>l</m> is denoted by <m>[u_1, u_2, u_3]</m>.
+                    Any set of three numbers (not all zero) determine uniquely a line whose coördinates they are.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Homogeneous point and line coördinates may be put into such a relation that the condition that a point <m>(x_1, x_2, x_3)</m> be on a line <m>[u_1, u_2, u_3]</m> is that the relation <m>u_1x_1 + u_2x_2 + u_3x_3 = 0</m> be satisfied.
+            We have seen that if <m>(x_1, x_2, x_3)</m> is a point not on a side of the triangle of reference, and we place <m>x = x_1/x_3</m>, and <m>y = x_2/x_3</m>, the numbers <m>(x, y)</m> are the nonhomogeneous coördinates of the point <m>(x_1, x_2, x_3)</m> referred to <m>OV</m> as the <m>x</m>-axis and to <m>OU</m> as the <m>y</m>-axis of a system of nonhomogeneous coördinates in which the point <m>T = (1, 1, 1)</m> is the point <m>(1, 1)</m> (<m>O</m>, <m>U</m>, <m>V</m> being used in the same significance as in the proof of <xref ref="ch7-theorem-2" text="custom">Theorem 2</xref>).
+            By duality, if <m>[u_1, u_2, u_3]</m> is any line not on any vertex of the triangle of reference, and we place <m>u = u_1/u_3</m> and <m>v = u_2/u_3</m>, the numbers <m>[u, v]</m> are the nonhomogeneous coördinates of the line <m>[u_1, u_2, u_3]</m> referred to two of the vertices of the triangle of reference
+            <!-- page 178 (PDF 192) -->
+            as <m>U</m>-center and <m>V</m>-center respectively, and in which the line <m>[1, 1, 1]</m> is the line <m>[1, 1]</m>.
+            If, now, we superpose these two systems of nonhomogeneous coördinates in the way described in the preceding section, the condition that the point <m>(x, y)</m> be on the line <m>[u, v]</m> is that the relation <m>ux + vy + 1 = 0</m> be satisfied (<xref ref="ch7-theorem-1" text="custom">Theorem 1</xref>).
+            It is now easy to recognize the resulting relation between the systems of homogeneous coördinates with which we started.
+            Clearly the point <m>(0, 1, 0) = U</m> is the <m>U</m>-center, <m>(1, 0, 0) = V</m> is the <m>V</m>-center, and <m>(0, 0, 1) = O</m> is the third vertex of the triangle of reference in the homogeneous system of line coördinates.
+            Also the line whose points satisfy the relation <m>x_1 = 0</m> is the line <m>[1, 0, 0]</m>, the line for which <m>x_2 = 0</m> is the line <m>[0, 1, 0]</m>, and the line for which <m>x_3 = 0</m> is the line <m>[0, 0, 1]</m>.
+            Finally, the line <m>[1, 1] = [1, 1, 1]</m>, whose equation in nonhomogeneous coördinates is <m>x + y + 1 = 0</m>, meets the line <m>x_1 = 0</m> in the point <m>(0, -1, 1)</m>, and the line <m>x_2 = 0</m> in the point <m>(-1, 0, 1)</m>.
+            The two coördinate systems are then completely determined (<xref ref="ch7-figure-83" text="custom">fig. 83</xref>).
+        </p>
+
+        <!-- Original: Fig. 83 (set on page 178, PDF 192, inside the paragraph above) -->
+        <figure xml:id="ch7-figure-83">
+            <caption/>
+            <image source="ch7-figure-83" width="100%">
+                <description>
+                    <p>
+                        The triangle of reference with open vertices O = (0 0 1), U = (0 1 0) and V = (1 0 0), and the point T = (1 1 1) inside it.
+                        The line OV is labelled [0 1 0]; it carries 1 sub x = (1 0 1) and, beyond O to the left, minus 1 sub x = (minus 1 0 1).
+                        The line through O and U is labelled [1 0 0]; it carries 1 sub y = (0 1 1) and, below O, minus 1 sub y = (0 minus 1 1).
+                        The line UV is labelled [0 0 1]; it carries 1 sub z = (1 1 0) and, produced beyond U to the upper left, minus 1 sub z = (minus 1 1 0).
+                        A nearly vertical line labelled [1 1 1] joins minus 1 sub z, minus 1 sub x and minus 1 sub y, which are collinear.
+                        Lines join the points 1 sub x, 1 sub y, 1 sub z to the opposite vertices through T, and other lines join these points to one another and to the points minus 1 sub x, minus 1 sub y, minus 1 sub z.
+                        The printed label Fig. 83 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            It now follows at once from the result of the preceding section that the condition that <m>(x_1, x_2, x_3)</m> be on the line <m>[u_1, u_2, u_3]</m> is <m>u_1x_1 + u_2x_2 + u_3x_3 = 0</m>, if none of the coördinates <m>x_1</m>, <m>x_2</m>, <m>x_3</m>, <m>u_1</m>, <m>u_2</m>, <m>u_3</m>
+            <!-- page 179 (PDF 193) -->
+            is zero.
+            To see that the same condition holds also when one (or more) of the coördinates is zero, we note first that the points <m>(0, -1, 1)</m> <m>(-1, 0, 1)</m>, and <m>(-1, 1, 0)</m> are collinear.
+            They are, in fact (<xref ref="ch7-figure-83" text="custom">fig. 83</xref>), on the axis of perspectivity of the two perspective triangles <m>OUV</m> and <m>1_x1_y1_z</m>, the center of perspectivity being <m>T</m>.
+            It is now clear that
+            <md>
+                <mrow>\amp \text{the line } [1, 0, 0] \text{ passes through the point } (0, 1, 0),</mrow>
+                <mrow>\amp \text{the line } [0, 1, 0] \text{ passes through the point } (1, 0, 0),</mrow>
+                <mrow>\amp \text{the line } [1, 1, 0] \text{ passes through the point } (-1, 1, 0).</mrow>
+            </md>
+            There is thus an involution between the points <m>(x_1, x_2, 0)</m> of the line <m>x_3 = 0</m> and the traces <m>(x_1', x_2', 0)</m> of the lines with the same coördinates, and this involution is given by the equations
+            <md>
+                <mrow>x_1' \amp = x_2,</mrow>
+                <mrow>x_2' \amp = -x_1.</mrow>
+            </md>
+            In other words, the line <m>[u_1, u_2, 0]</m> passes through the point <m>(-u_2, u_1, 0)</m>.
+            Any other point of this line (except <m>(0, 0, 1)</m>) has, by definition, the coördinates <m>(-u_2, u_1, x_3)</m>.
+            Hence all points <m>(x_1, x_2, x_3)</m> of the line <m>[u_1, u_2, 0]</m> satisfy the relation <m>u_1x_1 + u_2x_2 + u_3x_3 = 0</m>.
+            The same argument applied when any one of the other coördinates is zero establishes this condition for all cases.
+            A system of point and a system of line coördinates, when placed in the relation described above, will be said to form <em>a system of homogeneous point and line coördinates</em> in the plane.
+            The result obtained may then be stated as follows:
+        </p>
+
+        <!-- Original: Theorem 3 -->
+        <theorem xml:id="ch7-theorem-3">
+            <statement>
+                <p>
+                    In a system of homogeneous point and line coördinates in a plane the necessary and sufficient condition that a point <m>(x_1, x_2, x_3)</m> be on a line <m>[u_1, u_2, u_3]</m> is that the relation <m>u_1x_1 + u_2x_2 + u_3x_3 = 0</m> be<!-- The e of "be" is broken on the page; only the b is clear. --> satisfied.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Corollary (of Theorem 3) -->
+        <corollary xml:id="ch7-corollary-3">
+            <statement>
+                <p>
+                    The equation of a line through the origin of a system of nonhomogeneous coördinates is of the form <m>mx + ny = 0</m>.
+                </p>
+            </statement>
+        </corollary>
+
+        <exercises xml:id="ch7-exercises-63">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch7-exercise-63-1">
+                <statement>
+                    <p>
+                        The line <m>[1, 1, 1]</m> is the polar of the point <m>(1, 1, 1)</m> with regard to the triangle of reference (cf. p. 46<!-- XREF: page 46 (PDF 60), ch2 § 18, the footnote defining the polar of a point with respect to a triangle -->).
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch7-exercise-63-2">
+                <statement>
+                    <p>
+                        The same point is represented by <m>(a_1, a_2, a_3)</m> and <m>(b_1, b_2, b_3)</m> if and only if the two-rowed determinants of the matrix <m>\begin{pmatrix} a_1 \amp a_2 \amp a_3 \\ b_1 \amp b_2 \amp b_3 \end{pmatrix}</m> are all zero.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch7-exercise-63-3">
+                <statement>
+                    <p>
+                        Describe nonhomogeneous and homogeneous systems of line and plane coördinates in a bundle by dualizing in space the preceding discussion.
+                        In such a bundle what is the condition that a line be on a plane?
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- page 180 (PDF 194) -->
+    <!-- Original: § 64 -->
+    <section xml:id="ch7-sec-64">
+        <title>The line on two points. The point on two lines</title>
+
+        <p>
+            Given two points, <m>A = (a_1, a_2, a_3)</m> and <m>B = (b_1, b_2, b_3)</m>, the question now arises as to what are the coördinates of the line joining them; and the dual of this problem, namely, given two lines, <m>m = [m_1, m_2, m_3]</m> and <m>n = [n_1, n_2, n_3]</m>, to find the coördinates of the point of intersection of the two lines.
+        </p>
+
+        <!-- Original: Theorems 4 and 4' set side by side in two columns, page 180 (PDF 194); here one after the other. -->
+        <!-- Original: Theorem 4 -->
+        <theorem xml:id="ch7-theorem-4">
+            <statement>
+                <p>
+                    The equation of the line joining the points <m>(a_1, a_2, a_3)</m> and <m>(b_1, b_2, b_3)</m> is
+                    <md>
+                        \begin{vmatrix} x_1 \amp x_2 \amp x_3 \\ a_1 \amp a_2 \amp a_3 \\ b_1 \amp b_2 \amp b_3 \end{vmatrix} = 0.
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Theorem 4' -->
+        <theorem xml:id="ch7-theorem-4prime">
+            <statement>
+                <p>
+                    The equation of the point of intersection of the lines <m>[m_1, m_2, m_3]</m> and <m>[n_1, n_2, n_3]</m> is
+                    <md>
+                        \begin{vmatrix} u_1 \amp u_2 \amp u_3 \\ m_1 \amp m_2 \amp m_3 \\ n_1 \amp n_2 \amp n_3 \end{vmatrix} = 0.
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- The proof follows the two columns and serves both theorems, so it is a proof standing apart, referring to Theorem 4. -->
+        <proof ref="ch7-theorem-4">
+            <p>
+                When these determinants are expanded, we get
+                <md>
+                    <mrow>\begin{vmatrix} a_2 \amp a_3 \\ b_2 \amp b_3 \end{vmatrix} x_1 + \begin{vmatrix} a_3 \amp a_1 \\ b_3 \amp b_1 \end{vmatrix} x_2 + \begin{vmatrix} a_1 \amp a_2 \\ b_1 \amp b_2 \end{vmatrix} x_3 = 0,</mrow>
+                    <mrow>\begin{vmatrix} m_2 \amp m_3 \\ n_2 \amp n_3 \end{vmatrix} u_1 + \begin{vmatrix} m_3 \amp m_1 \\ n_3 \amp n_1 \end{vmatrix} u_2 + \begin{vmatrix} m_1 \amp m_2 \\ n_1 \amp n_2 \end{vmatrix} u_3 = 0,</mrow>
+                </md>
+                respectively.
+                The one above is the equation of a line, the one below the equation of a point.
+                Moreover, the determinants above both evidently vanish when the variable coördinates are replaced by the coördinates of the given elements.
+                The expanded form just given leads at once to the following:
+            </p>
+        </proof>
+
+        <!-- Original: Corollaries 1 and 1' set side by side in two columns, page 180 (PDF 194); here one after the other. -->
+        <!-- Original: Corollary 1 -->
+        <corollary xml:id="ch7-corollary-4-1">
+            <statement>
+                <p>
+                    The coördinates of the line joining the points <m>(a_1, a_2, a_3)</m>, <m>(b_1, b_2, b_3)</m> are
+                    <md>
+                        u_1 : u_2 : u_3 = \begin{vmatrix} a_2 \amp a_3 \\ b_2 \amp b_3 \end{vmatrix} : \begin{vmatrix} a_3 \amp a_1 \\ b_3 \amp b_1 \end{vmatrix} : \begin{vmatrix} a_1 \amp a_2 \\ b_1 \amp b_2 \end{vmatrix}.
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 1' -->
+        <corollary xml:id="ch7-corollary-4-1prime">
+            <statement>
+                <p>
+                    The coördinates of the point of intersection of the lines <m>[m_1, m_2, m_3]</m>, <m>[n_1, n_2, n_3]</m> are
+                    <md>
+                        x_1 : x_2 : x_3 = \begin{vmatrix} m_2 \amp m_3 \\ n_2 \amp n_3 \end{vmatrix} : \begin{vmatrix} m_3 \amp m_1 \\ n_3 \amp n_1 \end{vmatrix} : \begin{vmatrix} m_1 \amp m_2 \\ n_1 \amp n_2 \end{vmatrix}.
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            There also follows immediately from this theorem:
+        </p>
+
+        <!-- Original: Corollaries 2 and 2' set side by side in two columns, page 180 (PDF 194); here one after the other. -->
+        <!-- Original: Corollary 2 -->
+        <corollary xml:id="ch7-corollary-4-2">
+            <statement>
+                <p>
+                    The condition that three points <m>A</m>, <m>B</m>, <m>C</m> be collinear is
+                    <md>
+                        \begin{vmatrix} a_1 \amp a_2 \amp a_3 \\ b_1 \amp b_2 \amp b_3 \\ c_1 \amp c_2 \amp c_3 \end{vmatrix} = 0.
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 2' -->
+        <corollary xml:id="ch7-corollary-4-2prime">
+            <statement>
+                <p>
+                    The condition that three lines <m>m</m>, <m>n</m>, <m>p</m> be concurrent is
+                    <md>
+                        \begin{vmatrix} m_1 \amp m_2 \amp m_3 \\ n_1 \amp n_2 \amp n_3 \\ p_1 \amp p_2 \amp p_3 \end{vmatrix} = 0.
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: EXAMPLE, page 180 (PDF 194), printed in small type -->
+        <example xml:id="ch7-example-desargues">
+            <p>
+                Let us verify the theorem of Desargues (<xref ref="ch2-theorem-1" text="custom">Theorem 1, Chap. II</xref>) analytically.
+                Choose one of the two perspective triangles as triangle of reference, say <m>A' = (0, 0, 1)</m>, <m>B' = (0, 1, 0)</m>, <m>C' = (1, 0, 0)</m>, and let the center of perspectivity be <m>P = (1, 1, 1)</m>.
+                If the other triangle is <m>ABC</m>, we may place
+                <!-- page 181 (PDF 195) -->
+                <m>A = (1, 1, a)</m>, <m>B = (1, b, 1)</m>, <m>C = (c, 1, 1)</m>; for the equation of the line <m>PA'</m> is <m>x_1 - x_2 = 0</m>; and since <m>A</m> is, by hypothesis, on this line, its first two coördinates must be equal, and may therefore be assumed equal to 1; the third coördinate is arbitrary.
+                Similarly for the other points.
+                Now, from the above theorems and their corollaries we readily obtain in succession the following:
+            </p>
+            <p>
+                The coördinates of the line <m>A'B'</m> are <m>[1, 0, 0]</m>.
+            </p>
+            <p>
+                The coördinates of the line <m>AB</m> are <m>[1 - ab, a - 1, b - 1]</m>.
+            </p>
+            <p>
+                Hence the coördinates of their intersection <m>C''</m> are
+                <md>
+                    C'' = (0, 1 - b, a - 1).
+                </md>
+                Similarly, we find the coördinates of the intersection <m>A''</m> of the lines <m>B'C'</m>, <m>BC</m> to be
+                <md>
+                    A'' = (1 - c, b - 1, 0);
+                </md>
+                and, finally, the coördinates of the intersection <m>B''</m> of the lines <m>C'A'</m>, <m>CA</m> to be
+                <md>
+                    B'' = (c - 1, 0, 1 - a).
+                </md>
+                The points <m>A''</m>, <m>B''</m>, <m>C''</m> are readily seen to satisfy the condition for collinearity.
+            </p>
+        </example>
+
+        <exercises xml:id="ch7-exercises-64">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch7-exercise-64-1">
+                <statement>
+                    <p>
+                        Work through the dual of the example just given, choosing the sides of one of the triangles and the axis of perspectivity as the fundamental lines of the system of coördinates.
+                        Show that the work may be made identical, step for step, with that above, except for the interpretation of the symbols.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch7-exercise-64-2">
+                <statement>
+                    <p>
+                        Show that the system of coördinates may be so chosen that a quadrangle-quadrilateral configuration is represented by all the sets of coördinates that can be formed from the numbers 0 and 1.
+                        Dualize.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch7-exercise-64-3">
+                <statement>
+                    <p>
+                        Derive the equation of the polar line of any point with regard to the triangle of reference.
+                        Dualize.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 65 -->
+    <section xml:id="ch7-sec-65">
+        <title>Pencils of points and lines. Projectivity</title>
+
+        <p>
+            A convenient analytic representation of the points of a pencil of points or the lines of a pencil of lines is given by the following dual theorems:
+        </p>
+
+        <!-- Original: Theorems 5 and 5' set side by side in two columns, page 181 (PDF 195); here one after the other. -->
+        <!-- Original: Theorem 5 -->
+        <theorem xml:id="ch7-theorem-5">
+            <statement>
+                <p>
+                    Any point of a pencil of points may be represented by
+                    <md>
+                        <mrow>P = (\lambda_2a_1 + \lambda_1b_1,\ \lambda_2a_2 + \lambda_1b_2,</mrow>
+                        <mrow>\lambda_2a_3 + \lambda_1b_3),</mrow>
+                    </md>
+                    where <m>A = (a_1\ a_2, a_3)</m><!-- As printed: no comma after a_1. --> and <m>B = (b_1, b_2, b_3)</m> are any two distinct points of the pencil.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Theorem 5' -->
+        <theorem xml:id="ch7-theorem-5prime">
+            <statement>
+                <p>
+                    Any line of a pencil of lines may be represented by
+                    <md>
+                        <mrow>p = [\mu_2m_1 + \mu_1n_1,\ \mu_2m_2 + \mu_1n_2,</mrow>
+                        <mrow>\mu_2m_3 + \mu_1n_3],</mrow>
+                    </md>
+                    where <m>m = [m_1, m_2, m_3]</m> and <m>n = [n_1, n_2, n_3]</m> are any two distinct lines of the pencil.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- The proof follows the two columns ("the theorem on the left"), so it is a proof standing apart, referring to Theorem 5. -->
+        <proof ref="ch7-theorem-5">
+            <p>
+                We may confine ourselves to the proof of the theorem on the left.
+                By <xref ref="ch7-corollary-4-2" text="custom">Theorem 4, Cor. 2</xref>, any point <m>(x_1, x_2, x_3)</m> of the pencil of points on the line <m>AB</m> satisfies the relation
+                <!-- page 182 (PDF 196) -->
+                <!-- Original: (1) -->
+                <md xml:id="ch7-eq-65-proof-1">
+                    \begin{vmatrix} x_1 \amp x_2 \amp x_3 \\ a_1 \amp a_2 \amp a_3 \\ b_1 \amp b_2 \amp b_3 \end{vmatrix} = 0. \tag{1}
+                </md>
+                We may then determine three numbers <m>\rho</m>, <m>\lambda_2'</m>, <m>\lambda_1'</m>, such that we have
+                <!-- Original: (2) -->
+                <md xml:id="ch7-eq-65-proof-2">
+                    \rho x_i = \lambda_2'a_i + \lambda_1'b_i. \qquad (i = 1, 2, 3) \tag{2}
+                </md>
+                The number <m>\rho</m> cannot be 0 under the hypothesis, for then we should have from <xref ref="ch7-eq-65-proof-2" text="custom">(2)</xref> the proportion <m>a_1 : a_2 : a_3 = b_1 : b_2 : b_3</m>, which would imply that the points <m>A</m> and <m>B</m> coincide.
+                We may therefore divide by <m>\rho</m>.
+                Denoting the ratios <m>\lambda_2'/\rho</m> and <m>\lambda_1'/\rho</m> by <m>\lambda_2</m> and <m>\lambda_1</m>, we see that every point of the pencil may be represented in the manner specified.
+                Conversely, every point whose coördinates are of the form specified clearly satisfies relation <xref ref="ch7-eq-65-proof-1" text="custom">(1)</xref> and is therefore a point of the pencil.
+            </p>
+        </proof>
+
+        <p>
+            The points <m>A</m> and <m>B</m> in the above representation are called the <em>base points</em> of this so-called <em>parametric representation</em> of the elements of a pencil of points.
+            Evidently any two distinct points may be chosen as base points in such a representation.
+            The ratio <m>\lambda_1/\lambda_2</m> is called the <em>parameter</em> of the point it determines.
+            It is here written in <em>homogeneous form</em>, which gives the point <m>A</m> for the value <m>\lambda_1 = 0</m> and the point <m>B</m> for the value <m>\lambda_2 = 0</m>.
+            In many cases, however, it is more convenient to write this parameter in nonhomogeneous form,
+            <md>
+                P = (a_1 + \lambda b_1,\ a_2 + \lambda b_2,\ a_3 + \lambda b_3),
+            </md>
+            which is obtained from the preceding by dividing by <m>\lambda_2</m> and replacing <m>\lambda_1/\lambda_2</m> by <m>\lambda</m>.
+            In this representation the point <m>B</m> corresponds to the value <m>\lambda = \infty</m>.
+            We may also speak of any point of the pencil under this representation as <em>the point</em> <m>\lambda_1 : \lambda_2</m> or <em>the point</em> <m>\lambda</m> when it corresponds to the value <m>\lambda_1/\lambda_2 = \lambda</m> of the parameter.
+            Similar remarks and the corresponding terminology apply, of course, to the parametric representation of the lines of a flat pencil.
+            It is sometimes convenient, moreover, to adopt the notation <m>A + \lambda B</m> to denote any point of the pencil whose base points are <m>A</m>, <m>B</m> or to denote the pencil itself; also, to use the notation <m>m + \mu n</m> to denote the pencil of lines or any line of this pencil whose base lines are <m>m</m>, <m>n</m>.
+        </p>
+
+        <p>
+            In order to derive an analytic representation of a projectivity between two one-dimensional primitive forms in the plane, we seek first the condition that the point <m>\lambda</m> of a pencil of points <m>A + \lambda B</m> be on the line <m>\mu</m> of a pencil of lines <m>m + \mu n</m>.
+            By <xref ref="ch7-theorem-3" text="custom">Theorem 3</xref> the condition that the point <m>\lambda</m> be on the line <m>\mu</m> is the relation
+            <!-- page 183 (PDF 197) -->
+            <md>
+                \sum_{i=1}^{i=3} (m_i + \mu n_i)(a_i + \lambda b_i) = 0.
+            </md>
+            When expanded this relation gives
+            <md>
+                \mu\lambda \sum_{i=1}^{i=3} n_ib_i + \mu \sum_{i=1}^{i=3} n_ia_i + \lambda \sum_{i=1}^{i=3} m_ib_i + \sum_{i=1}^{i=3} m_ia_i = 0.
+            </md>
+            This is a bilinear equation whose coefficients depend only on the coördinates of the base points and base lines of the two pencils and not on the individual points for which the condition is sought.
+            Placing
+            <md>
+                \sum n_ib_i = C,\ \sum n_ia_i = D,\ \sum m_ib_i = -A,\ \sum m_ia_i = -B,
+            </md>
+            this equation becomes
+            <md>
+                C\mu\lambda + D\mu - A\lambda - B = 0,
+            </md>
+            which may also be written<!-- Original: footnote * --><fn>The determinant <m>\begin{vmatrix} A \amp B \\ C \amp D \end{vmatrix}</m> does not vanish because the correspondence between <m>\lambda</m> and <m>\mu</m> is <m>(1, 1)</m>.</fn>
+            <!-- Original: (1) -->
+            <md xml:id="ch7-eq-65-1">
+                \mu = \frac{A\lambda + B}{C\lambda + D}. \tag{1}
+            </md>
+            The result may be stated as follows: <em>Any perspective relation between two one-dimensional primitive forms of different kinds is obtained by establishing a projective correspondence between the parameters of the two forms.</em>
+            Since any projective correspondence between two one-dimensional primitive forms is obtained as the resultant of a sequence of such perspectivities, and since the resultant of any two linear fractional transformations of type <xref ref="ch7-eq-65-1" text="custom">(1)</xref> is a transformation of the same type, we have the following theorem:
+        </p>
+
+        <!-- Original: Theorem 6 -->
+        <theorem xml:id="ch7-theorem-6">
+            <statement>
+                <p>
+                    Any projective correspondence between two one-dimensional primitive forms in the plane is obtained by establishing a projective relation
+                    <md>
+                        \mu = \frac{\alpha\lambda + \beta}{\gamma\lambda + \delta} \qquad (\alpha\delta - \beta\gamma \neq 0)
+                    </md>
+                    between the parameters <m>\mu</m>, <m>\lambda</m> of the two forms.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            In particular we have
+        </p>
+
+        <!-- Original: Corollary 1 -->
+        <corollary xml:id="ch7-corollary-6-1">
+            <statement>
+                <p>
+                    Any projectivity in a one-dimensional primitive form in the plane is given by a relation of the form
+                    <md>
+                        \lambda' = \frac{\alpha\lambda + \beta}{\gamma\lambda + \delta}, \qquad (\alpha\delta - \beta\gamma \neq 0)
+                    </md>
+                    where <m>\lambda</m> is the parameter of the form.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- page 184 (PDF 198) -->
+        <!-- Original: Corollary 2 -->
+        <corollary xml:id="ch7-corollary-6-2">
+            <statement>
+                <p>
+                    If <m>\lambda_1</m>, <m>\lambda_2</m>, <m>\lambda_3</m>, <m>\lambda_4</m> are the parameters of four elements <m>A_1</m>, <m>A_2</m>, <m>A_3</m>, <m>A_4</m> of a one-dimensional primitive form, the cross ratio <m>\crossratio(A_1A_2, A_3A_4)</m> is given by
+                    <md>
+                        \crossratio(A_1A_2,\, A_3A_4) = \crossratio(\lambda_1\lambda_2,\, \lambda_3\lambda_4) = \frac{\lambda_1 - \lambda_3}{\lambda_1 - \lambda_4} : \frac{\lambda_2 - \lambda_3}{\lambda_2 - \lambda_4}.
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            A projectivity between two different one-dimensional forms may be represented in a particularly simple form by a judicious choice of the base elements of the parametric representation.
+            To fix ideas, let us take the case of two projective pencils of points.
+            Choose any two distinct points <m>A</m>, <m>B</m> of the first pencil to be the base points, and let the homologous points of the second pencil be base points of the latter.
+            Then to the values <m>\lambda = 0</m> and <m>\lambda = \infty</m> of the first pencil must correspond the values <m>\mu = 0</m> and <m>\mu = \infty</m> respectively of the second.
+            In this case the relation of <xref ref="ch7-theorem-6" text="custom">Theorem 6</xref>, however, assumes the form <m>\mu = k\lambda</m>.
+            Hence, since the same argument applies to any distinct forms, we have
+        </p>
+
+        <!-- Original: Corollary 3 -->
+        <corollary xml:id="ch7-corollary-6-3">
+            <statement>
+                <p>
+                    If two distinct projective one-dimensional primitive forms in the plane are represented parametrically so that the base elements form two homologous pairs, the projectivity is represented by a relation of the form <m>\mu = k\lambda</m> between the parameters <m>\mu</m>, <m>\lambda</m> of the two forms.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            This relation may be still further simplified.
+            Taking again the case discussed above of two projective pencils of points, we have seen that, in general, to the point <m>(a_1 + b_1, a_2 + b_2, a_3 + b_3)</m>, i.e. to <m>\lambda = 1</m>, corresponds the point <m>(a_1' + kb_1', a_2' + kb_2', a_3' + kb_3')</m>, i.e. the point <m>\mu = k</m>.
+            Since the point <m>B' = (b_1', b_2', b_3')</m> is also represented by the set of coördinates <m>(kb_1', kb_2', kb_3')</m>, it follows that if we choose the latter values for the coördinates of the base point <m>B'</m>, to the value <m>\lambda = 1</m> will correspond the value <m>\mu = 1</m>, and hence we have always <m>\mu = \lambda</m>.
+            In other words, we have
+        </p>
+
+        <!-- Original: Corollary 4 -->
+        <corollary xml:id="ch7-corollary-6-4">
+            <statement>
+                <p>
+                    If two distinct one-dimensional forms are projective, the base elements may be so chosen that the parameters of any two homologous elements are equal.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            Before closing this section it seems desirable to call attention explicitly to the forms of the equation of any line of a pencil and of the equation of any point of a pencil which is implied by <xref ref="ch7-theorem-5prime" text="custom">Theorem 5′</xref> and <xref ref="ch7-theorem-5" text="custom">Theorem 5</xref> respectively.
+            If we place <m>m = m_1x_1 + m_2x_2 + m_3x_3</m> and
+            <!-- page 185 (PDF 199) -->
+            <m>n = n_1x_1 + n_2x_2 + n_3x_3</m>, it follows from the first theorem mentioned that the equation of any line of the pencil whose center is the intersection of the lines <m>m = 0</m>, <m>n = 0</m> is given by an equation of the form <m>m + \mu n = 0</m>.
+            Similarly, the equation of any point of the line joining <m>A = a_1u_1 + a_2u_2 + a_3u_3 = 0</m> and <m>B = b_1u_1 + b_2u_2 + b_3u_3 = 0</m> is of the form <m>A + \lambda B = 0</m>.
+        </p>
+    </section>
+
+    <!-- Original: § 66 -->
+    <section xml:id="ch7-sec-66">
+        <title>The equation of a conic</title>
+
+        <p>
+            The results of <xref ref="ch7-sec-65" text="custom">§ 65</xref> lead readily to the equation of a conic.
+            By this is meant an equation in point (line) coördinates which is satisfied by all the points (lines) of a conic, and by no others.
+            To derive this equation, let <m>A</m>, <m>B</m> be two distinct points on a conic, and let
+            <!-- Original: (1), printed at the left of the middle line -->
+            <md>
+                <mrow>m \amp = m_1x_1 + m_2x_2 + m_3x_3 = 0,</mrow>
+                <mrow xml:id="ch7-eq-66-1">n \amp = n_1x_1 + n_2x_2 + n_3x_3 = 0, \tag{1}</mrow>
+                <mrow>p \amp = p_1x_1 + p_2x_2 + p_3x_3 = 0</mrow>
+            </md>
+            be the equations of the tangent at <m>A</m>, the tangent at <m>B</m>, and the line <m>AB</m> respectively.
+            The conic is then generated as a point locus by two projective pencils of lines at <m>A</m> and <m>B</m>, in which <m>m</m>, <m>p</m> at <m>A</m> are homologous with <m>p</m>, <m>n</m> at <m>B</m> respectively.
+            This projectivity between the pencils
+            <!-- Original: (2), printed at the left, between the two lines; here on the first line -->
+            <md>
+                <mrow xml:id="ch7-eq-66-2">m + \lambda p \amp = 0, \tag{2}</mrow>
+                <mrow>p + \mu n \amp = 0</mrow>
+            </md>
+            is given (<xref ref="ch7-corollary-6-3" text="custom">Theorem 6, Cor. 3</xref>) by a relation
+            <!-- Original: (3) -->
+            <md xml:id="ch7-eq-66-3">
+                \mu = k\lambda \tag{3}
+            </md>
+            between the parameters <m>\mu</m>, <m>\lambda</m> of the two pencils.
+            To obtain the equation which is satisfied by all the points of intersection of pairs of homologous lines of these pencils, and by no others, we need simply eliminate <m>\mu</m>, <m>\lambda</m> between the last three relations.
+            The result of this elimination is
+            <!-- Original: (4) -->
+            <md xml:id="ch7-eq-66-4">
+                p^2 - kmn = 0, \tag{4}
+            </md>
+            which is the equation required.
+            By multiplying the coördinates of one of the lines by a constant we may make <m>k = 1</m>.
+        </p>
+
+        <p>
+            Conversely, it is obvious that the points which satisfy any equation of type <xref ref="ch7-eq-66-4" text="custom">(4)</xref> are the points of intersection of homologous lines in the pencils <xref ref="ch7-eq-66-2" text="custom">(2)</xref>, provided that <m>\mu = k\lambda</m>.
+            If <m>m</m>, <m>n</m>, <m>p</m> are fixed, the condition that the conic <xref ref="ch7-eq-66-4" text="custom">(4)</xref> shall pass through a point <m>(a_1, a_2, a_3)</m> is a linear equation in <m>k</m>.
+            Hence we have
+        </p>
+
+        <!-- page 186 (PDF 200) -->
+        <!-- Original: Theorems 7 and 7' set side by side in two columns, page 186 (PDF 200); here one after the other. -->
+        <!-- Original: Theorem 7 -->
+        <theorem xml:id="ch7-theorem-7">
+            <statement>
+                <p>
+                    If <m>m = 0</m>, <m>n = 0</m>, <m>p = 0</m> are the equations of two distinct tangents of a conic and the line joining their points of contact respectively, the point equation of the conic is of the form
+                    <md>
+                        p^2 - kmn = 0.
+                    </md>
+                    The coefficient <m>k</m> is determined by any third point on the conic.
+                    Conversely, the points which satisfy an equation of the above form constitute a conic of which <m>m = 0</m> and <m>n = 0</m> are tangents at points on <m>p = 0</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Theorem 7' (printed "THEOREM 7.'", the prime after the period) -->
+        <theorem xml:id="ch7-theorem-7prime">
+            <statement>
+                <p>
+                    If <m>A = 0</m>, <m>B = 0</m>, <m>C = 0</m> are the equations of two distinct points of a conic and the intersection of the tangents at these points respectively, the line equation of the conic is of the form
+                    <md>
+                        C^2 - kAB = 0.
+                    </md>
+                    The coefficient <m>k</m> is determined by any third line of the conic.
+                    Conversely, the lines which satisfy an equation of the above form constitute a conic of which <m>A = 0</m> and <m>B = 0</m> are points of contact of the tangents through <m>C = 0</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: two Corollaries (of Theorems 7 and 7') set side by side in two columns, page 186 (PDF 200); here one after the other. -->
+        <!-- Original: Corollary (of Theorem 7) -->
+        <corollary xml:id="ch7-corollary-7">
+            <statement>
+                <p>
+                    By properly choosing the triangle of reference, the point equation of any conic may be put in the form
+                    <md>
+                        x_2^2 - kx_1x_3 = 0,
+                    </md>
+                    where <m>x_1 = 0</m>, <m>x_3 = 0</m> are two tangents, and <m>x_2 = 0</m> is the line joining their points of contact.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary (of Theorem 7') -->
+        <corollary xml:id="ch7-corollary-7prime">
+            <statement>
+                <p>
+                    By properly choosing the triangle of reference, the line equation of any conic may be put in the form
+                    <md>
+                        u_2^2 - ku_1u_3 = 0,
+                    </md>
+                    where <m>u_1 = 0</m>, <m>u_3 = 0</m> are two points, and <m>u_2 = 0</m> is the intersection of the tangents at these points.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            It is clear that if we choose the point <m>(1, 1, 1)</m> on the conic, we have <m>k = 1</m>.
+            Supposing the choice to have been thus made, we inquire regarding the condition that a line <m>[u_1, u_2, u_3]</m> be tangent to the conic
+            <md>
+                x_2^2 - x_1x_3 = 0.
+            </md>
+            This condition is equivalent to the condition that the line whose equation is
+            <md>
+                u_1x_1 + u_2x_2 + u_3x_3 = 0
+            </md>
+            shall have one and only one point in common with the conic.
+            Eliminating <m>x_3</m> between this equation and that of the conic, the points common to the line and the conic are determined by the equation
+            <md>
+                u_1x_1^2 + u_2x_1x_2 + u_3x_2^2 = 0.
+            </md>
+            The roots of this equation are equal, if and only if we have
+            <md>
+                u_2^2 - 4\, u_1u_3 = 0.
+            </md>
+            <!-- page 187 (PDF 201) -->
+            Since this is the line equation of all tangents to the conic, and since it is of the form given in <xref ref="ch7-corollary-7prime" text="custom">Theorem 7′, Cor.</xref>, above, we have here a new proof of the fact that <em>the tangents to a point conic form a line conic</em> (cf. <xref ref="ch5-theorem-11" text="custom">Theorem 11, Chap. V</xref>).
+        </p>
+
+        <p>
+            When the linear expressions for <m>m</m>, <m>n</m>, <m>p</m> are substituted in the equation <m>p^2 - kmn = 0</m> of any conic, there results, when multiplied out, a homogeneous equation of the second degree in <m>x_1</m>, <m>x_2</m>, <m>x_3</m>, which may be written in the form
+            <!-- Original: (1) -->
+            <md xml:id="ch7-eq-66-1b">
+                a_{11}x_1^2 + a_{22}x_2^2 + a_{33}x_3^2 + 2\, a_{12}x_1x_2 + 2\, a_{13}x_1x_3 + 2\, a_{23}x_2x_3 = 0. \tag{1}
+            </md>
+            We have seen that the equation of every conic is of this form.
+            We have not shown that every equation of this form represents a conic (see § 85, Chap. IX<!-- XREF: ch9-sec-85 -->).
+        </p>
+
+        <exercises xml:id="ch7-exercises-66">
+            <title>Exercise</title>
+            <!-- Original: EXERCISE (one unnumbered exercise), page 187 (PDF 201), at the end of the section -->
+            <exercise xml:id="ch7-exercise-66-a">
+                <statement>
+                    <p>
+                        Show that the conic
+                        <md>
+                            a_{11}x_1^2 + a_{22}x_2^2 + a_{33}x_3^2 + 2\, a_{12}x_1x_2 + 2\, a_{13}x_1x_3 + 2\, a_{23}x_2x_3 = 0
+                        </md>
+                        degenerates into (distinct or coincident) straight lines, if and only if we have
+                        <md>
+                            \begin{vmatrix} a_{11} \amp a_{12} \amp a_{13} \\ a_{12} \amp a_{22} \amp a_{23} \\ a_{13} \amp a_{23} \amp a_{33} \end{vmatrix} = 0.
+                        </md>
+                        Dualize.
+                        (A, E, P, <m>\mathrm{H}_0</m>)
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 67 -->
+    <section xml:id="ch7-sec-67">
+        <title>Linear transformations in a plane</title>
+
+        <p>
+            We inquire now concerning the geometric properties of a linear transformation
+            <!-- Original: (1), printed at the left of the middle line -->
+            <md>
+                <mrow>\rho x_1' \amp = a_{11}x_1 + a_{12}x_2 + a_{13}x_3,</mrow>
+                <mrow xml:id="ch7-eq-67-1">\rho x_2' \amp = a_{21}x_1 + a_{22}x_2 + a_{23}x_3, \tag{1}</mrow>
+                <mrow>\rho x_3' \amp = a_{31}x_1 + a_{32}x_2 + a_{33}x_3.</mrow>
+            </md>
+            Such a transformation transforms any point <m>(x_1, x_2, x_3)</m> of the plane into a unique point <m>(x_1', x_2', x_3')</m> of the plane.
+            Reciprocally, to every point <m>x'</m> will correspond a unique point <m>x</m>, provided the <em>determinant of the transformation</em>
+            <md>
+                A = \begin{vmatrix} a_{11} \amp a_{12} \amp a_{13} \\ a_{21} \amp a_{22} \amp a_{23} \\ a_{31} \amp a_{32} \amp a_{33} \end{vmatrix}
+            </md>
+            is not 0.
+            For we may then solve equations <xref ref="ch7-eq-67-1" text="custom">(1)</xref> for the ratios <m>x_1 : x_2 : x_3</m> in terms of <m>x_1' : x_2' : x_3'</m> as follows:
+            <!-- Original: (2), printed at the left of the middle line -->
+            <md>
+                <mrow>\rho' x_1 \amp = A_{11}x_1' + A_{21}x_2' + A_{31}x_3',</mrow>
+                <mrow xml:id="ch7-eq-67-2">\rho' x_2 \amp = A_{12}x_1' + A_{22}x_2' + A_{32}x_3', \tag{2}</mrow>
+                <mrow>\rho' x_3 \amp = A_{13}x_1' + A_{23}x_2' + A_{33}x_3';</mrow>
+            </md>
+            <!-- page 188 (PDF 202) -->
+            here the coefficients <m>A_{ij}</m> are the cofactors of the elements <m>a_{ij}</m> respectively in the determinant <m>A</m>.
+        </p>
+
+        <p>
+            Further, equations <xref ref="ch7-eq-67-1" text="custom">(1)</xref> transform every line in the plane into a unique line.
+            In fact, the points <m>x</m> satisfying the equation
+            <md>
+                u_1x_1 + u_2x_2 + u_3x_3 = 0
+            </md>
+            are, by reference to equations <xref ref="ch7-eq-67-2" text="custom">(2)</xref>, transformed into points <m>x'</m> satisfying the equation
+            <md>
+                <mrow>(A_{11}u_1 + A_{12}u_2 + A_{13}u_3)\, x_1' + (A_{21}u_1 + A_{22}u_2 + A_{23}u_3)\, x_2' \amp</mrow>
+                <mrow>\amp + (A_{31}u_1 + A_{32}u_2 + A_{33}u_3)\, x_3' = 0,</mrow>
+            </md>
+            which is the equation of a line.
+            If the coördinates of this new line be denoted by <m>[u_1', u_2', u_3']</m>, we clearly have the following relations between the coördinates <m>[u_1, u_2, u_3]</m> of any line and the coördinates <m>[u_1', u_2', u_3']</m> of the line into which it is transformed by <xref ref="ch7-eq-67-1" text="custom">(1)</xref>:
+            <!-- Original: (3), printed at the left of the middle line -->
+            <md>
+                <mrow>\sigma u_1' \amp = A_{11}u_1 + A_{12}u_2 + A_{13}u_3,</mrow>
+                <mrow xml:id="ch7-eq-67-3">\sigma u_2' \amp = A_{21}u_1 + A_{22}u_2 + A_{23}u_3, \tag{3}</mrow>
+                <mrow>\sigma u_3' \amp = A_{31}u_1 + A_{32}u_2 + A_{33}u_3.</mrow>
+            </md>
+            We have seen thus far that <xref ref="ch7-eq-67-1" text="custom">(1)</xref> represents a collineation in the plane in point coördinates.
+            The equations <xref ref="ch7-eq-67-3" text="custom">(3)</xref> represent the same collineation in line coördinates.
+        </p>
+
+        <p>
+            It is readily seen, finally, that this collineation is projective.
+            For this purpose it is only necessary to show that it transforms any pencil of lines into a projective pencil of lines.
+            But it is clear that if <m>m = 0</m> and <m>n = 0</m> are the equations of any two lines, and if <xref ref="ch7-eq-67-1" text="custom">(1)</xref> transforms them respectively into the lines whose equations are <m>m' = 0</m> and <m>n' = 0</m>, any line <m>m + \lambda n = 0</m> is transformed into <m>m' + \lambda n' = 0</m>, and the correspondence thus established between the lines of the pencils has been shown to be projective (<xref ref="ch7-theorem-6" text="custom">Theorem 6</xref>).
+        </p>
+
+        <p>
+            Having shown that every transformation <xref ref="ch7-eq-67-1" text="custom">(1)</xref> represents a projective collineation, we will now show conversely that every projective collineation in a plane may be represented by equations of the form <xref ref="ch7-eq-67-1" text="custom">(1)</xref>.
+            To this end we recall that every such collineation is completely determined as soon as the homologous elements of any complete quadrangle are assigned (<xref ref="ch4-theorem-18" text="custom">Theorem 18, Chap. IV</xref>).
+            If we can show that likewise there is one and only one transformation of the form <xref ref="ch7-eq-67-1" text="custom">(1)</xref> changing a given quadrangle into a given quadrangle, it will follow that, since the linear transformation is a projective collineation, it is the given projective collineation.
+        </p>
+
+        <!-- page 189 (PDF 203) -->
+        <p>
+            Given any projective collineation in a plane, let the fundamental points <m>(0, 0, 1)</m>, <m>(0, 1, 0)</m>, <m>(1, 0, 0)</m>, and <m>(1, 1, 1)</m> of the plane (which form a quadrangle) be transformed respectively into the points <m>A = (a_1, a_2, a_3)</m>, <m>B = (b_1, b_2, b_3)</m>, <m>C = (c_1, c_2, c_3)</m>, and <m>D = (d_1, d_2, d_3)</m>, forming a quadrangle.
+            Suppose, now, we seek to determine the coefficients of a transformation <xref ref="ch7-eq-67-1" text="custom">(1)</xref> so as to effect the correspondences just indicated.
+            Clearly, if <m>(0, 0, 1)</m> is to be transformed into <m>(a_1, a_2, a_3)</m>, we must have
+            <md>
+                a_{13} = \lambda a_1,\quad a_{23} = \lambda a_2,\quad a_{33} = \lambda a_3,
+            </md>
+            <m>\lambda</m> being an arbitrary factor of proportionality, the value <m>(\neq 0)</m> of which we may choose at pleasure.
+            Similarly, we obtain
+            <md>
+                <mrow>a_{12} = \mu b_1,\quad a_{22} = \mu b_2,\quad a_{32} = \mu b_3,</mrow>
+                <mrow>a_{11} = \nu c_1,\quad a_{21} = \nu c_2,\quad a_{31} = \nu c_3.</mrow>
+            </md>
+            Since, by hypothesis, the three points <m>A</m>, <m>B</m>, <m>C</m> are not collinear, it follows from these equations and the condition of <xref ref="ch7-corollary-4-2" text="custom">Theorem 4, Cor. 2</xref>, that the determinant <m>A</m> of a transformation determined in this way is not 0.
+            Substituting the values thus obtained in <xref ref="ch7-eq-67-1" text="custom">(1)</xref>, it is seen that if the point <m>(1, 1, 1)</m> is to be transformed into <m>(d_1, d_2, d_3)</m>, the following relations must hold:
+            <md>
+                <mrow>\rho d_1 \amp = c_1\nu + b_1\mu + a_1\lambda,</mrow>
+                <mrow>\rho d_2 \amp = c_2\nu + b_2\mu + a_2\lambda,</mrow>
+                <mrow>\rho d_3 \amp = c_3\nu + b_3\mu + a_3\lambda.</mrow>
+            </md>
+            Placing <m>\rho = 1</m> and solving this system of equations for <m>\nu</m>, <m>\mu</m>, <m>\lambda</m>, we obtain the coefficients <m>a_{ij}</m> of the transformation.
+            This solution is unique, since the determinant of the system is not zero.
+            Moreover, none of the values <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> will be 0; for the supposition that <m>\nu = 0</m>, for example, would imply the vanishing of the determinant
+            <md>
+                \begin{vmatrix} d_1 \amp b_1 \amp a_1 \\ d_2 \amp b_2 \amp a_2 \\ d_3 \amp b_3 \amp a_3 \end{vmatrix},
+            </md>
+            which in turn would imply that the three points <m>D</m>, <m>B</m>, <m>A</m> are collinear, contrary to the hypothesis that the four points <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> form a complete quadrangle.
+        </p>
+
+        <p>
+            Collecting the results of this section, we have
+        </p>
+
+        <!-- Original: Theorem 8 -->
+        <theorem xml:id="ch7-theorem-8">
+            <statement>
+                <p>
+                    Any projective collineation in the plane may be represented in point coördinates by equations of form <xref ref="ch7-eq-67-1" text="custom">(1)</xref> or in line coördinates by equations of form <xref ref="ch7-eq-67-3" text="custom">(3)</xref>, and in each case the determinant of
+                    <!-- page 190 (PDF 204) -->
+                    the transformation is different from 0; conversely, any transformation of one of these forms in which the determinant is different from 0 represents a projective collineation in the plane.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Corollary 1 -->
+        <corollary xml:id="ch7-corollary-8-1">
+            <statement>
+                <p>
+                    In nonhomogeneous point coördinates the equations of a projective collineation are
+                    <!-- The determinant condition is printed to the right of the two equations, centred between them; an aligned block keeps that layout. -->
+                    <md>
+                        \begin{aligned} x' \amp = \frac{a_{11}x + a_{12}y + a_{13}}{a_{31}x + a_{32}y + a_{33}}, \\ y' \amp = \frac{a_{21}x + a_{22}y + a_{23}}{a_{31}x + a_{32}y + a_{33}}, \end{aligned} \qquad \begin{vmatrix} a_{11} \amp a_{12} \amp a_{13} \\ a_{21} \amp a_{22} \amp a_{23} \\ a_{31} \amp a_{32} \amp a_{33} \end{vmatrix} \neq 0.
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 2 -->
+        <corollary xml:id="ch7-corollary-8-2">
+            <statement>
+                <p>
+                    If the singular line of the system of nonhomogeneous point coördinates is transformed into itself, these equations can be written
+                    <!-- The determinant condition is printed to the right of the two equations, centred between them; an aligned block keeps that layout. -->
+                    <md>
+                        \begin{aligned} x' \amp = a_1x + b_1y + c_1, \\ y' \amp = a_2x + b_2y + c_2, \end{aligned} \qquad \begin{vmatrix} a_1 \amp b_1 \\ a_2 \amp b_2 \end{vmatrix} \neq 0.
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 68 -->
+    <section xml:id="ch7-sec-68">
+        <title>Collineations between two different planes</title>
+
+        <p>
+            The analytic form of a collineation between two different planes is now readily derived.
+            Let the two planes be <m>\alpha</m> and <m>\beta</m>, and let a system of coördinates be established in each, the point coördinates in <m>\alpha</m> being <m>(x_1, x_2, x_3)</m> and the point coördinates in <m>\beta</m> being <m>(y_1, y_2, y_3)</m>.
+            Further, let the isomorphism between the number systems in the two planes be established in such a way that the correspondence established by the equations
+            <md>
+                y_1 = x_1,\quad y_2 = x_2,\quad y_3 = x_3,
+            </md>
+            is projective.
+            It then follows, by an argument (cf. § 59, p. 166<!-- XREF: page 166 (PDF 180), ch6-sec-59 -->), which need not be repeated here, that any collineation between the two planes may be obtained as the resultant of a projectivity in the plane <m>\alpha</m>, which transforms a point <m>X</m>, say, into a point <m>X'</m>, and the projectivity <m>Y = X'</m> between the two planes.
+            <em>The analytic form of any projective collineation between the two planes is therefore:</em>
+            <md>
+                <mrow>y_1 \amp = a_{11}x_1 + a_{12}x_2 + a_{13}x_3,</mrow>
+                <mrow>y_2 \amp = a_{21}x_1 + a_{22}x_2 + a_{23}x_3,</mrow>
+                <mrow>y_3 \amp = a_{31}x_1 + a_{32}x_2 + a_{33}x_3,</mrow>
+            </md>
+            <em>with the determinant <m>\Delta</m> of the coefficients different from 0. And, conversely, every such transformation in which <m>\Delta \neq 0</m> represents a projective collineation between the two planes.</em>
+        </p>
+    </section>
+
+    <!-- Original: § 69 -->
+    <section xml:id="ch7-sec-69">
+        <title>Nonhomogeneous coördinates in space</title>
+
+        <p>
+            Point coördinates in space are introduced in a way entirely analogous to that used for the introduction of point coördinates in the plane.
+            Choose a <em>tetrahedron of reference</em> <m>OUVW</m> and label the vertices <m>O = 0_x = 0_y = 0_z</m>, <m>U = \infty_x</m>,
+            <!-- page 191 (PDF 205) -->
+            <m>V = \infty_y</m>, <m>W = \infty_z</m><!-- A speck before the infinity sign of W = ∞_z; not part of the text. --> (<xref ref="ch7-figure-84" text="custom">fig. 84</xref>); and on the lines <m>0_x\infty_x</m>, <m>0_y\infty_y</m>, <m>0_z\infty_z</m>, called respectively the <em><m>x</m>-axis</em>, the <em><m>y</m>-axis</em>, the <em><m>z</m>-axis</em>, establish three scales by choosing the points <m>1_x</m>, <m>1_y</m>, <m>1_z</m>.
+            The planes <m>O\infty_x\infty_y</m>, <m>O\infty_x\infty_z</m>, <m>O\infty_y\infty_z</m> are called the <em><m>xy</m>-plane, <m>xz</m>-plane, <m>yz</m>-plane</em> respectively.
+            The point <m>O</m> is called the <em>origin</em>.
+            If <m>P</m> is any point not on the plane <m>\infty_x\infty_y\infty_z</m>, which is called the <em>singular plane</em> of the coördinate system, the plane <m>P\infty_y\infty_z</m> meets the <m>x</m>-axis in a point whose nonhomogeneous coördinate in the scale <m>(0_x, 1_x, \infty_x)</m> we call <m>a</m>.
+            Similarly, let the plane <m>P\infty_x\infty_z</m> meet the <m>y</m>-axis in a point whose nonhomogeneous coördinate in the scale <m>(0_y, 1_y, \infty_y)</m> is <m>b</m>; and let the plane <m>P\infty_x\infty_y</m> meet the <m>z</m>-axis in a point whose nonhomogeneous coördinate in the scale <m>(0_z, 1_z, \infty_z)</m> is <m>c</m>.
+            The numbers <m>a</m>, <m>b</m>, <m>c</m> are then the <em>nonhomogeneous <m>x</m>-, <m>y</m>-, and <m>z</m>-coördinates</em> of the point <m>P</m>.
+            Conversely, any three numbers <m>a</m>, <m>b</m>, <m>c</m> determine three points <m>A</m>, <m>B</m>, <m>C</m> on the <m>x</m>-, <m>y</m>-, and <m>z</m>-axes respectively, and the three planes <m>A\infty_y\infty_z</m>, <m>B\infty_x\infty_z</m>, <m>C\infty_x\infty_y</m> meet in a point <m>P</m> whose coördinates are <m>a</m>, <m>b</m>, <m>c</m>.
+            Thus every point not on the singular plane of the coördinate system determines and is determined by three coördinates.
+            The point <m>P</m> is then represented by the symbol <m>(a, b, c)</m>.
+        </p>
+
+        <!-- Original: Fig. 84 (set on page 191, PDF 205, to the right of the paragraph above) -->
+        <figure xml:id="ch7-figure-84">
+            <caption/>
+            <image source="ch7-figure-84" width="60%">
+                <description>
+                    <p>
+                        A tetrahedron of reference drawn in perspective, with solid vertices O at the lower left, V (also labelled infinity sub y) in the middle, U (also labelled infinity sub x) at the right and W (also labelled infinity sub z) at the top.
+                        The edges from O carry the solid points 1 sub x on OU, 1 sub y on OV and 1 sub z on OW, and the open points a on OU, b on OV and c on OW.
+                        Dashed lines inside the tetrahedron run from a, b and c to the open point P, and on from P towards the opposite edges, showing the three planes through P that meet the axes in a, b and c.
+                        The printed label Fig. 84 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            The dual process gives rise to the coördinates of a plane.
+            Point and plane coördinates may then be put into a convenient relation, as was done in the case of point and line coördinates in the plane, thus giving rise to a system of <em>simultaneous point and plane coördinates</em> in space.
+            We will describe the system of plane coördinates with reference to this relation.
+            Given the system of nonhomogeneous point coördinates described above, establish in each of the pencils of planes on the lines <m>VW</m>, <m>UW</m>, <m>UV</m> a scale by choosing the plane <m>UVW</m> as the zero plane <m>0_u = 0_v = 0_w</m> in each of the scales, and letting the planes <m>OVW</m>, <m>OUW</m>, <m>OUV</m> be the planes <m>\infty_u</m>, <m>\infty_v</m>, <m>\infty_w</m> respectively.
+            In the <m>u</m>-scale
+            <!-- page 192 (PDF 206) -->
+            let that plane through <m>VW</m> be the plane <m>1_u</m>, which meets the <m>x</m>-axis in the point <m>-1_x</m>.
+            Similarly, let the plane <m>1_v</m> meet the <m>y</m>-axis in the point <m>-1_y</m>; and let the plane <m>1_w</m> meet the <m>z</m>-axis in the point <m>-1_z</m>.
+            The <m>u</m>-scale, <m>v</m>-scale, and <m>w</m>-scale being now completely determined, any plane <m>\pi</m> not on the point <m>O</m> (which is called the <em>singular point</em> of this system of plane coördinates) meets the <m>x</m>-, <m>y</m>-, and <m>z</m>-axes in three points <m>L</m>, <m>M</m>, <m>N</m> which determine in the <m>u</m>-, <m>v</m>-, and <m>w</m>-scales planes whose coördinates, let us say, are <m>l</m>, <m>m</m>, <m>n</m>.
+            These three numbers are called the nonhomogeneous plane coördinates of <m>\pi</m>.
+            They completely determine and are completely determined by the plane <m>\pi</m>.
+            The plane <m>\pi</m> is then denoted by the symbol <m>[l, m, n]</m>.
+        </p>
+
+        <p>
+            In this system of coördinates it is now readily seen that <em>the condition that the point <m>(a, b, c)</m> be on the plane <m>[l, m, n]</m> is that the relation <m>la + mb + nc + 1 = 0</m> be satisfied.</em>
+            It follows readily, as in the planar case, that the plane <m>[l, m, n]</m> meets the <m>x</m>-, <m>y</m>-, and <m>z</m>-axes in points whose coördinates on these axes are <m>-1/l</m>, <m>-1/m</m>, and <m>-1/n</m> respectively.<!-- Original: footnote * --><fn>This statement remains valid even if one or two of the numbers <m>l</m>, <m>m</m>, <m>n</m> are zero (they cannot all be zero unless the plane in question is the singular plane which we exclude from consideration), provided the negative reciprocal of 0 be denoted by the symbol <m>\infty</m>.</fn>
+            In deriving the above condition we will suppose that the plane <m>\pi = [l, m, n]</m> does not contain two of the points <m>U</m>, <m>V</m>, <m>W</m>, leaving the other case as an exercise for the reader.
+            Suppose, then, that <m>U = \infty_x</m> and <m>V = \infty_y</m> are not on <m>\pi</m>.
+            By projecting the <m>yz</m>-plane with <m>U</m> as center upon the plane <m>\pi</m>, and then projecting <m>\pi</m> with <m>V</m> as center on the <m>xz</m>-plane, we obtain the following perspectivities:
+            <md>
+                [(0, y, z)] \perspby{U} [(x, y, z)] \perspby{V} [(x, 0, z)],
+            </md>
+            where <m>(x, y, z)</m> represents any point on <m>\pi</m>.
+            The product of these two perspectivities is a projectivity between the <m>yz</m>-plane and the <m>xz</m>-plane, by which the singular line of the former is transformed into the singular line of the latter.
+            Denoting the <m>z</m>-coördinate of points in the <m>yz</m>-plane by <m>z'</m>, this projectivity is represented (according to <xref ref="ch7-corollary-8-2" text="custom">Theorem 8, Cor. 2</xref>, and <xref ref="ch7-sec-68" text="custom">§ 68</xref>) by relations of the form
+            <!-- Original: (1), printed at the left, between the two lines; here on the first line -->
+            <md>
+                <mrow xml:id="ch7-eq-69-1">y \amp = a_1x + b_1z + c_1, \tag{1}</mrow>
+                <mrow>z' \amp = z.</mrow>
+            </md>
+            We proceed to determine the coefficients <m>a_1</m>, <m>b_1</m>, <m>c_1</m>.
+            The point of intersection of <m>\pi</m> with the <m>y</m>-axis is <m>(0, -1/m, 0)</m>, and is clearly
+            <!-- page 193 (PDF 207) -->
+            transformed by the projectivity in question into the point <m>(0, 0, 0)</m>.
+            Hence <xref ref="ch7-eq-69-1" text="custom">(1)</xref> gives
+            <md>
+                c_1 = -\frac{1}{m}.
+            </md>
+            The point of intersection of <m>\pi</m> with the <m>z</m>-axis is, if <m>n \neq 0</m>, <m>(0, 0, -1/n)</m> and is transformed into itself.
+            Hence <xref ref="ch7-eq-69-1" text="custom">(1)</xref> gives
+            <md>
+                -\frac{b_1}{n} - \frac{1}{m} = 0,
+            </md>
+            or
+            <md>
+                b_1 = -\frac{n}{m}.
+            </md>
+            If <m>n = 0</m>, we have at once
+            <md>
+                b_1 = 0.
+            </md>
+        </p>
+
+        <p>
+            Finally, the point of intersection of <m>\pi</m> with the <m>x</m>-axis is <m>(-1/l, 0, 0)</m>, and the transform of the point <m>(0, 0, 0)</m>.
+            Hence we have
+            <!-- A speck at the left margin of the next display on PDF 207; not a mark of the text. -->
+            <md>
+                -\frac{a_1}{l} - \frac{1}{m} = 0,
+            </md>
+            or
+            <md>
+                a_1 = -\frac{l}{m}.
+            </md>
+            Hence <xref ref="ch7-eq-69-1" text="custom">(1)</xref> becomes
+            <md>
+                y = -\frac{l}{m}\, x - \frac{n}{m}\, z - \frac{1}{m},
+            </md>
+            a relation which must be satisfied by the coördinates <m>(x, y, z)</m> of any point on <m>\pi</m>.
+            This relation is equivalent to
+            <md>
+                lx + my + nz + 1 = 0.
+            </md>
+            Hence <m>(a, b, c)</m> is on <m>[l, m, n]</m>, if
+            <!-- Original: (2) -->
+            <md xml:id="ch7-eq-69-2">
+                la + mb + nc + 1 = 0. \tag{2}
+            </md>
+            Conversely, if <xref ref="ch7-eq-69-2" text="custom">(2)</xref> is satisfied by a point <m>(a, b, c)</m>, the point <m>(0, b, c) = P</m> is transformed by the projectivity above into <m>(a, 0, c) = Q</m>, and hence the lines <m>PU</m> and <m>QV</m> which meet in <m>(a, b, c)</m> meet on <m>\pi</m>.
+        </p>
+
+        <!-- Original: two dual Definitions set side by side in two columns, page 193 (PDF 207); here one after the other. -->
+        <definition xml:id="ch7-definition-point-equation-plane">
+            <statement>
+                <p>
+                    An equation which is satisfied by all the points <m>(x, y, z)</m> of a plane and by no other points is called the <em>point equation</em> of the plane.
+                </p>
+            </statement>
+        </definition>
+
+        <definition xml:id="ch7-definition-plane-equation-point">
+            <statement>
+                <p>
+                    An equation which is satisfied by all the planes <m>[u, v, w]</m> on a point and by no other planes is called the <em>plane equation</em> of the point.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            The result of the preceding discussion may then be stated as follows:
+        </p>
+
+        <!-- Original: Theorems 9 and 9' set side by side in two columns, page 193 (PDF 207); here one after the other. -->
+        <!-- Original: Theorem 9 -->
+        <theorem xml:id="ch7-theorem-9">
+            <statement>
+                <p>
+                    The point equation of the plane <m>[l, m, n]</m> is
+                    <md>
+                        lx + my + nz + 1 = 0.
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Theorem 9' -->
+        <theorem xml:id="ch7-theorem-9prime">
+            <statement>
+                <p>
+                    The plane equation of the point <m>(a, b, c)</m> is
+                    <md>
+                        au + bv + cw + 1 = 0.
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- page 194 (PDF 208) -->
+    <!-- Original: § 70 -->
+    <section xml:id="ch7-sec-70">
+        <title>Homogeneous coördinates in space</title>
+
+        <p>
+            Assign to the vertices <m>O</m>, <m>U</m>, <m>V</m>, <m>W</m> of any tetrahedron of reference the symbols <m>(0, 0, 0, 1)</m>, <m>(1, 0, 0, 0)</m>, <m>(0, 1, 0, 0)</m>, <m>(0, 0, 1, 0)</m> respectively, and assign to any fifth point <m>T</m> not on a face of this tetrahedron the symbol <m>(1, 1, 1, 1)</m>.
+            The five points <m>O</m>, <m>U</m>, <m>V</m>, <m>W</m>, <m>T</m> are called the <em>frame of reference</em> of the system of homogeneous coördinates now to be described.
+            The four lines joining <m>T</m> to the points <m>O</m>, <m>U</m>, <m>V</m>, <m>W</m> meet the opposite faces in four points, which we denote respectively by <m>(1, 1, 1, 0)</m>, <m>(0, 1, 1, 1)</m>, <m>(1, 0, 1, 1)</m>, <m>(1, 1, 0, 1)</m>.
+            The planar four-point <m>(0, 0, 0, 1)</m>, <m>(0, 0, 1, 0)</m>, <m>(0, 1, 0, 0)</m>, <m>(0, 1, 1, 1)</m> we regard as the frame of reference <m>(0, 0, 1)</m>, <m>(0, 1, 0)</m>, <m>(1, 0, 0)</m>, <m>(1, 1, 1)</m> of a system of homogeneous coördinates in the plane.
+            To any point in this plane we assign the coördinates <m>(0, x_2, x_3, x_4)</m>, if its coördinates in the planar system just indicated are <m>(x_2, x_3, x_4)</m>.
+            In like manner, to the points of the other three faces of the tetrahedron of reference we assign coördinates of the forms <m>(x_1, 0, x_3, x_4)</m>, <m>(x_1, x_2, 0, x_4)</m>, and <m>(x_1, x_2, x_3, 0)</m>.
+            The coördinates of the points in the faces opposite the vertices <m>(1, 0, 0, 0)</m>, <m>(0, 1, 0, 0)</m>, <m>(0, 0, 1, 0)</m>, <m>(0, 0, 0, 1)</m> satisfy respectively the equations <m>x_1 = 0</m>, <m>x_2 = 0</m>, <m>x_3 = 0</m>, <m>x_4 = 0</m>.
+        </p>
+
+        <p>
+            To the points of each edge of the tetrahedron of reference a notation has been assigned corresponding to each of the two faces which meet in the edge.
+            Consider, for example, the line of intersection of the planes <m>x_1 = 0</m> and <m>x_2 = 0</m>.
+            Regarding this edge as a line of <m>x_1 = 0</m>, the coördinate system on the edge has as its fundamental points <m>(0, 0, 1, 0)</m>, <m>(0, 0, 0, 1)</m>, <m>(0, 0, 1, 1)</m>.
+            The first two of these are vertices of the tetrahedron of reference, and the third is the trace of the line joining <m>(0, 1, 0, 0)</m> to <m>(0, 1, 1, 1)</m>.
+            On the other hand, regarding this edge as a line of <m>x_2 = 0</m>, the coördinate system has the vertices <m>(0, 0, 1, 0)</m> and <m>(0, 0, 0, 1)</m> as two fundamental points, and has as <m>(0, 0, 1, 1)</m> the trace of the line joining <m>(1, 0, 0, 0)</m> to <m>(1, 0, 1, 1)</m>.
+            But by construction the plane <m>(0, 1, 0, 0)(1, 0, 0, 0)(1, 1, 1, 1)</m> contains both <m>(0, 1, 1, 1)</m> and <m>(1, 0, 1, 1)</m>, so that the two determinations of <m>(0, 0, 1, 1)</m> are identical.
+            Hence the symbols denoting points in the two planes <m>x_1 = 0</m> and <m>x_2 = 0</m> are identical along their line of intersection.
+            A similar result holds for the other edges of the tetrahedron of reference.
+        </p>
+
+        <!-- Original: Theorem 10. Definition. -->
+        <theorem xml:id="ch7-theorem-10">
+            <title>Definition</title>
+            <statement>
+                <p>
+                    If <m>P</m> is any point not on a face of the tetrahedron of reference, there exist four numbers <m>x_1</m>, <m>x_2</m>, <m>x_3</m>, <m>x_4</m>, all different from zero, such that the projections of <m>P</m> from the four vertices <m>(1, 0, 0, 0)</m>, <m>(0, 1, 0, 0)</m>, <m>(0, 0, 1, 0)</m>, <m>(0, 0, 0, 1)</m> respectively upon their
+                    <!-- page 195 (PDF 209) -->
+                    opposite faces are <m>(0, x_2, x_3, x_4)</m>, <m>(x_1, 0, x_3, x_4)</m>, <m>(x_1, x_2, 0, x_4)</m>, <m>(x_1, x_2, x_3, 0)</m>.
+                    These four numbers are called the <em>homogeneous coördinates</em> of <m>P</m> and <m>P</m> is denoted by <m>(x_1, x_2, x_3, x_4)</m>.
+                    Any ordered set of four numbers, not all zero, determine uniquely a point in space whose coördinates they are.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    The line joining <m>P</m> to <m>(1, 0, 0, 0)</m> meets the opposite face in a point <m>(0, x_2, x_3, x_4)</m>, which is not an edge of the tetrahedron of reference, and such therefore that none of the numbers <m>x_2</m>, <m>x_3</m>, <m>x_4</m> is zero.
+                    Likewise the line joining <m>P</m> to <m>(0, 1, 0, 0)</m> meets the opposite face in a point <m>(x_1', 0, x_3', x_4')</m>, such that none of the numbers <m>x_1'</m>, <m>x_3'</m>, <m>x_4'</m> is zero.
+                    But the plane <m>P(1, 0, 0, 0)(0, 1, 0, 0)</m> meets <m>x_1 = 0</m> in the line joining <m>(0, 1, 0, 0)</m> to <m>(0, x_2, x_3, x_4)</m>, and meets <m>x_2 = 0</m> in the line joining <m>(1, 0, 0, 0)</m> to <m>(x_1', 0, x_3', x_4')</m>.
+                    By the analytic methods already developed for the plane, the first of these lines meets the edge common to <m>x_1 = 0</m> and <m>x_2 = 0</m> in the point <m>(0, 0, x_3, x_4)</m>, and the second meets it in the point <m>(0, 0, x_3', x_4')</m>.
+                    But the points <m>(0, 0, x_3, x_4)</m> and <m>(0, 0, x_3', x_4')</m> are identical, and hence, by the preceding paragraph, we have <m>x_3/x_4 = x_3'/x_4'</m>.
+                    Hence, if we place <m>x_1 = x_1'x_4/x_4'</m>, the point <m>(x_1', 0, x_3', x_4')</m> is identical with <m>(x_1, 0, x_3, x_4)</m>.
+                    The line joining <m>P</m> to <m>(0, 0, 1, 0)</m> meets the face <m>x_3 = 0</m> in a point <m>(x_1'', x_2'', 0, x_4'')</m>.
+                    By the same reasoning as that above it follows that we have <m>x_1''/x_4'' = x_1/x_4</m> and <m>x_2''/x_4'' = x_2/x_4</m>, so that the point <m>(x_1'', x_2'', 0, x_4'')</m> is identical with <m>(x_1, x_2, 0, x_4)</m>.
+                    Finally, the line joining <m>P</m> to <m>(0, 0, 0, 1)</m> meets the face <m>x_4 = 0</m> in a point which a like argument shows to be <m>(x_1, x_2, x_3, 0)</m>.
+                </p>
+                <p>
+                    Conversely, if the coördinates <m>(x_1, x_2, x_3, x_4)</m> are given, and one of them is zero, they determine a point on a face of the tetrahedron of reference.
+                    If none of them is zero, the lines joining <m>(1, 0, 0, 0)</m> to <m>(0, x_2, x_3, x_4)</m> and <m>(0, 1, 0, 0)</m> to <m>(x_1, 0, x_3, x_4)</m> are in the plane <m>(1, 0, 0, 0)(0, 1, 0, 0)(0, 0, x_3, x_4)</m>, and hence meet in a point which, by the reasoning above, has the coördinates <m>(x_1, x_2, x_3, x_4)</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Corollary (of Theorem 10) -->
+        <corollary xml:id="ch7-corollary-10">
+            <statement>
+                <p>
+                    The notations <m>(x_1, x_2, x_3, x_4)</m> and <m>(kx_1, kx_2, kx_3, kx_4)</m> denote the same point for any value of <m>k</m> not equal to zero.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            Homogeneous plane coördinates in space arise by the dual of the above process.
+            The four faces of a <em>tetrahedron of reference</em> are denoted respectively by <m>[1, 0, 0, 0]</m>, <m>[0, 1, 0, 0]</m>, <m>[0, 0, 1, 0]</m>, and <m>[0, 0, 0, 1]</m>.
+            These, together with any plane <m>[1, 1, 1, 1]</m> not on a vertex of the tetrahedron, form the <em>frame of reference</em>.
+            The four lines of intersection of the plane <m>[1, 1, 1, 1]</m> with the other four planes in the order
+            <!-- page 196 (PDF 210) -->
+            above are projected from the opposite vertices by planes which are denoted by <m>[0, 1, 1, 1]</m>, <m>[1, 0, 1, 1]</m>, <m>[1, 1, 0, 1]</m>, <m>[1, 1, 1, 0]</m> respectively.
+            The four planes <m>[0, 1, 0, 0]</m>, <m>[0, 0, 1, 0]</m>, <m>[0, 0, 0, 1]</m>, and <m>[0, 1, 1, 1]</m> form, if the first 0 in each of these symbols is suppressed, the frame of reference of a system of homogeneous coördinates in a bundle (the space dual of such a system in a plane).
+            The center of this bundle is the vertex of the tetrahedron of reference opposite to <m>[1, 0, 0, 0]</m>.
+            To any plane on this point is assigned the notation <m>[0, u_2, u_3, u_4]</m>, if its coördinates in the bundle are <m>[u_2, u_3, u_4]</m>.
+            In like manner, to the planes on the other vertices are assigned coördinates of the forms <m>[u_1, 0, u_3, u_4]</m>, <m>[u_1, u_2, 0, u_4]</m>, <m>[u_1, u_2, u_3, 0]</m>.
+            The space dual of the last theorem then gives:
+        </p>
+
+        <!-- Original: Theorem 10'. Definition. -->
+        <theorem xml:id="ch7-theorem-10prime">
+            <title>Definition</title>
+            <statement>
+                <p>
+                    If <m>\pi</m> is any plane not on a vertex of the tetrahedron of reference, there exist four numbers <m>u_1</m>, <m>u_2</m>, <m>u_3</m>, <m>u_4</m>, all different from zero, such that the traces of <m>\pi</m> on the four faces <m>[1, 0, 0, 0]</m>, <m>[0, 1, 0, 0]</m>, <m>[0, 0, 1, 0]</m>, <m>[0, 0, 0, 1]</m> respectively are projected from the opposite vertices by the planes <m>[0, u_2, u_3, u_4]</m>, <m>[u_1, 0, u_3, u_4]</m>, <m>[u_1, u_2, 0, u_4]</m>, <m>[u_1, u_2, u_3, 0]</m>.
+                    These four numbers are called the <em>homogeneous coördinates</em> of <m>\pi</m>, and <m>\pi</m> is denoted by <m>[u_1, u_2, u_3, u_4]</m><!-- The comma after u_2 has a speck above it, so that it looks like a semicolon. -->.
+                    Any ordered set of four numbers, not all zero, determine uniquely a plane whose coördinates they are.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            By placing these systems of point and plane coördinates in a proper relation we may now readily derive the necessary and sufficient condition that a point <m>(x_1, x_2, x_3, x_4)</m> be on a plane <m>[u_1, u_2, u_3, u_4]</m>.
+            This condition will turn out to be
+            <md>
+                u_1x_1 + u_2x_2 + u_3x_3 + u_4x_4 = 0.
+            </md>
+            We note first that in a system of point coördinates as described above the six points <m>(-1, 1, 0, 0)</m>, <m>(-1, 0, 1, 0)</m>, <m>(-1, 0, 0, 1)</m>, <m>(0, -1, 1, 0)</m>, <m>(0, 0, -1, 1)</m>, <m>(0, -1, 0, 1)</m> are coplanar, each being the harmonic conjugate, with respect to two vertices of the tetrahedron of reference, of the point into which <m>(1, 1, 1, 1)</m> is projected by the line joining the other two vertices.
+            The plane containing these is, in fact, the polar of <m>(1, 1, 1, 1)</m> with respect to the tetrahedron of reference (cf. <xref ref="ch2-exercise-18-3" text="custom">Ex. 3, p. 47</xref>).
+            Now choose
+            <md>
+                <mrow>\amp \text{as the plane } [1, 0, 0, 0] \text{ the plane } x_1 = 0,</mrow>
+                <mrow>\amp \text{as the plane } [0, 1, 0, 0] \text{ the plane } x_2 = 0,</mrow>
+                <mrow>\amp \text{as the plane } [0, 0, 1, 0] \text{ the plane } x_3 = 0,</mrow>
+                <mrow>\amp \text{as the plane } [0, 0, 0, 1] \text{ the plane } x_4 = 0,</mrow>
+            </md>
+            <!-- page 197 (PDF 211) -->
+            as the plane <m>[1, 1, 1, 1]</m> the plane containing the points <m>(-1, 1, 0, 0)</m>, <m>(-1, 0, 1, 0)</m>, <m>(-1, 0, 0, 1)</m>.
+        </p>
+
+        <p>
+            With this choice of coördinates the planes <m>[1, 0, 0, 0]</m>, <m>[0, 1, 0, 0]</m>, <m>[0, 0, 1, 0]</m>, and <m>[1, 1, 1, 0]</m> through the vertex <m>V_4</m>, say, whose point coördinates are <m>(0, 0, 0, 1)</m>, meet the opposite face <m>x_4 = 0</m> in lines whose equations in that plane are
+            <md>
+                x_1 = 0,\ x_2 = 0,\ x_3 = 0,\ x_1 + x_2 + x_3 = 0.
+            </md>
+            Hence the first three coördinates of any plane <m>[u_1, u_2, u_3, 0]</m> on <m>V_4</m> are the line coördinates of its trace on <m>x_4 = 0</m>, in a system so chosen that the point <m>(x_1, x_2, x_3)</m> is on the line <m>[u_1, u_2, u_3]</m> if and only if the relation <m>u_1x_1 + u_2x_2 + u_3x_3 = 0</m> is satisfied.
+            Hence a point <m>(x_1, x_2, x_3, 0)</m> lies on a plane <m>[u_1, u_2, u_3, 0]</m> if and only if we have <m>u_1x_1 + u_2x_2 + u_3x_3 = 0</m>.
+            But any point <m>(x_1, x_2, x_3, x_4)</m> on the plane <m>[u_1, u_2, u_3, 0]</m> has, by definition, its first three coördinates identical with the first three coördinates of some point on the trace of this plane with the plane <m>x_4 = 0</m>.
+            Hence any point <m>(x_1, x_2, x_3, x_4)</m> on <m>[u_1, u_2, u_3, 0]</m> satisfies the condition <m>u_1x_1 + u_2x_2 + u_3x_3 + u_4x_4 = 0</m>.
+            Applying this reasoning to each of the four vertices of the tetrahedron of reference and dualizing, we find that <em>if one coördinate of <m>[u_1, u_2, u_3, u_4]</m> is zero, the necessary and sufficient condition that this plane contain a point <m>(x_1, x_2, x_3, x_4)</m> is that the relation</em>
+            <md>
+                u_1x_1 + u_2x_2 + u_3x_3 + u_4x_4 = 0
+            </md>
+            <em>be satisfied; and if one coördinate of <m>(x_1, x_2, x_3, x_4)</m> is zero, the necessary and sufficient condition that this point be on the plane <m>[u_1, u_2, u_3, u_4]</m> is likewise that the relation just given be satisfied.</em>
+        </p>
+
+        <p>
+            Confining our attention now to points and planes no coördinate of which is zero, let <m>x_1/x_4 = x</m>, <m>x_2/x_4 = y</m>, <m>x_3/x_4 = z</m>, and let <m>u_1/u_4 = u</m>, <m>u_2/u_4 = v</m>, <m>u_3/u_4 = w</m>.
+            Since <m>x</m>, <m>y</m>, <m>z</m> are the ratios of homogeneous coördinates on the lines <m>x_2 = x_3 = 0</m>, <m>x_1 = x_3 = 0</m>, and <m>x_1 = x_2 = 0</m> respectively, they satisfy the definition of nonhomogeneous coördinates given in <xref ref="ch7-sec-69" text="custom">§ 69</xref>.
+            And since the homogeneous coördinates have been so chosen that the plane <m>(u_1, u_2, u_3, u_4)</m> meets the line <m>x_2 = x_3 = 0</m> in the point <m>(-u_4, 0, 0, u_1) = (-1/u, 0, 0, 1)</m>, it follows that <m>u</m>, <m>v</m>, <m>w</m> are nonhomogeneous plane coördinates so chosen that a point <m>(x, y, z)</m>, none of whose coördinates is zero, is on a plane <m>[u, v, w]</m> none of whose coördinates is zero, if and only if we have (<xref ref="ch7-theorem-9" text="custom">Theorem 9</xref>)
+            <md>
+                ux + vy + wz + 1 = 0;
+            </md>
+            <!-- page 198 (PDF 212) -->
+            that is, if and only if we have
+            <md>
+                u_1x_1 + u_2x_2 + u_3x_3 + u_4x_4 = 0.
+            </md>
+            This completes for all cases the proof of
+        </p>
+
+        <!-- Original: Theorem 11 -->
+        <theorem xml:id="ch7-theorem-11">
+            <statement>
+                <p>
+                    The necessary and sufficient condition that a point <m>(x_1, x_2, x_3, x_4)</m> be on a plane <m>[u_1, u_2, u_3, u_4]</m> is that the relation
+                    <md>
+                        u_1x_1 + u_2x_2 + u_3x_3 + u_4x_4 = 0
+                    </md>
+                    be satisfied.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            By methods analogous to those employed in <xref ref="ch7-sec-64" text="custom">§§ 64</xref> and <xref ref="ch7-sec-65" text="custom">65</xref> we may now derive the results of <xref ref="ch7-exercise-70-1" text="custom">Exs. 1</xref><ndash/><xref ref="ch7-exercise-70-8" text="custom">8</xref> below.
+        </p>
+
+        <exercises xml:id="ch7-exercises-70">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch7-exercise-70-1">
+                <statement>
+                    <p>
+                        The equation of the plane through the three points <m>A = (a_1, a_2, a_3, a_4)</m>, <m>B = (b_1, b_2, b_3, b_4)</m>, <m>C = (c_1, c_2, c_3, c_4)</m> is
+                        <md>
+                            \begin{vmatrix} x_1 \amp x_2 \amp x_3 \amp x_4 \\ a_1 \amp a_2 \amp a_3 \amp a_4 \\ b_1 \amp b_2 \amp b_3 \amp b_4 \\ c_1 \amp c_2 \amp c_3 \amp c_4 \end{vmatrix} = 0.
+                        </md>
+                        Dualize.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch7-exercise-70-2">
+                <statement>
+                    <p>
+                        The necessary and sufficient condition that four points <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> be coplanar is the vanishing of the determinant
+                        <md>
+                            \begin{vmatrix} a_1 \amp a_2 \amp a_3 \amp a_4 \\ b_1 \amp b_2 \amp b_3 \amp b_4 \\ c_1 \amp c_2 \amp c_3 \amp c_4 \\ d_1 \amp d_2 \amp d_3 \amp d_4 \end{vmatrix}.
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch7-exercise-70-3">
+                <statement>
+                    <p>
+                        The necessary and sufficient condition that three points <m>A</m>, <m>B</m>, <m>C</m> be collinear is the vanishing of the three-rowed determinants of the matrix
+                        <md>
+                            \begin{pmatrix} a_1 \amp a_2 \amp a_3 \amp a_4 \\ b_1 \amp b_2 \amp b_3 \amp b_4 \\ c_1 \amp c_2 \amp c_3 \amp c_4 \end{pmatrix}.
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch7-exercise-70-4">
+                <statement>
+                    <p>
+                        Any point of a pencil of points containing <m>A</m> and <m>B</m> may be represented by
+                        <md>
+                            P = (\lambda_2a_1 + \lambda_1b_1,\ \lambda_2a_2 + \lambda_1b_2,\ \lambda_2a_3 + \lambda_1b_3,\ \lambda_2a_4 + \lambda_1b_4).
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 5 -->
+            <exercise xml:id="ch7-exercise-70-5">
+                <statement>
+                    <p>
+                        Any plane of a pencil of planes containing <m>m = [m_1, m_2, m_3, m_4]</m> and <m>n = [n_1, n_2, n_3, n_4]</m> may be represented by
+                        <md>
+                            \pi = [\lambda_2m_1 + \lambda_1n_1,\ \lambda_2m_2 + \lambda_1n_2,\ \lambda_2m_3 + \lambda_1n_3,\ \lambda_2m_4 + \lambda_1n_4].
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 6 -->
+            <exercise xml:id="ch7-exercise-70-6">
+                <statement>
+                    <p>
+                        Any projectivity between two one-dimensional primitive forms (of points or planes) in space is expressed by a relation between their parameters <m>\lambda</m>, <m>\mu</m> of the form
+                        <md>
+                            \mu = \frac{\alpha\lambda + \beta}{\gamma\lambda + \delta}.
+                        </md>
+                        If the base elements of the pencil are homologous, this relation reduces to <m>\mu = \rho\lambda</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- page 199 (PDF 213) -->
+            <!-- Original: Exercise 7 -->
+            <exercise xml:id="ch7-exercise-70-7">
+                <statement>
+                    <p>
+                        If <m>\lambda_1</m>, <m>\lambda_2</m>, <m>\lambda_3</m>, <m>\lambda_4</m> are the parameters of four points or planes of a pencil, their cross ratio is
+                        <md>
+                            \crossratio(\lambda_1\lambda_2,\, \lambda_3\lambda_4) = \frac{\lambda_1 - \lambda_3}{\lambda_1 - \lambda_4} : \frac{\lambda_2 - \lambda_3}{\lambda_2 - \lambda_4}.
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 8 -->
+            <exercise xml:id="ch7-exercise-70-8">
+                <statement>
+                    <p>
+                        Any point (plane) of a plane of points (bundle of planes) containing the noncollinear points <m>A</m>, <m>B</m>, <m>C</m> (planes <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>) may be represented by
+                        <!-- Printed on one line, the full width of the page; here broken after the second coördinate so that no terms are lost at the page edge. -->
+                        <md>
+                            <mrow>P = (\lambda_1a_1 + \lambda_2b_1 + \lambda_3c_1,\ \lambda_1a_2 + \lambda_2b_2 + \lambda_3c_2, \amp</mrow>
+                            <mrow>\amp \lambda_1a_3 + \lambda_2b_3 + \lambda_3c_3,\ \lambda_1a_4 + \lambda_2b_4 + \lambda_3c_4).</mrow>
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 9 -->
+            <exercise xml:id="ch7-exercise-70-9">
+                <statement>
+                    <p>
+                        Derive the equation of the polar plane of any point with regard to the tetrahedron of reference.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 10 -->
+            <exercise xml:id="ch7-exercise-70-10">
+                <statement>
+                    <p>
+                        Derive the equation of a cone.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: *11 (the asterisk marks a harder exercise) -->
+            <exercise xml:id="ch7-exercise-70-11">
+                <statement>
+                    <p>
+                        Derive nonhomogeneous and homogeneous systems of coördinates in a space of four dimensions.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 71 -->
+    <section xml:id="ch7-sec-71">
+        <title>Linear transformations in space</title>
+
+        <p>
+            The properties of a linear transformation in space
+            <!-- Original: (1), printed at the left, between the second and third lines; here on the second line -->
+            <md>
+                <mrow>\rho x_1' \amp = a_{11}x_1 + a_{12}x_2 + a_{13}x_3 + a_{14}x_4,</mrow>
+                <mrow xml:id="ch7-eq-71-1">\rho x_2' \amp = a_{21}x_1 + a_{22}x_2 + a_{23}x_3 + a_{24}x_4, \tag{1}</mrow>
+                <mrow>\rho x_3' \amp = a_{31}x_1 + a_{32}x_2 + a_{33}x_3 + a_{34}x_4,</mrow>
+                <mrow>\rho x_4' \amp = a_{41}x_1 + a_{42}x_2 + a_{43}x_3 + a_{44}x_4</mrow>
+            </md>
+            are similar to those found in <xref ref="ch7-sec-68" text="custom">§ 68</xref><!-- As printed: § 68; the linear transformations in a plane are treated in § 67. --> for the linear transformations in a plane.
+            If the determinant of the transformation
+            <md>
+                A = \begin{vmatrix} a_{11} \amp a_{12} \amp a_{13} \amp a_{14} \\ a_{21} \amp a_{22} \amp a_{23} \amp a_{24} \\ a_{31} \amp a_{32} \amp a_{33} \amp a_{34} \\ a_{41} \amp a_{42} \amp a_{43} \amp a_{44} \end{vmatrix}
+            </md>
+            is different from zero, the transformation <xref ref="ch7-eq-71-1" text="custom">(1)</xref> will have a unique inverse, viz.:
+            <!-- Original: (2), printed at the left, between the first and second lines; here on the second line -->
+            <md>
+                <mrow>\rho' x_1 \amp = A_{11}x_1' + A_{21}x_2' + A_{31}x_3' + A_{41}x_4',</mrow>
+                <mrow xml:id="ch7-eq-71-2">\rho' x_2 \amp = A_{12}x_1' + A_{22}x_2' + A_{32}x_3' + A_{42}x_4', \tag{2}</mrow>
+                <mrow>\rho' x_3 \amp = A_{13}x_1' + A_{23}x_2' + A_{33}x_3' + A_{43}x_4',</mrow>
+                <mrow>\rho' x_4 \amp = A_{14}x_1' + A_{24}x_2' + A_{34}x_3' + A_{44}x_4',<!-- The prime of the last x_4' is broken into two strokes on the page; read as a single prime. --></mrow>
+            </md>
+            where the coefficients <m>A_{ij}</m> are the cofactors of the elements <m>a_{ij}</m> respectively in the determinant <m>A</m>.
+        </p>
+
+        <p>
+            The transformation is evidently a collineation, as it transforms the plane
+            <md>
+                u_1x_1 + u_2x_2 + u_3x_3 + u_4x_4 = 0
+            </md>
+            into the plane
+            <md>
+                <mrow>\amp (A_{11}u_1 + A_{12}u_2 + A_{13}u_3 + A_{14}u_4)\, x_1'</mrow>
+                <mrow>\amp + (A_{21}u_1 + A_{22}u_2 + A_{23}u_3 + A_{24}u_4)\, x_2'</mrow>
+                <mrow>\amp + (A_{31}u_1 + A_{32}u_2 + A_{33}u_3 + A_{34}u_4)\, x_3'</mrow>
+                <mrow>\amp + (A_{41}u_1 + A_{42}u_2 + A_{43}u_3 + A_{44}u_4)\, x_4' = 0.</mrow>
+            </md>
+            <!-- page 200 (PDF 214) -->
+            Hence the collineation <xref ref="ch7-eq-71-1" text="custom">(1)</xref> produces on the planes of space the transformation
+            <!-- Original: (3), printed at the left, between the first and second lines; here on the second line -->
+            <md>
+                <mrow>\sigma u_1' \amp = A_{11}u_1 + A_{12}u_2 + A_{13}u_3 + A_{14}u_4,</mrow>
+                <mrow xml:id="ch7-eq-71-3">\sigma u_2' \amp = A_{21}u_1 + A_{22}u_2 + A_{23}u_3 + A_{24}u_4, \tag{3}</mrow>
+                <mrow>\sigma u_3' \amp = A_{31}u_1 + A_{32}u_2 + A_{33}u_3 + A_{34}u_4,</mrow>
+                <mrow>\sigma u_4' \amp = A_{41}u_1 + A_{42}u_2 + A_{43}u_3 + A_{44}u_4.</mrow>
+            </md>
+        </p>
+
+        <p>
+            To show that the transformation <xref ref="ch7-eq-71-1" text="custom">(1)</xref> is projective consider any pencil of planes
+            <md>
+                (a_1x_1 + a_2x_2 + a_3x_3 + a_4x_4) + \lambda(b_1x_1 + b_2x_2 + b_3x_3 + b_4x_4) = 0.
+            </md>
+            In accordance with <xref ref="ch7-eq-71-2" text="custom">(2)</xref> this pencil is transformed into a pencil of the form
+            <md>
+                (a_1'x_1 + a_2'x_2 + a_3'x_3 + a_4'x_4) + \lambda(b_1'x_1 + b_2'x_2 + b_3'x_3 + b_4'x_4) = 0,
+            </md>
+            and these two pencils of planes are projective (<xref ref="ch7-exercise-70-6" text="custom">Ex. 6, p. 198</xref>).
+        </p>
+
+        <p>
+            Finally, as in <xref ref="ch7-sec-67" text="custom">§ 67</xref>, we see that there is one and only one transformation <xref ref="ch7-eq-71-1" text="custom">(1)</xref> changing the points <m>(0, 0, 0, 1)</m>, <m>(0, 0, 1, 0)</m>, <m>(0, 1, 0, 0)</m>, <m>(1, 0, 0, 0)</m>, and <m>(1, 1, 1, 1)</m> into the vertices of an arbitrary complete five-point in space.
+            Since this transformation is a projective collineation, and since there is only one projective collineation transforming one five-point into another (<xref ref="ch4-theorem-19" text="custom">Theorem 19, Chap. IV</xref>), it follows that every projective collineation in space may be represented by a linear transformation of the form <xref ref="ch7-eq-71-1" text="custom">(1)</xref>.
+            This gives
+        </p>
+
+        <!-- Original: Theorem 12 -->
+        <theorem xml:id="ch7-theorem-12">
+            <statement>
+                <p>
+                    Any projective collineation of space may be represented in point coördinates by equations of the form <xref ref="ch7-eq-71-1" text="custom">(1)</xref>, or in plane coördinates by equations of the form <xref ref="ch7-eq-71-3" text="custom">(3)</xref>.
+                    In each case the determinant of the transformation is different from zero.
+                    Conversely, any transformation of this form in which the determinant is different from zero represents a projective collineation of space.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Corollary 1 -->
+        <corollary xml:id="ch7-corollary-12-1">
+            <statement>
+                <p>
+                    In nonhomogeneous point coördinates a projective collineation is represented by the linear fractional equations
+                    <md>
+                        <mrow>x' \amp = \frac{a_{11}x + a_{12}y + a_{13}z + a_{14}}{a_{41}x + a_{42}y + a_{43}z + a_{44}},</mrow>
+                        <mrow>y' \amp = \frac{a_{21}x + a_{22}y + a_{23}z + a_{24}}{a_{41}x + a_{42}y + a_{43}z + a_{44}},</mrow>
+                        <mrow>z' \amp = \frac{a_{31}x + a_{32}y + a_{33}z + a_{34}}{a_{41}x + a_{42}y + a_{43}z + a_{44}},</mrow>
+                    </md>
+                    in which the determinant <m>A</m> is different from zero.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- page 201 (PDF 215) -->
+        <!-- Original: Corollary 2 -->
+        <corollary xml:id="ch7-corollary-12-2">
+            <statement>
+                <p>
+                    If the singular plane of the nonhomogeneous system is transformed into itself, these equations reduce to
+                    <!-- The determinant condition is printed to the right of the three equations, centred on them; an aligned block keeps that layout. -->
+                    <md>
+                        \begin{aligned} x' \amp = a_1x + a_2y + a_3z + a_4, \\ y' \amp = b_1x + b_2y + b_3z + b_4, \\ z' \amp = c_1x + c_2y + c_3z + c_4, \end{aligned} \qquad \begin{vmatrix} a_1 \amp a_2 \amp a_3 \\ b_1 \amp b_2 \amp b_3 \\ c_1 \amp c_2 \amp c_3 \end{vmatrix} \neq 0.
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 72 -->
+    <section xml:id="ch7-sec-72">
+        <title>Finite spaces</title>
+
+        <p>
+            It will be of interest at this point to emphasize again the generality of the theory which we are developing.
+            Since all the developments of this chapter are on the basis of Assumptions A, E, and P only, and since these assumptions imply nothing regarding the number system of points on a line, except that it be commutative, it follows that we may assume the points of a line, or, indeed, the elements of any one-dimensional form, to be in one-to-one reciprocal correspondence with the elements of <em>any</em> commutative number system.
+            We may, moreover, study our geometry entirely by analytic methods.
+            From this point of view, any point in a plane is simply a set of three numbers <m>(x_1, x_2, x_3)</m>, it being understood that the sets <m>(x_1, x_2, x_3)</m> and <m>(kx_1, kx_2, kx_3)</m> are equivalent for all values of <m>k</m> in the number system, provided <m>k</m> is different from 0.
+            Any line in the plane is the set of all these points which satisfy any equation of the form <m>u_1x_1 + u_2x_2 + u_3x_3 = 0</m>, the set of all lines being obtained by giving the coefficients (coördinates) <m>[u_1, u_2, u_3]</m> all possible values in the number system (except <m>[0, 0, 0]</m>), with the obvious agreement that <m>[u_1, u_2, u_3]</m> and <m>[ku_1, ku_2, ku_3]</m> represent the same line <m>(k \neq 0)</m>.
+            By letting the number system consist of all ordinary rational numbers, or all ordinary real numbers, or all ordinary complex numbers, we obtain respectively the analytic form of ordinary rational, or real, or complex projective geometry in the plane.
+            All of our theory thus far applies equally to each of these geometries as well as to the geometry obtained by choosing as our number system any field whatever (any ordinary algebraic field, for example).
+        </p>
+
+        <p>
+            In particular, we may also choose a <em>finite</em> field, i.e. one which contains only a finite number of elements.
+            The simplest of these are the <em>modular fields</em>, the modulus being any prime number <m>p</m>.<!-- Original: footnote * (runs on to the foot of page 202, PDF 216) --><fn>A modular field with modulus <m>p</m> is obtained as follows: Two integers <m>n</m>, <m>n'</m> (positive, negative, or zero) are said to be <em>congruent modulo <m>p</m></em>, written <m>n \equiv n'</m>, mod. <m>p</m>, if the difference <m>n - n'</m> is divisible by <m>p</m>. Every integer is then congruent to one and only one of the numbers <m>0, 1, 2, \cdots, p - 1</m>. <em>These numbers are taken as the elements of our field, and any number obtained from these by addition, subtraction, <!-- page 202 (PDF 216), footnote continued --> and multiplication, if not equal to one of these elements, is replaced by the element to which it is congruent.</em> The modular field with modulus 5, for example, consists of the elements 0, 1, 2, 3, 4, and we have as examples of addition, subtraction, and multiplication <m>1 + 3 = 4</m>, <m>2 + 3 = 0</m> (since <m>5 \equiv 0</m>, mod. 5), <m>1 - 4 = 2</m>, <m>2 \cdot 3 = 1</m>, etc. Furthermore, if <m>a</m>, <m>b</m> are any two elements of this field <m>(a \neq 0)</m>, there is a unique element <m>x</m> determined by the congruence <m>ax \equiv b</m>, mod. <m>p</m>; this element is defined as the <em>quotient</em> <m>b/a</m>. (For the proof of this proposition the reader may refer to any standard text on the theory of numbers.) In the example discussed we have, for example, <m>4/3 = 3</m><!-- The equals sign has a dot over its upper bar on the page, a speck; read as =. -->.</fn>
+            If we
+            <!-- page 202 (PDF 216) -->
+            consider, for example, the case <m>p = 2</m>, our number system contains only the elements 0 and 1.
+            There are then seven points, which we will label <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>, <m>E</m>, <m>F</m>, <m>G</m>, as follows: <m>A = (0, 0, 1)</m>, <m>B = (0, 1, 0)</m>, <m>C = (1, 0, 0)</m>, <m>D = (0, 1, 1)</m>, <m>E = (1, 1, 0)</m>, <m>F = (1, 1, 1)</m>, <m>G = (1, 0, 1)</m>.
+            The reader will readily verify that these seven points are arranged in lines according to the table
+            <md>
+                \begin{array}{ccccccc} A \amp B \amp C \amp D \amp E \amp F \amp G \\ B \amp C \amp D \amp E \amp F \amp G \amp A \\ D \amp E \amp F \amp G \amp A \amp B \amp C, \end{array}
+            </md>
+            each column constituting a line.
+            For example, the line <m>x_1 = 0</m> clearly consists of the points <m>(0, 0, 1) = A</m>, <m>(0, 1, 0) = B</m>, and <m>(0, 1, 1) = D</m>, these being the only points whose first coördinate is 0.
+            We have labeled the points of this <em>finite plane</em> in such a way as to exhibit clearly its abstract identity with the system of triples used for illustrative purposes in the <xref ref="introduction-sec-2" text="custom">Introduction, § 2</xref>.<!-- Original: footnote * --><fn>For references and a further discussion of finite projective geometries see a paper by O. Veblen and W. H. Bussey, <articletitle>Finite Projective Geometries</articletitle>, <pubtitle>Transactions of the American Mathematical Society</pubtitle>, Vol. VII (1906), pp. 241<ndash/>259. Also a subsequent paper by O. Veblen, <articletitle>Collineations in a Finite Projective Geometry</articletitle>, <pubtitle>Transactions of the American Mathematical Society</pubtitle>, Vol. VIII (1907), pp. 266<ndash/>268.</fn>
+        </p>
+
+        <exercises xml:id="ch7-exercises-72">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch7-exercise-72-1">
+                <statement>
+                    <p>
+                        Verify analytically that two sides of a complete quadrangle containing a diagonal point are harmonic with the other two diagonal points.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch7-exercise-72-2">
+                <statement>
+                    <p>
+                        Show analytically that if two projective pencils of lines in a plane have a self-corresponding line, they are perspective.
+                        (This is equivalent to Assumption P.)
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch7-exercise-72-3">
+                <statement>
+                    <p>
+                        Show that the lines whose equations are <m>x_1 + \lambda x_2 = 0</m>, <m>x_2 + \mu x_3 = 0</m>, and <m>x_3 + \nu x_1 = 0</m> are concurrent if <m>\lambda\mu\nu = -1</m>; and that they meet the opposite sides of the triangle of reference respectively in collinear points, if <m>\lambda\mu\nu = 1</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch7-exercise-72-4">
+                <statement>
+                    <p>
+                        Find the equations of the lines joining <m>(c_1, c_2, c_3)</m> to the four points <m>(1, \pm 1, \pm 1)</m>, and determine the cross ratios of the pencil.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- page 203 (PDF 217) -->
+            <!-- Original: Exercise 5 -->
+            <exercise xml:id="ch7-exercise-72-5">
+                <statement>
+                    <p>
+                        Show that the throw of lines determined on <m>(c_1, c_2, c_3)</m> by the four points <m>(1, \pm 1, \pm 1)</m> is projective with (equal to) the throw of lines determined on <m>(b_1, b_2, b_3)</m> by the points <m>(a_1, \pm a_2, \pm a_3)</m>, if the following relations hold:
+                        <md>
+                            <mrow>a_1 + a_2 + a_3 \amp = 0,</mrow>
+                            <mrow>a_1c_1^2 + a_2c_2^2 + a_3c_3^2 \amp = 0,</mrow>
+                            <mrow>a_2a_3b_1^2 + a_1a_3b_2^2 + a_1a_2b_3^2 \amp = 0,</mrow>
+                        </md>
+                        and that the six cross ratios are <m>-a_2/a_3</m>, <m>-a_3/a_1</m>, <m>-a_1/a_2</m>, <m>-a_3/a_2</m>, <m>-a_1/a_3</m>, <m>-a_2/a_1</m> (C. A. Scott, <pubtitle>Mod. Anal. Geom.</pubtitle>, p. 50).
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 6 -->
+            <exercise xml:id="ch7-exercise-72-6">
+                <statement>
+                    <p>
+                        Write the equations of transformation for the five types of planar collineations described in <xref ref="ch4-sec-40" text="custom">§ 40, Chap. IV</xref>, choosing points of the triangle of reference as fixed points.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 7 -->
+            <exercise xml:id="ch7-exercise-72-7">
+                <statement>
+                    <p>
+                        Generalize <xref ref="ch7-exercise-72-6" text="custom">Ex. 6</xref> to space.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 8 -->
+            <exercise xml:id="ch7-exercise-72-8">
+                <statement>
+                    <p>
+                        Show that the set of values of the parameter <m>\lambda</m> of the pencil of lines <m>m + \lambda n = 0</m> is isomorphic with the scale determined in this pencil by the lines for which the fundamental lines are respectively the lines <m>\lambda = 0, 1, \infty</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 9 -->
+            <exercise xml:id="ch7-exercise-72-9">
+                <statement>
+                    <p>
+                        Show directly from the discussion of <xref ref="ch7-sec-61" text="custom">§ 61</xref> that the points whose nonhomogeneous coördinates <m>x</m>, <m>y</m> satisfy the equation <m>y = x</m> are on the line joining the origin to the point <m>(1, 1)</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 10 -->
+            <exercise xml:id="ch7-exercise-72-10">
+                <statement>
+                    <p>
+                        There is then established on this line a scale whose fundamental points are respectively the origin, the point <m>(1, 1)</m>, and the point in which the line meets the line <m>l_\infty</m>.
+                        The lines joining any point <m>P</m> in the plane to the points <m>\infty_y</m>, <m>\infty_x</m> meet the line <m>y = x</m> in two points whose coördinates in the scale just determined are the nonhomogeneous coördinates of <m>P</m>, so that any point in the plane (not on <m>l_\infty</m>) is represented by a pair of points on the line <m>y = x</m>.
+                        Hence, show that in general the points <m>(x, y)</m> of any line in the plane determine on the line <m>y = x</m> a projectivity with a double point on <m>l_\infty</m>; and hence that the equation of any such line is of the form <m>y = ax + b</m>.
+                        What lines are exceptions to this proposition?
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 11 -->
+            <exercise xml:id="ch7-exercise-72-11">
+                <statement>
+                    <p>
+                        Discuss the modular plane geometry in which the modulus is <m>p = 3</m>; and by properly labeling the points show that it is abstractly identical with the system of quadruples exhibited as <xref ref="introduction-table-2" text="custom">System (2) on p. 6</xref>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 12 -->
+            <exercise xml:id="ch7-exercise-72-12">
+                <statement>
+                    <p>
+                        Show in general that the modular projective plane with modulus <m>p</m> contains <m>p^2 + p + 1</m> points and the same number of lines; and that there are <m>p + 1</m> points (lines) on every line (point).
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 13 -->
+            <exercise xml:id="ch7-exercise-72-13">
+                <statement>
+                    <p>
+                        The diagonal points of a complete quadrangle in a modular plane projective geometry are collinear if and only if <m>p = 2</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 14 -->
+            <exercise xml:id="ch7-exercise-72-14">
+                <statement>
+                    <p>
+                        Show that the points and lines of a modular plane all belong to the same net of rationality.
+                        Such a plane is then properly projective without the use of Assumption P.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 15 -->
+            <exercise xml:id="ch7-exercise-72-15">
+                <statement>
+                    <p>
+                        Show how to construct a modular three-space.
+                        If the modulus is 2, show that its points may be labeled <m>0, 1, \ldots, 14</m> in such a way that the planes are the sets of seven obtained by cyclic permutation from the set <m>0\ 1\ 4\ 6\ 11\ 12\ 13</m> (i.e. <m>1\ 2\ 5\ 7\ 12\ 13\ 14</m><!-- A speck between the 2 and the 5 on the page. -->, etc.), and that the lines are obtained from the lines <m>0\ 1\ 4</m>, <m>0\ 2\ 8</m>, <m>0\ 5\ 10</m> by cyclic permutations.
+                        (For a
+                        <!-- page 204 (PDF 218) -->
+                        study of this space, see G. M. Conwell, <pubtitle>Annals of Mathematics</pubtitle>, Vol. 11 (1910), p. 60.)
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 16 -->
+            <exercise xml:id="ch7-exercise-72-16">
+                <statement>
+                    <p>
+                        Show that the ten diagonal points of a complete five-point in space <m>(0, 0, 0, 1)</m>, <m>(0, 0, 1, 0)</m>, <m>(0, 1, 0, 0)</m>, <m>(1, 0, 0, 0)</m>, <m>(1, 1, 1, 1)</m> are given by the remaining sets of coördinates in which occur only the digits 0 and 1.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 17 -->
+            <exercise xml:id="ch7-exercise-72-17">
+                <statement>
+                    <p>
+                        Show that the ten diagonal points in <xref ref="ch7-exercise-72-16" text="custom">Ex. 16</xref> determine in all 45 planes, of which each of a set of 25 contains four diagonal points, while each of the remaining 20 contains only three diagonal points.
+                        Through any diagonal point pass 16 of these planes.
+                        The diagonal lines, i.e. lines joining two diagonal points, are of two kinds: through each of the diagonal lines of the first kind pass five diagonal planes; through each line of the second kind pass four diagonal planes.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 18 -->
+            <exercise xml:id="ch7-exercise-72-18">
+                <statement>
+                    <p>
+                        Show how the results of <xref ref="ch7-exercise-72-17" text="custom">Ex. 17</xref> are modified in a modular space with modulus 2; with modulus 3.
+                        Show that in the modular space with modulus 5 the results of <xref ref="ch7-exercise-72-17" text="custom">Ex. 17</xref> hold without modification.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: *19 (the asterisk marks a harder exercise) -->
+            <exercise xml:id="ch7-exercise-72-19">
+                <statement>
+                    <p>
+                        Derive homogeneous and nonhomogeneous coördinate systems for a space of <m>n</m> dimensions, and establish the formulas for an <m>n</m>-dimensional projective collineation.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
 </chapter>
