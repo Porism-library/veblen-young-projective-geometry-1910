@@ -55,7 +55,7 @@
         will be a disadvantage if the present volume is to be used for a
         short course in which it is desired to include metric applications.
         But the arrangement of the material will make it possible, when
-        the second volume is ready, to pass directly from Chapter VIII<!-- XREF: ch8 --> of
+        the second volume is ready, to pass directly from <xref ref="ch8" text="custom">Chapter VIII</xref> of
         the first volume to the study of order relations (which may themselves
         be passed over without detailed discussion, if this is thought
         desirable), and thence to the development of Euclidean metric
@@ -65,7 +65,7 @@
     </p>
     <p xml:id="preface-p-5">
         The introduction of analytic methods on a purely synthetic basis
-        in Chapter VI<!-- XREF: ch6 --> brings clearly to light the generality of the set of
+        in <xref ref="ch6" text="custom">Chapter VI</xref> brings clearly to light the generality of the set of
         assumptions used in this volume. What we call <q>general projective
         geometry</q> is, analytically, the geometry associated with a general
         number field. All the theorems of this volume are valid, not alone
