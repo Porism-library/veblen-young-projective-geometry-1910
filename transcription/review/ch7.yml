@@ -1,0 +1,111 @@
+entry: ch7
+decisions:
+  - pdf_page: 183
+    where: "Chapter title footnote (THREE-DIMENSIONAL*)"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt allows no fn in a title; the footnote is hung on the first words of § 60, and a comment at the head of the chapter and one at the fn already say so."
+  - pdf_page: 183
+    where: "§ 60, first paragraph, \"(§ 48)\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Chapter VI is transcribed; the placeholder comment is now <xref ref=\"ch6-sec-48\" text=\"custom\">§ 48</xref>."
+  - pdf_page: 184
+    where: "§ 60, top of p. 170, \"(§ 58)\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Now an xref to ch6-sec-58 with the printed text."
+  - pdf_page: 186
+    where: "§ 61, \"(§ 59, Chap. VI)\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Now an xref to ch6-sec-59 with the printed text."
+  - pdf_page: 187
+    where: "§ 62, after display (2), \"(Theorem 13, Chap. VI)\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Now an xref to ch6-theorem-13 with the printed text."
+  - pdf_page: 187
+    where: "§ 62, \"(Theorem 13, Cor. 5, Chap. VI)\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Now an xref to ch6-corollary-13-5 with the printed text."
+  - pdf_page: 188
+    where: "§ 62, paired dual Definitions and Corollaries 1, 1′"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The two-column rule covers short paragraph pairs; a sidebyside cannot hold definition/corollary blocks. The book (chs. 2, 4, 5) keeps paired statements one after the other with an 'Original:' comment, as done here."
+  - pdf_page: 193
+    where: "§ 63, Exercise 1, \"(cf. p. 46)\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Chapter II is transcribed. It is now <xref ref=\"ch2-sec-18\" text=\"custom\">p. 46</xref>; the footnote it really cites has no xml:id (ch2 is not this entry's file), so a comment records that."
+  - pdf_page: 194
+    where: "§ 64, Theorems 4, 4′ and Corollaries 1, 1′, 2, 2′"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Same as p. 188: theorem/corollary pairs cannot go in a sidebyside; book practice is sequential with an 'Original:' comment."
+  - pdf_page: 195
+    where: "§ 65, Theorems 5, 5′ and \"the theorem on the left\""
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The layout comment says Theorem 5 stood on the left. Theorem 5 is given first, so the printed words still point to it unambiguously. Theorems cannot go in a sidebyside."
+  - pdf_page: 200
+    where: "§ 66, Theorems 7, 7′ and their Corollaries"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Same as p. 188; book practice is sequential with an 'Original:' comment."
+  - pdf_page: 202
+    where: "§ 67, display after \"transformed into points x′ satisfying the equation\""
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The alignment point sat at the end of line 1, which put line 2 to the right of line 1's whole width. The page starts the continuation under the interior +, so the alignment is now before the '+' of the x_2′ term."
+  - pdf_page: 204
+    where: "§ 68, \"(cf. § 59, p. 166)\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Now cf. <xref ref=\"ch6-sec-59\" text=\"custom\">§ 59, p. 166</xref>."
+  - pdf_page: 207
+    where: "§ 69, paired Definitions and Theorems 9, 9′"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Same as p. 188; book practice is sequential with an 'Original:' comment."
+  - pdf_page: 213
+    where: "§ 70, Exercise 8, coördinate tuple"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The broken line was aligned end to start, so it kept the full width. The alignment now follows 'P = (' so that the third and fourth coördinates sit under the first."
+  - pdf_page: 213
+    where: "§ 70, Exercise 11, asterisk"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt numbers exercises automatically and cannot print a star in the number. The 'Original: *11' comment is the practice used throughout the book (chs. 2, 4)."
+  - pdf_page: 213
+    where: "§ 71, display (2), last term A_{44}x_4′"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "At the largest zoom, the prime looks like a split or doubled stroke. Every other term of the inverse is x′, and x″ would make no sense here. The single prime is kept, and the existing comment records the mark."
+  - pdf_page: 218
+    where: "§ 72, Exercise 19, asterisk"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Same as Exercise 11: recorded by the 'Original: *19' comment, as is the practice throughout the book."
+summary: "Fixed seven cross-references into the now-transcribed Chapters II and VI, turning them into xrefs that keep the printed words, and fixed two broken display alignments (pp. 202, 213). Rejected the layout findings: paired theorems, the title footnote and starred exercises follow the book's established practice or what PreTeXt can express. The doubled prime on x_4′ is a print flaw."
