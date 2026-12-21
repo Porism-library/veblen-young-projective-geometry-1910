@@ -2,7 +2,1494 @@
 <!-- Original: III. Projectivities of the primitive geometric forms of one, two, and three dimensions -->
 <chapter xml:id="ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Projectivities of the primitive geometric forms of one, two, and three dimensions</title>
-    <p>
-        Not yet transcribed (printed pages 55-78).
-    </p>
+    <!-- page 55 (PDF 69) -->
+    <!-- The reader's pencil circling and underlining on PDF 69-92 (and the handwritten line labels in Figs. 22 and 23) are not transcribed. -->
+
+    <!-- Original: § 21 -->
+    <section xml:id="ch3-sec-21">
+        <title>The nine primitive geometric forms</title>
+
+        <!-- Original: two unnumbered dual Definitions set side by side in two columns, each headed DEFINITION, page 55 (PDF 69); here one after the other. -->
+        <definition xml:id="ch3-definition-pencil-of-points">
+            <statement>
+                <p>
+                    A <em>pencil of points</em> or a <em>range</em> is the figure formed by the set of all points on the same line.
+                    The line is called the <em>axis</em> of the pencil.
+                </p>
+            </statement>
+        </definition>
+
+        <definition xml:id="ch3-definition-pencil-of-planes">
+            <statement>
+                <p>
+                    A <em>pencil of planes</em> or an <em>axial pencil</em><!-- Original: footnote * --><fn>The pencil of planes is also called by some writers a <em>sheaf</em>.</fn> is the figure formed by the set of all planes on the same line.
+                    The line is called the <em>axis</em> of the pencil.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            As indicated, the pencil of points is the space dual of the pencil of planes.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 55 (PDF 69) -->
+        <definition xml:id="ch3-definition-pencil-of-lines">
+            <statement>
+                <p>
+                    A <em>pencil of lines</em> or a <em>flat pencil</em> is the figure formed by the set of all lines which are at once on the same point and the same plane; the point is called the <em>vertex</em> or <em>center</em> of the pencil.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            The pencil of lines is clearly self-dual in space, while it is the plane dual of the pencil of points.
+            The pencil of points, the pencil of lines, and the pencil of planes are called the <em>primitive geometric forms of the first grade</em> or <em>of one dimension</em>.
+        </p>
+
+        <!-- Original: unnumbered Definition, followed by two columns, page 55 (PDF 69) -->
+        <definition xml:id="ch3-definition-forms-second-grade">
+            <statement>
+                <p>
+                    The following are known as the <em>primitive geometric forms of the second grade</em> or <em>of two dimensions</em>:
+                </p>
+                <sidebyside widths="48% 48%" margins="0%">
+                    <p>
+                        The set of all points on a plane is called a <em>plane of points</em>.
+                        The set of all lines on a plane is called a <em>plane of lines</em>.
+                        The plane is called the <em>base</em> of the two forms.
+                        The figure composed of a plane of points and a plane of lines with the same base is called a <em>planar field</em>.
+                    </p>
+                    <p>
+                        The set of all planes on a point is called a <em>bundle of planes</em>.
+                        The set of all lines on a point is called a <em>bundle of lines</em>.
+                        The point is called the <em>center</em> of the bundles.
+                        The figure composed of a bundle of lines and a bundle of planes with the same center is called simply a <em>bundle</em>.
+                    </p>
+                </sidebyside>
+            </statement>
+        </definition>
+
+        <!-- Original: unnumbered Definition, page 55 (PDF 69) -->
+        <definition xml:id="ch3-definition-forms-third-grade">
+            <statement>
+                <p>
+                    The set of all planes in space and the set of all points in space are called the <em>primitive geometric forms of the third grade</em> or <em>of three dimensions</em>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- page 56 (PDF 70) -->
+        <p>
+            There are then, all told, nine primitive geometric forms in a space of three dimensions.<!-- Original: footnote * --><fn>Some writers enumerate only six, by defining the set of all points and lines on a plane as a single form, and by regarding the set of all planes and lines at a point and the set of all points and planes in space each as a single form. We have followed the usage of Enriques, <pubtitle>Vorlesungen über Projektive Geometrie</pubtitle>.</fn>
+        </p>
+    </section>
+
+    <!-- Original: § 22 -->
+    <section xml:id="ch3-sec-22">
+        <title>Perspectivity and projectivity</title>
+
+        <p>
+            In Chap. II, <xref ref="ch2-sec-13" text="custom">§ 13</xref>, we gave a definition of perspectivity.
+            This definition we will now apply to the case of two primitive forms and will complete it where needed.
+            We note first that, according to the definition referred to, two pencils of points in the same plane are perspective provided every two homologous points of the pencils are on a line of a flat pencil, for they then have the same projection from a point.
+            Two planes of points (lines) are perspective, if every two homologous elements are on a line (plane) of a bundle of lines (planes).
+            Two pencils of lines in the same plane are perspective, if every two homologous lines intersect in a point of the same pencil of points.
+            Two pencils of planes are perspective, if every two homologous planes are on a point of a pencil of points (they then have the same section by a line).
+            Two bundles of lines (planes) are perspective, if every two homologous lines (planes) are on a point (line) of a plane of points (lines) (they then have the same section by a plane), etc.
+            Our previous definition does not, however, cover all possible cases.
+            In the first place, it does not allow for the possibility of two forms of different kinds being perspective, such as a pencil of points and a pencil of lines, a plane of points and a bundle of lines, etc.
+            This lack of completeness is removed for the case of one-dimensional forms by the following definition.
+            It should be clearly noted that it is in complete agreement with the previous definition of perspectivity; as far as one-dimensional forms are concerned it is wider in its application.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 56 (PDF 70) -->
+        <definition xml:id="ch3-definition-perspective">
+            <statement>
+                <p>
+                    Two one-dimensional primitive forms of different kinds, not having a common axis, are <em>perspective</em>, if and only if they correspond in such a <m>(1, 1)</m> way that each element of one is on its homologous element in the other; two one-dimensional primitive forms of the same kind are <em>perspective</em>, if and only if every two homologous elements are on an element of a third one-dimensional form not having an axis in common with one of the given forms.
+                    If the third form is a pencil of lines with vertex <m>P</m>, the perspectivity is said to be
+                    <!-- page 57 (PDF 71) -->
+                    <em>central</em> with center <m>P</m>; if the third form is a pencil of points or a pencil of planes with axis <m>l</m>, the perspectivity is said to be <em>axial</em> with axis <m>l</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            As examples of this definition we mention the following: Two pencils of points on skew lines are perspective, if every two homologous elements are on a plane of a pencil of planes; two pencils of lines in different planes are perspective, if every two homologous lines are on a point of a pencil of points or a plane of a pencil of planes (either of the latter conditions is a consequence of the other); two pencils of planes are perspective, if every two homologous planes are on a point of a pencil of points or a line of a pencil of lines (in the latter case the axes of the pencils of planes are coplanar).
+            A pencil of points and a pencil of lines are perspective, if every point is on its homologous line, etc.
+        </p>
+
+        <p>
+            It is of great importance to note that our definitions of perspective primitive forms are dual throughout; i.e. that if two forms are perspective, the dual figure will consist of perspective forms.
+            Hence any theorem proved concerning perspectivities can at once be dualized; in particular, any theorem concerning the perspectivity of two forms of the same kind is true of any other two forms of the same kind.
+        </p>
+
+        <p>
+            We use the notation <m>[P]</m> to denote a class of elements of any kind and denote individuals of the class by <m>P</m> alone or with an index or subscript.
+            Thus two ranges of points may be denoted by <m>[P]</m> and <m>[Q]</m>.
+            To indicate a perspective correspondence between them we write
+            <md>
+                [P] \persp [Q].
+            </md>
+            The same symbol, <m>\persp</m>, is also used to indicate a perspectivity between any two one-dimensional forms.
+            If the two forms are of the same kind, it implies that there exists a third form such that every pair of homologous elements of the first two forms is on an element of the third form.
+            The third form may also be exhibited in the notation by placing a symbol representing the third form immediately over the sign of perspectivity, <m>\persp</m>.
+        </p>
+
+        <p>
+            Thus the symbols
+            <md>
+                [P] \perspby{A} [Q] \persp [r] \perspby{a} [s]
+            </md>
+            denote that the range <m>[P]</m> is perspective by means of the center <m>A</m> with the range <m>[Q]</m>, that each <m>Q</m> is on a line <m>r</m> of the flat pencil <m>[r]</m>, and that the pencil <m>[r]</m> is perspective by the axis <m>a</m> with the flat pencil <m>[s]</m>.
+        </p>
+
+        <!-- page 58 (PDF 72) -->
+        <p>
+            A class of elements containing a finite number of elements can be indicated by the symbols for the several elements.
+            When this notation is used, the symbol of perspectivity indicates that elements appearing in corresponding places in the two sequences of symbols are homologous.
+            Thus
+            <md>
+                1\ 2\ 3\ 4 \persp A\ B\ C\ D
+            </md>
+            implies that 1 and <m>A</m>, 2 and <m>B</m>, 3 and <m>C</m>, 4 and <m>D</m> are homologous.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 58 (PDF 72) -->
+        <!-- The heading DEFINITION carries the footnote mark *; PreTeXt allows no footnote in a block heading, so it hangs on the first word of the statement. -->
+        <definition xml:id="ch3-definition-projective">
+            <statement>
+                <p>
+                    Two<!-- Original: footnote * on the heading DEFINITION --><fn>This is Poncelet's definition of a projectivity.</fn> one-dimensional primitive forms <m>[\sigma]</m> and <m>[\sigma']</m> (of the same or different kinds) are said to be <em>projective</em>, provided there exists a sequence of forms <m>[\tau]</m>, <m>[\tau']</m>, <m>\cdots</m>, <m>[\tau^{(n)}]</m> such that
+                    <md>
+                        [\sigma] \persp [\tau] \persp [\tau'] \persp \cdots \persp [\tau^{(n)}] \persp [\sigma'].
+                    </md>
+                    The correspondence thus established between <m>[\sigma]</m> and <m>[\sigma']</m> is called a <em>projective correspondence</em> or <em>projectivity</em>, or also a <em>projective transformation</em>.
+                    Any element <m>\sigma</m> is said to be <em>projected into</em> its homologous element <m>\sigma'</m> by the sequence of perspectivities.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Thus a projectivity is the resultant of a sequence of perspectivities.
+            It is evident that <m>[\sigma]</m> and <m>[\sigma']</m> may be the same form, in which case the projectivity effects a permutation of the elements of the form.
+            For example, it is proved later in this chapter that any four points <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> of a line can be projected into <m>B</m>, <m>A</m>, <m>D</m>, <m>C</m> respectively.
+        </p>
+
+        <p xml:id="ch3-p-greek-letters">
+            A projectivity establishes a one-to-one correspondence between the elements of two one-dimensional forms, which correspondence we may consider abstractly without direct reference to the sequence of perspectivities by which it is defined.
+            Such a correspondence we denote by
+            <md>
+                [\sigma] \barwedge [\sigma'].
+            </md>
+            Projectivities we will, in general, denote by letters of the Greek alphabet, such as <m>\pi</m>.
+            If a projectivity <m>\pi</m> makes an element <m>\sigma</m> of a form homologous with an element <m>\sigma'</m> of another or the same form, we will sometimes denote this by the relation <m>\pi(\sigma) = \sigma'</m>.
+            In this case we may say the projectivity <em>transforms</em> <m>\sigma</m> into <m>\sigma'</m>.
+            Here the symbol <m>\pi(\ )</m> is used as a functional symbol<!-- Original: footnote † --><fn>Just like <m>F(x)</m>, <m>\sin (x)</m>, <m>\log (x)</m>, etc.</fn> acting on the <em>variable</em><!-- Original: footnote ‡ --><fn>The definition of <em>variable</em> is <q>a symbol <m>x</m> which represents any one of a class of elements <m>[x]</m>.</q> It is in this sense that we speak of <q>a variable point.</q></fn> <m>\sigma</m>, which represents any one of the elements of a given form.
+        </p>
+    </section>
+
+    <!-- page 59 (PDF 73) -->
+    <!-- Original: § 23 -->
+    <section xml:id="ch3-sec-23">
+        <title>The projectivity of one-dimensional primitive forms</title>
+
+        <p>
+            The projectivity of one-dimensional primitive forms will be discussed with reference to the projectivity of pencils of points.
+            The corresponding properties for the other one-dimensional primitive forms will then follow immediately by the theorems of duality (Theorems 11<ndash/>13, Chap. I<!-- XREF: ch1, Theorems 11-13 -->).
+        </p>
+
+        <!-- Original: Theorem 1 -->
+        <theorem xml:id="ch3-theorem-1">
+            <statement>
+                <p>
+                    If <m>A</m>, <m>B</m>, <m>C</m> are three points of a line <m>l</m> and <m>A'</m>, <m>B'</m>, <m>C'</m> three points of another line <m>l'</m>, then <m>A</m> can be projected into <m>A'</m>, <m>B</m> into <m>B'</m>, and <m>C</m> into <m>C'</m> by means of two centers of perspectivity.
+                    (The lines may be in the same or in different planes.)
+                    (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    If the points in any one of the pairs <m>AA'</m>, <m>BB'</m>, or <m>CC'</m> are coincident, one center is sufficient, viz., the intersection of the lines determined by the other two pairs.
+                    If each of these pairs consists of distinct points, let <m>S</m> be any point of the line <m>AA'</m>, distinct from <m>A</m> and <m>A'</m> (<xref ref="ch3-figure-22"/>).
+                    From <m>S</m> project <m>A</m>, <m>B</m>, <m>C</m> on any line <m>l''</m> distinct from <m>l</m> and <m>l'</m>, but containing <m>A'</m> and a point of <m>l</m>.
+                    If <m>B''</m>, <m>C''</m> are the points of <m>l''</m> corresponding to <m>B</m>, <m>C</m> respectively, the point of intersection <m>S'</m> of the lines <m>B'B''</m> and <m>C'C''</m> is the second center of perspectivity.
+                    This argument holds without modification, if one of the points <m>A</m>, <m>B</m>, <m>C</m> coincides with one of the points <m>A'</m>, <m>B'</m>, <m>C'</m> other than its corresponding point.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 22 -->
+        <figure xml:id="ch3-figure-22">
+            <caption/>
+            <image source="ch3-figure-22" width="60%">
+                <description>
+                    <p>
+                        A horizontal line carries the points A, B, C and, further right, the point where it meets the line through A prime.
+                        A second line rises to the right through A prime, B prime, C prime, and a third line falls to the right from A prime through B double prime and C double prime to the horizontal line.
+                        Lines from the point S at the upper left pass through A and A prime, B and B double prime, C and C double prime.
+                        Lines from the point S prime pass through B prime and B double prime, and through C prime and C double prime.
+                        The reader's pencil labels l, l prime, l double prime written beside the lines in this copy are not part of the print.
+                        The printed label Fig. 22 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Corollary 1 (of Theorem 1) -->
+        <corollary xml:id="ch3-corollary-1-1">
+            <statement>
+                <p>
+                    If <m>A</m>, <m>B</m>, <m>C</m> and <m>A'</m>, <m>B'</m>, <m>C'</m> are on the same line, three centers of perspectivity are sufficient to project <m>A</m>, <m>B</m>, <m>C</m> into <m>A'</m>, <m>B'</m>, <m>C'</m> respectively.
+                    (A, E)
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 2 (of Theorem 1) -->
+        <corollary xml:id="ch3-corollary-1-2">
+            <statement>
+                <p>
+                    Any three distinct elements of a one-dimensional primitive form are projective with any three distinct elements of another or the same one-dimensional primitive form.
+                    (A, E)
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            For, when the two forms are of the same kind, the result is obtained from the theorem and the first corollary directly from the
+            <!-- page 60 (PDF 74) -->
+            theorems of duality (Theorems 11<ndash/>13, Chap. I<!-- XREF: ch1, Theorems 11-13 -->).
+            If they are of different kinds, a projection or section is sufficient to reduce them to the same kind.
+        </p>
+
+        <!-- Original: Theorem 2 -->
+        <theorem xml:id="ch3-theorem-2">
+            <statement>
+                <p>
+                    The projectivity <m>ABCD \barwedge BADC</m> holds for any four distinct points <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> of a line.
+                    (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    From a point <m>S</m>, not on the line <m>l = AB</m>, project <m>ABCD</m> into <m>AB'C'D'</m> on a line <m>l'</m> through <m>A</m> and distinct from <m>l</m> (<xref ref="ch3-figure-23"/>).
+                    From <m>D</m> project <m>AB'C'D'</m> on the line <m>SB</m>.
+                    The last four points will then project into <m>BADC</m> by means of the center <m>C'</m>.
+                    In <xref ref="ch3-figure-23"/> we have
+                    <md>
+                        ABCD \perspby{S} AB'C'D' \perspby{D} BB'C''S \perspby{C'} BADC.
+                    </md>
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Printed in small type, with the figure set to its left. -->
+        <p>
+            It is to be noted that a <em>geometrical order</em> of the points <m>ABCD</m> has no bearing on the theorem.
+            In fact, the notion of such order has not yet been introduced into our geometry and, indeed, cannot be introduced on the basis of the present assumptions alone.
+            The theorem merely states that <em>the correspondence obtained by interchanging any two of four collinear points and also interchanging the remaining two is projective.</em>
+            The notion of <em>order</em> is, however, implied in our notation of projectivity and perspectivity.
+            Thus, for example, we introduce the following definition:
+        </p>
+
+        <!-- Original: Fig. 23 -->
+        <figure xml:id="ch3-figure-23">
+            <caption/>
+            <image source="ch3-figure-23" width="45%">
+                <description>
+                    <p>
+                        A horizontal line carries the points A, B, C, D.
+                        From the point S above, lines run down to B, C and D.
+                        A line rises to the right from A through B prime, C prime and D prime, which lie on the lines S B, S C and S D respectively.
+                        A line from D through C prime meets the line S B at C double prime.
+                        The reader's pencil labels l and l prime written beside the lines in this copy are not part of the print.
+                        The printed label Fig. 23 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: unnumbered Definition, page 60 (PDF 74) -->
+        <definition xml:id="ch3-definition-throw">
+            <statement>
+                <p>
+                    Two ordered pairs of elements of any one-dimensional form are called a <em>throw</em>; if the pairs are <m>AB</m>, <m>CD</m>, this is denoted by <m>\mathsf{T}(AB, CD)</m>.
+                    Two throws are said to be <em>equal</em>, provided they are projective; in symbols, <m>\mathsf{T}(AB, CD) = \mathsf{T}(A'B', C'D')</m>, provided we have <m>ABCD \barwedge A'B'C'D'</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            The last theorem then states the equality of throws:
+            <md>
+                \mathsf{T}(AB, CD) = \mathsf{T}(BA, DC) = \mathsf{T}(CD, AB) = \mathsf{T}(DC, BA).
+            </md>
+        </p>
+
+        <p>
+            The results of the last two theorems may be stated in the following form:
+        </p>
+
+        <!-- Original: Theorem 1' -->
+        <theorem xml:id="ch3-theorem-1prime">
+            <statement>
+                <p>
+                    If 1, 2, 3 are elements of any one-dimensional primitive form, there exist projective transformations which will effect any one of the six permutations of these three elements.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- page 61 (PDF 75) -->
+        <!-- Original: Theorem 2' -->
+        <theorem xml:id="ch3-theorem-2prime">
+            <statement>
+                <p>
+                    If 1, 2, 3, 4 are any four distinct elements of a one-dimensional primitive form, there exist projective transformations which will transform 1234 into any one of the following permutations of itself: 1234, 2143, 3412, 4321.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            A projective transformation has been defined as the resultant of any sequence of perspectivities.
+            We proceed now to the proof of a chain of theorems, which lead to the fundamental result that any projective transformation between two distinct one-dimensional primitive forms of the same kind can be obtained as the resultant of <em>two</em> perspectivities.
+        </p>
+
+        <!-- Original: Theorem 3 -->
+        <theorem xml:id="ch3-theorem-3">
+            <statement>
+                <p>
+                    If <m>[P]</m>, <m>[P']</m>, <m>[P'']</m> are pencils of points on three distinct concurrent lines <m>l</m>, <m>l'</m>, <m>l''</m> respectively, such that <m>[P] \perspby{S} [P']</m> and <m>[P'] \perspby{S'} [P'']</m>, then likewise <m>[P] \perspby{S''} [P'']</m>, and the three centers of perspectivity <m>S</m>, <m>S'</m><!-- As printed: no comma after S'. --> <m>S''</m> are collinear.
+                    (A, E)
+                </p>
+            </statement>
+            <!-- The page sets Fig. 24 between the statement and the proof; the figure follows the theorem here. -->
+            <proof>
+                <p>
+                    Let <m>O</m> be the common point of the lines <m>l</m>, <m>l'</m>, <m>l''</m>.
+                    If <m>P_1</m>, <m>P_2</m>, <m>P_3</m> are three points of <m>[P]</m>, and <m>P_1'P_2'P_3'</m> and <m>P_1''P_2''P_3''</m> the corresponding points of <m>[P']</m>, <m>[P'']</m> (<xref ref="ch3-figure-24"/>), it is clear that the triangles <m>P_1P_1'P_1''</m>, <m>P_2P_2'P_2''</m>, <m>P_3P_3'P_3''</m> are perspective from <m>O</m>.<!-- Original: footnote * --><fn>If the points in each of these sets of three are collinear, the theorem is obvious and the three centers of perspectivity coincide.</fn>
+                    By Desargues's theorem (<xref ref="ch2-theorem-1" text="custom">Theorem 1</xref>, Chap. II) homologous sides of any pair of these three triangles meet in collinear points.
+                    The conclusion of the theorem then follows readily from the hypotheses.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 24 -->
+        <figure xml:id="ch3-figure-24">
+            <caption/>
+            <image source="ch3-figure-24" width="80%">
+                <description>
+                    <p>
+                        Three lines leave the point O at the lower left: a horizontal line carrying P sub 1, P sub 2, P sub 3, and two lines rising to the right, one carrying P sub 1 prime, P sub 2 prime, P sub 3 prime and the other P sub 1 double prime, P sub 2 double prime, P sub 3 double prime.
+                        The points S prime, S double prime and S are on a line across the top.
+                        Lines from S join each P sub i to P sub i prime, lines from S double prime join each P sub i to P sub i double prime, and lines from S prime join each P sub i prime to P sub i double prime.
+                        The printed label Fig. 24 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- page 62 (PDF 76) -->
+        <!-- Original: Corollary (of Theorem 3) -->
+        <corollary xml:id="ch3-corollary-3">
+            <statement>
+                <p>
+                    If <m>n</m> concurrent lines <m>l_1</m>, <m>l_2</m>, <m>l_3</m>, <m>\cdots</m>, <m>l_n</m> are connected by perspectivities <m>[P_1] \perspby{S_{12}} [P_2] \perspby{S_{23}} [P_3] \perspby{S_{34}} \cdots \perspby{S_{n-1, n}} [P_n]</m>, and if <m>l_1</m> and <m>l_n</m> are distinct lines, then we have <m>[P_1] \persp [P_n]</m>.
+                    (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    This follows almost immediately from the theorem, except when it happens that a set of four successive lines of the set <m>l_1l_2l_3 \cdots l_n</m> are such that the first and third coincide and likewise the second and fourth.
+                    That this case forms no exception to the corollary may be shown as follows: Consider the perspectivities connecting the pencils of points on the lines <m>l_1</m>, <m>l_2</m>, <m>l_3</m>, <m>l_4</m> on the hypothesis that <m>l_1 = l_3</m>, <m>l_2 = l_4</m> (<xref ref="ch3-figure-25"/>.)
+                    Let <m>l_1</m>, <m>l_2</m> meet in <m>O</m>, and let the line <m>S_{12}S_{23}</m> meet <m>l_1</m> in <m>A_1</m>,
+                    and <m>l_2</m> in <m>A_2</m>; let <m>A_3 = A_1</m> and <m>A_4</m> be the corresponding points of <m>l_3</m> and <m>l_4</m> respectively.
+                    Further, let <m>B_1</m>, <m>B_2</m>, <m>B_3</m>, <m>B_4</m> and <m>C_1</m>, <m>C_2</m>, <m>C_3</m>, <m>C_4</m> be any other two sequences of corresponding points in the perspectivities.
+                    Let <m>S_{41}</m> be determined as the intersection of the lines <m>A_1A_4</m> and <m>B_1B_4</m>.
+                    The two quadrangles <m>S_{12}S_{23}B_2C_2</m> and <m>S_{41}S_{34}B_4C_4</m> have five pairs of homologous sides meeting <m>l_1 = l_3</m> in the points <m>OA_1B_1B_3C_3</m>.
+                    Hence the side <m>S_{41}C_4</m> meets <m>l_1</m> in <m>C_1</m> (<xref ref="ch2-theorem-3" text="custom">Theorem 3</xref>, Chap. II).
+                </p>
+            </proof>
+        </corollary>
+
+        <!-- Original: Fig. 25 -->
+        <figure xml:id="ch3-figure-25">
+            <caption/>
+            <image source="ch3-figure-25" width="95%">
+                <description>
+                    <p>
+                        A horizontal line, labelled l sub 1 = l sub 3, leaves the point O at the left and carries the points A sub 1 = A sub 3, B sub 1, B sub 3, C sub 1 and C sub 3.
+                        A second line from O, labelled l sub 2 = l sub 4, rises slowly to the right and carries A sub 2, B sub 2, A sub 4, C sub 2, B sub 4 and C sub 4.
+                        Above them are the centers S sub 12 and S sub 23 at the left and S sub 34 and S sub 41 at the right, with lines joining each center to the corresponding points of the two lines.
+                        The line from S sub 41 to C sub 1 is dashed.
+                        The printed label Fig. 25 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Theorem 4 -->
+        <theorem xml:id="ch3-theorem-4">
+            <statement>
+                <p>
+                    If <m>[P_1]</m>, <m>[P_2]</m>, <m>[P]</m> are pencils of points on distinct lines <m>l_1</m>, <m>l_2</m>, <m>l</m> respectively, such that <m>[P_1] \perspby{S_1} [P] \perspby{S_2} [P_2]</m>, and if <m>[P']</m> is the pencil of points on any line <m>l'</m> containing the intersection of <m>l_1</m>, <m>l</m> and also a point of <m>l_2</m>, but not containing <m>S_2</m>, then there exists a point <m>S_1'</m> on <m>S_1S_2</m>, such that <m>[P_1] \perspby{S_1'} [P'] \perspby{S_2} [P_2]</m>.
+                    (A, E)
+                </p>
+            </statement>
+            <!-- page 63 (PDF 77) -->
+            <proof>
+                <p>
+                    Clearly we have
+                    <md>
+                        [P_1] \perspby{S_1} [P] \perspby{S_2} [P'] \perspby{S_2} [P_2].
+                    </md>
+                    But by the preceding theorem and the conditions on <m>l'</m> we have <m>[P_1] \perspby{S_1'} [P']</m>, where <m>S_1'</m> is a point of <m>S_1S_2</m>.
+                    Hence we have
+                    <md>
+                        [P_1] \perspby{S_1'} [P'] \perspby{S_2} [P_2].
+                    </md>
+                </p>
+            </proof>
+        </theorem>
+
+        <p>
+            This theorem leads readily to the next theorem, which is the result toward which we have been working.
+            We prove first the following lemmas:
+        </p>
+
+        <!-- Original: Lemma 1 -->
+        <lemma xml:id="ch3-lemma-1">
+            <statement>
+                <p>
+                    Any axial perspectivity between the points of two skew lines is equivalent to (and may be replaced by) two central perspectivities.
+                    (A, E)
+                </p>
+            </statement>
+        </lemma>
+
+        <p>
+            For let <m>[P]</m>, <m>[P']</m> be the pencils of points on the skew lines.
+            Then if <m>S</m> and <m>S'</m> are any two points on the axis <m>s</m> of the axial perspectivity, the pencils of lines <m>S[P]</m>, <m>S'[P']</m><!-- Original: footnote * --><fn>Given a class of elements <m>[P]</m>; the symbol <m>S[P]</m> is used to denote the class of elements <m>SP</m> determined by a given element <m>S</m> and any element of <m>[P]</m>. Hence,<!-- The mark after "Hence" is a period with a faint tail (zoomed at 600 dpi); read as a comma. --> if <m>[P]</m> is a pencil of points and <m>S</m> a point not in <m>[P]</m>, <m>S[P]</m> is a pencil of lines with center <m>S</m>; if <m>s</m> is a line not on any <m>P</m>, <m>s[P]</m> is a pencil of planes with axis <m>s</m>.</fn> are so related that pairs of homologous lines intersect in points of the line common to the planes of the two pencils <m>S[P]</m> and <m>S'[P']</m>, since each pair of homologous lines lie, by hypothesis, in a plane of the axial pencil <m>s[P] = s[P']</m>.
+        </p>
+
+        <!-- Original: Lemma 2 -->
+        <lemma xml:id="ch3-lemma-2">
+            <statement>
+                <p>
+                    Any projectivity between pencils of points may be defined by a sequence of central perspectivities.
+                </p>
+            </statement>
+        </lemma>
+
+        <p>
+            For any noncentral perspectivities occurring in the sequence defining a projectivity may, in consequence of <xref ref="ch3-lemma-1"/>, be replaced by sequences of central perspectivities.
+        </p>
+
+        <!-- Original: Theorem 5 -->
+        <theorem xml:id="ch3-theorem-5">
+            <statement>
+                <p>
+                    If two pencils of points <m>[P]</m> and <m>[P']</m> on distinct lines are projective, there exists a pencil of points <m>[Q]</m> and two points <m>S</m>, <m>S'</m> such that we have <m>[P] \perspby{S} [Q] \perspby{S'} [P']</m>.
+                    (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    By hypothesis and the two preceding lemmas we have a sequence of perspectivities
+                    <md>
+                        [P] \perspby{S_1} [P_1] \perspby{S_2} [P_2] \perspby{S_3} [P_3] \perspby{S_4} \cdots \perspby{S_n} [P'].
+                    </md>
+                    <!-- page 64 (PDF 78) -->
+                    We assume the number of these perspectivities to be greater than two, since otherwise the theorem is proved.
+                    By applying the corollary of <xref ref="ch3-theorem-3"/>, when necessary, this sequence of perspectivities may be so modified that no three successive axes are concurrent.
+                    We may also assume that no two of the axes <m>l</m>, <m>l_1</m>, <m>l_2</m>, <m>l_3</m>, <m>\cdots</m>, <m>l'</m> of the pencils <m>[P]</m>, <m>[P_1]</m>, <m>[P_2]</m>, <m>[P_3]</m>, <m>\cdots</m> <m>[P']</m> are coincident; for <xref ref="ch3-theorem-4"/> may evidently be used to replace any <m>l_k (= l_i)</m> by a line <m>l_k'' (\neq l_i)</m>.
+                    Now let <m>l_1'</m> be the line joining the points <m>ll_1</m> and <m>l_2l_3</m>, and let us suppose that it does not contain the center <m>S_2</m> (<xref ref="ch3-figure-26"/>).
+                    If then <m>[P_1']</m> is the pencil of points on <m>l_1'</m>, we may (by <xref ref="ch3-theorem-4"/>) replace the given sequence of perspectivities by <m>[P] \perspby{S_1'} [P_1'] \perspby{S_2} [P_2] \perspby{S_3} [P_3] \perspby{S_4} \cdots</m> and this sequence may in turn be replaced by
+                    <md>
+                        [P] \perspby{S_1'} [P_1'] \perspby{S_3'} [P_3] \perspby{S_4} \cdots
+                    </md>
+                    (<xref ref="ch3-theorem-3"/>).
+                    If <m>S_2</m> is on the line joining <m>ll_1</m> and <m>l_2l_3</m>, we may replace <m>l_1</m> by any line <m>l_1''</m> through the intersection of <m>l_1l_2</m> which meets <m>l</m> and does not contain the point <m>S_1</m> (<xref ref="ch3-theorem-4"/>).
+                    The line joining <m>l_2l_3</m> to <m>ll_1''</m> does not contain the point <m>S_2''</m> which replaces <m>S_2</m>.
+                    For, since <m>S_2</m> is on the line joining <m>l_3l_2</m> to <m>ll_1</m>, the points <m>l_3l_2</m> and <m>ll_1</m> are homologous points of the pencils <m>[P_3]</m> and <m>[P]</m>; and if <m>S_2''</m> were on the line joining <m>l_3l_2</m> to <m>ll_1''</m>, the point <m>l_3l_2</m> would also be homologous to <m>ll_1''</m>.
+                    We may then proceed as before.
+                    By repeated application of this process we can reduce the number of perspectivities one by one, until finally we obtain the pencil of points <m>[Q]</m> and the perspectivities
+                    <md>
+                        [P] \perspby{S} [Q] \perspby{S'} [P'].
+                    </md>
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 26 -->
+        <figure xml:id="ch3-figure-26">
+            <caption/>
+            <image source="ch3-figure-26" width="45%">
+                <description>
+                    <p>
+                        Four nearly horizontal lines labelled at the right l sub 3, l sub 1, l sub 2 and l.
+                        The lines l sub 1 and l sub 2 cross at a marked point at the right.
+                        A steep line, labelled l sub 1 prime at its foot, joins the marked point where l meets l sub 1 at the lower left to the marked point where l sub 2 meets l sub 3 at the upper left.
+                        The printed label Fig. 26 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            As a consequence we have the important theorem:
+        </p>
+
+        <!-- Original: Theorem 6 -->
+        <theorem xml:id="ch3-theorem-6">
+            <statement>
+                <p>
+                    Any two projective pencils of points on skew lines are axially perspective.
+                    (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    The axis of the perspectivity is the line <m>SS'</m> of the last theorem.
+                </p>
+            </proof>
+        </theorem>
+    </section>
+
+    <!-- Original: § 24 -->
+    <section xml:id="ch3-sec-24">
+        <title>General theory of correspondence. Symbolic treatment</title>
+
+        <p>
+            In preparation for a more detailed study of projective (and other) correspondences, we will now develop certain general ideas applicable to
+            <!-- page 65 (PDF 79) -->
+            all one-to-one reciprocal correspondences as defined in Chap. II, <xref ref="ch2-sec-13" text="custom">§ 13</xref>, <xref ref="ch2-definition-correspondence" text="custom">p. 35</xref>, and show in particular how these ideas may be conveniently represented in symbolic form.<!-- Original: footnote * --><fn>In this section we have followed to a considerable extent the treatment given by H. Wiener, <pubtitle>Berichte der K. sächsischen Gesellschaft der Wissenschaften, Leipzig</pubtitle>. Vol. XLII (1890), pp. 249<ndash/>252.</fn>
+            As previously indicated (<xref ref="ch3-p-greek-letters" text="custom">p. 58</xref>), we will represent such correspondences in general by the letters of the Greek alphabet, as <m>\mathrm{A}</m>, <m>\mathrm{B}</m>, <m>\Gamma</m>, <m>\cdots</m>.
+            The totality of elements affected by the correspondences under consideration forms a <em>system</em> which we may denote by <m>\mathsf{S}</m>.
+            If, as a result of replacing every element of a system <m>\mathsf{S}_1</m> by the element homologous to it in a correspondence <m>\mathrm{A}</m>, the system <m>\mathsf{S}_1</m> is transformed into a system <m>\mathsf{S}_2</m>, we express this by the relation <m>\mathrm{A}(\mathsf{S}_1) = \mathsf{S}_2</m>.
+            In particular, the element homologous with a given element <m>P</m> is represented by <m>\mathrm{A}(P)</m>.
+        </p>
+
+        <p>
+            <dl width="narrow">
+                <li xml:id="ch3-correspondence-1">
+                    <title>I</title>
+                    <p>
+                        If two correspondences <m>\mathrm{A}</m>, <m>\mathrm{B}</m> are applied successively to a system <m>\mathsf{S}_1</m>, so that we have <m>\mathrm{A}(\mathsf{S}_1) = \mathsf{S}_2</m> and <m>\mathrm{B}(\mathsf{S}_2) = \mathsf{S}_3</m>, the single correspondence <m>\Gamma</m> which transforms <m>\mathsf{S}_1</m> into <m>\mathsf{S}_3</m> is called the <em>resultant</em> or <em>product</em> of <m>\mathrm{A}</m> by <m>\mathrm{B}</m>; in symbols <m>\mathsf{S}_3 = \mathrm{B}(\mathsf{S}_2) = \mathrm{B}(\mathrm{A}(\mathsf{S}_1)) = \mathrm{BA}(\mathsf{S}_1)</m>, or, more briefly, <m>\mathrm{BA} = \Gamma</m>.
+                        Similarly, for a succession of more than two correspondences.
+                    </p>
+                </li>
+                <li xml:id="ch3-correspondence-2">
+                    <title>II</title>
+                    <p>
+                        Two successions of correspondences <m>\mathrm{A}_m\mathrm{A}_{m-1} \cdots \mathrm{A}_1</m> and <m>\mathrm{B}_q\mathrm{B}_{q-1} \cdots \mathrm{B}_1</m> have the same resultant, or their products are <em>equal</em>, provided they transform <m>\mathsf{S}</m> into the same <m>\mathsf{S}'</m>; in symbols, from the relation
+                        <md>
+                            \mathrm{A}_m\mathrm{A}_{m-1} \cdots \mathrm{A}_1(\mathsf{S}) = \mathrm{B}_q\mathrm{B}_{q-1} \cdots \mathrm{B}_1(\mathsf{S})
+                        </md>
+                        follows
+                        <md>
+                            \mathrm{A}_m\mathrm{A}_{m-1} \cdots \mathrm{A}_1 = \mathrm{B}_q\mathrm{B}_{q-1} \cdots \mathrm{B}_1.
+                        </md>
+                    </p>
+                </li>
+                <li xml:id="ch3-correspondence-3">
+                    <title>III</title>
+                    <p>
+                        The correspondence which makes every element of the system correspond to itself is called the <em>identical correspondence</em> or simply the <em>identity</em>, and is denoted by the symbol <m>\mathbf{1}</m>.
+                        It is then readily seen that for any correspondence <m>\mathrm{A}</m> we have the relations
+                        <md>
+                            \mathrm{A}\mathbf{1} = \mathbf{1}\mathrm{A} = \mathrm{A}.
+                        </md>
+                    </p>
+                </li>
+                <li xml:id="ch3-correspondence-4">
+                    <title>IV</title>
+                    <p>
+                        If a correspondence <m>\mathrm{A}</m> transforms a system <m>\mathsf{S}_1</m> into <m>\mathsf{S}_2</m>, the correspondence which transforms <m>\mathsf{S}_2</m> into <m>\mathsf{S}_1</m> is called the <em>inverse</em> of <m>\mathrm{A}</m> and is represented by <m>\mathrm{A}^{-1}</m>; i.e. if we have <m>\mathrm{A}(\mathsf{S}_1) = \mathsf{S}_2</m>, then also <m>\mathrm{A}^{-1}(\mathsf{S}_2) = \mathsf{S}_1</m>.
+                        The inverse of the inverse of <m>\mathrm{A}</m> is then clearly <m>\mathrm{A}</m>, and we evidently have also the relations
+                        <md>
+                            \mathrm{AA}^{-1} = \mathrm{A}^{-1}\mathrm{A} = \mathbf{1}.
+                        </md>
+                        <!-- page 66 (PDF 80) -->
+                        Conversely, if <m>\mathrm{A}</m>, <m>\mathrm{A}'</m> are two correspondences such that we have <m>\mathrm{AA}' = \mathbf{1}</m>, then <m>\mathrm{A}'</m> is the inverse of <m>\mathrm{A}</m>.
+                        Evidently the identity is its own inverse.
+                    </p>
+                </li>
+                <li xml:id="ch3-correspondence-5">
+                    <title>V</title>
+                    <p>
+                        <em>The product of three correspondences</em> <m>\mathrm{A}</m>, <m>\mathrm{B}</m>, <m>\Gamma</m> <em>always satisfies the relation</em> <m>(\Gamma\mathrm{B})\,\mathrm{A} = \Gamma\,(\mathrm{BA})</m> (<em>the associative law</em>).
+                        For from the relations <m>\mathrm{A}(\mathsf{S}_1) = \mathsf{S}_2</m>, <m>\mathrm{B}(\mathsf{S}_2) = \mathsf{S}_3</m>, <m>\Gamma(\mathsf{S}_3) = \mathsf{S}_4</m> follows at once <m>\mathrm{BA}(\mathsf{S}_1) = \mathsf{S}_3</m>, whence <m>\Gamma(\mathrm{BA})\,(\mathsf{S}_1) = \mathsf{S}_4</m>; and also <m>\Gamma\mathrm{B}(\mathsf{S}_2) = \mathsf{S}_4</m>, and hence <m>(\Gamma\mathrm{B})\,\mathrm{A}(\mathsf{S}_1) = \mathsf{S}_4</m>, which proves the relation in question.
+                        More generally, in any product of correspondences any set of successive correspondences may be inclosed in parentheses (provided their order be left unchanged), or any pair of parentheses may be removed; in other words, in a product of correspondences any set of successive correspondences may be replaced by their resultant, or any correspondence may be replaced by a succession of which the given correspondence is the resultant.
+                    </p>
+                </li>
+                <li xml:id="ch3-correspondence-6">
+                    <title>VI</title>
+                    <p>
+                        In particular, we may conclude from the above that the inverse of the product <m>\mathrm{M} \cdots \mathrm{BA}</m> is <m>\mathrm{A}^{-1}\mathrm{B}^{-1} \cdots \mathrm{M}^{-1}</m>, since we evidently have the relation <m>\mathrm{M} \cdots \mathrm{BAA}^{-1}\mathrm{B}^{-1} \cdots \mathrm{M}^{-1} = \mathbf{1}</m> (cf. <xref ref="ch3-correspondence-4" text="title"/>).
+                    </p>
+                </li>
+                <li xml:id="ch3-correspondence-7">
+                    <title>VII</title>
+                    <p>
+                        Further, it is easy to show that from two relations <m>\mathrm{A} = \mathrm{B}</m> and <m>\Gamma = \Delta</m> follows <m>\mathrm{A}\Gamma = \mathrm{B}\Delta</m> and <m>\Gamma\mathrm{A} = \Delta\mathrm{B}</m>.
+                        In particular, the relation <m>\mathrm{A} = \mathrm{B}</m> may also be written <m>\mathrm{AB}^{-1} = \mathbf{1}</m>, <m>\mathrm{B}^{-1}\mathrm{A} = \mathbf{1}</m>, <m>\mathrm{BA}^{-1} = \mathbf{1}</m>, or <m>\mathrm{A}^{-1}\mathrm{B} = \mathbf{1}</m>.
+                    </p>
+                </li>
+                <li xml:id="ch3-correspondence-8">
+                    <title>VIII</title>
+                    <p>
+                        Two correspondences <m>\mathrm{A}</m> and <m>\mathrm{B}</m> are said to be <em>commutative</em> if they satisfy the relation <m>\mathrm{BA} = \mathrm{AB}</m>.
+                    </p>
+                </li>
+                <li xml:id="ch3-correspondence-9">
+                    <title>IX</title>
+                    <p>
+                        If a correspondence <m>\mathrm{A}</m> is repeated <m>n</m> times, the resultant is written <m>\mathrm{AAA} \cdots = \mathrm{A}^n</m>.
+                        A correspondence <m>\mathrm{A}</m> is said to be of <em>period <m>n</m></em>, if <m>n</m> is the smallest positive integer for which the relation <m>\mathrm{A}^n = \mathbf{1}</m> is satisfied.
+                        When no such integer exists, the correspondence has no period; when it does exist, the correspondence is said to be <em>periodic</em> or <em>cyclic</em>.
+                    </p>
+                </li>
+                <li xml:id="ch3-correspondence-10">
+                    <title>X</title>
+                    <p>
+                        The case <m>n = 2</m> is of particular importance.
+                        A correspondence of period two is called <em>involutoric</em> or <em>reflexive</em>.
+                    </p>
+                </li>
+            </dl>
+        </p>
+    </section>
+
+    <!-- Original: § 25 -->
+    <section xml:id="ch3-sec-25">
+        <title>The notion of a group</title>
+
+        <p>
+            At this point it seems desirable to introduce the notion of a group of correspondences, which is fundamental in any system of geometry.
+            We will give the general abstract definition of a group as follows:<!-- Original: footnote * --><fn>We have used here substantially the definition of a group given by L. E. Dickson, <articletitle>Definitions of a Group and a Field by Independent Postulates</articletitle>, <pubtitle>Transactions of the American Mathematical Society</pubtitle>, Vol. VI (1905), p. 199.</fn>
+        </p>
+
+        <!-- Original: unnumbered Definition, page 66 (PDF 80) -->
+        <definition xml:id="ch3-definition-group">
+            <statement>
+                <p>
+                    A class <m>\mathsf{G}</m> of elements, which we denote by <m>a</m>, <m>b</m>, <m>c</m>, <m>\cdots</m>, is said to form a <em>group with respect to an operation or law of</em>
+                    <!-- page 67 (PDF 81) -->
+                    <em>combination</em> <m>\circ</m>, acting on pairs of elements of <m>\mathsf{G}</m>, provided the following postulates are satisfied:
+                    <dl width="narrow">
+                        <li xml:id="ch3-postulate-g1">
+                            <title>G 1</title>
+                            <p>
+                                <em>For every pair of (equal or distinct) elements <m>a</m>, <m>b</m> of <m>\mathsf{G}</m>, the result <m>a \circ b</m> of acting with the operation <m>\circ</m> on the pair in the order given</em><!-- Original: footnote * --><fn>I.e. <m>a \circ b</m> and <m>b \circ a</m> are not necessarily identical. The operation <m>\circ</m> simply defines a <em>correspondence</em>, whereby to every pair of elements <m>a</m>, <m>b</m> in <m>\mathsf{G}</m> in a given order corresponds a unique element; this element is denoted by <m>a \circ b</m>.</fn> <em>is a uniquely determined element of <m>\mathsf{G}</m>.</em>
+                            </p>
+                        </li>
+                        <li xml:id="ch3-postulate-g2">
+                            <title>G 2</title>
+                            <p>
+                                <em>The relation <m>(a \circ b) \circ c = a \circ (b \circ c)</m> holds for any three (equal or distinct) elements <m>a</m>, <m>b</m>, <m>c</m> of <m>\mathsf{G}</m>.</em>
+                            </p>
+                        </li>
+                        <li xml:id="ch3-postulate-g3">
+                            <title>G 3</title>
+                            <p>
+                                <em>There occurs in <m>\mathsf{G}</m> an element <m>i</m>, such that the relation <m>a \circ i = a</m> holds for every element <m>a</m></em> of <m>\mathsf{G}</m>.
+                            </p>
+                        </li>
+                        <li xml:id="ch3-postulate-g4">
+                            <title>G 4</title>
+                            <p>
+                                <em>For every element <m>a</m> in <m>\mathsf{G}</m> there exists an element <m>a'</m> satisfying the relation <m>a \circ a' = i</m>.</em>
+                            </p>
+                        </li>
+                    </dl>
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            From the above set of postulates follow, as theorems, the following:
+        </p>
+
+        <!-- Original: unnumbered italic statement (a theorem), page 67 (PDF 81) -->
+        <theorem xml:id="ch3-theorem-group-identity-inverse">
+            <statement>
+                <p>
+                    The relations <m>a \circ a' = i</m> and <m>a \circ i = a</m> imply respectively the relations <m>a' \circ a = i</m> and <m>i \circ a = a</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            An element <m>i</m> of <m>\mathsf{G}</m> is called an <em>identity element</em>, and an element <m>a'</m> satisfying the relation <m>a \circ a' = i</m> is called an <em>inverse element</em> of <m>a</m>.
+        </p>
+
+        <!-- Original: unnumbered italic statement (a theorem), page 67 (PDF 81) -->
+        <theorem xml:id="ch3-theorem-group-unique-identity">
+            <statement>
+                <p>
+                    There is only one identity element in <m>\mathsf{G}</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: unnumbered italic statement (a theorem), page 67 (PDF 81) -->
+        <theorem xml:id="ch3-theorem-group-unique-inverse">
+            <statement>
+                <p>
+                    For every element <m>a</m> of <m>\mathsf{G}</m> there is only one inverse.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            We omit the proofs of these theorems.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 67 (PDF 81) -->
+        <definition xml:id="ch3-definition-commutative-group">
+            <statement>
+                <p>
+                    A group which satisfies further the following postulate is said to be <em>commutative</em> (or <em>abelian</em>):
+                    <dl width="narrow">
+                        <li xml:id="ch3-postulate-g5">
+                            <title>G 5</title>
+                            <p>
+                                <em>The relation <m>a \circ b = b \circ a</m> is satisfied for every pair of elements <m>a</m>, <m>b</m> in <m>\mathsf{G}</m>.</em>
+                            </p>
+                        </li>
+                    </dl>
+                </p>
+            </statement>
+        </definition>
+    </section>
+
+    <!-- Original: § 26 -->
+    <section xml:id="ch3-sec-26">
+        <title>Groups of correspondences. Invariant elements and figures</title>
+
+        <p>
+            The developments of the last two sections lead now immediately to the theorem:
+        </p>
+
+        <!-- Original: unnumbered italic statement (a theorem), page 67 (PDF 81) -->
+        <theorem xml:id="ch3-theorem-group-of-correspondences">
+            <statement>
+                <p>
+                    A set of correspondences forms a group provided the set contains the inverse of any correspondence in the set and provided the resultant of any two correspondences is in the set.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Here the law of combination <m>\circ</m> of the preceding section is simply the formation of the resultant of two successive correspondences.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 67 (PDF 81) -->
+        <definition xml:id="ch3-definition-invariant">
+            <statement>
+                <p>
+                    If a correspondence <m>\mathrm{A}</m> transforms every element of a given figure <m>\mathsf{F}</m> into an element of the same figure, the figure <m>\mathsf{F}</m> is said to be <em>invariant under</em> <m>\mathrm{A}</m>, or to be left invariant by <m>\mathrm{A}</m>.
+                    In particular,
+                    <!-- page 68 (PDF 82) -->
+                    an element which is transformed into itself by <m>\mathrm{A}</m> is said to be an <em>invariant element</em> of <m>\mathrm{A}</m>; the latter is also sometimes called a <em>double element</em> or a <em>fixed element</em> (point, line, plane, etc.).
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            We now call attention to the following general principle:
+        </p>
+
+        <!-- Original: unnumbered italic statement (a general principle), page 68 (PDF 82) -->
+        <principle xml:id="ch3-principle-invariant-figure">
+            <statement>
+                <p>
+                    The set of all correspondences in a group <m>\mathsf{G}</m> which leave a given figure invariant forms a group.
+                </p>
+            </statement>
+        </principle>
+
+        <p>
+            This follows at once from the fact that if each of two correspondences of <m>\mathsf{G}</m> leaves the figure invariant, their product and their inverses will likewise leave it invariant; and these are all in <m>\mathsf{G}</m>, since, by hypothesis, <m>\mathsf{G}</m> is a group.
+            It may happen, of course, that a group defined in this way consists of the identity only.
+        </p>
+
+        <p>
+            These notions are illustrated in the following section:
+        </p>
+    </section>
+
+    <!-- Original: § 27 -->
+    <section xml:id="ch3-sec-27">
+        <title>Group properties of projectivities</title>
+
+        <p>
+            From the definition of a projectivity between one-dimensional forms follows at once
+        </p>
+
+        <!-- Original: Theorem 7 -->
+        <theorem xml:id="ch3-theorem-7">
+            <statement>
+                <p>
+                    The inverse of any projectivity and the resultant of any two projectivities are projectivities.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            On the other hand, we notice that the resultant of two perspectivities is not, in general, a perspectivity; if, however, two perspectivities connect three concurrent lines, as in <xref ref="ch3-theorem-3"/>, their resultant is a perspectivity.
+            A perspectivity is its own inverse, and is therefore reflexive.
+            As an example of the general principle of <xref ref="ch3-sec-26" text="custom">§ 26</xref>, we have the important result:
+        </p>
+
+        <!-- Original: Theorem 8 -->
+        <theorem xml:id="ch3-theorem-8">
+            <statement>
+                <p>
+                    The set of all projectivities leaving a given pencil of points invariant form a group.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            If the number of points in such a pencil is unlimited, this group contains an unlimited number of projectivities.
+            It is called the <em>general projective group on the line.</em>
+            Likewise, the set of all projectivities on a line leaving the figure formed by three distinct points invariant forms a <em>subgroup</em> of the general group on the line.
+            If we assume that each permutation (cf. <xref ref="ch3-theorem-1prime"/>) of the three points gives rise to only a single projectivity (the proof of which requires an additional assumption), this subgroup consists of six projectivities (including, of course, the identity).
+            Again, the set of all projectivities on a line leaving each of two given distinct points invariant forms a subgroup of the general group.
+        </p>
+
+        <p>
+            We will close this section with two examples illustrative of the principles now under discussion, in which the projectivities in question are given by explicit constructions.
+        </p>
+
+        <!-- page 69 (PDF 83) -->
+        <!-- Original: Example 1 -->
+        <example xml:id="ch3-example-1">
+            <title>A group of projectivities leaving each of two given points invariant</title>
+            <p>
+                Let <m>M</m>, <m>N</m> be two distinct points on a line <m>l</m>, and let <m>m</m>, <m>n</m> be any two lines through <m>M</m>, <m>N</m> respectively and coplanar with <m>l</m> (<xref ref="ch3-figure-27"/>).
+                On <m>m</m> let there be an arbitrary given point <m>S</m>.
+                If <m>S_1</m> is any other point on <m>m</m> and not on <m>l</m> or <m>n</m>, the points <m>S</m>, <m>S_1</m> together with the line <m>n</m> define a projectivity <m>\pi_1</m> on <m>l</m> as follows: The point <m>\pi_1(A) = A'</m> homologous to any point <m>A</m> of <m>l</m> is obtained by the two perspectivities <m>[A] \perspby{S} [A_1] \perspby{S_1} [A']</m>, where <m>[A_1]</m> is the pencil of points on <m>n</m>.
+                Every point <m>S_i</m> then, if not on <m>l</m> or <m>n</m>, defines a unique projectivity <m>\pi_i</m>; we are to show that the set of all these projectivities <m>\pi_i</m> forms a group.
+                We show first that the product of any two <m>\pi_1</m>, <m>\pi_2</m> is a uniquely determined projectivity <m>\pi_3</m> of the set (<xref ref="ch3-figure-27"/>).
+                In the figure, <m>A' = \pi_1(A)</m> and <m>A'' = \pi_2(A')</m> have been constructed.
+                The point <m>S_3</m> giving <m>A''</m> directly from <m>A</m> by a similar construction is then uniquely determined as the intersection of the lines <m>A''A_1</m>, <m>m</m>.
+                Let <m>B</m> be any other point of <m>l</m> distinct from <m>M</m>, <m>N</m>, and let <m>B' = \pi_1(B)</m> and <m>B'' = \pi_2(B')</m> be constructed; we must show that we have <m>B'' = \pi_3(B)</m>.
+                We recognize the quadrangular set <m>\mathsf{Q}(MB'A', NA''B'')</m> as defined by the quadrangle <m>SS_2B_2A_2</m>.
+                But of this quadrangular set all points except <m>B''</m> are also obtained from the quadrangle <m>S_1S_3B_1A_1</m>; whence the line <m>S_3B_1</m> determines the point <m>B''</m> (<xref ref="ch2-theorem-3" text="custom">Theorem 3</xref>, Chap. II).
+                It is necessary further to show that the inverse of any projectivity in the set is in the set.
+                For this purpose we need simply determine <m>S_2</m> as the intersection of the line <m>AA_2</m> with <m>m</m> and repeat the former argument.
+                This is left as an exercise.
+                Finally, the identity is in the set, since it is <m>\pi_1</m>, when <m>S_1 = S</m>.
+            </p>
+
+            <!-- Original: Fig. 27 -->
+            <figure xml:id="ch3-figure-27">
+                <caption/>
+                <image source="ch3-figure-27" width="95%">
+                    <description>
+                        <p>
+                            A horizontal line l carries, from left to right, the points M, B, B prime, B double prime, A, A prime, A double prime and N.
+                            The line m rises to the upper right from M and carries S sub 3, S sub 2, S sub 1 and S; the line n descends from the left to N and carries B sub 1, B sub 3, A sub 1 and A sub 3.
+                            Lines from S, S sub 1, S sub 2 and S sub 3 to the points of l and n show the perspectivities of the construction.
+                            The crop also holds, at its upper left, the four short lines of text that the page sets beside the figure, and the printed label Fig. 27 is below the drawing; the short pencil strokes under M, B prime and A prime are a reader's marks.
+                        </p>
+                    </description>
+                </image>
+            </figure>
+
+            <!-- page 70 (PDF 84) -->
+            <p>
+                It is to be noted that in this example the points <m>M</m> and <m>N</m> are <em>double points</em> of each projectivity in the group; and also that if <m>P</m>, <m>P'</m> and <m>Q</m>, <m>Q'</m> are any two pairs of homologous points of a projectivity we have <m>\mathsf{Q}(MPQ, NQ'P')</m>.
+                Moreover, it is clear that any projectivity of the group is uniquely determined by a pair of homologous elements, and that there exists a projectivity which will transform any point <m>A</m> of <m>l</m> into any other point <m>B</m> of <m>l</m>, provided only that <m>A</m> and <m>B</m> are distinct from <m>M</m> and <m>N</m>.
+                By virtue of the latter property the group is said to be <em>transitive.</em>
+            </p>
+        </example>
+
+        <!-- Original: Fig. 28 -->
+        <figure xml:id="ch3-figure-28">
+            <caption/>
+            <image source="ch3-figure-28" width="95%">
+                <description>
+                    <p>
+                        A horizontal line l carries, from left to right, the points M, A, A prime, A sub 1 prime and A double prime.
+                        Two lines rise to the right from M: m, carrying S sub 2, S sub 1 and S, and m prime, carrying A sub 1, A sub 2 and A sub 2 prime.
+                        Lines from S, S sub 1 and S sub 2 to the points of l and m prime show the perspectivities of the construction.
+                        The crop also holds, at its upper left, the lines of text that the page sets beside the figure, and the printed label Fig. 28 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Example 2 -->
+        <example xml:id="ch3-example-2">
+            <title>Commutative projectivities</title>
+            <p>
+                Let <m>M</m> be a point of a line <m>l</m>, and let <m>m</m>, <m>m'</m> be any two lines through <m>M</m> distinct from <m>l</m>, but in the same plane with <m>l</m> (<xref ref="ch3-figure-28"/>.)
+                Let <m>S</m> be a given point of <m>m</m>, and let a projectivity <m>\pi_1</m> be defined by another point <m>S_1</m> of <m>m</m> which determines the perspectivities <m>[A] \perspby{S} [A_1] \perspby{S_1} [A']</m>, where <m>[A_1]</m> is the pencil of points on <m>m'</m>.
+                <em>Any two projectivities defined in this way by points <m>S_i</m> are commutative.</em>
+                Let <m>\pi_2</m> be another such projectivity, and construct the points <m>A' = \pi_1(A)</m>, <m>A'' = \pi_2(A')</m>, and <m>A_1' = \pi_2(A)</m>.
+                The quadrangle <m>SS_2A_1A_2</m> gives <m>\mathsf{Q}(MAA', MA''A_1')</m>; and the quadrangular set determined on <m>l</m> by the quadrangle <m>SS_1A_1A_2'</m> has the first five points of the former in the same positions in the symbols.
+                Hence we have <m>\pi_1(A_1') = A''</m>, and therefore <m>\pi_1\pi_2 = \pi_2\pi_1</m>.
+            </p>
+        </example>
+
+        <exercises xml:id="ch3-exercises-27">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch3-exercise-27-1">
+                <statement>
+                    <p>
+                        Show that the set of all projectivities <m>\pi_i</m> of <xref ref="ch3-example-2"/> above forms a group, which is then a <em>commutative group</em>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch3-exercise-27-2">
+                <statement>
+                    <p>
+                        Show that the projectivity <m>\pi_1</m> of <xref ref="ch3-example-1"/> above is identical with the projectivity obtained by choosing any other two points of <m>m</m> as centers of perspectivity, provided only that the two projectivities have one homologous
+                        <!-- page 71 (PDF 85) -->
+                        pair (distinct from <m>M</m> or <m>N</m>) in common.
+                        Investigate the general question as to how far the construction may be modified so as still to preserve the proposition that the projectivities are determined by the double points <m>M</m>, <m>N</m> and one pair of homologous elements.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch3-exercise-27-3">
+                <statement>
+                    <p>
+                        Discuss the same general question for the projectivities of <xref ref="ch3-example-2"/>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch3-exercise-27-4">
+                <statement>
+                    <p>
+                        Apply the method of <xref ref="ch3-example-2"/> to the projectivities of <xref ref="ch3-example-1"/>.
+                        Why does it fail to show that any two of the latter are commutative?
+                        State the space and plane duals of the two examples.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 5 -->
+            <exercise xml:id="ch3-exercise-27-5">
+                <statement>
+                    <p>
+                        <m>ABCD</m> is a tetrahedron and <m>a</m>,<!-- As printed (zoomed at 600 dpi): the first face is an italic a, not the alpha that beta, gamma, delta lead one to expect; likewise in "la" below. --> <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> the faces not containing <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> respectively, and <m>l</m> is any line not meeting an edge.
+                        The planes <m>(lA, lB, lC, lD)</m> are projective with the points <m>(la, l\beta, l\gamma, l\delta)</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 6 -->
+            <exercise xml:id="ch3-exercise-27-6">
+                <statement>
+                    <p>
+                        On each of the ten sides of a complete 5-point in a plane there are three diagonal points and two vertices.
+                        Write down the projectivities among these ten sets of five points each.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 28 -->
+    <section xml:id="ch3-sec-28">
+        <title>Projective transformations of two-dimensional forms</title>
+
+        <!-- Original: unnumbered Definition, page 71 (PDF 85) -->
+        <definition xml:id="ch3-definition-projective-transformation">
+            <statement>
+                <p>
+                    A <em>projective transformation</em> between the elements of two two-dimensional or two three-dimensional forms is any one-to-one reciprocal correspondence between the elements of the two forms, such that to every one-dimensional form of one there corresponds a projective one-dimensional form of the other.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: unnumbered Definition, page 71 (PDF 85) -->
+        <definition xml:id="ch3-definition-collineation">
+            <statement>
+                <p>
+                    A <em>collineation</em> is any <m>(1, 1)</m> correspondence between two two-dimensional or two three-dimensional forms in which to every element of one of the forms corresponds an element of the same kind in the other form, and in which to every one-dimensional form of one corresponds a one-dimensional form of the other.
+                    A <em>projective collineation</em> is one in which this correspondence is projective.
+                    Unless otherwise specified, the term <em>collineation</em> will, in the future, always denote a projective collineation.<!-- Original: footnote * --><fn>In how far a collineation must be projective will appear later.</fn>
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            In the present chapter we shall confine ourselves to the discussion of some of the fundamental properties of collineations.
+            In this section we discuss the collineations between two-dimensional forms, and shall take the plane (planar field) as typical; the corresponding theorems for the other two-dimensional forms will then follow from duality.
+        </p>
+
+        <p>
+            The simplest correspondence between the elements of two distinct planes <m>\pi</m>, <m>\pi'</m> is a <em>perspective correspondence</em>, whereby any two homologous elements are on the same element of a bundle whose center <m>O</m> is on neither of the planes <m>\pi</m>, <m>\pi'</m>.
+            The simplest collineation in a plane,
+            <!-- page 72 (PDF 86) -->
+            i.e. which transforms every element of a plane into an element of the same plane, is the following:
+        </p>
+
+        <!-- Original: unnumbered Definition, page 72 (PDF 86) -->
+        <definition xml:id="ch3-definition-perspective-collineation-plane">
+            <statement>
+                <p>
+                    A <em>perspective collineation in a plane</em> is a projective collineation leaving invariant every point on a given line <m>o</m> and every line on a given point <m>O</m>.
+                    The line <m>o</m> and the point <m>O</m> are called the <em>axis</em> and <em>center</em> respectively of the perspective collineation.
+                    If the center and axis are not united, the collineation is called a <em>planar homology</em>; if they are united, a <em>planar elation</em>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            A perspective collineation in a plane <m>\pi</m> may be constructed as follows: Let any line <m>o</m> and any point <m>O</m> of <m>\pi</m> be chosen as axis and center respectively, and let <m>\pi_1</m> be any plane through <m>o</m> distinct from <m>\pi</m>.
+            Let <m>O_1</m>, <m>O_2</m> be any two points collinear with <m>O</m> and in neither of the planes <m>\pi</m>, <m>\pi_1</m>.
+            The perspective collineation is then obtained by the two perspectivities <m>[P] \perspby{O_1} [P_1] \perspby{O_2} [P']</m>, where <m>P</m> is any point of <m>\pi</m> and <m>P_1</m>, <m>P'</m> are points of <m>\pi_1</m> and <m>\pi</m> respectively.
+            Every point of the line <m>o</m> and every line through the point <m>O</m> clearly remain fixed by the transformation, so that the conditions of the definition are satisfied, if only the transformation is projective.
+            But it is readily seen that every pencil of points is transformed by this process into a perspective pencil of points, the center of perspectivity being the point <m>O</m>; and every pencil of lines is transformed into a perspective pencil, the axis of perspectivity being <m>o</m>.
+            The above discussion applies whether or not the point <m>O</m> is on the line <m>o</m>.
+        </p>
+
+        <!-- Original: Theorem 9 -->
+        <theorem xml:id="ch3-theorem-9">
+            <statement>
+                <p>
+                    A perspective collineation in a plane is uniquely defined if the center, axis, and any two homologous points (not on the axis or center) are given, with the single restriction that the homologous points must be collinear with <m>O</m>.
+                    (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let <m>O</m>, <m>o</m> be the center and axis respectively (<xref ref="ch3-figure-29"/>).
+                    It is clear from the definition that any two homologous points must be collinear with <m>O</m>, since every line through <m>O</m> is invariant; similarly (dually) any two homologous lines must be concurrent with <m>o</m>.
+                    Let <m>A</m>, <m>A'</m> be the given pair of homologous points collinear with <m>O</m>.
+                    The
+                    <!-- page 73 (PDF 87) -->
+                    point <m>B'</m> homologous to any point <m>B</m> of the plane is then determined.
+                    We may assume <m>B</m> to be distinct from <m>O</m>, <m>A</m> and not to be on <m>o</m>.
+                    <m>B'</m> is on the line <m>OB</m>, and if the line <m>AB</m> meets <m>o</m> in <m>C</m>, then, since <m>C</m> is invariant by definition, the line <m>AB = AC</m> is transformed into <m>A'C</m>.
+                    <m>B'</m> is then determined as the intersection of the lines <m>OB</m> and <m>A'C</m>.
+                    This applies unless <m>B</m> is on the line <m>AA'</m>; in this case we determine as above a pair of homologous points not on <m>AA'</m>, and then use the two points thus determined to construct <m>B'</m>.
+                    This shows that there can be no more than one perspective collineation in the plane with the given elements.
+                </p>
+                <p>
+                    To show that there is one we may proceed as follows: Let <m>\pi_1</m> be any plane through <m>o</m> distinct from <m>\pi</m>, the plane of the perspectivity, and let <m>O_1</m> be any point on neither of the planes <m>\pi</m>, <m>\pi_1</m>.
+                    If the line <m>AO_1</m> meets <m>\pi_1</m> in <m>A_1</m>, the line <m>A'A_1</m> meets <m>OO_1</m> in a point <m>O_2</m>.
+                    The perspective collineation determined by the two centers of perspectivity <m>O_1</m>, <m>O_2</m> and the plane <m>\pi_1</m> then has <m>O</m>, <m>o</m> as center and axis respectively and <m>A</m>, <m>A'</m> as a pair of homologous points.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 29 (set on page 72, PDF 86, to the left of the statement of Theorem 9) -->
+        <figure xml:id="ch3-figure-29">
+            <caption/>
+            <image source="ch3-figure-29" width="45%">
+                <description>
+                    <p>
+                        A horizontal line carries the points A, O and A prime.
+                        The axis o runs from the point C at the top through B sub 1 and crosses the horizontal line at the left; from C, a second line runs through B and A, and a third through A prime down to B prime at the lower right.
+                        A line from B sub 1 passes through B and O to B prime.
+                        The printed label Fig. 29 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Corollary 1 (of Theorem 9) -->
+        <corollary xml:id="ch3-corollary-9-1">
+            <statement>
+                <p>
+                    A perspective collineation in a plane transforms every one-dimensional form into a perspective one-dimensional form.
+                    (A, E)
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 2 (of Theorem 9) -->
+        <corollary xml:id="ch3-corollary-9-2">
+            <statement>
+                <p>
+                    A perspective collineation with center <m>O</m> and axis <m>o</m> transforms any triangle none of whose vertices or sides are on <m>o</m> or <m>O</m> into a perspective triangle, the center of perspectivity of the triangles being the center of the collineation and the axis of perspectivity being the axis of the collineation.
+                    (A, E)
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Corollary 3 (of Theorem 9) -->
+        <corollary xml:id="ch3-corollary-9-3">
+            <statement>
+                <p>
+                    The only planar collineations (whether required to be projective or not) which leave invariant the points of a line <m>o</m> and the lines through a point <m>O</m> are homologies if <m>O</m> is not on <m>o</m>, and elations if <m>O</m> is on <m>o</m>.
+                    (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    This will be evident on observing that in the first paragraph of the proof of the theorem no use is made of the hypothesis that the collineation is projective.
+                </p>
+            </proof>
+        </corollary>
+
+        <!-- Original: Corollary 4 (of Theorem 9) -->
+        <corollary xml:id="ch3-corollary-9-4">
+            <statement>
+                <p>
+                    If <m>\mathrm{H}</m> is a perspective collineation such that <m>\mathrm{H}(O) = O</m>, <m>\mathrm{H}(o) = o</m>, <m>\mathrm{H}(A) = A'</m>, <m>\mathrm{H}(B) = B'</m> where <m>A</m>, <m>A'</m>, <m>B</m>, <m>B'</m> are collinear with a point <m>K</m> of <m>o</m>, then we have <m>\mathsf{Q}(OAB, KB'A')</m>.
+                    (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    If <m>C</m> is any point not on <m>AA'</m> and <m>\mathrm{H}(C) = C'</m>, the lines <m>AC</m> and <m>A'C'</m> meet in a point <m>L</m> of <m>o</m>, and <m>BC</m> and <m>B'C'</m> meet in a point <m>M</m> of <m>o</m>; and the required quadrangle is <m>CC'LM</m> (cf. <xref ref="ch3-figure-32"/>, <xref ref="ch3-figure-32" text="custom">p. 77</xref>).
+                </p>
+            </proof>
+        </corollary>
+
+        <!-- page 74 (PDF 88) -->
+        <!-- Original: Theorem 10 -->
+        <theorem xml:id="ch3-theorem-10">
+            <statement>
+                <p>
+                    Any complete quadrangle of a plane can be transformed into any complete quadrangle of the same or a different plane by a projective collineation which, if the quadrangles are in the same plane, is the resultant of a finite number of perspective collineations.
+                    (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let the quadrangles be in the same plane and let their vertices be <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> and <m>A'</m>, <m>B'</m>, <m>C'</m>, <m>D'</m> respectively.
+                    We show first that there exists a collineation leaving any three vertices, say <m>A'</m>, <m>B'</m>, <m>C'</m>, of the quadrangle <m>A'B'C'D'</m> invariant and transforming into the fourth, <m>D'</m>, any other point <m>D_3</m> not on a side of the triangle <m>A'B'C'</m> (<xref ref="ch3-figure-30"/>).
+                    Let <m>\bar{D}</m> be the intersection of <m>A'D_3</m>, <m>B'D'</m> and consider the homology with center <m>A'</m> and axis <m>B'C'</m> transforming <m>D_3</m> into <m>\bar{D}</m>.
+                    Next consider the homology with center <m>B'</m> and axis <m>C'A'</m> transforming <m>\bar{D}</m> into <m>D'</m>.
+                    Both these homologies exist by <xref ref="ch3-theorem-9"/>.
+                    The resultant of these two homologies is a collineation leaving fixed <m>A'</m>, <m>B'</m>, <m>C'</m> and transforming <m>D_3</m> into <m>D'</m>.
+                    (It should be noticed that one or both of the homologies may be the identity.)
+                </p>
+                <p>
+                    Let <m>O_1</m> be any point on the line containing <m>A</m> and <m>A'</m> and let <m>o_1</m> be any line not passing through <m>A</m> or <m>A'</m>.
+                    By <xref ref="ch3-theorem-9"/> there exists a
+                    <!-- page 75 (PDF 89) -->
+                    perspective collineation <m>\pi_1</m> transforming <m>A</m> to <m>A'</m> and having <m>O_1</m> and <m>o_1</m> as center and axis.
+                    Let <m>B_1</m>, <m>C_1</m>, <m>D_1</m> be points such that
+                    <md>
+                        \pi_1(ABCD) = A'B_1C_1D_1.
+                    </md>
+                </p>
+                <p>
+                    In like manner, let <m>o_2</m> be any line through <m>A'</m> not containing <m>B_1</m> or <m>B'</m> and let <m>O_2</m> be any point on the line <m>B_1B'</m>.
+                    Let <m>\pi_2</m> be the perspective collineation with axis <m>o_2</m>, center <m>O_2</m>, and transforming <m>B_1</m> to <m>B'</m>.
+                    Let <m>C_2 = \pi_2(C_1)</m> and <m>D_2 = \pi_2(D_1)</m>.
+                    Here
+                    <md>
+                        \pi_2(A'B_1C_1D_1) = A'B'C_2D_2.
+                    </md>
+                </p>
+                <p>
+                    Now let <m>O_3</m> be any point on the line <m>C_2C'</m> and let <m>\pi_3</m> be the perspective collineation which has <m>A'B' = o_3</m> for axis, <m>O_3</m> for center, and transforms <m>C_2</m> to <m>C'</m>.
+                    The existence of <m>\pi_3</m> follows from <xref ref="ch3-theorem-9"/> as soon as we observe that <m>C'</m> is not on the line <m>A'B'</m>, by hypothesis, and <m>C_2</m> is not on <m>A'B'</m>; because if so, <m>C_1</m> would be on <m>A'B_1</m> and therefore <m>C</m> would be on <m>AB</m>.
+                    Let <m>\pi_3(D_2) = D_3</m>.
+                    It follows that
+                    <md>
+                        \pi_3(A'B'C_2D_2) = A'B'C'D_3.
+                    </md>
+                </p>
+                <p>
+                    The point <m>D_3</m> cannot be on a side of the triangle <m>A'B'C'</m> because then <m>D_2</m> would be on a side of <m>A'B'C_2</m>, and hence <m>D_1</m> on a side of <m>A'B_1C_1</m>, and, finally, <m>D</m> on a side of <m>ABC</m>.
+                    Hence, by the first paragraph of this proof, there exists a projectivity <m>\pi_4</m> such that
+                    <md>
+                        \pi_4(A'B'C'D_3) = A'B'C'D'.
+                    </md>
+                    The resultant <m>\pi_4\pi_3\pi_2\pi_1</m> of these four collineations clearly transforms <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> into <m>A'</m>, <m>B'</m>, <m>C'</m>, <m>D'</m> respectively.
+                    If the quadrangles are in different planes, we need only add a perspective transformation between the two planes.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 30 (set on page 74, PDF 88, inside the first paragraph of the proof) -->
+        <figure xml:id="ch3-figure-30">
+            <caption/>
+            <image source="ch3-figure-30" width="90%">
+                <description>
+                    <p>
+                        The construction of the proof of Theorem 10, drawn with solid and dashed lines.
+                        From the point O sub 1 at the upper left, dashed lines pass through D and D sub 1, C and C sub 1, B and B sub 1, and A, the last reaching A prime at the lower right.
+                        The point O sub 2 at the top is joined by dashed lines through D sub 2, C sub 2 and B prime; the point O sub 3 at the upper right is joined by dashed lines through D sub 3 and C prime.
+                        The axes o sub 1 (horizontal, across the middle), o sub 2 (along the bottom, through A prime) and o sub 3 (through B prime) are solid lines, as are the lines from A prime through B prime and through C prime.
+                        The point D bar is on the dashed line from B prime to D prime.
+                        The printed label Fig. 30 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Corollary (of Theorem 10) -->
+        <corollary xml:id="ch3-corollary-10">
+            <statement>
+                <p>
+                    There exist projective collineations in a plane which will effect any one of the possible 24 permutations of the vertices of a complete quadrangle in the plane.
+                    (A, E)
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- Original: § 29 -->
+    <section xml:id="ch3-sec-29">
+        <title>Projective collineations of three-dimensional forms</title>
+
+        <p>
+            Projective collineations in a three-dimensional form have been defined at the beginning of <xref ref="ch3-sec-28" text="custom">§ 28</xref>.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 75 (PDF 89) -->
+        <definition xml:id="ch3-definition-perspective-collineation-space">
+            <statement>
+                <p>
+                    A projective collineation in space which leaves invariant every point of a plane <m>\omega</m> and every plane on a point <m>O</m> is called a <em>perspective collineation.</em>
+                    The plane <m>\omega</m> is called the <em>plane of perspectivity;</em> the point <m>O</m> is called the <em>center.</em>
+                    If <m>O</m> is on <m>\omega</m>, the collineation is said to be an <em>elation</em> in space; otherwise, a <em>homology</em> in space.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- page 76 (PDF 90) -->
+        <!-- Original: Theorem 11 -->
+        <theorem xml:id="ch3-theorem-11">
+            <statement>
+                <p>
+                    If <m>O</m> is any point and <m>\omega</m> any plane, there exists one and only one perspective collineation in space having <m>O</m>, <m>\omega</m> for center and plane of perspectivity respectively, which transforms any point <m>A</m> (distinct from <m>O</m> and not on <m>\omega</m>) into any other point <m>A'</m> (distinct from <m>O</m> and not on <m>\omega</m>) collinear with <m>AO</m>.
+                    (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    We show first that there cannot be more than one perspective collineation satisfying the conditions of the theorem, by showing that the point <m>B'</m> homologous to any point <m>B</m> is uniquely determined by the given conditions.
+                    We may assume <m>B</m> not on <m>\omega</m> and distinct from <m>O</m> and <m>A</m>.
+                    Suppose first that <m>B</m> is not on the line <m>AO</m> (<xref ref="ch3-figure-31"/>).
+                    Since <m>BO</m> is an invariant line, <m>B'</m> is on <m>BO</m>; and if the line <m>AB</m> meets <m>\omega</m> in <m>L</m>, the line <m>AB = AL</m> is transformed into the line <m>A'L</m>.
+                    Hence <m>B'</m> is determined as the intersection of <m>BO</m> and <m>A'L</m>.
+                    There remains the case where <m>B</m> is on <m>AO</m> and distinct from <m>A</m> and <m>O</m> (<xref ref="ch3-figure-32"/>).
+                    Let <m>C</m>, <m>C'</m> be any pair of homologous points not on <m>AO</m>, and let <m>AC</m> and <m>BC</m> meet <m>\omega</m> in <m>L</m> and <m>M</m> respectively.
+                    The line <m>MB = MC</m> is transformed into <m>MC'</m>, and the point <m>B'</m> is then determined as the intersection of the lines <m>BO</m> and <m>MC'</m>.
+                    That this point is independent of the choice of the pair <m>C</m>, <m>C'</m> now follows from the fact that the quadrangle <m>MLCC'</m> gives the quadrangular set <m>\mathsf{Q}(KAA', OB'B)</m>, where <m>K</m> is the point in which <m>AO</m> meets <m>\omega</m> (<m>K</m> may coincide with <m>O</m> without affecting the argument).
+                    The point <m>B'</m> is then uniquely determined by the five points <m>O</m>, <m>K</m>, <m>A</m>, <m>A'</m>, <m>B</m>.
+                </p>
+                <p>
+                    The correspondence defined by the construction in the paragraph above has been proved to be one-to-one throughout.
+                    On the line <m>AO</m> it is projective because of the perspectivities (<xref ref="ch3-figure-32"/>)
+                    <!-- page 77 (PDF 91) -->
+                    <md>
+                        [B] \perspby{C} [M] \perspby{C'} [B'].
+                    </md>
+                    On <m>OB</m>, any other line through <m>O</m>, it is projective because of the perspectivities (<xref ref="ch3-figure-31"/>)
+                    <md>
+                        [B] \perspby{A} [L] \perspby{A'} [B'].
+                    </md>
+                    That any pencil of points not through <m>O</m> is transformed into a perspective pencil, the center of perspectivity being <m>O</m>, is now easily seen and is left as an exercise for the reader.
+                    From this it follows that any one-dimensional form is transformed into a projective form, so that the correspondence which has been constructed satisfies the definition of a projective collineation.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 31 (set on page 76, PDF 90, inside the proof of Theorem 11) -->
+        <figure xml:id="ch3-figure-31">
+            <caption/>
+            <image source="ch3-figure-31" width="90%">
+                <description>
+                    <p>
+                        A plane drawn in perspective as a parallelogram, with a line across it carrying L and two further marked points.
+                        Above the plane, the points A, O, A prime lie on one line, which meets the line in the plane at its right-hand marked point.
+                        The line from L through B and A, and the line from L through A prime to B prime, are drawn; the line through B, O and B prime meets the line in the plane at its middle marked point.
+                        The printed label Fig. 31 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Fig. 32 -->
+        <figure xml:id="ch3-figure-32">
+            <caption/>
+            <image source="ch3-figure-32" width="90%">
+                <description>
+                    <p>
+                        A plane drawn in perspective as a parallelogram, with a line across it carrying L, M, a third marked point and K.
+                        Above the plane, the points A, B, O, B prime, A prime lie on one line through K.
+                        The lines from L through C and A and from L through A prime to C prime, and the lines from M through C and B and from M through B prime to C prime, are drawn; the line through C, O and C prime meets the line in the plane at its third marked point.
+                        The printed label Fig. 32 is below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Theorem 12 -->
+        <theorem xml:id="ch3-theorem-12">
+            <statement>
+                <p>
+                    Any complete five-point in space can be transformed into any other complete five-point in space by a projective collineation which is the resultant of a finite number of perspective collineations.
+                    (A, E)<!-- Printed "(A,E)", without the space, in a tight line. -->
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let the five-points be <m>ABCDE</m> and <m>A'B'C'D'E'</m> respectively.
+                    We will show first that there exists a collineation leaving <m>A'B'C'D'</m> invariant and transforming into <m>E'</m> any point <m>E_0</m> not coplanar with three of the points <m>A'B'C'D'</m>.
+                    Consider a homology having <m>A'B'C'</m> as plane of perspectivity and <m>D'</m> as center.
+                    Any such homology transforms <m>E_0</m> into a point on the line <m>E_0D'</m>.
+                    Similarly, a homology with plane <m>A'B'D'</m> and center <m>C'</m> transforms <m>E'</m> into a point on the line <m>E'C'</m>.
+                    If <m>E_0D'</m> and <m>E'C'</m> intersect in a point <m>E_1</m>, the resultant of two homologies of the kind described, of which the first transforms <m>E_0</m> into <m>E_1</m> and the second transforms <m>E_1</m> into <m>E'</m>, leaves <m>A'B'C'D'</m> invariant and transforms <m>E_0</m> into <m>E'</m>.
+                    If the lines <m>E_0D'</m> and <m>E'C'</m> are skew, there is a line through <m>B'</m> meeting the lines <m>E_0D'</m> and <m>E'C'</m> respectively
+                    <!-- page 78 (PDF 92) -->
+                    in two points <m>E_1</m> and <m>E_2</m>.
+                    The resultant of the three homologies, of which the first has the plane <m>A'B'C'</m> and center <m>D'</m> and transforms <m>E_0</m> to <m>E_1</m>, of which the second has the plane <m>A'C'D'</m> and center <m>B'</m> and transforms <m>E_1</m> to <m>E_2</m>, and of which the third has the plane <m>A'B'D'</m> and center <m>C'</m> and transforms <m>E_2</m> to <m>E'</m>, is a collineation leaving <m>A'B'C'D'</m> invariant and transforming <m>E_0</m> to <m>E'</m>.
+                    The remainder of the proof is now entirely analogous to the proof of <xref ref="ch3-theorem-10"/>.
+                    The details are left as an exercise.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Corollary (of Theorem 12) -->
+        <corollary xml:id="ch3-corollary-12">
+            <statement>
+                <p>
+                    There exist projective collineations which will effect any one of the possible 120 permutations of the vertices of a complete five-point in space.
+                    (A, E)
+                </p>
+            </statement>
+        </corollary>
+
+        <exercises xml:id="ch3-exercises-29">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch3-exercise-29-1">
+                <statement>
+                    <p>
+                        Prove the existence of perspective collineations in a plane without making use of any points outside the plane.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch3-exercise-29-2">
+                <statement>
+                    <p>
+                        Discuss the figure formed by two triangles which are homologous under an elation.
+                        How is this special form of the Desargues configuration obtained as a section of a complete five-point in space?
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch3-exercise-29-3">
+                <statement>
+                    <p>
+                        Given an elation in a plane with center <m>O</m> and axis <m>o</m> and two homologous pairs <m>A</m>, <m>A'</m> and <m>B</m>, <m>B'</m> on any line through <m>O</m>, show that we always have <m>\mathsf{Q}(OAA', OB'B)</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch3-exercise-29-4">
+                <statement>
+                    <p>
+                        What permutations of the vertices of a complete quadrangle leave a given diagonal point invariant? every diagonal point?
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 5 -->
+            <exercise xml:id="ch3-exercise-29-5">
+                <statement>
+                    <p>
+                        Write down the permutations of the six sides of a complete quadrangle brought about by all possible permutations of the vertices.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 6 -->
+            <exercise xml:id="ch3-exercise-29-6">
+                <statement>
+                    <p>
+                        The set of all homologies (elations) in a plane with the same center and axis form a group.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 7 -->
+            <exercise xml:id="ch3-exercise-29-7">
+                <statement>
+                    <p>
+                        Prove that two elations in a plane having a common axis and center are commutative.
+                        Will this method apply to prove that two homologies with common axis and center are commutative?
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 8 -->
+            <exercise xml:id="ch3-exercise-29-8">
+                <statement>
+                    <p>
+                        Prove that two elations in a plane having a common axis are commutative.
+                        Dualize.
+                        Prove the corresponding theorem in space.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 9 -->
+            <exercise xml:id="ch3-exercise-29-9">
+                <statement>
+                    <p>
+                        Prove that the resultant of two elations having a common axis is an elation.
+                        Dualize.
+                        Prove the corresponding theorem in space.
+                        What groups of elations are defined by these theorems?
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 10 -->
+            <exercise xml:id="ch3-exercise-29-10">
+                <statement>
+                    <p>
+                        Discuss the effect of a perspective collineation of space on: (1) a pencil of lines; (2) any plane; (3) any bundle of lines; (4) a tetrahedron; (5) a complete five-point in space.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 11 -->
+            <exercise xml:id="ch3-exercise-29-11">
+                <statement>
+                    <p>
+                        The set of all collineations in space (in a plane) form a group.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 12 -->
+            <exercise xml:id="ch3-exercise-29-12">
+                <statement>
+                    <p>
+                        The set of all projective collineations in space (in a plane) form a group.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 13 -->
+            <exercise xml:id="ch3-exercise-29-13">
+                <statement>
+                    <p>
+                        Show that under certain conditions the configuration of two perspective tetrahedra is left invariant by 120 collineations (cf. <xref ref="ch2-exercise-18-3" text="custom">Ex. 3, p. 47</xref>).
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
 </chapter>

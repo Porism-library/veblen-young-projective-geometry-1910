@@ -1,0 +1,112 @@
+entry: ch3
+decisions:
+  - pdf_page: 69
+    where: "§ 21, the two side-by-side definitions (pencil of points, pencil of planes)"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Each column has its own DEFINITION heading. Split into two definitions, one after the other (the new one is ch3-definition-pencil-of-planes), as Chap. II does for its headed dual definitions."
+  - pdf_page: 70
+    where: "§ 22, first sentence: \"In Chap. II, § 13\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "Chap. II is transcribed, so the XREF comment is now a custom-text xref to ch2-sec-13 that keeps the printed words."
+  - pdf_page: 72
+    where: "§ 22, paragraph after the display [σ] ⊼ [σ']"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "\"Projectivities we will ...\" starts flush left after the display, so it now continues the paragraph that holds the display (conventions.md). The xml:id ch3-p-greek-letters moved to the merged paragraph, which is still on p. 58, so the later 'p. 58' reference still holds."
+  - pdf_page: 72
+    where: "§ 22, Poncelet footnote on the heading DEFINITION"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The transcription already hangs the footnote on the first word, with a comment recording that the * is on the heading. PreTeXt allows no footnote in a block heading. There is nothing to change."
+  - pdf_page: 73
+    where: "§ 23, Theorem 1: \"(The lines may be in the same or in different planes.)\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "The remark is upright, like the \"(A, E)\" after it, and the book keeps such upright parentheticals inside the statement paragraph (Chap. II does the same). PreTeXt has no markup for upright text inside a statement."
+  - pdf_page: 73
+    pdf_pages: [73, 74, 75, 76, 78, 83, 84, 86, 88, 90, 91]
+    where: "Figs. 22-32: empty <caption/> plus a crop that includes the printed FIG. label"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The crops do include the printed 'FIG. n' label, and PreTeXt also prints its own numbered caption, so each label appears twice. Chap. II follows the same practice, and the crops are assets outside this file. A person must decide, for the whole book, whether to re-crop the figures without the printed labels."
+  - pdf_page: 74
+    where: "§ 23, Theorem 1′"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt cannot print a primed theorem number. The skill's numbering rule (PreTeXt wins, with the original number kept as a comment) settles this. The comment <!-- Original: Theorem 1' --> is present, as in Chap. II."
+  - pdf_page: 75
+    where: "§ 23, Theorem 2′"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Same as Theorem 1′: PreTeXt numbering wins, and the original number is kept in a comment."
+  - pdf_page: 75
+    where: "§ 23, proof of Theorem 3: \"(Theorem 1, Chap. II)\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "XREF comment replaced by a custom-text xref to ch2-theorem-1."
+  - pdf_page: 76
+    where: "§ 23, Corollary of Theorem 3: \"(Theorem 3, Chap. II)\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "XREF comment replaced by a custom-text xref to ch2-theorem-3."
+  - pdf_page: 79
+    where: "§ 24, first paragraph: \"Chap. II, § 13, p. 35\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "XREF comment replaced by xrefs to ch2-sec-13 (\"§ 13\") and ch2-definition-correspondence (\"p. 35\"), keeping the printed words."
+  - pdf_page: 80
+    where: "§ 24, item IX: \"of period n\""
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "Zoomed: \"of\" is upright and the italic starts at \"period\". Now: of <em>period <m>n</m></em>."
+  - pdf_page: 83
+    where: "§ 27, Example 1: \"(Theorem 3, Chap. II)\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "XREF comment replaced by a custom-text xref to ch2-theorem-3."
+  - pdf_page: 83
+    where: "§ 27, Fig. 27 crop holds four lines of body text at its upper left"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "Confirmed: the crop repeats 'of any two π1, π2 ... have been', which the example already gives as text. The figure asset needs re-cropping (or masking), and that lies outside this file. A person must re-crop assets/ch3-figure-27. The description already mentions the text."
+  - pdf_page: 83
+    where: "§ 27, Fig. 27, subscripts of the second B and A on line n"
+    reviewers: [codex]
+    severity: meaning
+    verdict: question
+    note: "At 300 dpi the subscripts look like the 3 of S₃, not the 2 of S₂, and the description says B sub 3, A sub 3. But the points lie on S₂B″ and S₂A″, and the text calls them B₂, A₂ (quadrangle SS₂B₂A₂). A person must decide whether the drawing prints B₂, A₂ or misprints them as B₃, A₃. If it prints B₂, A₂, the description should say 'sub 2'. Left unchanged."
+  - pdf_page: 84
+    where: "§ 27, Fig. 28 crop holds the closing lines of Example 1"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "Confirmed: the crop repeats 'and that there exists a projectivity ... to be transitive.' The asset assets/ch3-figure-28 needs re-cropping, which lies outside this file."
+  - pdf_page: 86
+    where: "§ 28, Fig. 29 description"
+    reviewers: [codex]
+    severity: meaning
+    verdict: fixed
+    note: "The line from C through B₁ is labelled o at its foot: it is the axis itself, not a line crossing o. The description is corrected."
+  - pdf_page: 92
+    where: "§ 29, Exercise 13: \"(cf. Ex. 3, p. 47)\""
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "XREF comment replaced by a custom-text xref to ch2-exercise-18-3 (on p. 47), keeping the printed words."
+summary: "Fixed 10 findings: two separately headed definitions split, six Chap. II references turned into xrefs, a paragraph wrongly split after a display, a misplaced italic, and the Fig. 29 description. Four questions remain, all about figures: the printed FIG. labels repeated inside crops (book-wide), body text inside the Fig. 27 and 28 crops (re-crop needed), and whether Fig. 27 labels its points on n with subscript 2 or 3."
