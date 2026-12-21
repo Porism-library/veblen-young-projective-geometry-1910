@@ -17,7 +17,7 @@
                     The plane dual of a point conic is called a <em>line conic</em> (<xref ref="ch5-figure-50"/>).
                     The space dual of a point conic is called a <em>cone of planes</em>; the space dual of a line conic is called a <em>cone of lines</em>.
                     The point through which pass all the lines (or planes) of a cone of lines (or planes) is called the <em>vertex</em> of the cone.
-                    The point conic, line conic, cone of planes, and cone of lines are called <em>one-dimensional forms of the second degree</em>.<!-- Original: footnote † --><fn>A fifth one-dimensional form<mdash/>a self-dual form of lines in space called the <em>regulus</em><mdash/>will be defined in Chap. XI<!-- XREF: ch11 -->. This definition of the first four one-dimensional forms of the second degree is due to Jacob Steiner (1796<ndash/>1863). Attention will be called to other methods of definition in the sequel.</fn>
+                    The point conic, line conic, cone of planes, and cone of lines are called <em>one-dimensional forms of the second degree</em>.<!-- Original: footnote † --><fn>A fifth one-dimensional form<mdash/>a self-dual form of lines in space called the <em>regulus</em><mdash/>will be defined in <xref ref="ch11" text="custom">Chap. XI</xref>. This definition of the first four one-dimensional forms of the second degree is due to Jacob Steiner (1796<ndash/>1863). Attention will be called to other methods of definition in the sequel.</fn>
                 </p>
             </statement>
         </definition>
@@ -28,7 +28,7 @@
             <image source="ch5-figure-49" width="41%">
                 <description>
                     <p>
-                        A dashed oval carries eleven marked points.
+                        A dashed oval carries nine marked points.
                         Two of them, one at the right end of the oval and one at the bottom, are drawn as solid dots; the others are small open circles.
                         Straight lines join each of the two solid dots to the open points, so that two pencils of lines meet in the points of the oval.
                         The printed label Fig. 49 is below the drawing.
@@ -74,13 +74,13 @@
             <md>
                 A_1(A_2B_2C_2) \barwedge B_1(A_2B_2C_2)
             </md>
-            (Theorem 17, Chap. IV<!-- XREF: ch4, Theorem 17 -->).
+            (<xref ref="ch4-theorem-17" text="custom">Theorem 17, Chap. IV</xref>).
         </p>
 
         <p>
             Let us now see how to determine a sixth point of the conic on a line through one of the given points, say on a line <m>l</m> through <m>B_2</m>.
             If the line <m>l</m> is met by the lines <m>A_1A_2</m>, <m>A_1C_2</m>, <m>B_1A_2</m>, <m>B_1C_2</m> in the points <m>S</m>, <m>T</m>, <m>U</m>, <m>A</m> respectively (<xref ref="ch5-figure-51"/>), we have, by hypothesis, <m>SB_2T \barwedge UB_2A</m>.
-            The other double point of this projectivity, which we will call <m>C_1</m>, is given by the quadrangular set <m>\mathsf{Q}(B_2ST, C_1AU)</m> (Theorem 23, Chap. IV<!-- XREF: ch4, Theorem 23 -->).
+            The other double point of this projectivity, which we will call <m>C_1</m>, is given by the quadrangular set <m>\mathsf{Q}(B_2ST, C_1AU)</m> (<xref ref="ch4-theorem-23" text="custom">Theorem 23, Chap. IV</xref>).
             A quadrangle which determines it may be obtained as follows: Let the lines <m>A_2B_1</m> and <m>A_1B_2</m> meet in a point <m>C</m>, and the lines <m>AC</m> and <m>A_1C_2</m> in a point <m>B</m>; then the required quadrangle is <m>A_1A_2CB</m>, and <m>C_1</m> is determined as the intersection of <m>A_2B</m> with <m>l</m>.
         </p>
 
@@ -141,7 +141,7 @@
             <title>Pascal's theorem</title>
             <statement>
                 <p>
-                    The<!-- Original: footnote * on the heading PASCAL'S THEOREM --><fn>Theorem 3 was proved by B. Pascal in 1640 when only sixteen years of age. He proved it first for the circle and then obtained it for any conic by projection and section. This is one of the earliest applications of this method. Theorem 3<prime/> was first given by C. J. Brianchon in 1806 (<pubtitle>Journal de l'École Polytechnique</pubtitle>, Vol. VI, p. 301).</fn> necessary and sufficient condition that six points, no three of which are collinear, be points of the same conic is that the three pairs of opposite sides of a simple hexagon of which they are vertices shall meet in collinear points.<!-- Original: footnote † --><fn>The line thus determined by the intersections of the pairs of opposite sides of any simple hexagon whose vertices are points of a point conic is called the <em>Pascal line</em> of the hexagon. The dual construction gives rise to the <em>Brianchon point</em> of a hexagon whose sides belong to a line conic.</fn>
+                    The<!-- Original: footnote * on the heading PASCAL'S THEOREM --><fn><xref ref="ch5-theorem-3" text="custom">Theorem 3</xref> was proved by B. Pascal in 1640 when only sixteen years of age. He proved it first for the circle and then obtained it for any conic by projection and section. This is one of the earliest applications of this method. <xref ref="ch5-theorem-3prime" text="custom">Theorem 3<prime/></xref> was first given by C. J. Brianchon in 1806 (<pubtitle>Journal de l'École Polytechnique</pubtitle>, Vol. VI, p. 301).</fn> necessary and sufficient condition that six points, no three of which are collinear, be points of the same conic is that the three pairs of opposite sides of a simple hexagon of which they are vertices shall meet in collinear points.<!-- Original: footnote † --><fn>The line thus determined by the intersections of the pairs of opposite sides of any simple hexagon whose vertices are points of a point conic is called the <em>Pascal line</em> of the hexagon. The dual construction gives rise to the <em>Brianchon point</em> of a hexagon whose sides belong to a line conic.</fn>
                 </p>
             </statement>
         </theorem>
@@ -387,7 +387,9 @@
             <md>
                 A = p_1(P_3P_4), \quad B = p_4(P_1P_2), \quad C = (P_1P_4)(P_2P_3).
             </md>
-            <!-- page 115 (PDF 129) -->
+        </p>
+        <!-- page 115 (PDF 129) -->
+        <p>
             Hence we have the following theorem:
         </p>
 
@@ -527,14 +529,14 @@
                 <p>
                     Let <m>P_1</m>, <m>P_2</m>, <m>P_3</m> be any three fixed points on a conic, and let <m>P</m> be a variable point of this conic.
                     Let <m>p_1</m>, <m>p_2</m>, <m>p_3</m>, <m>p</m> be respectively the tangents at these points (<xref ref="ch5-figure-57"/>).
-                    By the corollary of Theorem 28, Chap. IV<!-- XREF: ch4, Theorem 28, Corollary -->, <m>P_1P_2</m> is the axis of homology of the projectivity between the pencils of points on <m>p_1</m> and <m>p_2</m> defined by
+                    By the <xref ref="ch4-corollary-28" text="custom">corollary of Theorem 28, Chap. IV</xref>, <m>P_1P_2</m> is the axis of homology of the projectivity between the pencils of points on <m>p_1</m> and <m>p_2</m> defined by
                     <md>
                         P_1(p_1p_2)(p_1p_3) \barwedge (p_2p_1)P_2(p_2p_3).
                     </md>
                     <!-- A speck above and between p_2 and p_3 at the end of the display is not a prime: the display reads (p_2p_3). -->
                     But by <xref ref="ch5-theorem-10" text="custom">Theorem 10</xref>, if <m>Q = (P_1P_2)(P_3P)</m>, the points <m>pp_2</m>, <m>p_1p_3</m>, and <m>Q</m> are collinear.
                     For the same reason the points <m>p_2p_3</m>, <m>pp_1</m>, <m>Q</m> are collinear.
-                    It follows, by Theorem 28, Chap. IV<!-- XREF: ch4, Theorem 28 -->, that the homolog of the variable point <m>p_1p</m> is <m>p_2p</m>; i.e. <m>p</m> is the line joining pairs of homologous points on the two lines <m>p_1</m>, <m>p_2</m>, so that the totality of the lines <m>p</m> satisfies the definition of a line conic.
+                    It follows, by <xref ref="ch4-theorem-28" text="custom">Theorem 28, Chap. IV</xref>, that the homolog of the variable point <m>p_1p</m> is <m>p_2p</m>; i.e. <m>p</m> is the line joining pairs of homologous points on the two lines <m>p_1</m>, <m>p_2</m>, so that the totality of the lines <m>p</m> satisfies the definition of a line conic.
                 </p>
             </proof>
         </theorem>
@@ -836,7 +838,7 @@
             If <m>D_1</m>, <m>D_2</m> are the points <m>(P_1P_4)(P_2P_3)</m> and <m>(P_1P_3)(P_2P_4)</m>
             <!-- page 121 (PDF 135) -->
             respectively, the line <m>D_1D_2</m> passes through the intersection <m>Q</m> of <m>p_1</m>, <m>p_2</m> (<xref ref="ch5-theorem-8" text="custom">Theorem 8</xref>).
-            Moreover, the point <m>P'</m> in which <m>D_1D_2</m> meets <m>P_1P_2</m> is the harmonic conjugate of <m>P</m> with respect to <m>P_1</m>, <m>P_2</m> (Theorem 6, Chap. IV<!-- XREF: ch4, Theorem 6 -->).
+            Moreover, the point <m>P'</m> in which <m>D_1D_2</m> meets <m>P_1P_2</m> is the harmonic conjugate of <m>P</m> with respect to <m>P_1</m>, <m>P_2</m> (<xref ref="ch4-theorem-6" text="custom">Theorem 6, Chap. IV</xref>).
             This shows that the line <m>D_1D_2 = QP'</m> is completely determined by the pair of points <m>P_1</m>, <m>P_2</m>.
             Hence the same line <m>QP'</m> is obtained by replacing <m>P_3</m>, <m>P_4</m> by any other pair of points on the conic collinear with <m>P</m>, and distinct from <m>P_1</m>, <m>P_2</m>.
             This proves <xref ref="ch5-theorem-13" text="custom">Theorem 13</xref>.
@@ -1272,8 +1274,8 @@
 
         <p>
             It will be seen, as we progress, that many theorems regarding nondegenerate conics apply also when the conics are degenerate.
-            For example, Pascal's theorem (<xref ref="ch5-theorem-3" text="custom">Theorem 3</xref>) becomes, for the case of a degenerate conic consisting of two distinct lines, the theorem of Pappus already proved as Theorem 21, Chap. IV<!-- XREF: ch4, Theorem 21 and its corollary --> (cf. in particular the corollary).
-            The polar of a point with regard to a degenerate conic consisting of two lines is the harmonic conjugate of the point with respect to the two lines (cf. the definition, p. 84, Ex. 7<!-- XREF: page 84 (PDF 98), the definition there and Ex. 7 of ch4 -->).
+            For example, Pascal's theorem (<xref ref="ch5-theorem-3" text="custom">Theorem 3</xref>) becomes, for the case of a degenerate conic consisting of two distinct lines, the theorem of Pappus already proved as <xref ref="ch4-theorem-21" text="custom">Theorem 21, Chap. IV</xref> (cf. in particular the <xref ref="ch4-corollary-21" text="custom">corollary</xref>).
+            The polar of a point with regard to a degenerate conic consisting of two lines is the harmonic conjugate of the point with respect to the two lines (cf. the definition, <xref ref="ch4-exercise-31-7" text="custom">p. 84, Ex. 7</xref>).
             Hence the polar system of a degenerate conic of two lines (and dually of two points) determines an involution at a point (on a line).
         </p>
 
@@ -1486,7 +1488,7 @@
             <image source="ch5-figure-63" width="49%">
                 <description>
                     <p>
-                        Three conics pass through the three solid vertices of a triangle and are all tangent, at the top vertex, to one line through it.
+                        Two conics pass through the three solid vertices of a triangle and are both tangent, at the top vertex, to one line through it.
                         That tangent line runs down to the right to an open point on the extended base of the triangle.
                         The printed label Fig. 63 is below the drawing.
                     </p>
@@ -1746,7 +1748,7 @@
             <proof>
                 <p>
                     If <m>P'</m> is any point of the plane not on <m>p_0</m> or <m>A^2</m>, let <m>P</m> be the second point in which <m>P_0P'</m> meets <m>A^2</m> (<xref ref="ch5-figure-66"/>).
-                    There is one and only one elation with center <m>P_0</m> and axis <m>P_0Q</m> changing <m>P</m> into <m>P'</m> (Theorem 9, Chap. III<!-- XREF: ch3, Theorem 9 -->).
+                    There is one and only one elation with center <m>P_0</m> and axis <m>P_0Q</m> changing <m>P</m> into <m>P'</m> (<xref ref="ch3-theorem-9" text="custom">Theorem 9, Chap. III</xref>).
                     This elation (by the lemma above) changes <m>A^2</m> into another conic <m>B^2</m> through the points <m>P_0</m> and <m>Q</m> and tangent to <m>p_0</m>.
                     The lines through <m>P_0</m> are unchanged by the elation, whereas their poles (on <m>p_0</m>) are subjected to a parabolic projectivity.
                     Hence no point on <m>p_0</m> (distinct from <m>P_0</m>) has the same polar with regard to <m>A^2</m> as with regard to <m>B^2</m>.
@@ -1763,7 +1765,7 @@
                         P_0ST \barwedge P_0S'T'
                     </md>
                     must be parabolic.
-                    Hence, by Theorem 23, Cor., Chap. IV<!-- XREF: ch4, Theorem 23, Corollary -->,
+                    Hence, by <xref ref="ch4-corollary-23" text="custom">Theorem 23, Cor., Chap. IV</xref>,
                     <md>
                         \mathsf{Q}(P_0ST, P_0T'S').
                     </md>
@@ -2291,7 +2293,7 @@
             <statement>
                 <p>
                     Two triangles <m>ABC</m> and <m>PQR</m> are perspective in four ways.
-                    Show that if <m>ABC</m> and the point <m>P</m> are fixed and <m>Q</m>, <m>R</m> are variable, the locus of each of the latter points is a conic (cf. Ex. 8, p. 105<!-- XREF: page 105 (PDF 119), Ex. 8 of the exercises there in ch4 -->, and Schröter, <pubtitle>Mathematische Annalen</pubtitle>, Vol. II (1870), p. 553).
+                    Show that if <m>ABC</m> and the point <m>P</m> are fixed and <m>Q</m>, <m>R</m> are variable, the locus of each of the latter points is a conic (cf. <xref ref="ch4-exercise-39-8" text="custom">Ex. 8, p. 105</xref>, and Schröter, <pubtitle>Mathematische Annalen</pubtitle>, Vol. II (1870), p. 553).
                 </p>
             </statement>
         </exercise>
