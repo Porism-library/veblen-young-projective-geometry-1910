@@ -2,7 +2,1317 @@
 <!-- Original: II. Projection, section, perspectivity. Elementary configurations -->
 <chapter xml:id="ch2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Projection, section, perspectivity. Elementary configurations</title>
-    <p>
-        Not yet transcribed (printed pages 34-54).
-    </p>
+    <!-- page 34 (PDF 48) -->
+
+    <!-- Original: § 13 -->
+    <section xml:id="ch2-sec-13">
+        <title>Projection, section, perspectivity</title>
+
+        <p>
+            The point, line, and plane are the <em>simple elements</em> of space<!-- Original: footnote * --><fn>The word <em>space</em> is used in place of the three-space in which are all the elements considered.</fn>; we have seen in the preceding chapter that the relation expressed by the word <em>on</em> is a reciprocal relation that may exist between any two of these simple elements.
+            In the sequel we shall have little occasion to return to the notion of a line as being a class of points, or to the definition of a plane; but shall regard these elements simply as entities for which the relation <q>on</q> has been defined.
+            The theorems of the preceding chapter are to be regarded as expressing the fundamental properties of this relation.<!-- Original: footnote † --><fn>We shall not in future, however, confine ourselves to the <q>on</q> terminology, but shall also use the more common expressions.</fn>
+            We proceed now to the study of certain sets of these elements, and begin with a series of definitions.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 34 (PDF 48) -->
+        <definition xml:id="ch2-definition-figure">
+            <statement>
+                <p>
+                    A <em>figure</em> is any set of points, lines, and planes in space.
+                    A <em>plane figure</em> is any set of points and lines on the same plane.
+                    A <em>point figure</em> is any set of planes and lines on the same point.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            It should be observed that the notion of a point figure is the space dual of the notion of a plane figure.
+            In the future we shall frequently place dual definitions and theorems side by side.
+            By virtue of the principle of duality it will be necessary to give the proof of only one of two dual theorems.
+        </p>
+
+        <!-- Original: two unnumbered dual Definitions set side by side in two columns, pages 34-35 (PDF 48-49); here one after the other. -->
+        <definition xml:id="ch2-definition-projection">
+            <statement>
+                <p>
+                    Given a figure <m>\mathsf{F}</m> and a point <m>P</m>; every point of <m>\mathsf{F}</m> distinct from <m>P</m> determines with <m>P</m> a line, and every line of <m>\mathsf{F}</m> not on <m>P</m> determines with <m>P</m> a plane; the set of these lines and planes through <m>P</m> is called the <em>projection</em>
+                    <!-- page 35 (PDF 49), left column -->
+                    of <m>\mathsf{F}</m> from <m>P</m>.
+                    The individual lines and planes of the projection are also called the <em>projectors</em> of the respective points and lines of <m>\mathsf{F}</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <definition xml:id="ch2-definition-section">
+            <statement>
+                <p>
+                    Given a figure <m>\mathsf{F}</m> and a plane <m>\pi</m>; every plane of <m>\mathsf{F}</m> distinct from <m>\pi</m> determines with <m>\pi</m> a line, and every line of <m>\mathsf{F}</m> not on <m>\pi</m> determines with <m>\pi</m> a point; the set of these lines and points on <m>\pi</m> is called the <em>section</em><!-- Original: footnote ‡ --><fn>A section by a plane is often called a <em>plane section</em>.</fn> of <m>\mathsf{F}</m>
+                    <!-- page 35 (PDF 49), right column -->
+                    by <m>\pi</m>.
+                    The individual lines and points of the section are also called the <em>traces</em> of the respective planes and lines of <m>\mathsf{F}</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            If <m>\mathsf{F}</m> is a plane figure and the point <m>P</m> is in the plane of the figure, the definition of the projection of <m>\mathsf{F}</m> from <m>P</m> has the following <em>plane dual</em>:
+        </p>
+
+        <!-- Original: unnumbered Definition, page 35 (PDF 49) -->
+        <definition xml:id="ch2-definition-section-by-line">
+            <statement>
+                <p>
+                    Given a plane figure <m>\mathsf{F}</m> and a line <m>l</m> in the plane of <m>\mathsf{F}</m>; the set of points in which the lines of <m>\mathsf{F}</m> distinct from <m>l</m> meet <m>l</m> is called the <em>section</em> of <m>\mathsf{F}</m> by <m>l</m>.
+                    The line <m>l</m> is called a <em>transversal</em>, and the points are called the <em>traces</em> of the respective lines of <m>\mathsf{F}</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            As examples of these definitions we mention the following: The projection of three mutually intersecting nonconcurrent lines from a point <m>P</m> not in the plane of the lines consists of three planes through <m>P</m>; the lines of intersection of these planes are part of the projection only if the points of intersection of the lines are thought of as part of the projected figure.
+            The section of a set of planes all on the same line by a plane not on this line consists of a set of concurrent lines, the traces of the planes.
+            The section of this set of concurrent lines in a plane by a line in the plane not on their common point consists of a set of points on the transversal, the points being the traces of the respective lines.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 35 (PDF 49) -->
+        <definition xml:id="ch2-definition-correspondence">
+            <statement>
+                <p>
+                    Two figures <m>\mathsf{F}_1</m>, <m>\mathsf{F}_2</m> are said to be <em>in</em> (1, 1) <em>correspondence</em> or to <em>correspond in a one-to-one reciprocal way</em>, if every element of <m>\mathsf{F}_1</m> corresponds (cf. footnote, p. 5<!-- XREF: page 5 (PDF 19), the footnote on the notion of correspondence in introduction-sec-2 -->) to a unique element of <m>\mathsf{F}_2</m> in such a way that every element of <m>\mathsf{F}_2</m> is the correspondent of a unique element of <m>\mathsf{F}_1</m>.
+                    A figure is <em>in</em> (1, 1) <em>correspondence with itself</em>, if every element of the figure corresponds to a unique element of the same figure in such a way that every element of the figure is the correspondent of a unique element.
+                    Two elements that are associated in this way are said to be <em>corresponding or homologous</em> elements.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            A correspondence of fundamental importance is described in the following definitions:
+        </p>
+
+        <!-- Original: two unnumbered dual Definitions set side by side in two columns, pages 35-36 (PDF 49-50); here one after the other. -->
+        <definition xml:id="ch2-definition-perspective-from-point">
+            <statement>
+                <p>
+                    If any two homologous elements of two corresponding figures have the same projector from a fixed point <m>O</m>, such that all the projectors are
+                    <!-- page 36 (PDF 50), left column -->
+                    distinct, the figures are said to be <em>perspective</em> from <m>O</m>.
+                    The point <m>O</m> is called the <em>center of perspectivity</em>.
+                </p>
+            </statement>
+        </definition>
+
+        <definition xml:id="ch2-definition-perspective-from-plane">
+            <statement>
+                <p>
+                    If any two homologous elements of two corresponding figures have the same trace in a fixed plane <m>\omega</m>, such that all the traces of either
+                    <!-- page 36 (PDF 50), right column -->
+                    figure are distinct, the figures are said to be <em>perspective from</em> <m>\omega</m>.
+                    The plane <m>\omega</m> is called the <em>plane of perspectivity</em>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: unnumbered Definition, page 36 (PDF 50) -->
+        <definition xml:id="ch2-definition-perspective-from-line">
+            <statement>
+                <p>
+                    If any two homologous lines in two corresponding figures in the same plane have the same trace on a line <m>l</m>, such that all the traces of either figure are distinct, the figures are said to be <em>perspective from</em> <m>l</m>.
+                    The line <m>l</m> is called the <em>axis of perspectivity</em>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Additional definitions of perspective figures will be given in the next chapter (p. 56<!-- XREF: page 56 (PDF 70), the further definitions of perspective figures in ch3 -->).
+            These are sufficient for our present purpose.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 36 (PDF 50) -->
+        <definition xml:id="ch2-definition-project">
+            <statement>
+                <p>
+                    <em>To project a figure in a plane <m>\alpha</m> from a point <m>O</m> onto a plane <m>\alpha'</m></em>, distinct from <m>\alpha</m>, is to form the section by <m>\alpha'</m> of the projection of the given figure from <m>O</m>.
+                    <em>To project a set of points of a line <m>l</m> from a point <m>O</m> onto a line <m>l'</m></em>, distinct from <m>l</m> but in the same plane with <m>l</m> and <m>O</m>, is to form the section by <m>l'</m> of the projection of the set of points from <m>O</m>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Clearly in either case the two figures are perspective from <m>O</m>, provided <m>O</m> is not on either of the planes <m>\alpha</m>, <m>\alpha'</m> or the lines <m>l</m>, <m>l'</m>.
+        </p>
+
+        <!-- Original: EXERCISE (one unnumbered exercise), page 36 (PDF 50); the section continues after it, so it is an inline exercise, not an exercises division. -->
+        <exercise xml:id="ch2-exercise-13">
+            <title>Exercise</title>
+            <statement>
+                <p>
+                    What is the dual of the process described in the last definition?
+                </p>
+            </statement>
+        </exercise>
+
+        <p>
+            The notions of projection and section and perspectivity are fundamental in all that follows.<!-- Original: footnote * --><fn>The use of these notions in deriving geometrical theorems goes back to early times. Thus, e.g., B. Pascal (1623<ndash/>1662) made use of them in deriving the theorem on a hexagon inscribed in a conic which bears his name. The systematic treatment of these notions is due to Poncelet; cf. his <pubtitle>Traité des propriétés projectives des figures</pubtitle>, Paris, 1822.</fn>
+            They will be made use of almost immediately in deriving one of the most important theorems of projective geometry.
+            We proceed first, however, to define an important class of figures.
+        </p>
+    </section>
+
+    <!-- Original: § 14 -->
+    <section xml:id="ch2-sec-14">
+        <title>The complete <m>n</m>-point, etc.</title>
+
+        <!-- Original: unnumbered Definition, page 36 (PDF 50) -->
+        <definition xml:id="ch2-definition-complete-space-n-point">
+            <statement>
+                <p>
+                    A <em>complete <m>n</m>-point in space</em> or a <em>complete space <m>n</m>-point</em> is the figure formed by <m>n</m> points, no four of which lie in the same plane, together with the <m>n(n-1)/2</m> lines joining every pair of the points and the <m>n(n-1)(n-2)/6</m> planes joining every set of three of the points.
+                    The points, lines, and planes of this figure are called the <em>vertices</em>, <em>edges</em>, and <em>faces</em> respectively of the complete <m>n</m>-point.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- page 37 (PDF 51) -->
+        <p>
+            The simplest complete <m>n</m>-point in space is the complete space four-point.
+            It consists of four vertices, six edges, and four faces, and is called a <em>tetrahedron</em>.
+            It is a self-dual figure.
+        </p>
+
+        <!-- Original: EXERCISE (one unnumbered exercise), page 37 (PDF 51); the section continues after it, so it is an inline exercise, not an exercises division. -->
+        <exercise xml:id="ch2-exercise-14">
+            <title>Exercise</title>
+            <statement>
+                <p>
+                    Define the <em>complete <m>n</m>-plane in space</em> by dualizing the last definition.
+                    The planes, lines, and points of the complete <m>n</m>-plane are also called the <em>faces</em>, <em>edges</em>, and <em>vertices</em> of the <m>n</m>-plane.
+                </p>
+            </statement>
+        </exercise>
+
+        <!-- Original: unnumbered Definition, page 37 (PDF 51) -->
+        <definition xml:id="ch2-definition-complete-plane-n-point">
+            <statement>
+                <p>
+                    A <em>complete <m>n</m>-point in a plane</em> or a <em>complete plane <m>n</m>-point</em> is the figure formed by <m>n</m> points of a plane, no three of which are collinear, together with the <m>n(n-1)/2</m> lines joining every pair of the points.
+                    The points are called the <em>vertices</em> and the lines are called the <em>sides</em> of the <m>n</m>-point.
+                    The plane dual of a complete plane <m>n</m>-point is called a <em>complete plane <m>n</m>-line</em>.
+                    It has <em><m>n</m> sides</em> and <em><m>n(n-1)/2</m> vertices</em>.
+                    The simplest complete plane <m>n</m>-point consists of three vertices and three sides and is called a <em>triangle</em>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: unnumbered Definition, page 37 (PDF 51) -->
+        <definition xml:id="ch2-definition-simple-space-n-point">
+            <statement>
+                <p>
+                    A <em>simple space <m>n</m>-point</em> is a set of <m>n</m> points <m>P_1, P_2, P_3, \cdots, P_n</m> <em>taken in a certain order</em>, in which no four consecutive points are coplanar, together with the <m>n</m> lines <m>P_1P_2, P_2P_3, \cdots, P_nP_1</m> joining successive points and the <m>n</m> planes <m>P_1P_2P_3, \cdots, P_nP_1P_2</m> determined by successive lines.
+                    The points, lines, and planes are called the <em>vertices</em>, <em>edges</em>, and <em>faces</em> respectively of the figure.
+                    The space dual of a simple space <m>n</m>-point is a <em>simple space <m>n</m>-plane</em>.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: unnumbered Definition, page 37 (PDF 51) -->
+        <definition xml:id="ch2-definition-simple-plane-n-point">
+            <statement>
+                <p>
+                    A <em>simple plane <m>n</m>-point</em> is a set of <m>n</m> points <m>P_1, P_2, P_3, \cdots P_n</m> of a plane <em>taken in a certain order</em> in which no three consecutive points are collinear, together with the <m>n</m> lines <m>P_1P_2, P_2P_3, \cdots, P_nP_1</m> joining successive points.
+                    The points and lines are called the <em>vertices</em> and <em>sides</em> respectively of the figure.
+                    The plane dual of a simple plane <m>n</m>-point is called a <em>simple plane <m>n</m>-line</em>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Evidently the simple space <m>n</m>-point and the simple space <m>n</m>-plane are identical figures, as likewise the simple plane <m>n</m>-point and the simple plane <m>n</m>-line.
+            Two sides of a simple <m>n</m>-line which meet in one of its vertices are <em>adjacent</em>.
+            Two vertices are adjacent if in the dual relation.
+            Two vertices of a simple <m>n</m>-point <m>P_1P_2 \cdots P_n</m> (<m>n</m> even) are <em>opposite</em> if, in the order <m>P_1P_2 \cdots P_n</m>, as many vertices follow one and precede the other as precede the one and follow the other.
+            If <m>n</m> is odd, a vertex and a side are opposite if, in the order <m>P_1P_2 \cdots P_n</m>, as many vertices follow the side and precede the vertex as follow the vertex and precede the side.
+        </p>
+
+        <!-- page 38 (PDF 52) -->
+        <p>
+            The space duals of the complete plane <m>n</m>-point and the complete plane <m>n</m>-line are the <em>complete <m>n</m>-plane on a point</em> and the <em>complete <m>n</m>-line on a point</em> respectively.
+            They are the projections from a point, of the plane <m>n</m>-line and the plane <m>n</m>-point respectively.
+        </p>
+    </section>
+
+    <!-- Original: § 15 -->
+    <section xml:id="ch2-sec-15">
+        <title>Configurations</title>
+
+        <p>
+            The figures defined in the preceding section are examples of a more general class of figures of which we will now give a general definition.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 38 (PDF 52) -->
+        <definition xml:id="ch2-definition-configuration">
+            <statement>
+                <p>
+                    A figure is called a <em>configuration</em>, if it consists of a finite number of points, lines, and planes, with the property that each point is on the same number <m>a_{12}</m> of lines and also on the same number <m>a_{13}</m> of planes; each line is on the same number <m>a_{21}</m> of points and the same number <m>a_{23}</m> of planes; and each plane is on the same number <m>a_{31}</m> of points and the same number <m>a_{32}</m> of lines.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            A configuration may conveniently be described by a square matrix:
+            <!-- The printed box encloses only the nine entries a_ij; here its rules also run across the row labels. -->
+            <md>
+                \begin{array}{r|ccc|}
+                \amp 1 \amp 2 \amp 3 \\
+                \amp \text{point} \amp \text{line} \amp \text{plane} \\ \hline
+                \text{1 point} \amp a_{11} \amp a_{12} \amp a_{13} \\
+                \text{2 line} \amp a_{21} \amp a_{22} \amp a_{23} \\
+                \text{3 plane} \amp a_{31} \amp a_{32} \amp a_{33} \\ \hline
+                \end{array}
+            </md>
+            In this notation, if we call a point an element of the first kind, a line an element of the second kind, and a plane one of the third kind, the number <m>a_{ij}</m> (<m>i \neq j</m>) gives the number of elements of the <m>j</m>th kind on every element of the <m>i</m>th kind.
+            The numbers <m>a_{11}</m>, <m>a_{22}</m>, <m>a_{33}</m> give the total number of points, lines, and planes respectively.
+            Such a square matrix is called the <em>symbol</em> of the configuration.
+        </p>
+
+        <p>
+            A tetrahedron, for example, is a figure consisting of four points, six lines, and four planes; on every line of the figure are two points of the figure, on every plane are three points, through every point pass three lines and also three planes, every plane contains three lines, and through every line pass two planes.
+            A tetrahedron is therefore a configuration of the symbol
+            <md>
+                \begin{array}{|ccc|} \hline 4 \amp 3 \amp 3 \\ 2 \amp 6 \amp 2 \\ 3 \amp 3 \amp 4 \\ \hline \end{array}
+            </md>
+            <!-- page 39 (PDF 53) -->
+            The symmetry shown in this symbol is due to the fact that the figure in question is self-dual.
+            A triangle evidently has the symbol
+            <md>
+                \begin{array}{|cc|} \hline 3 \amp 2 \\ 2 \amp 3 \\ \hline \end{array}
+            </md>
+        </p>
+
+        <p>
+            Since all the numbers referring to planes are of no importance in case of a plane figure, they are omitted from the symbol for a plane configuration.
+        </p>
+
+        <p>
+            In general, a complete plane <m>n</m>-point is of the symbol
+            <md>
+                \begin{array}{|cc|} \hline n \amp n - 1 \\ 2 \amp \frac{1}{2}\,n(n - 1) \\ \hline \end{array}
+            </md>
+            and a complete space <m>n</m>-point of the symbol
+            <md>
+                \begin{array}{|ccc|} \hline n \amp n - 1 \amp \frac{1}{2}(n - 1)(n - 2) \\ 2 \amp \frac{1}{2}\,n(n - 1) \amp n - 2 \\ 3 \amp 3 \amp \frac{1}{6}\,n(n - 1)(n - 2) \\ \hline \end{array}
+            </md>
+        </p>
+
+        <p>
+            Further examples of configurations are <xref ref="ch2-figure-14" text="custom">figs. 14</xref> and <xref ref="ch2-figure-15" text="custom">15</xref>, regarded as plane figures.
+        </p>
+
+        <exercises xml:id="ch2-exercises-15">
+            <title>Exercise</title>
+            <!-- Original: unnumbered exercise, page 39 (PDF 53) -->
+            <exercise xml:id="ch2-exercise-15-1">
+                <statement>
+                    <p>
+                        Prove that the numbers in a configuration symbol must satisfy the condition
+                        <md>
+                            a_{ij}a_{ii} = a_{ji}a_{jj} \qquad (i, j = 1, 2, 3)
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 16 -->
+    <section xml:id="ch2-sec-16">
+        <title>The Desargues configuration</title>
+
+        <p>
+            A very important configuration is obtained by taking the plane section of a complete space five-point.
+            The five-point is clearly a configuration with the symbol
+            <!-- The printed symbol marks off its first row and first column with dashed rules (under 4 6, and to the left of 10 3 / 3 10); here they are solid rules. -->
+            <md>
+                \begin{array}{|c|cc|} \hline 5 \amp 4 \amp 6 \\ \hline 2 \amp 10 \amp 3 \\ 3 \amp 3 \amp 10 \\ \hline \end{array}
+            </md>
+            and it is clear that the section by a plane not on any of the vertices is a configuration whose symbol may be obtained from the one just given by removing the first column and the first row.
+            This is due to the fact that every line of the space figure gives rise to a point in
+            <!-- page 40 (PDF 54) -->
+            the plane, and every plane gives rise to a line.
+            The configuration in the plane has then the symbol
+            <md>
+                \begin{array}{|cc|} \hline 10 \amp 3 \\ 3 \amp 10 \\ \hline \end{array}
+            </md>
+        </p>
+
+        <p>
+            We proceed to study in detail the properties of the configuration just obtained.
+            It is known as the <em>configuration of Desargues</em>.
+        </p>
+
+        <p>
+            We may consider the vertices of the complete space five-point as consisting of the vertices of a triangle <m>A</m>, <m>B</m>, <m>C</m> and of two points <m>O_1</m>, <m>O_2</m> not coplanar with any two vertices of the triangle (<xref ref="ch2-figure-14" text="custom">fig. 14</xref>).
+            The section by a plane <m>\alpha</m> not passing through any of the vertices will then consist of the following:
+        </p>
+
+        <!-- Original: Fig. 14 -->
+        <figure xml:id="ch2-figure-14">
+            <caption/>
+            <image source="ch2-figure-14" width="90%">
+                <description>
+                    <p>
+                        A complete space five-point and its section by a plane, drawn as a large quadrilateral seen in perspective.
+                        Above the plane are the points O sub 1, at the top, and O sub 2, and the triangle A, B, C.
+                        Dashed lines run from O sub 1 and from O sub 2 through A, B and C down to the plane, where they meet it in the triangles A sub 1 B sub 1 C sub 1 and A sub 2 B sub 2 C sub 2, drawn in heavy lines; a dashed line through O sub 1 and O sub 2 meets the plane at O, on the left.
+                        Lines from O pass through A sub 1 and A sub 2, B sub 1 and B sub 2, C sub 1 and C sub 2.
+                        The sides of the two triangles meet in the points A sub 3, B sub 3, C sub 3, which lie on one line; dashed lines from A, B, C (the sides of the triangle A B C, extended) reach the plane at these points, C sub 3 being drawn inside the plane just below its far edge, about level with A and B.
+                        In this copy some sides of the triangles and the points O, A sub 3, B sub 3, C sub 3 are traced over in a reader's red pencil, which is not part of the book.
+                        The printed label Fig. 14 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: six lines, each begun with an indent, listing the parts of the section. -->
+        <p>
+            A triangle <m>A_1B_1C_1</m>, the projection of the triangle <m>ABC</m> from <m>O_1</m> on <m>\alpha</m>.
+        </p>
+
+        <p>
+            A triangle <m>A_2B_2C_2</m>, the projection of the triangle <m>ABC</m> from <m>O_2</m> on <m>\alpha</m>.
+        </p>
+
+        <p>
+            The trace <m>O</m> of the line <m>O_1O_2</m>.
+        </p>
+
+        <p>
+            The traces <m>A_3</m>, <m>B_3</m>, <m>C_3</m> of the lines <m>BC</m>, <m>CA</m>, <m>AB</m> respectively.
+        </p>
+
+        <p>
+            The trace of the plane <m>ABC</m>, which contains the points <m>A_3</m>, <m>B_3</m>, <m>C_3</m>.
+        </p>
+
+        <p>
+            The traces of the three planes <m>AO_1O_2</m>, <m>BO_1O_2</m>, <m>CO_1O_2</m>, which contain respectively the triples of points <m>OA_1A_2</m>, <m>OB_1B_2</m>, <m>OC_1C_2</m>.
+        </p>
+
+        <p>
+            The configuration may then be considered (in ten ways) as consisting of two triangles <m>A_1B_1C_1</m> and <m>A_2B_2C_2</m> perspective from a point <m>O</m> and
+            <!-- page 41 (PDF 55) -->
+            having homologous sides meeting in three collinear points <m>A_3</m>, <m>B_3</m>, <m>C_3</m>.
+            These considerations lead to the following fundamental theorem:
+        </p>
+
+        <!-- Original: Theorem 1. The Theorem of Desargues. (footnote * on the title; PreTeXt allows no footnote in a title, so it hangs on the first word of the statement) -->
+        <theorem xml:id="ch2-theorem-1">
+            <title>The Theorem of Desargues</title>
+            <statement>
+                <!-- The parenthesis (A, E) naming the assumptions is printed upright, as in every theorem of the chapter. -->
+                <p>
+                    If<!-- Original: footnote * on the title THE THEOREM OF DESARGUES --><fn>Girard Desargues, 1593<ndash/>1662.</fn> two triangles in the same plane are perspective from a point, the three pairs of homologous sides meet in collinear points; i.e. the triangles are perspective from a line. (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let the two triangles be <m>A_1B_1C_1</m> and <m>A_2B_2C_2</m> (<xref ref="ch2-figure-14" text="custom">fig. 14</xref>), the lines <m>A_1A_2</m>, <m>B_1B_2</m>, <m>C_1C_2</m> meeting in the point <m>O</m>.
+                    Let <m>B_1A_1</m>, <m>B_2A_2</m> intersect in the point <m>C_3</m>; <m>A_1C_1</m>, <m>A_2C_2</m> in <m>B_3</m>; <m>B_1C_1</m>, <m>B_2C_2</m> in <m>A_3</m>.
+                    It is required to prove that <m>A_3</m>, <m>B_3</m>, <m>C_3</m> are collinear.
+                    Consider any line through <m>O</m> which is not in the plane of the triangles, and denote by <m>O_1</m>, <m>O_2</m> any two distinct points on this line other than <m>O</m>.
+                    Since the lines <m>A_2O_2</m> and <m>A_1O_1</m> lie in the plane (<m>A_1A_2</m>, <m>O_1O_2</m>), they intersect in a point <m>A</m>.
+                    Similarly, <m>B_1O_1</m> and <m>B_2O_2</m> intersect in a point <m>B</m>, and likewise <m>C_1O_1</m> and <m>C_2O_2</m> in a point <m>C</m>.
+                    Thus <m>ABCO_1O_2</m>, together with the lines and planes determined by them, form a complete five-point in space of which the perspective triangles form a part of a plane section.
+                    The theorem is proved by completing the plane section.
+                    Since <m>AB</m> lies in a plane with <m>A_1B_1</m>, and also in a plane with <m>A_2B_2</m>, the lines <m>A_1B_1</m>, <m>A_2B_2</m>, and <m>AB</m> meet in <m>C_3</m>.
+                    So also <m>A_1C_1</m>, <m>A_2C_2</m>, and <m>AC</m> meet in <m>B_3</m>; and <m>B_1C_1</m>, <m>B_2C_2</m>, and <m>BC</m> meet in <m>A_3</m>.
+                    Since <m>A_3</m>, <m>B_3</m>, <m>C_3</m> lie in the plane <m>ABC</m> and also in the plane of the triangles <m>A_1B_1C_1</m> and <m>A_2B_2C_2</m>, they are collinear.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Theorem 1' -->
+        <theorem xml:id="ch2-theorem-1prime">
+            <statement>
+                <p>
+                    If two triangles in the same plane are perspective from a line, the lines joining pairs of homologous vertices are concurrent; i.e. the triangles are perspective from a point. (A, E)
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This, the converse of <xref ref="ch2-theorem-1"/>, is also its plane dual, and hence requires no further proof.
+        </p>
+
+        <!-- Original: Corollary (of Theorem 1) -->
+        <corollary xml:id="ch2-corollary-1">
+            <statement>
+                <p>
+                    If two triangles not in the same plane are perspective from a point, the pairs of homologous sides intersect in collinear points; and conversely. (A, E)
+                </p>
+            </statement>
+        </corollary>
+
+        <p xml:id="ch2-p-notation">
+            A more symmetrical and for many purposes more convenient notation for the Desargues configuration may be obtained as follows: Let the vertices of the space five-point be denoted by <m>P_1</m>, <m>P_2</m>, <m>P_3</m>, <m>P_4</m>, <m>P_5</m> (<xref ref="ch2-figure-15" text="custom">fig. 15</xref>).
+            The trace of the line <m>P_1P_2</m> in the plane section is then naturally denoted by <m>P_{12}</m>, <mdash/> in general, the trace of the line <m>P_iP_j</m> by <m>P_{ij}</m><!-- The subscript of this P is worn on the page; ij is the reading the sentence requires. --> (<m>i, j = 1, 2, 3, 4, 5, i \neq j</m>).
+            Likewise the trace of the plane <m>P_iP_jP_k</m> may
+            <!-- page 42 (PDF 56) -->
+            be denoted by <m>l_{ijk}</m> (<m>i, j, k = 1, 2, 3, 4, 5</m>).
+            This notation makes it possible to tell at a glance which lines and points are united.
+            Clearly a point is on a line of the configuration if and only if the suffixes of the point are both among the suffixes of the line.
+            Also the third point on the line joining <m>P_{ij}</m> and <m>P_{jk}</m> is the point <m>P_{ki}</m>; two points are on the same line if and only if they have a suffix in common, etc.
+        </p>
+
+        <!-- Original: Fig. 15 -->
+        <figure xml:id="ch2-figure-15">
+            <caption/>
+            <image source="ch2-figure-15" width="90%">
+                <description>
+                    <p>
+                        The Desargues configuration labelled in the notation of the text.
+                        The five points P sub 1 to P sub 5, drawn as black dots in the upper left, are joined by dashed lines; P sub 1 is at the top, P sub 2 below it to the left, and P sub 3, P sub 4, P sub 5 near the middle.
+                        The ten traces P sub 12, P sub 13, P sub 14, P sub 15, P sub 23, P sub 24, P sub 25, P sub 34, P sub 35, P sub 45 are drawn as small circles and joined in threes by solid lines, the ten lines of the plane configuration; P sub 12 is at the far left and P sub 23 at the bottom right.
+                        The dashed lines from the points P sub i run through the traces P sub i j of the lines they lie on.
+                        The printed label Fig. 15 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <exercises xml:id="ch2-exercises-16">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch2-exercise-16-1">
+                <statement>
+                    <p>
+                        Prove <xref ref="ch2-theorem-1prime"/> without making use of the principle of duality.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch2-exercise-16-2">
+                <statement>
+                    <p>
+                        If two complete <m>n</m>-points in different planes are perspective from a point, the pairs of homologous sides intersect in collinear points.
+                        What is the dual theorem?
+                        What is the corresponding theorem concerning any two plane figures in different planes?
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch2-exercise-16-3">
+                <statement>
+                    <p>
+                        State and prove the converse of the theorems in <xref ref="ch2-exercise-16-2" text="custom">Ex. 2</xref>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch2-exercise-16-4">
+                <statement>
+                    <p>
+                        If two complete <m>n</m>-points in the same plane correspond in such a way that homologous sides intersect in points of a straight line, the lines joining homologous vertices are concurrent; i.e. the two <m>n</m>-points are perspective from a point.
+                        Dualize.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 5 -->
+            <exercise xml:id="ch2-exercise-16-5">
+                <statement>
+                    <p>
+                        What is the figure formed by two complete <m>n</m>-points in the same plane when they are perspective from a point?
+                        Consider particularly the cases <m>n = 4</m> and <m>n = 5</m>.
+                        Show that the figure corresponding to the general case is a plane section of a complete space <m>(n + 2)</m>-point.
+                        Give the configuration symbol and dualize.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 6 -->
+            <exercise xml:id="ch2-exercise-16-6">
+                <statement>
+                    <p>
+                        If three triangles are perspective from the same point, the three axes of perspectivity of the three pairs of triangles are concurrent; and conversely.
+                        Dualize, and compare the configuration of the dual theorem with the case <m>n = 4</m> of <xref ref="ch2-exercise-16-5" text="custom">Ex. 5</xref> (cf. <xref ref="ch2-figure-15" text="custom">fig. 15</xref>, regarded as a plane figure).
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- page 43 (PDF 57) -->
+    <!-- Original: § 17 -->
+    <section xml:id="ch2-sec-17">
+        <title>Perspective tetrahedra</title>
+
+        <p>
+            As an application of the corollary of the last theorem we may now derive a theorem in space analogous to the theorem of Desargues in the plane.
+        </p>
+
+        <!-- Original: Theorem 2 -->
+        <theorem xml:id="ch2-theorem-2">
+            <statement>
+                <p>
+                    If two tetrahedra are perspective from a point, the six pairs of homologous edges intersect in coplanar points, and the four pairs of homologous faces intersect in coplanar lines; i.e. the tetrahedra are perspective from a plane. (A, E)
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let the two tetrahedra be <m>P_1P_2P_3P_4</m> and <m>P_1'P_2'P_3'P_4'</m>, and let the lines <m>P_1P_1'</m>, <m>P_2P_2'</m>, <m>P_3P_3'</m>, <m>P_4P_4'</m> meet in the center of perspectivity <m>O</m>.
+                    Two homologous edges <m>P_iP_j</m> and <m>P_i'P_j'</m> then clearly intersect; call the point of intersection <m>P_{ij}</m>.
+                    The points <m>P_{12}</m>, <m>P_{13}</m>, <m>P_{23}</m> lie on the same line, since the triangles <m>P_1P_2P_3</m> and <m>P_1'P_2'P_3'</m> are perspective from <m>O</m> (<xref ref="ch2-corollary-1" text="custom">Theorem 1, Cor.</xref>).
+                    By similar reasoning applied to the other pairs of perspective triangles we find that the following triples of points are collinear:
+                    <md>
+                        P_{12},\ P_{13},\ P_{23};\quad P_{12},\ P_{14},\ P_{24};\quad P_{13},\ P_{14},\ P_{34};\quad P_{23},\ P_{24},\ P_{34}.
+                    </md>
+                </p>
+                <p>
+                    The first two triples have the point <m>P_{12}</m> in common, and hence determine a plane; each of the other two triples has a point in
+                    <!-- page 44 (PDF 58) -->
+                    common with each of the first two.
+                    Hence all the points <m>P_{ij}</m> lie in the same plane.
+                    The lines of the four triples just given are the lines of intersection of the pairs of homologous faces of the tetrahedra.
+                    The theorem is therefore proved.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 16, printed between the statement of Theorem 2 and its proof -->
+        <figure xml:id="ch2-figure-16">
+            <caption/>
+            <image source="ch2-figure-16" width="90%">
+                <description>
+                    <p>
+                        Two perspective tetrahedra and their plane of perspectivity, drawn as a wide quadrilateral seen in perspective.
+                        The tetrahedron P sub 1, P sub 2, P sub 3, P sub 4 is above the plane, P sub 1 at the top; the tetrahedron P sub 1 prime, P sub 2 prime, P sub 3 prime, P sub 4 prime is below it, P sub 3 prime at the bottom.
+                        Four solid lines through the center O, which lies in the middle near the plane, join each vertex to its primed homologue.
+                        On the plane are the six points P sub 12, P sub 13, P sub 14, P sub 23, P sub 24, P sub 34, drawn as small circles, in which homologous edges meet; dashed lines continue the edges of the two tetrahedra to these points, and solid lines in the plane join them in threes.
+                        The printed label Fig. 16 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Theorem 2' -->
+        <theorem xml:id="ch2-theorem-2prime">
+            <statement>
+                <p>
+                    If two tetrahedra are perspective from a plane, the lines joining pairs of homologous vertices are concurrent, as likewise the planes determined by pairs of homologous edges; i.e. the tetrahedra are perspective from a point. (A, E)
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This is the space dual and the converse of <xref ref="ch2-theorem-2"/>.
+        </p>
+
+        <exercises xml:id="ch2-exercises-17">
+            <title>Exercise</title>
+            <!-- Original: unnumbered exercise, page 44 (PDF 58) -->
+            <exercise xml:id="ch2-exercise-17-1">
+                <statement>
+                    <p>
+                        Write the symbols for the configurations of the last two theorems.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 18 -->
+    <section xml:id="ch2-sec-18">
+        <title>The quadrangle-quadrilateral configuration</title>
+
+        <!-- Original: two unnumbered dual Definitions set side by side in two columns, page 44 (PDF 58); here one after the other. -->
+        <definition xml:id="ch2-definition-complete-quadrangle">
+            <statement>
+                <p>
+                    A complete plane four-point is called a <em>complete quadrangle</em>.
+                    It consists of four vertices and six sides.
+                    Two sides not on the same vertex are called <em>opposite</em>.
+                    The intersection of two opposite sides is called a <em>diagonal point</em>.
+                    If the three diagonal points are not collinear, the triangle formed by them is called the <em>diagonal triangle</em> of the quadrangle.<!-- Original: footnote * --><fn>In general, the intersection of two sides of a complete plane <m>n</m>-point which do not have a vertex in common is called a <em>diagonal point</em> of the <m>n</m>-point, and the line joining two vertices of a complete plane <m>n</m>-line which do not lie on the same side is called a <em>diagonal line</em> of the <m>n</m>-line. A complete plane <m>n</m>-point (<m>n</m>-line) then has <m>n(n - 1)(n - 2)(n - 3)/8</m> diagonal points (lines). Diagonal points and lines are sometimes called <em>false vertices</em> and <em>false sides</em> respectively.</fn>
+                </p>
+            </statement>
+        </definition>
+
+        <definition xml:id="ch2-definition-complete-quadrilateral">
+            <statement>
+                <p>
+                    A complete plane four-line is called a <em>complete quadrilateral</em>.
+                    It consists of four sides and six vertices.
+                    Two vertices not on the same side are called <em>opposite</em>.
+                    The line joining two opposite vertices is called a <em>diagonal line</em>.
+                    If the three diagonal lines are not concurrent, the triangle formed by them is called the <em>diagonal triangle</em> of the quadrilateral.<!-- The footnote mark * is printed here too, for the same footnote, which hangs on the mark in the other column. -->
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            The assumptions A and E on which all our reasoning is based do not suffice to prove that there are more than three points on any line.
+            In fact, they are all satisfied by the triple system <xref ref="introduction-table-1" text="custom">(1), p. 3</xref> (cf. <xref ref="ch2-figure-17" text="custom">fig. 17</xref>).
+            In a case like this the diagonal points of a complete quadrangle are collinear and the diagonal lines of a complete quadrilateral concurrent, as may readily be verified.
+            Two perspective triangles cannot exist in such a plane, and hence the Desargues theorem becomes
+            <!-- page 45 (PDF 59) -->
+            trivial.
+            Later on we shall add an assumption<!-- Original: footnote * --><fn>Merely saying that there are more than three points on a line does not insure that the diagonal points of a quadrangle are noncollinear. Cases where the diagonal points are collinear occur whenever the number of points on a line is <m>2^n + 1</m>.</fn> which excludes all such cases as this, and, in fact, provides for the existence of an infinite number of points on a line.
+            A part of what is contained in this assumption is the following:
+        </p>
+
+        <!-- Original: Assumption H_0 (set in the left half of the page, beside Fig. 17) -->
+        <assumption xml:id="ch2-assumption-H0">
+            <title><m>\mathrm{H}_0</m></title>
+            <statement>
+                <p>
+                    The diagonal points of a complete quadrangle are noncollinear.
+                </p>
+            </statement>
+        </assumption>
+
+        <!-- Original: Fig. 17, set at the right of Assumption H_0 and the paragraph after it -->
+        <figure xml:id="ch2-figure-17">
+            <caption/>
+            <image source="ch2-figure-17" width="45%">
+                <description>
+                    <p>
+                        A complete quadrangle whose three diagonal points are collinear, as in the plane of seven points.
+                        Four small circles are the vertices of the quadrangle: two on the left and right sides of a tall triangle, one at its lower left corner, and one on its base.
+                        Its six sides are solid lines; they meet in the three diagonal points, drawn as black dots: the apex of the tall triangle at the top, a point inside, and a point far to the right where the base and another side meet.
+                        A dashed line from the apex down to the inner dot, and on from the inner dot to the dot at the right, joins the three diagonal points as a line of the figure.
+                        The printed label Fig. 17 is inside the picture, below and to the right of the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            Many of the important theorems of geometry, however, require the existence of no more than a finite number of points.
+            We shall therefore proceed without the use of further assumptions than A and E, understanding that in order to give our theorems meaning <em>there must be postulated the existence of the points specified in their hypotheses</em>.
+            In most cases the existence of a sufficient number of points is insured by <xref ref="ch2-assumption-H0" text="custom">Assumption <m>\mathrm{H}_0</m></xref>, and the reader who is taking up the subject for the first time may well take it as having been added to A and E.
+            It is to be used in the solution of problems.
+        </p>
+
+        <p>
+            We return now to a further study of the Desargues configuration.
+            A complete space five-point may evidently be regarded (in five ways) as a tetrahedron and a complete four-line at a point.
+            A plane section of a four-line is a quadrangle and the plane section of a tetrahedron is a quadrilateral.
+            It follows that (in five ways) the Desargues configuration may be regarded as a quadrangle and a quadrilateral.
+            Moreover, it is clear that the six sides of the quadrangle pass through the six vertices of the quadrilateral.
+            In the notation described on <xref ref="ch2-p-notation" text="custom">page 41</xref> one such quadrangle is <m>P_{12}</m>, <m>P_{13}</m>, <m>P_{14}</m>, <m>P_{15}</m> and the corresponding quadrilateral is <m>l_{234}</m>, <m>l_{235}</m>, <m>l_{245}</m>, <m>l_{345}</m>.
+        </p>
+
+        <p>
+            The question now naturally arises as to placing the figures thus obtained in special relations.
+            As an application of the theorem of Desargues we will show how to construct<!-- Original: footnote † --><fn>To <em>construct</em> a figure is to determine its elements in terms of certain given elements.</fn> a quadrilateral which has the same diagonal triangle as a given quadrangle.
+            We will assume in our discussion that the diagonal points of any quadrangle form a triangle.
+        </p>
+
+        <!-- page 46 (PDF 60) -->
+        <p>
+            Let <m>P_1</m>, <m>P_2</m>, <m>P_3</m>, <m>P_4</m> be the vertices of the given complete quadrangle, and let <m>D_{12}</m>, <m>D_{13}</m>, <m>D_{14}</m> be the vertices of the diagonal triangle, <m>D_{12}</m> being on the side <m>P_1P_2</m>, <m>D_{13}</m> on the side <m>P_1P_3</m>, and <m>D_{14}</m> on the side <m>P_1P_4</m> (<xref ref="ch2-figure-18" text="custom">fig. 18</xref>).
+            We observe first that <em>the diagonal triangle is perspective with each of the four triangles formed by a set of three of the vertices of the quadrangle, the center of perspectivity being in each case the fourth vertex</em>.
+            This gives rise to four axes of perspectivity (<xref ref="ch2-theorem-1"/>), one corresponding to each vertex of the quadrangle.<!-- Original: footnote * --><fn>The line thus uniquely associated with a vertex is called the <em>polar</em> of the point with respect to the triangle formed by the remaining three vertices. The plane dual process leads to a point associated with any line. This point is called the <em>pole</em> of the line with respect to the triangle.</fn>
+            These four lines clearly form the sides of a complete quadrilateral whose diagonal triangle is <m>D_{12}</m>, <m>D_{13}</m>, <m>D_{14}</m>.
+        </p>
+
+        <!-- Original: Fig. 18 -->
+        <figure xml:id="ch2-figure-18">
+            <caption/>
+            <image source="ch2-figure-18" width="90%">
+                <description>
+                    <p>
+                        A complete quadrangle with vertices P sub 1, P sub 2, P sub 3, P sub 4, drawn as small circles: P sub 1 and P sub 2 on a long horizontal line at the bottom, P sub 3 and P sub 4 close together above the middle.
+                        Its diagonal points D sub 12, D sub 13, D sub 14 are drawn as small triangles; D sub 12 lies on the bottom line between P sub 1 and P sub 2.
+                        Four further lines, labelled p sub 1, p sub 2, p sub 3, p sub 4, are the axes of perspectivity belonging to the four vertices; they form a complete quadrilateral whose vertices are drawn as black dots, one at the top, one at the far right end of the bottom line, and others near the middle.
+                        The printed label Fig. 18 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            It may readily be verified, by selecting two perspective triangles, that the figure just formed is, indeed, a Desargues configuration.
+            This special case of the Desargues configuration is called the <em>quadrangle-quadrilateral configuration</em>.<!-- Original: footnote † --><fn>A further discussion of this configuration and its generalizations will be found in the thesis of H. F. McNeish. Some of the results in this paper are indicated in the exercises.</fn>
+        </p>
+
+        <exercises xml:id="ch2-exercises-18">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch2-exercise-18-1">
+                <statement>
+                    <p>
+                        If <m>p</m> is the polar of <m>P</m> with regard to the triangle <m>ABC</m>, then <m>P</m> is the pole of <m>p</m> with regard to the same triangle; that is, <m>P</m> is obtained from <m>p</m> by a construction dual to that used in deriving <m>p</m> from <m>P</m>.
+                        From this theorem it follows that the relation between the quadrangle and quadrilateral in this
+                        <!-- page 47 (PDF 61) -->
+                        configuration is mutual; that is, if either is given, the other is determined.
+                        For a reason which will be evident later, either is called a covariant of the other.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch2-exercise-18-2">
+                <statement>
+                    <p>
+                        Show that the configuration consisting of two perspective tetrahedra, their center and plane of perspectivity, and the projectors and traces may be regarded in six ways as consisting of a complete 5-point <m>P_{12}</m>, <m>P_{13}</m>, <m>P_{14}</m>, <m>P_{15}</m>, <m>P_{16}</m> and a complete 5-plane <m>\pi_{3456}</m>, <m>\pi_{2456}</m>, <m>\pi_{2356}</m>, <m>\pi_{2346}</m>, <m>\pi_{2345}</m>, the notation being analogous to that used on <xref ref="ch2-p-notation" text="custom">page 41</xref> for the Desargues configuration.
+                        Show that the edges of the 5-plane are on the faces of the 5-point.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch2-exercise-18-3">
+                <statement>
+                    <p>
+                        If <m>P_1</m>, <m>P_2</m>, <m>P_3</m>, <m>P_4</m>, <m>P_5</m>, are vertices of a complete space 5-point, the ten points <m>D_{ij}</m>, in which an edge <m>p_{ij}</m> meets a face <m>P_kP_lP_m</m> (<m>i, j, k, l, m</m> all distinct), are called <em>diagonal points</em>.
+                        The tetrahedra <m>P_2P_3P_4P_5</m> and <m>D_{12}D_{13}D_{14}D_{15}</m> are perspective with <m>P_1</m> as center.
+                        Their plane of perspectivity, <m>\pi_1</m>, is called the <em>polar</em> of <m>P_1</m> with regard to the four vertices.
+                        In like manner, the points <m>P_2</m>, <m>P_3</m>, <m>P_4</m>, <m>P_5</m> determine their polar planes <m>\pi_2</m>, <m>\pi_3</m>, <m>\pi_4</m>, <m>\pi_5</m>.
+                        Prove that the 5-point and the polar 5-plane form the configuration of two perspective tetrahedra; that the plane section of the 5-point by any of the five planes is a quadrangle-quadrilateral configuration; and that the dual of the above construction applied to the 5-plane determines the original 5-point.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch2-exercise-18-4">
+                <statement>
+                    <p>
+                        <!-- An ink blot covers part of "regard" and of "tetrahedron"; the letters left are read as these words. -->
+                        If <m>P</m> is the pole of <m>\pi</m> with regard to the tetrahedron <m>A_1A_2A_3A_4</m>, then is <m>\pi</m> the polar of <m>P</m> with regard to the same tetrahedron?
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 19 -->
+    <section xml:id="ch2-sec-19">
+        <title>The fundamental theorem on quadrangular sets</title>
+
+        <!-- Original: Theorem 3 -->
+        <theorem xml:id="ch2-theorem-3">
+            <statement>
+                <p>
+                    If two complete quadrangles <m>P_1P_2P_3P_4</m> and <m>P_1'P_2'P_3'P_4'</m> correspond <mdash/> <m>P_1</m> to <m>P_1'</m>, <m>P_2</m> to <m>P_2'</m>, etc. <mdash/> in such a way that five of the pairs of homologous sides intersect in points of a line <m>l</m>, then the sixth pair of homologous sides will intersect in a point of <m>l</m>. (A, E)
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This theorem holds whether the quadrangles are in the same or in different planes.
+        </p>
+
+        <proof xml:id="ch2-proof-theorem-3" ref="ch2-theorem-3">
+            <p>
+                Suppose, first, that none of the vertices or sides of one of the quadrangles coincide with any vertex or side of the other.
+                Let <m>P_1P_2</m>, <m>P_1P_3</m>, <m>P_1P_4</m>, <m>P_2P_3</m>, <m>P_2P_4</m> be the five sides which, by hypothesis, meet their homologous sides <m>P_1'P_2'</m>, <m>P_1'P_3'</m>, <m>P_1'P_4'</m>, <m>P_2'P_3'</m>, <m>P_2'P_4'</m> in points of <m>l</m> (<xref ref="ch2-figure-19" text="custom">fig. 19</xref>).
+                We must show that <m>P_3P_4</m> and <m>P_3'P_4'</m> meet in a point of <m>l</m>.
+                The triangles <m>P_1P_2P_3</m> and <m>P_1'P_2'P_3'</m> are, by hypothesis, perspective from <m>l</m>; as also the triangles <m>P_1P_2P_4</m> and <m>P_1'P_2'P_4'</m>.
+                Each pair is therefore (<xref ref="ch2-theorem-1prime"/>) perspective from a point, and this point is in each case the intersection <m>O</m> of the lines <m>P_1P_1'</m> and <m>P_2P_2'</m>.
+                Hence the triangles <m>P_2P_3P_4</m> and <m>P_2'P_3'P_4'</m> are perspective from <m>O</m> and their pairs of homologous sides intersect in the points of a line, which is evidently <m>l</m>, since it contains two points of <m>l</m>.
+                But <m>P_3P_4</m> and <m>P_3'P_4'</m> are
+                <!-- page 48 (PDF 62) -->
+                two homologous sides of these last two triangles.
+                Hence they intersect in a point of the line <m>l</m>.
+            </p>
+
+            <p>
+                If a vertex or side of one quadrangle coincides with a vertex or side of the other, the proof is made by considering a third quadrangle<!-- Original: footnote * --><fn>This evidently exists whenever the theorem is not trivially obvious.</fn> whose vertices and sides are distinct from those of both of the others, and which has five of its sides passing through the five given points of intersection of homologous sides of the two given quadrangles.
+                By the argument above, its sixth side will meet the sixth side respectively of each of the two given quadrangles in the same point of <m>l</m>.
+                This completes the proof of the theorem.
+            </p>
+        </proof>
+
+        <!-- Original: Fig. 19, printed in the middle of the second paragraph of the proof -->
+        <figure xml:id="ch2-figure-19">
+            <caption/>
+            <image source="ch2-figure-19" width="90%">
+                <description>
+                    <p>
+                        Two complete quadrangles whose homologous sides meet on a horizontal line l.
+                        The quadrangle P sub 1 prime, P sub 2 prime, P sub 3 prime, P sub 4 prime is above the line, P sub 2 prime at the top, P sub 4 prime below it on the left; the quadrangle P sub 1, P sub 2, P sub 3, P sub 4 is below it, P sub 3 at the bottom left.
+                        On the line, from left to right, are the points P sub 14, P sub 24, P sub 13, P sub 23, P sub 12, P sub 34, drawn as small circles, where homologous sides meet.
+                        The center O, a black dot just above the line, has dashed lines through it joining each vertex to its primed homologue.
+                        In this copy the line l is traced over in a reader's red pencil, which is not part of the book.
+                        The printed label Fig. 19 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Note 1, printed in small type -->
+        <note xml:id="ch2-note-1">
+            <p>
+                It should be noted that the theorem is still valid if the line <m>l</m> contains one or more of the diagonal points of the quadrangles.
+                The case in which <m>l</m> contains two diagonal points is of particular importance and will be discussed in Chap. IV, § 31<!-- XREF: ch4-sec-31 -->.
+            </p>
+        </note>
+
+        <!-- Original: Note 2, printed in small type -->
+        <note xml:id="ch2-note-2">
+            <p>
+                It is of importance to note in how far the quadrangle <m>P_1'P_2'P_3'P_4'</m> is determined when the quadrangle <m>P_1P_2P_3P_4</m> and the line <m>l</m> are given.
+                It may be readily verified that in such a case it is possible to choose any point <m>P_1'</m> to correspond to any one of the vertices <m>P_1</m>, <m>P_2</m>, <m>P_3</m>, <m>P_4</m>, say <m>P_1</m>; and that if <m>m</m> is any line of the plane <m>lP_1'</m> (not passing through <m>P_1'</m>) which meets one of the sides, say <m>a</m>, of <m>P_1P_2P_3P_4</m> (not passing through <m>P_1</m>) in a point of <m>l</m>, then <m>m</m> may be chosen as the side homologous to <m>a</m>.
+                But then the remainder of the figure is uniquely determined.
+            </p>
+        </note>
+
+        <!-- page 49 (PDF 63) -->
+        <!-- Original: Theorem 3' -->
+        <theorem xml:id="ch2-theorem-3prime">
+            <statement>
+                <p>
+                    If two complete quadrilaterals <m>a_1a_2a_3a_4</m> and <m>a_1'a_2'a_3'a_4'</m> correspond <mdash/> <m>a_1</m> to <m>a_1'</m>, <m>a_2</m> to <m>a_2'</m>, etc. <mdash/> in such a way that five of the lines joining homologous vertices pass through a point <m>P</m>, the line joining the sixth pair of homologous vertices will also pass through <m>P</m>. (A, E)
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This is the plane dual of <xref ref="ch2-theorem-3"/> regarded as a plane theorem.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 49 (PDF 63) -->
+        <definition xml:id="ch2-definition-quadrangular-set">
+            <statement>
+                <p>
+                    A set of points in which the sides of a complete quadrangle meet a line <m>l</m> is called <em>a quadrangular set</em> of points.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Any three sides of a quadrangle either form a triangle or meet in a vertex; in the former case they are said to form a <em>triangle triple</em>, in the latter a <em>point triple</em> of lines.
+            In a quadrangular set of points on a line <m>l</m> any three points in which the lines of a triangle triple meet <m>l</m> is called a <em>triangle triple of points</em> in the set; three points in which the lines of a point triple meet <m>l</m> are called a <em>point triple of points</em>.
+            A quadrangular set of points will be denoted by
+            <md>
+                \mathsf{Q}(ABC,\, DEF),
+            </md>
+            where <m>ABC</m> is a point triple and <m>DEF</m> is a triangle triple, and where <m>A</m> and <m>D</m>, <m>B</m> and <m>E</m>, and <m>C</m> and <m>F</m> are respectively the intersections with the line of the set of the pairs of opposite sides of the quadrangle.
+        </p>
+
+        <p>
+            The notion of a quadrangular set is of great importance in much that follows.
+            It should be noted again in this connection that one or two<!-- Original: footnote * --><fn>All three may consist of coincident points in a space in which the diagonal points of a complete quadrangle are collinear.</fn> of the pairs <m>A</m>, <m>D</m> or <m>B</m>, <m>E</m> or <m>C</m>, <m>F</m> may consist of coincident points; this occurs when the line of the set passes through one or two of the diagonal points.<!-- Original: footnote † --><fn>It should be kept in mind that similar remarks and a similar definition may be made to the effect that the lines joining the vertices of a quadrilateral to a point <m>P</m> form a quadrangular set of lines, etc. (cf. § 30, Chap. IV<!-- XREF: ch4-sec-30 -->).</fn>
+        </p>
+
+        <p>
+            We have just seen (<xref ref="ch2-theorem-3"/>) that if we have a quadrangular set of points obtained from a given quadrangle, there exist other quadrangles that give rise to the same quadrangular set.
+            In the quadrangles mentioned in <xref ref="ch2-theorem-3"/> there corresponded to every triangle triple of one a triangle triple of the other.
+        </p>
+
+        <!-- Original: unnumbered Definition, pages 49-50 (PDF 63-64) -->
+        <definition xml:id="ch2-definition-similarly-placed">
+            <statement>
+                <p>
+                    When two quadrangles giving rise to the same quadrangular set are so related with reference to the set that to a triangle triple of one corresponds a triangle triple of the other, the
+                    <!-- page 50 (PDF 64) -->
+                    quadrangles are said to be <em>similarly placed</em> (<xref ref="ch2-figure-20" text="custom">fig. 20</xref>); if a point triple of one corresponds to a triangle triple of the other, they are said to be <em>oppositely placed</em> (<xref ref="ch2-figure-21" text="custom">fig. 21</xref>).
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            It will be shown later (Chap. IV<!-- XREF: ch4 -->) that quadrangles oppositely placed with respect to a quadrangular set are indeed possible.
+        </p>
+
+        <!-- Original: Fig. 20 -->
+        <figure xml:id="ch2-figure-20">
+            <caption/>
+            <image source="ch2-figure-20" width="90%">
+                <description>
+                    <p>
+                        Two quadrangles similarly placed with respect to a quadrangular set.
+                        A horizontal line carries the points A, B, C, D, E, F, from left to right, drawn as small circles.
+                        One complete quadrangle has its vertices above the line and the other below it, the figure being nearly symmetric about the line; the sides of each quadrangle meet the line in the six points A to F, and to a triangle triple of sides of one corresponds a triangle triple of the other.
+                        The printed label Fig. 20 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Fig. 21 -->
+        <figure xml:id="ch2-figure-21">
+            <caption/>
+            <image source="ch2-figure-21" width="90%">
+                <description>
+                    <p>
+                        Two quadrangles oppositely placed with respect to a quadrangular set.
+                        A horizontal line carries the points A, B, C, D, E, F, from left to right, drawn as small circles.
+                        One complete quadrangle has its vertices above the line and the other below it; the sides of each meet the line in the same six points, but here a point triple of sides of one corresponds to a triangle triple of the other, so that the lower quadrangle is not a reflection of the upper one.
+                        A few specks of the scan lie near the upper right vertex.
+                        The printed label Fig. 21 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            With the notation for quadrangular sets defined above, the last theorem leads to the following
+        </p>
+
+        <!-- Original: Corollary (of Theorem 3) -->
+        <corollary xml:id="ch2-corollary-3">
+            <statement>
+                <p>
+                    If all but one of the points of a quadrangular set <m>\mathsf{Q}(ABC,\, DEF)</m> are given, the remaining one is uniquely determined. (A, E)
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            For two quadrangles giving rise to the same quadrangular set <em>with the same notation</em> must be similarly placed, and must hence be in correspondence as described in the theorem.
+        </p>
+
+        <!-- page 51 (PDF 65) -->
+        <!-- Printed in small type. -->
+        <p>
+            The quadrangular set which is the section by a 1-space of a complete 4-point in a 2-space, the Desargues configuration which is the section by a 2-space of a complete 5-point in a 3-space, the configuration of two perspective tetrahedra which may be considered as the section by a 3-space of a complete 6-point in a 4-space are all special cases of the section by an <m>n</m>-space of a complete <m>(n + 3)</m>-point in an <m>(n + 1)</m>-space.
+            The theorems which we have developed for the three cases here considered are not wholly parallel.
+            The reader will find it an entertaining and far from trivial exercise to develop the analogy in full.
+        </p>
+
+        <exercises xml:id="ch2-exercises-19">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch2-exercise-19-1">
+                <statement>
+                    <p>
+                        A necessary and sufficient condition that three lines containing the vertices of a triangle shall be concurrent is that their intersections <m>P</m>, <m>Q</m>, <m>R</m> with a line <m>l</m> form, with intersections <m>E</m>, <m>F</m>, <m>G</m> of corresponding sides of the triangle with <m>l</m>, a quadrangular set <m>\mathsf{Q}(PQR,\, EFG)</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch2-exercise-19-2">
+                <statement>
+                    <p>
+                        If on a given transversal line two quadrangles determine the same quadrangular set and are similarly placed, their diagonal triangles are perspective from the center of perspectivity of the two quadrangles.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch2-exercise-19-3">
+                <statement>
+                    <p>
+                        The polars of a point <m>P</m> on a line <m>l</m> with regard to all triangles which meet <m>l</m> in three fixed points pass through a common point <m>P'</m> on <m>l</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch2-exercise-19-4">
+                <statement>
+                    <p>
+                        In a plane <m>\pi</m> let there be given a quadrilateral <m>a_1</m>, <m>a_2</m>, <m>a_3</m>, <m>a_4</m> and a point <m>O</m> not on any of these lines.
+                        Let <m>A_1</m>, <m>A_2</m>, <m>A_3</m>, <m>A_4</m> be any tetrahedron whose four faces pass through the lines <m>a_1</m>, <m>a_2</m>, <m>a_3</m>, <m>a_4</m> respectively.
+                        The polar planes of <m>O</m> with respect to all such tetrahedra pass through the same line of <m>\pi</m>.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 20 -->
+    <section xml:id="ch2-sec-20">
+        <title>Additional remarks concerning the Desargues configuration</title>
+
+        <p xml:id="ch2-p-pentagons">
+            The ten edges of a complete space five-point may be regarded (in six ways) as the edges of two simple space five-points.
+            Two such five-points are, for example, <m>P_1P_2P_3P_4P_5</m> and <m>P_1P_3P_5P_2P_4</m>.
+            Corresponding thereto, the Desargues configuration may be regarded in six ways as a pair of simple plane pentagons (five-points).
+            In our previous notation the two corresponding to the two simple space five-points just given are <m>P_{12}P_{23}P_{34}P_{45}P_{51}</m> and <m>P_{13}P_{35}P_{52}P_{24}P_{41}</m>.
+            Every vertex of each of these pentagons is on a side of the other.
+        </p>
+
+        <p>
+            Every point, <m>P_{12}</m> for instance, has associated with it a unique line of the configuration, viz. <m>l_{345}</m> in the example given, whose notation does not contain the suffixes occurring in the notation of the point.
+            The line may be called the polar of the point in the configuration, and the point the pole of the line.
+            It is then readily seen that the polar of any point is the axis of perspectivity of two triangles whose center of perspectivity is the point.
+            In case we regard the configuration as consisting of a complete quadrangle and complete
+            <!-- page 52 (PDF 66) -->
+            quadrilateral, it is found that a pole and polar are homologous vertex and side of the quadrilateral and quadrangle.
+            If we consider the configuration as consisting of two simple pentagons, a pole and polar are a vertex and its opposite side, e.g. <m>P_{12}</m> and <m>P_{34}P_{45}</m>.
+        </p>
+
+        <p>
+            The Desargues configuration is one of a class of configurations having similar properties.
+            These configurations have been studied by a number of writers.<!-- Original: footnote * --><fn>A. Cayley, <pubtitle>Collected Works</pubtitle>, Vol. I (1846), p. 317. G. Veronese, <pubtitle>Mathematische Annalen</pubtitle>, Vol. XIX (1882). Further references will be found in a paper by W. B. Carver, <pubtitle>Transactions of the American Mathematical Society</pubtitle>, Vol. VI (1905), p. 534.</fn>
+            Some of the theorems contained in these memoirs appear in the exercises below.
+        </p>
+
+        <exercises xml:id="ch2-exercises-20">
+            <title>Exercises</title>
+
+            <introduction>
+                <!-- Printed in small italic type. -->
+                <p>
+                    <em>In discussing these exercises the existence should be assumed of a sufficient number of points on each line so that the figures in question do not degenerate. In some cases it may also be assumed that the diagonal points of a complete quadrangle are not collinear. Without these assumptions our theorems are true, indeed, but trivial.</em>
+                </p>
+            </introduction>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch2-exercise-20-1">
+                <statement>
+                    <p>
+                        What is the peculiarity of the Desargues configuration obtained as the section of a complete space five-point by a plane which contains the point of intersection of an edge of the five-point with the face not containing this edge? also by a plane containing two or three such points?
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch2-exercise-20-2">
+                <statement>
+                    <p>
+                        Given a simple pentagon in a plane, construct another pentagon in the same plane, whose vertices lie on the sides of the first and whose sides contain the vertices of the first (cf. <xref ref="ch2-p-pentagons" text="custom">p. 51</xref>).
+                        Is the second uniquely determined when the first and one side of the second are given?
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch2-exercise-20-3">
+                <statement>
+                    <p>
+                        If two sets of three points <m>A</m>, <m>B</m>, <m>C</m> and <m>A'</m>, <m>B'</m>, <m>C'</m> on two coplanar lines <m>l</m> and <m>l'</m> respectively are so related that the lines <m>AA'</m>, <m>BB'</m>, <m>CC'</m> are concurrent, then the points of intersection of the pairs of lines <m>AB'</m> and <m>BA'</m>, <m>BC'</m> and <m>CB'</m>, <m>CA'</m> and <m>AC'</m> are collinear with the point <m>ll'</m>.
+                        The line thus determined is called the <em>polar</em> of the point <m>(AA',\, BB')</m> with respect to <m>l</m> and <m>l'</m>.
+                        Dualize.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch2-exercise-20-4">
+                <statement>
+                    <p>
+                        Using the theorem of <xref ref="ch2-exercise-20-3" text="custom">Ex. 3</xref>, give a construction for a line joining any given point in the plane of two lines <m>l</m>, <m>l'</m> to the point of intersection of <m>l</m>, <m>l'</m> without making use of the latter point.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 5 -->
+            <exercise xml:id="ch2-exercise-20-5">
+                <statement>
+                    <p>
+                        Using the definition in <xref ref="ch2-exercise-20-3" text="custom">Ex. 3</xref>, show that if the point <m>P'</m> is on the polar <m>p</m> of a point <m>P</m> with respect to two lines <m>l</m>, <m>l'</m>, then the point <m>P</m> is on the polar <m>p'</m> of <m>P'</m> with respect to <m>l</m>, <m>l'</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 6 -->
+            <exercise xml:id="ch2-exercise-20-6">
+                <statement>
+                    <p>
+                        If the vertices <m>A_1</m>, <m>A_2</m>, <m>A_3</m>, <m>A_4</m> of a simple plane quadrangle are respectively on the sides <m>a_1</m>, <m>a_2</m>, <m>a_3</m>, <m>a_4</m> of a simple plane quadrilateral, and if the intersection of the pair of opposite sides <m>A_1A_2</m>, <m>A_3A_4</m> is on the line joining the pair of opposite points <m>a_1a_4</m>, <m>a_2a_3</m>, the remaining pair of opposite sides of the quadrangle will meet on the line joining the remaining pair of opposite vertices of the quadrilateral.
+                        Dualize.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- page 53 (PDF 67) -->
+            <!-- Original: Exercise 7 -->
+            <exercise xml:id="ch2-exercise-20-7">
+                <statement>
+                    <p>
+                        If two complete plane <m>n</m>-points <m>A_1, A_2, \cdots, A_n</m> and <m>A_1', A_2', \cdots, A_n'</m> are so related that the side <m>A_1A_2</m> and the remaining <m>2(n - 2)</m> sides passing through <m>A_1</m> and <m>A_2</m> meet the corresponding sides of the other <m>n</m>-point in points of a line <m>l</m>, the remaining pairs of homologous sides of the two <m>n</m>-points meet on <m>l</m> and the two <m>n</m>-points are perspective from a point.
+                        Dualize.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 8 -->
+            <exercise xml:id="ch2-exercise-20-8">
+                <statement>
+                    <p>
+                        If five sides of a complete quadrangle <m>A_1A_2A_3A_4</m> pass through five vertices of a complete quadrilateral <m>a_1a_2a_3a_4</m> in such a way that <m>A_1A_2</m> is on <m>a_3a_4</m>, <m>A_2A_3</m> on <m>a_4a_1</m>, etc., then the sixth side of the quadrangle passes through the sixth vertex of the quadrilateral.
+                        Dualize.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 9 -->
+            <exercise xml:id="ch2-exercise-20-9">
+                <statement>
+                    <p>
+                        If on each of three concurrent lines <m>a</m>, <m>b</m>, <m>c</m> two points are given, <mdash/> <m>A_1</m>, <m>A_2</m> on <m>a</m>; <m>B_1</m>, <m>B_2</m> on <m>b</m>; <m>C_1</m>, <m>C_2</m> on <m>c</m>, <mdash/> there can be formed four pairs of triangles <m>A_iB_jC_k</m> (<m>i, j, k = 1, 2</m>) and the pairs of corresponding sides meet in six points which are the vertices of a complete quadrilateral (Veronese, <pubtitle>Atti dei Lincei</pubtitle>, 1876<ndash/>1877, p. 649).
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 10 -->
+            <exercise xml:id="ch2-exercise-20-10">
+                <statement>
+                    <p>
+                        With nine points situated in sets of three on three concurrent lines are formed 36 sets of three perspective triangles.
+                        For each set of three distinct triangles the axes of perspectivity meet in a point; and the 36 points thus obtained from the 36 sets of triangles lie in sets of four on 27 lines, giving a configuration <m>\begin{array}{|cc|} \hline 36 \amp 3 \\ 4 \amp 27 \\ \hline \end{array}</m> (Veronese, loc. cit.).
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 11 -->
+            <exercise xml:id="ch2-exercise-20-11">
+                <statement>
+                    <p>
+                        A plane section of a 6-point in space can be considered as 3 triangles perspective in pairs from 3 collinear points with corresponding sides meeting in 3 collinear points.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 12 -->
+            <exercise xml:id="ch2-exercise-20-12">
+                <statement>
+                    <p>
+                        A plane section of a 6-point in space can be considered as 2 perspective complete quadrangles with corresponding sides meeting in the vertices of a complete quadrilateral.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 13 -->
+            <exercise xml:id="ch2-exercise-20-13">
+                <statement>
+                    <p>
+                        A plane section of an <m>n</m>-point in space gives the configuration<!-- Original: footnote * --><fn>The symbol <m>{}_nC_r</m> is used to denote the number of combinations of <m>n</m> things taken <m>r</m> at a time.</fn> <m>\begin{array}{|cc|} \hline {}_nC_2 \amp n - 2 \\ 3 \amp {}_nC_3 \\ \hline \end{array}</m> which may be considered (in <m>{}_nC_{n-k}</m> ways) as a set of <m>(n - k)</m> <m>k</m>-points perspective in pairs from <m>{}_{n-k}C_2</m> points, which form a configuration <m>\begin{array}{|cc|} \hline {}_{n-k}C_2 \amp n - k - 2 \\ 3 \amp {}_{n-k}C_3 \\ \hline \end{array}</m> and the points of intersection of corresponding sides form a configuration <m>\begin{array}{|cc|} \hline {}_kC_2 \amp k - 2 \\ 3 \amp {}_kC_3 \\ \hline \end{array}</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 14 -->
+            <exercise xml:id="ch2-exercise-20-14">
+                <statement>
+                    <p>
+                        A plane section of a 7-point in space can be considered (in 120 ways) as composed of three simple heptagons (7-points) cyclically circumscribing each other.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 15 -->
+            <exercise xml:id="ch2-exercise-20-15">
+                <statement>
+                    <p>
+                        <!-- The page writes the factorial with the old angle sign, a bar to the left of the 9 and a rule beneath it; here 9!. -->
+                        A plane section of an 11-point in space can be considered (in <m>9!</m> ways) as composed of five 11-points cyclically circumscribing each other.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 16 -->
+            <exercise xml:id="ch2-exercise-20-16">
+                <statement>
+                    <p>
+                        <!-- The factorial is printed with the old angle sign around n - 2; here (n - 2)!. A reader's pencil note "see P. 343" in the margin is not transcribed. -->
+                        A plane section of an <m>n</m>-point in space for <m>n</m> prime can be considered (in <m>(n - 2)!</m> ways) as <m>\dfrac{n - 1}{2}</m> simple <m>n</m>-points cyclically circumscribing each other.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- page 54 (PDF 68) -->
+            <!-- Original: Exercise 17 -->
+            <exercise xml:id="ch2-exercise-20-17">
+                <statement>
+                    <p>
+                        A plane section of a 6-point in space gives (in six ways) a 5-point whose sides pass through the points of a configuration <m>\begin{array}{|cc|} \hline 10 \amp 3 \\ 3 \amp 10 \\ \hline \end{array}</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 18 -->
+            <exercise xml:id="ch2-exercise-20-18">
+                <statement>
+                    <p>
+                        A plane section of an <m>n</m>-point in space gives a complete <m>(n - 1)</m>-point whose sides pass through the points of a configuration <m>\begin{array}{|cc|} \hline {}_{n-1}C_2 \amp n - 3 \\ 3 \amp {}_{n-1}C_3 \\ \hline \end{array}</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: *19 (the asterisk marks a harder exercise) -->
+            <exercise xml:id="ch2-exercise-20-19">
+                <statement>
+                    <p>
+                        The <m>n</m>-space section of an <m>m</m>-point (<m>m \geqq n + 2</m>) in an <m>(n + 1)</m>-space can be considered in the <m>n</m>-space as <m>(m - k)</m> <m>k</m>-points (in <m>{}_mC_{m-k}</m> ways) perspective in pairs from the vertices of the <m>n</m>-space section of one <m>(m - k)</m>-point; the <m>r</m>-spaces of the <m>k</m>-point figures meet in <m>(r - 1)</m>-spaces (<m>r = 1, 2, \cdots, n - 1</m>) which form the <m>n</m>-space section of a <m>k</m>-point.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: *20 (the asterisk marks a harder exercise) -->
+            <exercise xml:id="ch2-exercise-20-20">
+                <statement>
+                    <p>
+                        The figure of two perspective <m>(n + 1)</m>-points in an <m>n</m>-space separates (in <m>n + 3</m> ways) into two dual figures, respectively an <m>(n + 2)</m>-point circumscribing the figure of <m>(n + 2)</m> <m>(n - 1)</m>-spaces.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: *21 (the asterisk marks a harder exercise) -->
+            <exercise xml:id="ch2-exercise-20-21">
+                <statement>
+                    <p>
+                        The section by a 3-space of an <m>n</m>-point in 4-space is a configuration
+                        <md>
+                            \begin{array}{|ccc|} \hline {}_nC_2 \amp n - 2 \amp {}_{n-2}C_2 \\ 3 \amp {}_nC_3 \amp n - 3 \\ 6 \amp 4 \amp {}_nC_4 \\ \hline \end{array}\;.
+                        </md>
+                        The plane section of this configuration is
+                        <md>
+                            \begin{array}{|cc|} \hline {}_nC_3 \amp n - 3 \\ 4 \amp {}_nC_4 \\ \hline \end{array}\;.
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 22 -->
+            <exercise xml:id="ch2-exercise-20-22">
+                <statement>
+                    <p>
+                        <!-- The mark between l_1 and l_2 looks like a period on the page; read as the comma of a list. -->
+                        Let there be three points on each of two concurrent lines <m>l_1</m>, <m>l_2</m>.
+                        The nine lines joining points of one set of three to points of the other determine six triangles whose vertices are not on <m>l_1</m> or <m>l_2</m>.
+                        The point of intersection of <m>l_1</m> and <m>l_2</m> has the same polar with regard to all six of these triangles.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 23 -->
+            <exercise xml:id="ch2-exercise-20-23">
+                <statement>
+                    <p>
+                        If two triangles are perspective, then are perspective also the two triangles whose vertices are points of intersection of each side of the given triangles with a line joining a fixed point of the axis of perspectivity to the opposite vertex.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: *24 (the asterisk marks a harder exercise) -->
+            <exercise xml:id="ch2-exercise-20-24">
+                <statement>
+                    <p>
+                        Show that the configuration of the two perspective tetrahedra of <xref ref="ch2-theorem-2"/> can be obtained as the section by a 3-space of a complete 6-point in a 4-space.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: *25 (the asterisk marks a harder exercise) -->
+            <exercise xml:id="ch2-exercise-20-25">
+                <statement>
+                    <p>
+                        If two 5-points in a 4-space are perspective from a point, the corresponding edges meet in the vertices, the corresponding plane faces meet in the lines, and the corresponding 3-space faces in the planes of a complete 5-plane in a 3-space.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: *26 (the asterisk marks a harder exercise) -->
+            <exercise xml:id="ch2-exercise-20-26">
+                <statement>
+                    <p>
+                        If two <m>(n + 1)</m>-points in an <m>n</m>-space are perspective from a point, their corresponding <m>r</m>-spaces meet in <m>(r - 1)</m>-spaces which lie in the same <m>(n - 1)</m>-space (<m>r = 1, 2 \cdots, n - 1</m>) and form a complete configuration of <m>(n + 1)</m> <m>(n - 2)</m>-spaces in <m>(n - 1)</m>-space.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
 </chapter>

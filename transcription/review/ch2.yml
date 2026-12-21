@@ -1,0 +1,77 @@
+entry: ch2
+decisions:
+  - pdf_page: 48
+    pdf_pages: [48, 49, 58]
+    where: "§ 13 and § 18, the three pairs of dual Definitions set in two columns"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt cannot express this: a sidebyside holds p, figures and similar panels, not definition blocks. The conventions' sidebyside rule covers short two-column statements, not pairs of block definitions. Each pair already has a comment saying it is printed in two columns."
+  - pdf_page: 49
+    where: "§ 13, correspondence definition, 'cf. footnote, p. 5'"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "The Introduction is transcribed, but its correspondence footnote (introduction.ptx, § 2, page 5) has no xml:id, and this job cannot edit introduction.ptx. A person must add an id to that fn, for example introduction-fn-correspondence. Then the printed words become <xref ref=... text=\"custom\">footnote, p. 5</xref>. The XREF comment stays until then."
+  - pdf_page: 50
+    pdf_pages: [50, 51]
+    where: "§ 13 and § 14, the unnumbered EXERCISE heads"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Each exercise stands in the middle of its section, and text follows it. It therefore cannot be an exercises division, so it is an inline exercise titled with the printed head. The comments already record this."
+  - pdf_page: 52
+    where: "§ 15, labelled configuration matrix"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "A box round only the nine entries would need \\cline, which MathJax does not support. The existing comment already records that the printed box encloses only the entries."
+  - pdf_page: 53
+    where: "§ 16, symbol of the complete space five-point"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Partial dashed rules cannot be expressed in an array that both MathJax and LaTeX render. The existing comment records the dashed rules and where they lie."
+  - pdf_page: 54
+    where: "Fig. 14, description of C3"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The page draws C3 inside the plane outline, just below the far edge and about level with A and B. The description said 'at the far edge'."
+  - pdf_page: 55
+    where: "§ 16, Theorem 1, Desargues footnote"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The scan puts the asterisk on the title, but PreTeXt allows no footnote in a title. The standing rule hangs it on the first word of the statement and records the move, and the comment already does so."
+  - pdf_page: 58
+    where: "§ 18, footnote mark after 'quadrilateral.'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "This is a doubled footnote mark for one shared footnote, which the standing rules settle. The note hangs once on the quadrangle mark, and a comment records the second mark."
+  - pdf_page: 58
+    where: "§ 18, 'the triple system (1), p. 3'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "The Introduction is transcribed and introduction-table-1 exists, so the placeholder comment became <xref ref=\"introduction-table-1\" text=\"custom\">(1), p. 3</xref>, which keeps the printed words."
+  - pdf_page: 62
+    where: "Fig. 19, description of the upper quadrangle"
+    reviewers: [codex]
+    severity: meaning
+    verdict: fixed
+    note: "Tracing the sides on the scan, the top vertex and the left vertex both lie on the line through P24, and the top and right vertices on the line through P12. The top vertex is therefore P2′, with P4′ below it on the left. The description had P4′ at the top."
+  - pdf_page: 67
+    where: "§ 20, Exercises 15 and 16, factorial"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: rejected
+    note: "The page uses the old angle-sign factorial. The standing rule sets old signs that have a modern equivalent in the modern form and records the difference, and comments in both exercises already do so. The parentheses in (n - 2)! are what the modern form needs for the same meaning."
+  - pdf_page: 68
+    where: "§ 20, starred Exercises *19, *20, *21, *24, *25, *26"
+    reviewers: [codex]
+    severity: minor
+    verdict: question
+    note: "PreTeXt generates exercise numbers, so the asterisk cannot be printed on the label. At present it appears only in the Original comments. A person must make a book-wide decision on whether starred exercises should show a visible mark, such as a title '*' or a short note. Starred exercises recur in later chapters, so this needs a rule in conventions.md."
+summary: "I settled 12 decisions: 3 fixed, 7 rejected, 2 questions. Fixed: the vertex order in the Fig. 19 description (P2′, not P4′, at the top), the position of C3 in the Fig. 14 description, and the now-resolvable reference to Table (1) of the Introduction. Rejected: layout, factorial and footnote-placement points that the conventions settle or PreTeXt cannot express. Open: an xref to the Introduction footnote, which has no id, and a book-wide rule for starred exercises."
