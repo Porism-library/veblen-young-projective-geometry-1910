@@ -1,0 +1,15 @@
+entry: preface
+decisions:
+  - pdf_page: 8
+    where: "paragraph 'The deferring of linear order and continuity', 'Chapter VIII'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "ch8 is now transcribed (xml:id ch8), so the XREF placeholder became <xref ref=\"ch8\" text=\"custom\">Chapter VIII</xref>; the printed words are unchanged"
+  - pdf_page: 8
+    where: "paragraph 'The introduction of analytic methods', 'Chapter VI'"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "ch6 is now transcribed (xml:id ch6), so the XREF placeholder became <xref ref=\"ch6\" text=\"custom\">Chapter VI</xref>; the printed words are unchanged"
+summary: "Both findings were real: the chapter references on p. iv pointed at chapters that are now transcribed, so they are now xrefs. The wording already matched the scan; the p. 343 reference keeps its XREF comment because notes-and-corrections is still a placeholder."
