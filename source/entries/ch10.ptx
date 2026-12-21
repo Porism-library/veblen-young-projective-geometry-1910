@@ -2,7 +2,2199 @@
 <!-- Original: X. Projective transformations of two-dimensional forms -->
 <chapter xml:id="ch10" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Projective transformations of two-dimensional forms</title>
-    <p>
-        Not yet transcribed (printed pages 262-297).
-    </p>
+    <!-- page 262 (PDF 276) -->
+    <!-- The heading CHAPTER X carries the footnote mark *; PreTeXt allows no footnote in a title, so the footnote hangs on the first words of § 93. -->
+
+    <!-- Original: § 93 -->
+    <section xml:id="ch10-sec-93">
+        <title>Correlations between two-dimensional forms</title>
+
+        <!-- Original: unnumbered Definition, page 262 (PDF 276) -->
+        <definition xml:id="ch10-definition-correlation">
+            <statement>
+                <p>
+                    A<!-- Original: footnote * on the chapter heading --><fn>All developments of this chapter are on the basis of Assumptions A, E, P, and <m>\mathrm{H}_0</m>. Cf. the exercise at the end of the last chapter.<!-- XREF: ch9, the exercise at the end of the chapter --></fn> projective correspondence between the elements of a plane of points and the elements of a plane of lines (whether they be on the same or on different bases) is called a <em>correlation</em>.
+                    Likewise, a projective correspondence between the elements of a bundle of planes and the elements of a bundle of lines is called a <em>correlation</em>.<!-- Original: footnote † --><fn>The terms <em>reciprocity</em> and <em>duality</em> are sometimes used in place of <em>correlation</em>.</fn>
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Under the principle of duality we may confine ourselves to a consideration of correlations between planes.
+            In such a correlation, then, to every point of the plane of points corresponds a unique line of the plane of lines; and to every pencil of points in the plane of points corresponds a unique projective pencil of lines in the plane of lines.
+            In particular, if the plane of points and the plane of lines are on the same base, we have a correlation in a planar field, whereby to every point <m>P</m> of the plane corresponds a unique line <m>p</m> of the same plane, and in which, if <m>P_1</m>, <m>P_2</m>, <m>P_3</m>, <m>P_4</m> are collinear points, the corresponding lines <m>p_1</m>, <m>p_2</m>, <m>p_3</m>, <m>p_4</m> are concurrent and such that
+            <md>
+                \crossratio(P_1P_2,\, P_3P_4) = \crossratio(p_1p_2,\, p_3p_4).
+            </md>
+        </p>
+
+        <p>
+            That a correlation <m>\Gamma</m> transforms the points <m>[P]</m> of a plane into the lines <m>[p]</m> of the plane, we indicate as usual by the functional notation
+            <md>
+                \Gamma(P) = p.
+            </md>
+        </p>
+
+        <p>
+            The points on a line <m>l</m> are transformed by <m>\Gamma</m> into the lines on a point <m>L</m>.
+            This determines a transformation of the lines <m>[l]</m> into the points <m>[L]</m>, which we may denote by <m>\Gamma'</m>, thus:
+            <md>
+                \Gamma'(l) = L.
+            </md>
+            That <m>\Gamma'</m> is also a correlation is evident (the formal proof may be supplied by the reader).
+            The transformation <m>\Gamma'</m> is called the correlation <em>induced</em> by <m>\Gamma</m>.
+            If a correlation <m>\Gamma</m> transforms the lines <m>[l]</m> of a
+            <!-- page 263 (PDF 277) -->
+            plane into the points <m>[L]</m> of the plane, the correlation which transforms the points <m>[ll']</m> into the lines <m>[LL']</m> is the correlation induced by <m>\Gamma</m>.
+            If <m>\Gamma'</m> is induced by <m>\Gamma</m>, it is clear that <m>\Gamma</m> is induced by <m>\Gamma'</m>.
+            For if we have
+            <md>
+                \Gamma(P_1P_2P_3 \cdots) = p_1p_2p_3 \cdots,
+            </md>
+            we have also
+            <md>
+                \Gamma'((P_1P_2)\,(P_2P_3) \cdots) = (p_1p_2)\,(p_2p_3) \cdots,
+            </md>
+            and hence the induced correlation of <m>\Gamma'</m> transforms <m>P_2</m> into <m>p_2</m>, etc.
+        </p>
+
+        <p>
+            That correlations in a plane exist follows from the existence of the polar system of a conic.
+            The latter is in fact a projective transformation in which to every point in the plane of the conic corresponds a unique line of the plane, to every line corresponds a unique point, and to every pencil of points (lines) corresponds a projective pencil of lines (points) (Theorem 18, Cor., Chap. V<!-- XREF: ch5, Theorem 18, Corollary -->).
+            This example is, however, of a special type having the peculiarity that, if a point <m>P</m> corresponds to a line <m>p</m>, then in the induced correlation the line <m>p</m> will correspond to the point <m>P</m>; i.e. in a polar system the points and lines correspond doubly.
+            This is by no means the case in every correlation.
+        </p>
+
+        <!-- Original: unnumbered Definition, page 263 (PDF 277) -->
+        <definition xml:id="ch10-definition-polarity">
+            <statement>
+                <p>
+                    A correlation in a plane in which the points and lines correspond doubly is called a <em>polarity</em>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            It has been found convenient in the case of a polarity defined by a conic to study a transformation of points into lines and the induced transformation of lines into points simultaneously.
+            Analogously, in studying collineations we have regarded a transformation <m>\mathrm{T}</m> of points <m>P_1</m>, <m>P_2</m>, <m>P_3</m>, <m>P_4</m> into points <m>P_1'</m>, <m>P_2'</m>, <m>P_3'</m>, <m>P_4'</m>, and the transformation <m>\mathrm{T}'</m> of the lines <m>P_1P_2</m>, <m>P_2P_3</m>, <m>P_3P_4</m>, <m>P_4P_1</m> into the lines <m>P_1'P_2'</m>, <m>P_2'P_3'</m>, <m>P_3'P_4'</m>, <m>P_4'P_1'</m> as the same collineation.
+            In like manner, when considering a transformation of the points and lines of a plane into its lines and points respectively, a correlation <m>\Gamma</m> operating on the points and its induced correlation <m>\Gamma'</m> operating on the lines constitute one transformation of the points and lines of the plane.
+            For this sort of transformation we shall also use the term <em>correlation</em>.
+            In the first instance a correlation in a plane is a correspondence between a plane of points (lines) and a plane of lines (points).
+            In the extended sense it is a transformation of a planar field either into itself or into another planar field, in which an element of one kind (point or line) corresponds to an element of the other kind.
+        </p>
+
+        <!-- page 264 (PDF 278) -->
+        <p>
+            The following theorem is an immediate consequence of the definition and the fact that the resultant of any two projective correspondences is a projective correspondence.
+        </p>
+
+        <!-- Original: Theorem 1 -->
+        <theorem xml:id="ch10-theorem-1">
+            <statement>
+                <p>
+                    The resultant of two correlations is a projective collineation, and the resultant of a correlation and a projective collineation is a correlation.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            We now proceed to derive the <em>fundamental theorem</em> for correlations between two-dimensional forms.
+        </p>
+
+        <!-- Original: Theorem 2 -->
+        <theorem xml:id="ch10-theorem-2">
+            <statement>
+                <p>
+                    A correlation between two two-dimensional primitive forms is uniquely defined when four pairs of homologous elements are given, provided that no three elements of either form are on the same one-dimensional primitive form.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let the two forms be a plane of points <m>\alpha</m> and a plane of lines <m>\alpha'</m>.
+                    Let <m>C^2</m> be any conic in <m>\alpha'</m>, and let the four pairs of homologous elements be <m>A, B, C, D</m> in <m>\alpha</m> and <m>a', b', c', d'</m> in <m>\alpha'</m>.
+                    Let <m>A'</m>, <m>B'</m>, <m>C'</m>, <m>D'</m> be the poles of <m>a'</m>, <m>b'</m>, <m>c'</m>, <m>d'</m> respectively with respect to <m>C^2</m>.
+                    If the four points <m>A, B, C, D</m> are the vertices of a quadrangle and the four points <m>A'</m>, <m>B'</m>, <m>C'</m>, <m>D'</m> are likewise the vertices of a quadrangle (and this implies that no three of the lines <m>a'</m>, <m>b'</m>, <m>c'</m>, <m>d'</m> are concurrent), there exists one and only one collineation transforming <m>A</m> into <m>A'</m>, <m>B</m> into <m>B'</m>, <m>C</m> into <m>C'</m>, and <m>D</m> into <m>D'</m> (Theorem 18, Chap. IV<!-- XREF: ch4, Theorem 18 -->).
+                    Let this collineation be denoted by <m>\mathrm{T}</m>, and let the polarity defined by the conic <m>C^2</m> be denoted by <m>\mathrm{P}</m>.
+                    Then the projective transformation <m>\Gamma</m> which is the resultant of these two transforms <m>A</m> into <m>a'</m>, <m>B</m> into <m>b'</m>, etc.
+                    Moreover, there cannot be more than one correspondence effecting this transformation.
+                    For, suppose there were two, <m>\Gamma</m> and <m>\Gamma_1</m>.
+                    Then the projective correspondence <m>\Gamma_1^{-1} \cdot \Gamma</m> would leave each of the four points <m>A, B, C, D</m> fixed; i.e. would be the identity (Theorem 18, Chap. IV<!-- XREF: ch4, Theorem 18 -->).
+                    But this would imply <m>\Gamma_1 = \Gamma</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Theorem 3 -->
+        <theorem xml:id="ch10-theorem-3">
+            <statement>
+                <p>
+                    A correlation which interchanges the vertices of a triangle with the opposite sides is a polarity.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let the vertices of the given triangle be <m>A</m>, <m>B</m>, <m>C</m>, and let the opposite sides be respectively <m>a, b, c</m>.
+                    Let <m>P</m> be any point of the plane <m>ABC</m> which is not on a side of the triangle.
+                    The line <m>p</m> into which <m>P</m> is transformed by the given correlation <m>\Gamma</m> does not, then, pass through a vertex of the triangle <m>ABC</m>.
+                    The correlation <m>\Gamma</m> is determined by the equation <m>\Gamma(ABCP) = abcp</m>, and, by hypothesis, is such
+                    <!-- page 265 (PDF 279) -->
+                    that <m>\Gamma(abc) = ABC</m>.
+                    The points <m>[Q]</m> of <m>c</m> are transformed into the lines <m>[q]</m> on <m>C</m>, and these meet <m>c</m> in a pencil <m>[Q']</m> projective with <m>[Q]</m> (<xref ref="ch10-figure-99"/>).
+                    Since <m>A</m> corresponds to <m>B</m> and <m>B</m> to <m>A</m> in the projectivity <m>[Q] \barwedge [Q']</m>, this projectivity is an involution <m>\mathrm{I}</m>.
+                    The point <m>Q_0</m> in which <m>CP</m> meets <m>c</m> is transformed by <m>\Gamma</m> into a line on the point <m>cp</m>; and since <m>Q_0</m> and <m>cp</m> are paired in <m>\mathrm{I}</m>, it follows that <m>cp</m> is transformed into the line <m>CQ_0 = CP</m>.
+                    In like manner, <m>bp</m> is transformed into <m>BP</m>.
+                    Hence <m>p = (cp, bp)</m> is transformed into <m>P = (CP, BP)</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Fig. 99 -->
+        <figure xml:id="ch10-figure-99">
+            <caption/>
+            <image source="ch10-figure-99" width="95%">
+                <description>
+                    <p>
+                        A triangle with vertices A, B, C and the opposite sides a, b, c; the side c through A and B is labelled c = [Q], and the vertex C is labelled C = [q].
+                        A point P lies above the side c; the line through P and B is drawn, and the line through P and C crosses c at the point Q sub 0.
+                        A horizontal line labelled p crosses c at the point marked (c p), to the left of A, and crosses the side b, through A and C, at the point marked (b p).
+                        The printed label Fig. 99 is inside the picture, below the drawing.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Theorem 4 -->
+        <theorem xml:id="ch10-theorem-4">
+            <statement>
+                <p>
+                    Any projective collineation, <m>\Pi</m>, in a plane, <m>\alpha</m>, is the product of two polarities.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Let <m>Aa</m> be a lineal element of <m>\alpha</m>, and let
+                    <md>
+                        \Pi(Aa) = A'a',\quad \Pi(A'a') = A''a''.
+                    </md>
+                    Unless <m>\Pi</m> is perspective, <m>Aa</m> may be so chosen that <m>A</m>, <m>A'</m>, <m>A''</m> are not collinear, <m>aa'a''</m> are not concurrent, and no line of one of the three lineal elements passes through the point of another.
+                    In this case there exists a polarity <m>\mathrm{P}</m> such that <m>\mathrm{P}(AA'A'') = a''a'a</m>, namely the polarity defined by the conic with regard to which <m>AA''(aa'')</m> is a self-polar triangle and to which <m>a'</m> is tangent at <m>A'</m>.
+                    If <m>\Pi</m> is perspective, the existence of <m>\mathrm{P}</m> follows directly on choosing <m>Aa</m>, so that neither <m>A</m> nor <m>a</m> is fixed.
+                    We then have
+                    <md>
+                        \mathrm{P}\Pi(AA'aa') = a'aA'A,
+                    </md>
+                    and hence the triangle <m>AA'(aa')</m> is self-reciprocal.
+                    Hence (<xref ref="ch10-theorem-3"/>) <m>\mathrm{P}\Pi = \mathrm{P}_1</m> is a polarity, and therefore <m>\Pi = \mathrm{P}\mathrm{P}_1</m>.
+                </p>
+            </proof>
+        </theorem>
+    </section>
+
+    <!-- page 266 (PDF 280) -->
+    <!-- Original: § 94 -->
+    <section xml:id="ch10-sec-94">
+        <title>Analytic representation of a correlation between two planes. Bilinear forms</title>
+
+        <p>
+            Let a system of simultaneous point-and-line coördinates be established in a planar field.
+            We then have
+        </p>
+
+        <!-- Original: Theorem 5 -->
+        <theorem xml:id="ch10-theorem-5">
+            <statement>
+                <p>
+                    Any correlation in a plane is given as a transformation of points into lines by equations of the form
+                    <!-- Original: (1), printed at the left of the middle line -->
+                    <md>
+                        <mrow>\rho u_1' \amp = a_{11}x_1 + a_{12}x_2 + a_{13}x_3,</mrow>
+                        <mrow xml:id="ch10-eq-94-1">\rho u_2' \amp = a_{21}x_1 + a_{22}x_2 + a_{23}x_3, \tag{1}</mrow>
+                        <mrow>\rho u_3' \amp = a_{31}x_1 + a_{32}x_2 + a_{33}x_3,</mrow>
+                    </md>
+                    where the determinant <m>A</m> of the coefficients <m>a_{ij}</m> is different from zero.
+                    Conversely, every transformation of this form in which the determinant <m>A</m> is different from zero represents a correlation.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            The proof of this theorem is completely analogous to the proof of Theorem 8, Chapter VII<!-- XREF: ch7, Theorem 8 -->, and need not be repeated here.
+        </p>
+
+        <p>
+            As a corollary we have
+        </p>
+
+        <!-- Original: Corollary 1 (of Theorem 5) -->
+        <corollary xml:id="ch10-corollary-5-1">
+            <statement>
+                <p>
+                    The transformation <m>\rho u_1' = x_1</m>, <m>\rho u_2' = x_2</m>, <m>\rho u_3' = x_3</m> in a plane represents a polarity in which to every side of the triangle of reference corresponds the opposite vertex.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            Also, if <m>(u_1', u_2', u_3')</m> be interpreted as line coördinates in a plane different from that containing the points <m>(x_1, x_2, x_3)</m> (and if the number systems are so related that the correspondence <m>X' = X</m> between the two planes is projective), we have at once
+        </p>
+
+        <!-- Original: Corollary 2 (of Theorem 5) -->
+        <corollary xml:id="ch10-corollary-5-2">
+            <statement>
+                <p>
+                    The equations of <xref ref="ch10-theorem-5"/> also represent a correlation between the plane of <m>(x_1, x_2, x_3)</m> and the plane of <m>(u_1', u_2', u_3')</m>.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            Returning now to the consideration of a correlation in a plane (planar field), we have seen that the equations <xref ref="ch10-eq-94-1" text="custom">(1)</xref> give the coördinates <m>(u_1', u_2', u_3')</m> of the line <m>u' = \Gamma(X)</m>, which corresponds to the point <m>X = (x_1, x_2, x_3)</m>.
+            By solving these equations for <m>x_i</m>,
+            <!-- Original: (2), printed at the left of the middle line -->
+            <md>
+                <mrow>\sigma x_1 \amp = A_{11}u_1' + A_{21}u_2' + A_{31}u_3',</mrow>
+                <mrow xml:id="ch10-eq-94-2">\sigma x_2 \amp = A_{12}u_1' + A_{22}u_2' + A_{32}u_3', \tag{2}</mrow>
+                <mrow>\sigma x_3 \amp = A_{13}u_1' + A_{23}u_2' + A_{33}u_3',</mrow>
+            </md>
+            we obtain the coördinates of <m>X = \Gamma^{-1}(u')</m> in terms of the coördinates <m>u_i'</m> of the line to which <m>X</m> is homologous in the inverse correlation <m>\Gamma^{-1}</m>.
+            If, however, we seek the coördinates of the point <m>X' = \Gamma(u)</m> which corresponds to any line <m>u</m> in the correlation <m>\Gamma</m>, we may proceed as follows:
+        </p>
+
+        <!-- page 267 (PDF 281) -->
+        <p>
+            Let the equation of the point <m>X' = (x_1', x_2', x_3')</m> in line coördinates be
+            <md>
+                u_1'x_1' + u_2'x_2' + u_3'x_3' = 0.
+            </md>
+            Substituting in this equation from <xref ref="ch10-eq-94-1" text="custom">(1)</xref> and arranging the terms as a linear expression in <m>x_1</m>, <m>x_2</m>, <m>x_3</m>,
+            <md>
+                u_1x_1 + u_2x_2 + u_3x_3 = 0,
+            </md>
+            we readily find
+            <!-- Original: (3), printed at the left of the middle line -->
+            <md>
+                <mrow>\tau u_1 \amp = a_{11}x_1' + a_{21}x_2' + a_{31}x_3',</mrow>
+                <mrow xml:id="ch10-eq-94-3">\tau u_2 \amp = a_{12}x_1' + a_{22}x_2' + a_{32}x_3', \tag{3}</mrow>
+                <mrow>\tau u_3 \amp = a_{13}x_1' + a_{23}x_2' + a_{33}x_3'.</mrow>
+            </md>
+            The coördinates of <m>X'</m> in terms of the coördinates of <m>u</m> are then given by
+            <!-- Original: (4), printed at the left of the middle line -->
+            <md>
+                <mrow>\upsilon x_1' \amp = A_{11}u_1 + A_{12}u_2 + A_{13}u_3,</mrow>
+                <mrow xml:id="ch10-eq-94-4">\upsilon x_2' \amp = A_{21}u_1 + A_{22}u_2 + A_{23}u_3, \tag{4}</mrow>
+                <mrow>\upsilon x_3' \amp = A_{31}u_1 + A_{32}u_2 + A_{33}u_3.</mrow>
+            </md>
+            This is the analytic expression of the correlation as a transformation of lines into points; i.e. of the induced correlation of <m>\Gamma</m>.
+            These equations clearly apply also in the case of a correlation between two different planes.
+        </p>
+
+        <!-- Printed in small type. -->
+        <p>
+            It is perhaps well to emphasize the fact that Equations <xref ref="ch10-eq-94-1" text="custom">(1)</xref> express <m>\Gamma</m> as a transformation of points into lines, while Equations <xref ref="ch10-eq-94-4" text="custom">(4)</xref> represent the induced correlation of lines into points.
+            Since we consider a correlation as a transformation of points into lines and lines into points, <m>\Gamma</m> is completely represented by <xref ref="ch10-eq-94-1" text="custom">(1)</xref> and <xref ref="ch10-eq-94-4" text="custom">(4)</xref> taken together.
+            Equations <xref ref="ch10-eq-94-2" text="custom">(2)</xref> and <xref ref="ch10-eq-94-3" text="custom">(3)</xref> taken together represent the inverse of <m>\Gamma</m>.
+        </p>
+
+        <p>
+            Another way of representing <m>\Gamma</m> analytically is obtained by observing that the point <m>(x_1, x_2, x_3)</m> is transformed by <m>\Gamma</m> into the line whose equation in current coördinates <m>(x_1', x_2', x_3')</m> is
+            <md>
+                u_1'x_1' + u_2'x_2' + u_3'x_3' = 0,
+            </md>
+            or,
+            <!-- Original: (5), printed at the left of the first line -->
+            <md>
+                <mrow xml:id="ch10-eq-94-5">(a_{11}x_1 + a_{12}x_2 + a_{13}x_3)\, x_1' + (a_{21}x_1 + a_{22}x_2 + a_{23}x_3)\, x_2' \amp \tag{5}</mrow>
+                <mrow>{} + (a_{31}x_1 + a_{32}x_2 + a_{33}x_3)\, x_3' = 0. \amp</mrow>
+            </md>
+            The left-hand member of <xref ref="ch10-eq-94-5" text="custom">(5)</xref> is a general <em>ternary bilinear form</em>.
+            We have then
+        </p>
+
+        <!-- Original: Corollary 3 (of Theorem 5) -->
+        <corollary xml:id="ch10-corollary-5-3">
+            <statement>
+                <p>
+                    Any ternary bilinear form in which the determinant <m>A</m> is different from zero represents a correlation in a plane.
+                </p>
+            </statement>
+        </corollary>
+    </section>
+
+    <!-- page 268 (PDF 282) -->
+    <!-- Original: § 95 -->
+    <section xml:id="ch10-sec-95">
+        <title>General projective group. Representation by matrices</title>
+
+        <p>
+            The <em>general projective group</em> of transformations in a plane (which, under duality, we take as representative of the two-dimensional primitive forms) consists of all projective collineations (including the identity) and all correlations in the plane.
+            Since the product of two collineations is a collineation, the set of all projective collineations forms a subgroup of the general group.
+            Since, however, the product of two correlations is a collineation, there exists no subgroup consisting entirely of correlations.<!-- Original: footnote * --><fn>A polarity and the identity form a group; but this forms no exception to the statement just made, since the identity must be regarded as a collineation.</fn>
+        </p>
+
+        <p>
+            According to the point of view developed in the last chapter, the projective geometry of a plane is concerned with theorems which state properties invariant under the general projective group in the plane.
+            In particular, <em>the principle of duality may be regarded as a consequence of the presence of correlations in this group.</em>
+        </p>
+
+        <p>
+            Analytically, collineations and correlations may be regarded as aspects of the theory of matrices.
+            The collineation
+            <md>
+                x_i' = \sum_{j=1}^{3} a_{ij}x_j \qquad (i = 1, 2, 3)
+            </md>
+            may be conveniently represented by the matrix <m>\mathbf{A}</m> of the coefficients <m>a_{ij}</m>:
+            <md>
+                \mathbf{A} = (a_{ij}) = \begin{pmatrix} a_{11} \amp a_{12} \amp a_{13} \\ a_{21} \amp a_{22} \amp a_{23} \\ a_{31} \amp a_{32} \amp a_{33} \end{pmatrix}.
+            </md>
+            The product of two collineations <m>\mathbf{A} = (a_{ij})</m> and <m>\mathbf{B} = (b_{ij})</m> is then given by the product of their matrices:
+            <md>
+                <mrow>\mathbf{BA} = (b_{ij})\,(a_{ij}) \amp = \begin{pmatrix} b_{11} \amp b_{12} \amp b_{13} \\ b_{21} \amp b_{22} \amp b_{23} \\ b_{31} \amp b_{32} \amp b_{33} \end{pmatrix} \begin{pmatrix} a_{11} \amp a_{12} \amp a_{13} \\ a_{21} \amp a_{22} \amp a_{23} \\ a_{31} \amp a_{32} \amp a_{33} \end{pmatrix}</mrow>
+                <mrow>\amp = \begin{pmatrix} b_{11}a_{11} + b_{12}a_{21} + b_{13}a_{31} \amp b_{11}a_{12} + b_{12}a_{22} + b_{13}a_{32} \amp b_{11}a_{13} + b_{12}a_{23} + b_{13}a_{33} \\ b_{21}a_{11} + b_{22}a_{21} + b_{23}a_{31} \amp b_{21}a_{12} + b_{22}a_{22} + b_{23}a_{32} \amp b_{21}a_{13} + b_{22}a_{23} + b_{23}a_{33} \\ b_{31}a_{11} + b_{32}a_{21} + b_{33}a_{31} \amp b_{31}a_{12} + b_{32}a_{22} + b_{33}a_{32} \amp b_{31}a_{13} + b_{32}a_{23} + b_{33}a_{33} \end{pmatrix},</mrow>
+            </md>
+            the element of the <m>i</m>th row and the <m>j</m>th column of the matrix <m>\mathbf{BA}</m> being obtained by multiplying each element of the <m>i</m>th row of <m>\mathbf{B}</m> by the corresponding element of the <m>j</m>th column of <m>\mathbf{A}</m> and adding the products thus obtained.
+            It is clear that <em>two collineations are not in general commutative.</em>
+        </p>
+
+        <!-- page 269 (PDF 283) -->
+        <p>
+            Of the two matrices
+            <md>
+                \begin{pmatrix} a_{11} \amp a_{12} \amp a_{13} \\ a_{21} \amp a_{22} \amp a_{23} \\ a_{31} \amp a_{32} \amp a_{33} \end{pmatrix} \quad\text{and}\quad \begin{pmatrix} a_{11} \amp a_{21} \amp a_{31} \\ a_{12} \amp a_{22} \amp a_{32} \\ a_{13} \amp a_{23} \amp a_{33} \end{pmatrix},
+            </md>
+            either of which is obtained from the other by interchanging rows and columns, one is called the <em>conjugate</em> or <em>transposed</em> matrix of the other.
+            The matrix
+            <md>
+                \begin{pmatrix} A_{11} \amp A_{21} \amp A_{31} \\ A_{12} \amp A_{22} \amp A_{32} \\ A_{13} \amp A_{23} \amp A_{33} \end{pmatrix}
+            </md>
+            is called the adjoint matrix of the matrix <m>\mathbf{A}</m>.
+            The <em>adjoint</em> matrix is clearly obtained by replacing each element of the transposed matrix by its cofactor.
+            Equations (2) of § 67<!-- XREF: ch7-sec-67, Equations (2) --> show that <em>the adjoint of a given matrix represents the inverse of the collineation represented by the given matrix.</em>
+            Indeed, by direct multiplication,
+            <md>
+                \begin{pmatrix} a_{11} \amp a_{12} \amp a_{13} \\ a_{21} \amp a_{22} \amp a_{23} \\ a_{31} \amp a_{32} \amp a_{33} \end{pmatrix} \begin{pmatrix} A_{11} \amp A_{21} \amp A_{31} \\ A_{12} \amp A_{22} \amp A_{32} \\ A_{13} \amp A_{23} \amp A_{33} \end{pmatrix} = \begin{pmatrix} A \amp 0 \amp 0 \\ 0 \amp A \amp 0 \\ 0 \amp 0 \amp A \end{pmatrix};
+            </md>
+            and the matrix just obtained clearly represents the identical collineation.
+            Since, when a matrix is thought of as representing a collineation, we may evidently remove any common factor from all the elements of the matrix, the latter matrix is equivalent to the so-called identical matrix,<!-- Original: footnote * --><fn>In the general theory of matrices these two matrices are not, however, regarded as the same. It is only the interpretation of them as collineations which renders them equivalent.</fn>
+            <md>
+                \begin{pmatrix} 1 \amp 0 \amp 0 \\ 0 \amp 1 \amp 0 \\ 0 \amp 0 \amp 1 \end{pmatrix}.
+            </md>
+        </p>
+
+        <p>
+            Furthermore, Equations (3), § 67<!-- XREF: ch7-sec-67, Equations (3) -->, show that <em>if a given matrix represents a collineation in point coördinates, the conjugate of the adjoint matrix represents the same collineation in line coördinates.</em>
+            Also from the representation of the product of two matrices just derived, follows the important result:
+        </p>
+
+        <!-- Original: unnumbered italic theorem, page 269 (PDF 283) -->
+        <theorem xml:id="ch10-theorem-determinant-product">
+            <statement>
+                <p>
+                    The determinant of the product of two matrices (collineations) is equal to the product of the determinants of the two matrices (collineations).
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- page 270 (PDF 284) -->
+        <p>
+            From what has just been said it is clear that a matrix does not completely define a collineation, unless the nature of the coördinates is specified.
+            If it is desired to exhibit the coördinates in the notation, we may write the collineation <m>x_i' = \Sigma a_{ij}x_j</m> in the symbolic form
+            <md>
+                x' = (a_{ij})\, x.
+            </md>
+            The matrix <m>(a_{ij})</m> may then be regarded as an <em>operator</em> transforming the coördinates <m>x = (x_1, x_2, x_3)</m> into the coördinates <m>x' = (x_1', x_2', x_3')</m>.
+            If we place <m>\bar{a}_{ij} = a_{ji}</m>, the matrix conjugate to <m>(a_{ij})</m> is <m>(\bar{a}_{ij})</m>.
+            Also by placing <m>\bar{A}_{ij} = A_{ji}</m>, the adjoint matrix of <m>(a_{ij})</m> is <m>(\bar{A}_{ij})</m>.
+            The inverse of the above collineation is then written
+            <md>
+                x = (\bar{A}_{ij})\, x'.
+            </md>
+        </p>
+
+        <p>
+            Furthermore, the collineation <m>x' = (a_{ij})\, x</m> is represented in line coördinates by the equation
+            <md>
+                u' = (A_{ij})\, u.
+            </md>
+        </p>
+
+        <p>
+            This more complete notation will not be found necessary in general in the analytic treatment of collineations, when no correlations are present, but it is essential in the representation of correlations by means of matrices.
+        </p>
+
+        <p>
+            The correlation <xref ref="ch10-eq-94-1" text="custom">(1)</xref> of <xref ref="ch10-sec-94" text="custom">§ 94</xref> may clearly be represented symbolically by the equation
+            <md>
+                u' = (a_{ij})\, x,
+            </md>
+            where the matrix <m>(a_{ij})</m> is to be regarded as an operator transforming the point <m>x</m> into the line <m>u'</m>.
+            This correlation is then expressed as a transformation of lines into points by
+            <md>
+                x' = (A_{ij})\, u.
+            </md>
+        </p>
+
+        <p>
+            The product of two correlations <m>u' = (a_{ij})\, x</m> and <m>u' = (b_{ij})\, x</m> is therefore represented by
+            <md>
+                x' = (B_{ij})\,(a_{ij})\, x
+            </md>
+            (cf. Equations <xref ref="ch10-eq-94-4" text="custom">(4)</xref>, <xref ref="ch10-sec-94" text="custom">§ 94</xref>), or by
+            <md>
+                u' = (b_{ij})\,(A_{ij})\, u.
+            </md>
+            Also, the inverse of the correlation <m>u' = (a_{ij})\, x</m> is given by
+            <md>
+                x = (\bar{A}_{ij})\, u',
+            </md>
+            or by
+            <md>
+                u = (\bar{a}_{ij})\, x'.
+            </md>
+        </p>
+
+        <!-- page 271 (PDF 285) -->
+        <exercises xml:id="ch10-exercises-95">
+            <title>Exercise</title>
+            <!-- Original: unnumbered exercise, page 271 (PDF 285) -->
+            <exercise xml:id="ch10-exercise-95-1">
+                <statement>
+                    <p>
+                        Show that if <m>[\Pi]</m> is the set of all collineations in a plane and <m>\Gamma_1</m> is any correlation, the set of all correlations in the plane is <m>[\Pi\Gamma_1]</m>, so that the two sets of transformations <m>[\Pi]</m> and <m>[\Pi\Gamma_1]</m> comprise the general projective group in the plane.
+                        By virtue of this fact the subgroup of all projective collineations is said to be of <em>index 2</em> in the general projective group.<!-- Original: footnote * --><fn>A subgroup <m>[\Pi]</m> of a group is said to be of index <m>n</m>, if there exist <m>n - 1</m> transformations <m>\Gamma_i\ (i = 1, 2, \cdots n - 1)</m>, such that the <m>n - 1</m> sets <m>[\Pi\Gamma_i]</m> of transformations together with the set <m>[\Pi]</m> contain all the transformations of the group, while no two transformations within the same set or from any two sets are identical.</fn>
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 96 -->
+    <section xml:id="ch10-sec-96">
+        <title>Double points and double lines of a collineation in a plane</title>
+
+        <p>
+            Referring to Equations (1) of § 67<!-- XREF: ch7-sec-67, Equations (1) --> we see that a point <m>(x_1, x_2, x_3)</m> which is transformed into itself by the collineation (1)<!-- XREF: ch7-sec-67, the collineation (1) --> must satisfy the equations
+            <md>
+                <mrow>\rho x_1 \amp = a_{11}x_1 + a_{12}x_2 + a_{13}x_3,</mrow>
+                <mrow>\rho x_2 \amp = a_{21}x_1 + a_{22}x_2 + a_{23}x_3,</mrow>
+                <mrow>\rho x_3 \amp = a_{31}x_1 + a_{32}x_2 + a_{33}x_3,</mrow>
+            </md>
+            which, by a simple rearrangement, may be written
+            <!-- Original: (1), printed at the left of the middle line -->
+            <md xml:id="ch10-eq-96-1">
+                \begin{array}{rcrcrl} (a_{11} - \rho)\, x_1 \amp + \amp a_{12}x_2 \amp + \amp a_{13}x_3 \amp = 0, \\ a_{21}x_1 \amp + \amp (a_{22} - \rho)\, x_2 \amp + \amp a_{23}x_3 \amp = 0, \\ a_{31}x_1 \amp + \amp a_{32}x_2 \amp + \amp (a_{33} - \rho)\, x_3 \amp = 0. \end{array} \tag{1}
+            </md>
+            If a point <m>(x_1, x_2, x_3)</m> is to satisfy these three equations, the determinant of this system of equations must vanish; i.e. <m>\rho</m> must satisfy the equation
+            <!-- Original: (2) -->
+            <md xml:id="ch10-eq-96-2">
+                \begin{vmatrix} a_{11} - \rho \amp a_{12} \amp a_{13} \\ a_{21} \amp a_{22} - \rho \amp a_{23} \\ a_{31} \amp a_{32} \amp a_{33} - \rho \end{vmatrix} = 0. \tag{2}
+            </md>
+            This is an equation of the third degree in <m>\rho</m>, which cannot have more than three roots in the number system of our geometry.
+        </p>
+
+        <p>
+            Suppose that <m>\rho_1</m> is a root of this equation.
+            The system of equations <xref ref="ch10-eq-96-1" text="custom">(1)</xref> is then consistent (which means geometrically that the three lines represented by them pass through the same point), and the point determined by any two of them (if they are independent, i.e. if they do not represent the same line) is a double point.
+            Solving the first two of these equations, for example, we find as the coördinates <m>(x_1, x_2, x_3)</m> of a double point
+            <!-- Original: (3) -->
+            <md xml:id="ch10-eq-96-3">
+                x_1 : x_2 : x_3 = \begin{vmatrix} a_{12} \amp a_{13} \\ a_{22} - \rho_1 \amp a_{23} \end{vmatrix} : \begin{vmatrix} a_{13} \amp a_{11} - \rho_1 \\ a_{23} \amp a_{21} \end{vmatrix} : \begin{vmatrix} a_{11} - \rho_1 \amp a_{12} \\ a_{21} \amp a_{22} - \rho_1 \end{vmatrix}, \tag{3}
+            </md>
+            <!-- page 272 (PDF 286) -->
+            which represent a unique point, unless it should happen that all the determinants on the right of this equation vanish.
+            Leaving aside this possibility for the moment, we see that every root of Equation <xref ref="ch10-eq-96-2" text="custom">(2)</xref>, which is called the <em>characteristic equation</em> of the collineation (or of the representative matrix), gives rise to a unique double point.
+            Moreover, every double point is obtainable in this way.
+            This is the analytic form of the fact already noted, that <em>a collineation which is not a homology or an elation cannot have more than three double points</em>, unless it is the identical collineation.
+        </p>
+
+        <p>
+            If, however, all the determinants on the right in Equations <xref ref="ch10-eq-96-3" text="custom">(3)</xref> vanish, it follows readily that the first two of Equations <xref ref="ch10-eq-96-1" text="custom">(1)</xref> represent the same line.
+            If the determinants formed analogously from the last two equations do not all vanish, we again get a unique double point; but if the latter also vanish, then all three of the equations above represent the same line.
+            Every point of this line is then a double point, and the collineation must be a homology or an elation.
+            Clearly this can happen only if <m>\rho_1</m> is at least a double root of Equation <xref ref="ch10-eq-96-2" text="custom">(2)</xref>; for we know that a perspective collineation cannot have more than one double point which is not on the axis of the collineation.
+        </p>
+
+        <p>
+            A complete enumeration of the possible configurations of double points and lines of a collineation can be made by means of a study of the characteristic equation, making use of the theory of elementary divisors.<!-- Original: footnote * --><fn>Cf. Bôcher, <pubtitle>Introduction to Higher Algebra</pubtitle>, Chaps. XX and XXI.</fn>
+            It seems more natural in the present connection to start with the existence of one fixed point (Proposition <m>\mathrm{K}_3</m>) and discuss geometrically the cases that can arise.
+        </p>
+
+        <p>
+            By <xref ref="ch10-theorem-4"/> a collineation is the product of two polarities.
+            Hence any double point has the same polar line in both polarities, and that polar line is a double line.
+            Hence <em>the invariant figure of double points and lines is self-dual.</em>
+        </p>
+
+        <p>
+            Four points of the plane, no three of which are collinear, cannot be invariant unless the collineation reduces to the identity.
+            If three noncollinear points are invariant, two cases present themselves.
+            If the collineation reduces to the identity on no side of the invariant triangle, the collineation is of Type <em>I</em> (cf. § 40, Chap. IV<!-- XREF: ch4-sec-40 -->).
+            If the collineation is the identity on one and only one side of the invariant triangle, the collineation is of Type <em>IV</em>.<!-- Original: footnote † --><fn>If it is the identity on more than one side, it is the identical collineation.</fn>
+            If two distinct points are
+            <!-- page 273 (PDF 287) -->
+            invariant, but no point not on the line <m>l</m> joining these two is invariant, two possibilities again arise.
+            If the collineation does not leave every point of this line invariant, there is a unique other line through one of these points that is invariant, since the invariant figure is self-dual.
+            The collineation is then of Type <em>II</em>.
+            If every point of the line is invariant, on the other hand, all the lines through a point of the line <m>l</m> must be invariant, since the figure of invariant elements is self-dual.
+            The collineation is then of Type <em>V</em>.
+        </p>
+
+        <p>
+            If only one point is fixed, only one line can be fixed.
+            The collineation is then parabolic both on the line and on the point, and the collineation is of Type <em>III</em>.
+        </p>
+
+        <p>
+            We have thus proved that every collineation different from the identity is of one of the five types previously enumerated.
+            Type <em>I</em> may be represented by the symbol <m>[1, 1, 1]</m>, the three 1's denoting three distinct double points.
+            In Type <em>IV</em> there are also three distinct double points, but all points on the line joining two of them are fixed and Equation <xref ref="ch10-eq-96-1" text="custom">(1)</xref> has one double root.
+            Type <em>IV</em> is denoted by <m>[(1, 1), 1]</m>.
+            In Type <em>II</em>, as there are only two distinct double points, Equation <xref ref="ch10-eq-96-1" text="custom">(1)</xref> must have a double root and one simple root.
+            This type is accordingly denoted by the symbol <m>[2, 1]</m>, the 2 indicating the double point corresponding to the double root.
+            Type <em>V</em> is then naturally represented by <m>[(2, 1)]</m>, the parentheses again indicating that every point of the line joining the two points is fixed.
+            Type <em>III</em> corresponds to a triple root of <xref ref="ch10-eq-96-1" text="custom">(1)</xref>, and may therefore be denoted by <m>[3]</m>.
+            We have then the following:
+        </p>
+
+        <!-- Original: Theorem 6 -->
+        <theorem xml:id="ch10-theorem-6">
+            <statement>
+                <p>
+                    Every projective collineation in a plane is of one of the following five types:
+                    <!-- The table is ruled into nine cells, four of them empty. -->
+                    <md>
+                        \begin{array}{|c|c|c|} \hline \;[1, 1, 1]\; \amp \;[(1, 1), 1]\; \amp \phantom{[(2, 1)]} \\ \hline \amp [2, 1] \amp [(2, 1)] \\ \hline \amp \amp [3] \\ \hline \end{array}
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            In this table the first column corresponds to three distinct roots of the characteristic equation, the second column to a double root, the third column to a triple root.
+            The first row corresponds to the cases in which there exist at least three double points which are
+            <!-- page 274 (PDF 288) -->
+            not collinear; the second row to the case where there exist at least two distinct double points and all such points are on the same line; the third row to the case in which there exists only a single double point.
+        </p>
+
+        <p>
+            With every collineation in a plane are associated certain projectivities on the invariant lines and in the pencils on the invariant points.
+            In case the collineation is of Type <em>I</em>, it is completely determined if the projectivities on two sides of the invariant triangle are given.
+            There must therefore be a relation between the projectivities on the three sides of the invariant triangle (cf. <xref ref="ch10-exercise-96-5" text="custom">Ex. 5, p. 276</xref>).
+            In a collineation of Type <em>II</em> the projectivity is parabolic on one of the invariant lines but not on the other.
+            The point in which the two invariant lines meet may therefore be called <em>singly parabolic</em>.
+            The collineation is completely determined if the projectivities on the two invariant lines are given.
+            In a collineation of Type <em>III</em> the projectivity on the invariant line is parabolic, as likewise the projectivity on the invariant point.
+            The fixed point may then be called <em>doubly parabolic</em>.
+            The projectivities on the invariant lines of a collineation of Type <em>V</em> are parabolic except the one on the axis which is the identity.
+            The center is thus a singly parabolic point.
+            In the table of <xref ref="ch10-theorem-6"/> the symbols 3, 2, and 1 may be taken to indicate doubly and singly and nonparabolic points respectively.<!-- Original: footnote * --><fn>For a more detailed discussion of collineations, reference may be made to Newson, <articletitle>A New Theory of Collineations, etc.</articletitle>, <pubtitle>American Journal of Mathematics</pubtitle>, Vol. XXIV, p. 109.</fn>
+        </p>
+
+        <p>
+            We give below certain simple, so-called <em>canonical</em> forms of the equations defining collineations of these five types.
+        </p>
+
+        <!-- The run-in heads "Type I.", "Type IV, Homology.", ... are italic words of the paragraph. -->
+        <p>
+            <em>Type I.</em> Let the invariant triangle be the triangle of reference.
+            The collineation is then given by equations of the form
+            <md>
+                <mrow>\rho x_1' \amp = a_{11}x_1,</mrow>
+                <mrow>\rho x_2' \amp = \phantom{a_{11}x_1 +{}} a_{22}x_2,</mrow>
+                <mrow>\rho x_3' \amp = \phantom{a_{11}x_1 + a_{22}x_2 +{}} a_{33}x_3,</mrow>
+            </md>
+            in which <m>a_{11}</m>, <m>a_{22}</m>, <m>a_{33}</m> are the roots of the characteristic equation and must therefore be all distinct.
+        </p>
+
+        <p>
+            <em>Type IV, Homology.</em> If the vertices of the triangle of reference are taken as invariant points, the equations reduce to the form written above; but since one of the lines <m>x_1 = 0</m>, <m>x_2 = 0</m>, <m>x_3 = 0</m> is pointwise
+            <!-- page 275 (PDF 289) -->
+            invariant, we must have either <m>a_{22} = a_{33}</m> or <m>a_{33} = a_{11}</m> or <m>a_{11} = a_{22}</m>.
+            Thus the homology may be written
+            <md>
+                <mrow>\rho x_1' \amp = x_1,</mrow>
+                <mrow>\rho x_2' \amp = \phantom{x_1 +{}} x_2,</mrow>
+                <mrow>\rho x_3' \amp = \phantom{x_1 + x_2 +{}} a_{33}x_3, \amp \amp (a_{33} \neq 1).</mrow>
+            </md>
+            A harmonic homology or reflection is obtained by setting <m>a_{33} = -1</m>.
+        </p>
+
+        <p>
+            <em>Type II.</em> The characteristic equation has one double root, <m>\rho_1 = \rho_2</m>, say, and a simple root <m>\rho_3</m>.
+            Let the double point corresponding to <m>\rho_1 = \rho_2</m> be <m>U_1 = (0, 0, 1)</m>, let the double point corresponding to <m>\rho_3</m> be <m>U_3 = (1, 0, 0)</m>, and let the third vertex of the triangle of reference be any point on the double line <m>u_3</m> corresponding to <m>\rho_3</m>, which line will pass through the point <m>U_1</m>.
+            The collineation is then of the form
+            <md>
+                <mrow>\rho x_1' \amp = a_{11}x_1,</mrow>
+                <mrow>\rho x_2' \amp = \phantom{a_{11}x_1 +{}} a_{22}x_2,</mrow>
+                <mrow>\rho x_3' \amp = \phantom{a_{11}x_1 +{}} a_{32}x_2 + a_{33}x_3,</mrow>
+            </md>
+            since the lines <m>x_1 = 0</m> and <m>x_2 = 0</m> are double lines and <m>(1, 0, 0)</m> is a double point.
+            The characteristic equation of the collineation is clearly
+            <md>
+                (a_{11} - \rho)\,(a_{22} - \rho)\,(a_{33} - \rho) = 0,
+            </md>
+            and since this must have a double root, it follows that two of the numbers <m>a_{11}</m>, <m>a_{22}</m>, <m>a_{33}</m> must be equal.
+            To determine which, place <m>\rho = a_{22}</m>; using the minors of the second row, we find, as coördinates of the corresponding double point,
+            <md>
+                (0,\ (a_{11} - a_{22})\,(a_{22} - a_{33}),\ a_{32}\,(a_{11} - a_{22})),
+            </md>
+            which is <m>U_1</m>, and hence we have <m>a_{22} = a_{33}</m>.
+            The collineation then is of Type <em>II</em>, if <m>a_{11} \neq a_{22}</m>.
+            Its equations are therefore
+            <md>
+                <mrow>\rho x_1' \amp = a_{11}x_1,</mrow>
+                <mrow>\rho x_2' \amp = \phantom{a_{11}x_1 +{}} a_{22}x_2,</mrow>
+                <mrow>\rho x_3' \amp = \phantom{a_{11}x_1 +{}} a_{32}x_2 + a_{22}x_3,</mrow>
+            </md>
+            where <m>a_{32} \neq 0</m> and <m>a_{11} \neq a_{22}</m>.
+        </p>
+
+        <p>
+            <em>Type III.</em> The characteristic equation has a triple root, <m>\rho_1 = \rho_2 = \rho_3</m>, say.
+            Let <m>U_1 = (0, 0, 1)</m> be the single double point, and the line <m>x_1 = 0</m> be the single double line.
+            With this choice of coördinates the collineation has the form
+            <md>
+                <mrow>\rho x_1' \amp = a_{11}x_1,</mrow>
+                <mrow>\rho x_2' \amp = a_{21}x_1 + a_{22}x_2,</mrow>
+                <mrow>\rho x_3' \amp = a_{31}x_1 + a_{32}x_2 + a_{33}x_3.</mrow>
+            </md>
+            <!-- page 276 (PDF 290) -->
+            By writing the characteristic equation we find, in view of the fact that the equation has a triple root, that <m>a_{11} = a_{22} = a_{33}</m>.
+            The form of the collineation is therefore
+            <md>
+                <mrow>\rho x_1' \amp = x_1,</mrow>
+                <mrow>\rho x_2' \amp = a_{21}x_1 + x_2,</mrow>
+                <mrow>\rho x_3' \amp = a_{31}x_1 + a_{32}x_2 + x_3,</mrow>
+            </md>
+            where the numbers <m>a_{21}</m>, <m>a_{32}</m> must be different from 0.
+        </p>
+
+        <p>
+            <em>Type V, Elation.</em> Choosing <m>(0, 0, 1)</m> as center and <m>x_1 = 0</m> as axis, the equations of the collineation reduce to the form given for Type <em>III</em>, where, however, <m>a_{32}</m> must be zero in order that the line <m>x_1 = 0</m> be pointwise invariant.
+            The equations for Type <em>II</em> also yield an elation in case <m>a_{11} = a_{22}</m>.
+            Thus an elation may be written
+            <md>
+                <mrow>\rho x_1' \amp = x_1,</mrow>
+                <mrow>\rho x_2' \amp = \phantom{a_{31}x_1 +{}} x_2,</mrow>
+                <mrow>\rho x_3' \amp = \phantom{a_{31}x_1 +{}} a_{32}x_2 + x_3.</mrow>
+            </md>
+        </p>
+
+        <exercises xml:id="ch10-exercises-96">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch10-exercise-96-1">
+                <statement>
+                    <p>
+                        Determine the collineation which transforms the points <m>A = (0, 0, 1)</m>, <m>B = (0, 1, 0)</m>, <m>C = (1, 0, 0)</m>, <m>D = (1, 1, 1)</m> into the points <m>B, C, D, A</m> respectively.
+                        Show that the characteristic equation of this collineation is <m>(\rho - 1)\,(\rho^2 + 1) = 0</m>, which in any field has one root.
+                        Determine the double point and double line corresponding to this root.
+                        Assuming the field of numbers to be the ordinary complex field, determine the coördinates of the remaining two double points and double lines.
+                        Verify, by actually multiplying the matrices, that this collineation is of period 4 (a fact which is evident from the definition of the collineation).
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch10-exercise-96-2">
+                <statement>
+                    <p>
+                        With the same coördinates for <m>A, B, C, D</m> determine the collineation which transforms these points respectively into the points <m>B, A, D, C</m>.
+                        The resulting collineation must, from this definition, be a homology.
+                        Why?
+                        Determine its center and its axis.
+                        By actual multiplication of the <!-- As printed: "matrice" (no final s) at the line end. -->matrice verify that its square is the identical collineation.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch10-exercise-96-3">
+                <statement>
+                    <p>
+                        Express each of the collineations in Exs. <xref ref="ch10-exercise-96-1" text="custom">1</xref><!-- The page shows a worn 1 that looks like a dotless i. --> and <xref ref="ch10-exercise-96-2" text="custom">2</xref> in terms of line coördinates.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch10-exercise-96-4">
+                <statement>
+                    <p>
+                        Show that the characteristic cross ratios of the one-dimensional projectivities on the sides of the invariant triangle of the collineation <m>x_1' = ax_1</m>, <m>x_2' = bx_2</m>, <m>x_3' = cx_3</m> are the ratios of the numbers <m>a, b, c</m>.
+                        Hence show that the product of these cross ratios is equal to unity, the double points being taken around the triangle in a given order.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 5 -->
+            <exercise xml:id="ch10-exercise-96-5">
+                <statement>
+                    <p>
+                        Prove the latter part of <xref ref="ch10-exercise-96-4" text="custom">Ex. 4</xref> for the cross ratios of the projectivities on the sides of the invariant triangle of any collineation of Type <em>I</em>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- page 277 (PDF 291) -->
+            <!-- Original: Exercise 6 -->
+            <exercise xml:id="ch10-exercise-96-6">
+                <statement>
+                    <p>
+                        Write the equations of a collineation of period <m>3; 4; 5; \cdots; n; \cdots</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 7 -->
+            <exercise xml:id="ch10-exercise-96-7">
+                <statement>
+                    <p>
+                        By properly choosing the system of nonhomogeneous coördinates any collineation of Type <em>I</em> may be represented by equations <m>x' = ax</m>, <m>y' = by</m>.
+                        The set of all collineations obtained by giving the parameters <m>a, b</m> all possible values forms a group.
+                        Show that the collineations <m>x' = ax</m>, <m>y' = a^ry</m>, where <m>r</m> is constant for all collineations of the set, form a subgroup.
+                        Show that every collineation of this subgroup leaves invariant every curve whose equation is <m>y = cx^r</m>, where <m>c</m> is any constant.
+                        Such curves are called <em>path curves</em> of the collineations.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 8 -->
+            <exercise xml:id="ch10-exercise-96-8">
+                <statement>
+                    <p>
+                        If <m>P</m> is any point of a given path curve, <m>p</m> the tangent at <m>P</m>, and <m>A, B, C</m> the vertices of the invariant triangle, then <m>\crossratio(p, PA, PB, PC)</m> is a constant.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 9 -->
+            <exercise xml:id="ch10-exercise-96-9">
+                <statement>
+                    <p>
+                        For the values <m>r = -1, 2, \frac{1}{2}</m> the path curves of the collineations of the subgroup described in <xref ref="ch10-exercise-96-7" text="custom">Ex. 7</xref> are conics tangent to two sides of the invariant triangle at two vertices.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 10 -->
+            <exercise xml:id="ch10-exercise-96-10">
+                <statement>
+                    <p>
+                        If <m>r = 0</m>, the subgroup of <xref ref="ch10-exercise-96-7" text="custom">Ex. 7</xref> consists entirely of homologies.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 11 -->
+            <exercise xml:id="ch10-exercise-96-11">
+                <statement>
+                    <p>
+                        Prove that any collineation of Type <em>I</em> may be expressed in the form
+                        <md>
+                            <mrow>x' \amp = k\,(ax + by),</mrow>
+                            <mrow>y' \amp = k\,(bx - ay),</mrow>
+                        </md>
+                        with the restriction <m>a^2 + b^2 = 1</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 12 -->
+            <exercise xml:id="ch10-exercise-96-12">
+                <statement>
+                    <p>
+                        Prove that any collineation can be expressed as a product of collineations of Type <em>I</em>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 13 -->
+            <exercise xml:id="ch10-exercise-96-13">
+                <statement>
+                    <p>
+                        Let the invariant figure of a collineation of Type <em>II</em> be <m>A, B, l, m</m>, where <m>l = AB</m>, <m>B = lm</m>.
+                        The product of such a collineation by another of Type <em>II</em> with invariant figure <m>A', B, l, m'</m> is in general of Type <em>II</em>, but may be of Types <em>III</em>, <em>IV</em>, or <em>V</em>.
+                        Under what conditions do the latter cases arise?
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 14 -->
+            <exercise xml:id="ch10-exercise-96-14">
+                <statement>
+                    <p>
+                        Using the notation of <xref ref="ch10-exercise-96-13" text="custom">Ex. 13</xref>, the product of a collineation of Type <em>II</em> with invariant figure <m>A, B, l, m</m> by one with invariant figure <m>A, B', l, m'</m> is in general of Type <em>II</em>, but may be of Types <em>III</em> or <em>IV</em>.
+                        Under what conditions do the latter cases arise?
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 15 -->
+            <exercise xml:id="ch10-exercise-96-15">
+                <statement>
+                    <p>
+                        Prove that any collineation can be expressed as a product of collineations of Type <em>II</em>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 16 -->
+            <exercise xml:id="ch10-exercise-96-16">
+                <statement>
+                    <p>
+                        Two collineations of Type <em>III</em> with the same invariant figure are not in general commutative.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 17 -->
+            <exercise xml:id="ch10-exercise-96-17">
+                <statement>
+                    <p>
+                        Any projective collineation can be expressed as a product of collineations of Type <em>III</em>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 18 -->
+            <exercise xml:id="ch10-exercise-96-18">
+                <statement>
+                    <p>
+                        If <m>\Pi</m> is an elation whose center is <m>C</m>, and <m>P</m> any point not on the axis, then <m>P</m> and <m>C</m> are harmonically conjugate with respect to <m>\Pi^{-1}(P)</m> and <m>\Pi(P)</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 19 -->
+            <exercise xml:id="ch10-exercise-96-19">
+                <statement>
+                    <p>
+                        If two coplanar conics are projective, the correspondence between the points of one and the tangents at homologous points of the other determines a correlation.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 20 -->
+            <exercise xml:id="ch10-exercise-96-20">
+                <statement>
+                    <p>
+                        If in a collineation between two distinct planes every point of the line of intersection of the planes is self-corresponding, the planes are perspective.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- page 278 (PDF 292) -->
+            <!-- Original: Exercise 21 -->
+            <exercise xml:id="ch10-exercise-96-21">
+                <statement>
+                    <p>
+                        In nonhomogeneous coördinates a collineation of Type <em>I</em> with fixed points <m>(a_1, a_2)</m>, <m>(b_1, b_2)</m> <m>(c_1, c_2)</m> may be written
+                        <md>
+                            x' = \frac{\begin{vmatrix} x \amp y \amp 1 \amp 0 \\ a_1 \amp a_2 \amp 1 \amp a_1 \\ b_1 \amp b_2 \amp 1 \amp kb_1 \\ c_1 \amp c_2 \amp 1 \amp k'c_1 \end{vmatrix}}{\begin{vmatrix} x \amp y \amp 1 \amp 0 \\ a_1 \amp a_2 \amp 1 \amp 1 \\ b_1 \amp b_2 \amp 1 \amp k \\ c_1 \amp c_2 \amp 1 \amp k' \end{vmatrix}}, \qquad y' = \frac{\begin{vmatrix} x \amp y \amp 1 \amp 0 \\ a_1 \amp a_2 \amp 1 \amp a_2 \\ b_1 \amp b_2 \amp 1 \amp kb_2 \\ c_1 \amp c_2 \amp 1 \amp k'c_2 \end{vmatrix}}{\begin{vmatrix} x \amp y \amp 1 \amp 0 \\ a_1 \amp a_2 \amp 1 \amp 1 \\ b_1 \amp b_2 \amp 1 \amp k \\ c_1 \amp c_2 \amp 1 \amp k' \end{vmatrix}}.
+                        </md>
+                        Type <em>II</em> may be written
+                        <md>
+                            x' = \frac{\begin{vmatrix} x \amp y \amp 1 \amp 0 \\ a_1 \amp a_2 \amp 1 \amp a_1 \\ b_1 \amp b_2 \amp 1 \amp kb_1 \\ s_1 \amp s_2 \amp 0 \amp ta_1 + s_1 \end{vmatrix}}{\begin{vmatrix} x \amp y \amp 1 \amp 0 \\ a_1 \amp a_2 \amp 1 \amp 1 \\ b_1 \amp b_2 \amp 1 \amp k \\ s_1 \amp s_2 \amp 0 \amp t \end{vmatrix}}, \qquad y' = \frac{\begin{vmatrix} x \amp y \amp 1 \amp 0 \\ a_1 \amp a_2 \amp 1 \amp a_2 \\ b_1 \amp b_2 \amp 1 \amp kb_2 \\ s_1 \amp s_2 \amp 0 \amp ta_2 + s_2 \end{vmatrix}}{\begin{vmatrix} x \amp y \amp 1 \amp 0 \\ a_1 \amp a_2 \amp 1 \amp 1 \\ b_1 \amp b_2 \amp 1 \amp k \\ s_1 \amp s_2 \amp 0 \amp t \end{vmatrix}},
+                        </md>
+                        and Type <em>III</em> may be written
+                        <md>
+                            <mrow>x' \amp = \frac{\begin{vmatrix} x \amp y \amp 1 \amp 0 \\ a_1 \amp a_2 \amp 1 \amp a_1 \\ s_1 \amp s_2 \amp 0 \amp ta_1 + s_1 \\ w_1 \amp w_2 \amp 0 \amp (\alpha t^2 + 2\beta t)\, a_1 + 2\alpha s_1t + w_1 \end{vmatrix}}{\begin{vmatrix} x \amp y \amp 1 \amp 0 \\ a_1 \amp a_2 \amp 1 \amp 1 \\ s_1 \amp s_2 \amp 0 \amp t \\ w_1 \amp w_2 \amp 0 \amp \alpha t^2 + 2\beta t \end{vmatrix}}</mrow>
+                            <mrow>y' \amp = \frac{\begin{vmatrix} x \amp y \amp 1 \amp 0 \\ a_1 \amp a_2 \amp 1 \amp a_2 \\ s_1 \amp s_2 \amp 0 \amp ta_2 + s_2 \\ w_1 \amp w_2 \amp 0 \amp (\alpha t^2 + 2\beta t)\, a_2 + 2\alpha s_2t + w_2 \end{vmatrix}}{\begin{vmatrix} x \amp y \amp 1 \amp 0 \\ a_1 \amp a_2 \amp 1 \amp 1 \\ s_1 \amp s_2 \amp 0 \amp t \\ w_1 \amp w_2 \amp 0 \amp \alpha t^2 + 2\beta t \end{vmatrix}}.</mrow>
+                        </md>
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 97 -->
+    <section xml:id="ch10-sec-97">
+        <title>Double pairs of a correlation</title>
+
+        <p>
+            We inquire now regarding the existence of double pairs of a correlation in a plane.
+            By a <em>double pair</em> is meant a point <m>X</m> and a line <m>u</m> such that the correlation transforms <m>X</m> into <m>u</m> and also transforms <m>u</m> into <m>X</m>; in symbols, if <m>\Gamma</m> is the correlation, such that <m>\Gamma(X) = u</m> and <m>\Gamma(u) = X</m>.
+            We have already seen (<xref ref="ch10-theorem-3"/>) that if the vertices and opposite sides of a triangle are double pairs of a correlation, the correlation is a polarity.
+        </p>
+
+        <p>
+            We may note first that the problem of finding the double pairs of a correlation is in one form equivalent to finding the double elements
+            <!-- page 279 (PDF 293) -->
+            of a certain collineation.
+            In fact, a double pair <m>X, u</m> is such that <m>\Gamma(X) = u</m> and <m>\Gamma^2(X) = \Gamma(u) = X</m>, so that the point of a double pair of a correlation <m>\Gamma</m> is a double point of the collineation <m>\Gamma^2</m>.
+            Similarly, it may be seen that the lines of the double pairs are the double lines of the collineation <m>\Gamma^2</m>.
+            It follows also from these considerations that <m>\Gamma</m> is a polarity, if <m>\Gamma^2</m> is the identical collineation.
+        </p>
+
+        <p>
+            Analytically, the problem of determining the double pairs of a correlation leads to the question: For what values of <m>(x_1, x_2, x_3)</m> are the coördinates
+            <md>
+                [a_{11}x_1 + a_{21}x_2 + a_{31}x_3,\ \ a_{12}x_1 + a_{22}x_2 + a_{32}x_3,\ \ a_{13}x_1 + a_{23}x_2 + a_{33}x_3]
+            </md>
+            of the line to which it corresponds proportional to the coördinates
+            <md>
+                [a_{11}x_1 + a_{12}x_2 + a_{13}x_3,\ \ a_{21}x_1 + a_{22}x_2 + a_{23}x_3,\ \ a_{31}x_1 + a_{32}x_2 + a_{33}x_3]
+            </md>
+            of the line which corresponds to it in the given correlation?
+            If <m>\rho</m> is the unknown factor of proportionality, this condition is expressed by the equations
+            <!-- Original: (1), printed at the left of the middle line -->
+            <md>
+                <mrow>(a_{11} - \rho a_{11})\, x_1 + (a_{12} - \rho a_{21})\, x_2 + (a_{13} - \rho a_{31})\, x_3 \amp = 0,</mrow>
+                <mrow xml:id="ch10-eq-97-1">(a_{21} - \rho a_{12})\, x_1 + (a_{22} - \rho a_{22})\, x_2 + (a_{23} - \rho a_{32})\, x_3 \amp = 0, \tag{1}</mrow>
+                <mrow>(a_{31} - \rho a_{13})\, x_1 + (a_{32} - \rho a_{23})\, x_2 + (a_{33} - \rho a_{33})\, x_3 \amp = 0,</mrow>
+            </md>
+            which must be satisfied by the coördinates <m>(x_1, x_2, x_3)</m> of any point of a double pair.
+            The remainder of the treatment of this problem is similar to the corresponding part of the problem of determining the double elements of a collineation (<xref ref="ch10-sec-96" text="custom">§ 96</xref>).
+            The factor of proportionality <m>\rho</m> is determined by the equation
+            <!-- Original: (2) -->
+            <md xml:id="ch10-eq-97-2">
+                \begin{vmatrix} a_{11} - \rho a_{11} \amp a_{12} - \rho a_{21} \amp a_{13} - \rho a_{31} \\ a_{21} - \rho a_{12} \amp a_{22} - \rho a_{22} \amp a_{23} - \rho a_{32} \\ a_{31} - \rho a_{13} \amp a_{32} - \rho a_{23} \amp a_{33} - \rho a_{33} \end{vmatrix} = 0, \tag{2}
+            </md>
+            which is of the third degree and has (under Proposition <m>\mathrm{K}_2</m>) three roots, of which one is 1, and of which the other two may be proper or improper.
+            Every root of this equation when substituted for <m>\rho</m> in <xref ref="ch10-eq-97-1" text="custom">(1)</xref> renders these equations consistent.
+            The coördinates <m>(x_1, x_2, x_3)</m> are then determined by solving two of these.
+        </p>
+
+        <p>
+            If the reciprocity in question is a polarity, Equations <xref ref="ch10-eq-97-1" text="custom">(1)</xref> must be satisfied identically, i.e. for every set of values <m>(x_1, x_2, x_3)</m>.
+            This would imply that all the relations
+            <md>
+                a_{ij} - \rho a_{ji} = 0 \qquad (i, j = 1, 2, 3)
+            </md>
+            are satisfied.
+        </p>
+
+        <!-- page 280 (PDF 294) -->
+        <p>
+            Let us suppose first that at least one of the diagonal elements of the matrix of the coefficients <m>(a_{ij})</m> be different from 0.
+            If this be <m>a_{11}</m>, the relation <m>a_{11} - \rho a_{11} = 0</m> gives at once <m>\rho = 1</m>; and this value leads at once to the further relations
+            <md>
+                a_{ij} = a_{ji}, \qquad (i, j = 1, 2, 3).
+            </md>
+            The matrix in question must then be <em>symmetrical</em>.
+            If, on the other hand, we have <m>a_{11} = a_{22} = a_{33} = 0</m>, there must be some coefficient <m>a_{ij}</m> different from 0.
+            Suppose, for example, <m>a_{12} \neq 0</m>.
+            Then the relation <m>a_{12} - ka_{21} = 0</m> shows that neither <m>k</m> nor <m>a_{21}</m> can be 0.
+            The substitution of one in the other of the relations <m>a_{12} = ka_{21}</m> and <m>a_{21} = ka_{12}</m> then gives <m>k^2 = 1</m>, or <m>k = \pm 1</m>.
+            The value <m>k = 1</m> again leads to the condition that the matrix of the coefficients be symmetrical.
+            The value <m>k = -1</m> gives <m>a_{ii} = 0</m>, and <m>a_{ij} = -a_{ji}</m>, which would render the matrix skew symmetrical.
+            The determinant of the transformation would on this supposition vanish (since every skew-symmetrical determinant of odd order vanishes), which is contrary to the hypothesis.
+            The value <m>k = -1</m> is therefore impossible.
+            We have thus been led to the following theorem:
+        </p>
+
+        <!-- Original: Theorem 7 -->
+        <theorem xml:id="ch10-theorem-7">
+            <statement>
+                <p>
+                    The necessary and sufficient condition that a reciprocity in a plane be a polarity is that the matrix of its coefficients be symmetrical.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            If the coördinate system is chosen so that the point which corresponds to <m>\rho = 1</m> in Equation <xref ref="ch10-eq-97-2" text="custom">(2)</xref> is <m>(1, 0, 0)</m>, it is clear that we must have <m>a_{21} = a_{12}</m> and <m>a_{31} = a_{13}</m>.
+            If the line corresponding doubly to <m>(1, 0, 0)</m> does not pass through it, the coördinates <m>[1, 0, 0]</m> may be assigned to this line.
+            The equations of the correlation thus assume the form
+            <!-- Original: (3), printed at the left of the middle line -->
+            <md>
+                <mrow>\rho u_1' \amp = a_{11}x_1</mrow>
+                <mrow xml:id="ch10-eq-97-3">\rho u_2' \amp = \phantom{a_{11}x_1 +{}} a_{22}x_2 + a_{23}x_3, \tag{3}</mrow>
+                <mrow>\rho u_3' \amp = \phantom{a_{11}x_1 +{}} a_{32}x_2 + a_{33}x_3,</mrow>
+            </md>
+            and Equation <xref ref="ch10-eq-97-2" text="custom">(2)</xref> reduces to
+            <!-- Original: (4) -->
+            <md xml:id="ch10-eq-97-4">
+                a_{11}\,(1 - \rho) \begin{vmatrix} a_{22} - \rho a_{22} \amp a_{23} - \rho a_{32} \\ a_{32} - \rho a_{23} \amp a_{33} - \rho a_{33} \end{vmatrix} = 0. \tag{4}
+            </md>
+            The roots, other than 1, of this equation clearly correspond to points on <m>[1, 0, 0]</m>.
+            Choosing one of these points (Proposition <m>\mathrm{K}_2</m>) as <m>(0, 0, 1)</m>, we have either <m>a_{23} = a_{32}</m>, which would lead to a polarity, or <m>a_{33} = 0</m>.
+            <!-- page 281 (PDF 295) -->
+            In the latter case it is evident that <xref ref="ch10-eq-97-4" text="custom">(4)</xref> has a double root if <m>a_{32} = -a_{23}</m>, but that otherwise it has two distinct roots.
+            Therefore a correlation in which <m>(1, 0, 0)</m> and <m>[1, 0, 0]</m> correspond doubly, and which is not a polarity, may be reduced to one of the three forms:
+            <!-- The labels I, II, IV are printed in italic at the left of the middle line of each form. -->
+            <md>
+                <mrow>\rho u_1' \amp = ax_1,</mrow>
+                <mrow>\rho u_2' \amp = \phantom{ax_1 +{}} bx_2 + cx_3, \amp \amp (0 \neq c \neq \pm 1,\ a \neq 0) \tag*{\textit{I}}</mrow>
+                <mrow>\rho u_3' \amp = \phantom{ax_1 +{}} x_2,</mrow>
+                <mrow>\rho u_1' \amp = ax_1,</mrow>
+                <mrow>\rho u_2' \amp = \phantom{ax_1 +{}} bx_2 - x_3, \amp \amp (a \neq 0,\ b \neq 0) \tag*{\textit{II}}</mrow>
+                <mrow>\rho u_3' \amp = \phantom{ax_1 +{}} x_2,</mrow>
+                <mrow>\rho u_1' \amp = ax_1,</mrow>
+                <mrow>\rho u_2' \amp = \phantom{ax_1 +{}} -x_3, \amp \amp (a \neq 0) \tag*{\textit{IV}}</mrow>
+                <mrow>\rho u_3' \amp = \phantom{ax_1 +{}} x_2.</mrow>
+            </md>
+            The squares of these correlations are collineations of Types <em>I</em>, <em>II</em>, <em>IV</em> respectively.
+        </p>
+
+        <p>
+            If the line doubly corresponding to <m>(1, 0, 0)</m> does pass through it, the coördinates <m>[0, 1, 0]</m> may be assigned to this line, and the equations of the correlation become
+            <md>
+                <mrow>\rho u_1' \amp = \phantom{x_1 +{}} x_2</mrow>
+                <mrow>\rho u_2' \amp = x_1 + a_{22}x_2 + a_{23}x_3, \amp \amp (a_{33} \neq 0,\ a_{23} \neq a_{32})</mrow>
+                <mrow>\rho u_3' \amp = \phantom{x_1 +{}} a_{32}x_2 + a_{33}x_3.</mrow>
+            </md>
+            Equation <xref ref="ch10-eq-97-2" text="custom">(2)</xref> at the same time reduces to
+            <md>
+                a_{33}(1 - \rho)^3 = 0,
+            </md>
+            and the square of the correlation is always of Type <em>III</em>.
+            There are thus five types of correlations, the polarity and those whose squares are collineations of Types <em>I</em>, <em>II</em>, <em>III</em>, <em>IV</em>.
+        </p>
+
+        <exercises xml:id="ch10-exercises-97">
+            <!-- The heading EXERCISES carries the footnote mark *; PreTeXt allows no footnote in a title, so the footnote hangs on the first words of Exercise 1. -->
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch10-exercise-97-1">
+                <statement>
+                    <p>
+                        The<!-- Original: footnote * on the heading EXERCISES --><fn>On the theory of correlations see Seydewitz, <pubtitle>Archiv der Mathematik</pubtitle>, 1st series, Vol. VIII (1846), p. 32; and Schröter, <pubtitle>Journal für die reine und angewandte Mathematik</pubtitle>, Vol. LXXVII (1874), p. 105.</fn> points which lie upon the lines to which they correspond in a correlation form a conic section <m>C^2</m>, and the lines which lie upon the points to which they correspond are the tangents to a conic <m>K^2</m>.
+                        How are <m>C^2</m> and <m>K^2</m> related, in each of the five types of correlations, to one another and to the doubly corresponding elements?
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- page 282 (PDF 296) -->
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch10-exercise-97-2">
+                <statement>
+                    <p>
+                        If a line <m>a</m> does not lie upon the point <m>A'</m> to which it corresponds in a correlation, there is a projectivity between the points of <m>a</m> and the points in which their corresponding lines meet <m>a</m>.
+                        In the case of a polarity this projectivity is always an involution.
+                        In any other correlation the lines upon which this projectivity is involutoric all pass through a unique fixed point <m>O</m>.
+                        The line <m>o</m> having the dual property corresponds doubly to <m>O</m>.
+                        The double points of the involutions on the lines through <m>O</m> are on the conic <m>C^2</m>, and the double lines of the involutions on the points of <m>K^2</m> are tangent to <m>K^2</m>.
+                        <m>O</m> and <m>o</m> are polar with respect to <m>C^2</m> and <m>K^2</m>.
+                        If a correlation determines involutions on three nonconcurrent lines, it is a polarity.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch10-exercise-97-3">
+                <statement>
+                    <p>
+                        The lines of <m>K^2</m> through a point <m>P</m> of <m>C^2</m> are the line which is transformed into <m>P</m> and the line into which <m>P</m> is transformed by the given correlation.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch10-exercise-97-4">
+                <statement>
+                    <p>
+                        In a polarity <m>C^2</m> and <m>K^2</m> are the same conic.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 5 -->
+            <exercise xml:id="ch10-exercise-97-5">
+                <statement>
+                    <p>
+                        A necessary and sufficient condition that a collineation be the product of two reflections is the existence of a correlation which is left invariant by the collineation.<!-- Original: footnote * --><fn>This is a special case of a theorem of Dunham Jackson, <pubtitle>Transactions of the American Mathematical Society</pubtitle>, Vol. X (1909), p. 479.</fn>
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 98 -->
+    <section xml:id="ch10-sec-98">
+        <title>Fundamental conic of a polarity in a plane</title>
+
+        <p>
+            We have just seen that a polarity in a plane is given by the equations
+            <!-- Original: (1), printed at the left of the middle line -->
+            <md>
+                <mrow>\rho u_1' \amp = a_{11}x_1 + a_{12}x_2 + a_{13}x_3,</mrow>
+                <mrow xml:id="ch10-eq-98-1">\rho u_2' \amp = a_{12}x_1 + a_{22}x_2 + a_{23}x_3, \amp \amp |a_{ij}| \neq 0 \tag{1}</mrow>
+                <mrow>\rho u_3' \amp = a_{13}x_1 + a_{23}x_2 + a_{33}x_3.</mrow>
+            </md>
+        </p>
+
+        <!-- Original: unnumbered Definition, page 282 (PDF 296) -->
+        <definition xml:id="ch10-definition-pole-polar">
+            <statement>
+                <p>
+                    Two homologous elements of a polarity in a plane are called <em>pole</em> and <em>polar</em>, the point being the <em>pole</em> of the line and the line being the <em>polar</em> of the point.
+                    If two points are so situated that one is on the polar of the other, they are said to be <em>conjugate</em>.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            The condition that two points in a plane of a polarity be conjugate is readily derived.
+            In fact, if two points <m>P = (x_1, x_2, x_3)</m> and <m>P' = (x_1', x_2', x_3')</m> are conjugate, the condition sought is simply that the point <m>P'</m> shall be on the line <m>p' = [u_1', u_2', u_3']</m>, the polar of <m>P</m>; i.e. <m>u_1'x_1' + u_2'x_2' + u_3'x_3' = 0</m>.
+            Substituting for <m>u_1'</m>, <m>u_2'</m>, <m>u_3'</m> their values in terms of <m>x_1</m>, <m>x_2</m>, <m>x_3</m> from <xref ref="ch10-eq-98-1" text="custom">(1)</xref>, we obtain the desired condition, viz.:
+            <!-- Original: (2), printed at the left of the first line -->
+            <md>
+                <mrow xml:id="ch10-eq-98-2">a_{11}x_1x_1' + a_{22}x_2x_2' + a_{33}x_3x_3' + a_{12}\,(x_1x_2' + x_2x_1') \amp \tag{2}</mrow>
+                <mrow>{} + a_{13}\,(x_1x_3' + x_3x_1') + a_{23}\,(x_2x_3' + x_3x_2') = 0. \amp</mrow>
+            </md>
+            As was to be expected, this condition is symmetrical in the coördinates of the two points <m>P</m> and <m>P'</m>.
+            By placing <m>x_i' = x_i</m> we obtain the
+            <!-- page 283 (PDF 297) -->
+            condition that the point <m>P</m> be <em>self-conjugate</em>, i.e. that it be on its polar.
+            We thus obtain the result:
+        </p>
+
+        <!-- Original: Theorem 8 -->
+        <theorem xml:id="ch10-theorem-8">
+            <statement>
+                <p>
+                    The self-conjugate points of the polarity <xref ref="ch10-eq-98-1" text="custom">(1)</xref> are on the conic whose equation is
+                    <!-- Original: (3) -->
+                    <md xml:id="ch10-eq-98-3">
+                        a_{11}x_1^2 + a_{22}x_2^2 + a_{33}x_3^2 + 2\,a_{12}x_1x_2 + 2\,a_{13}x_1x_3 + 2\,a_{23}\,x_2x_3 = 0; \tag{3}
+                    </md>
+                    and, conversely, every point of this conic is self-conjugate.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This conic is called the <em>fundamental conic</em> of the polarity.
+            All of its points may be improper, but it can never degenerate, for, if so, the determinant <m>|a_{ij}|</m> would have to vanish (cf. Ex., p. 187<!-- XREF: page 187 (PDF 201), the exercise in ch7 -->).
+            By duality we obtain
+        </p>
+
+        <!-- Original: Theorem 8' -->
+        <theorem xml:id="ch10-theorem-8prime">
+            <statement>
+                <p>
+                    The self-conjugate lines of the polarity <xref ref="ch10-eq-98-1" text="custom">(1)</xref> are lines of the conic
+                    <!-- Original: (4) -->
+                    <md xml:id="ch10-eq-98-4">
+                        A_{11}u_1^2 + A_{22}u_2^2 + A_{33}u_3^2 + 2\,A_{12}u_1u_2 + 2\,A_{13}u_1u_3 + 2\,A_{23}u_2u_3 = 0; \tag{4}
+                    </md>
+                    and, conversely, every line of this conic is self-conjugate.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Every point <m>X</m> of the conic <xref ref="ch10-eq-98-3" text="custom">(3)</xref> corresponds in the polarity <xref ref="ch10-eq-98-1" text="custom">(1)</xref> to the tangent to <xref ref="ch10-eq-98-3" text="custom">(3)</xref> at <m>X</m>.
+            For if not, a point <m>A</m> of <xref ref="ch10-eq-98-3" text="custom">(3)</xref> would be polar to a line <m>a</m> through <m>A</m> and meeting <xref ref="ch10-eq-98-3" text="custom">(3)</xref> also in a point <m>B</m>.
+            <m>B</m> would then be polar to a line <m>b</m> through <m>B</m>, and hence the line <m>a = AB</m> would, by the definition of a polarity, be polar to <m>ab = B</m>.
+            This would require that <m>a</m> correspond both to <m>A</m> and to <m>B</m>.
+        </p>
+
+        <p>
+            If now we recall that the polar system of a conic constitutes a polarity (Theorem 18, Cor., Chap. V<!-- XREF: ch5, Theorem 18, Corollary -->) in which all the points and lines of the conic, and only these, are self-conjugate, it follows from the above that every polarity is given by the polar system of its fundamental conic.
+            This and other results following immediately from it are contained in the following theorem:
+        </p>
+
+        <!-- Original: Theorem 9 -->
+        <theorem xml:id="ch10-theorem-9">
+            <statement>
+                <p>
+                    Every polarity is the polar system of a conic, the fundamental conic of the polarity.
+                    The self-conjugate points are the points and the self-conjugate lines are the tangents of this conic.
+                    Every pole and polar pair are pole and polar with respect to the fundamental conic.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            This establishes that Equation <xref ref="ch10-eq-98-4" text="custom">(4)</xref> represents the same conic as Equation <xref ref="ch10-eq-98-3" text="custom">(3)</xref>.
+            The last theorem may be utilized to develop the analytic expressions for poles and polars, and tangents to a conic.
+            This we take up in the next section.
+        </p>
+    </section>
+
+    <!-- page 284 (PDF 298) -->
+    <!-- Original: § 99 -->
+    <section xml:id="ch10-sec-99">
+        <title>Poles and polars with respect to a conic. Tangents</title>
+
+        <p>
+            We have seen that the most general equation of a conic in point coördinates may be written
+            <!-- Original: (1) -->
+            <md xml:id="ch10-eq-99-1">
+                a_{11}x_1^2 + a_{22}x_2^2 + a_{33}x_3^2 + 2\,a_{12}x_1x_2 + 2\,a_{13}x_1x_3 + 2\,a_{23}x_2x_3 = 0. \tag{1}
+            </md>
+            The result of the preceding section shows that the equation of the same conic in line coördinates is
+            <!-- Original: (2) -->
+            <md xml:id="ch10-eq-99-2">
+                A_{11}u_1^2 + A_{22}u_2^2 + A_{33}u_3^2 + 2\,A_{12}u_1u_2 + 2\,A_{13}u_1u_3 + 2\,A_{23}u_2u_3 = 0, \tag{2}
+            </md>
+            where <m>A_{ij}</m> is the cofactor of <m>a_{ij}</m> in the determinant
+            <md>
+                \begin{vmatrix} a_{11} \amp a_{12} \amp a_{13} \\ a_{12} \amp a_{22} \amp a_{23} \\ a_{13} \amp a_{23} \amp a_{33} \end{vmatrix}.
+            </md>
+            This result may also be stated as follows:
+        </p>
+
+        <!-- Original: Theorem 10 -->
+        <theorem xml:id="ch10-theorem-10">
+            <statement>
+                <p>
+                    The necessary and sufficient condition that the line <m>u_1x_1 + u_2x_2 + u_3x_3 = 0</m> be tangent to the conic <xref ref="ch10-eq-99-1" text="custom">(1)</xref> is that Equation <xref ref="ch10-eq-99-2" text="custom">(2)</xref> be satisfied.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Corollary (of Theorem 10) -->
+        <corollary xml:id="ch10-corollary-10">
+            <statement>
+                <p>
+                    This condition may also be written in the form
+                    <md>
+                        \begin{vmatrix} a_{11} \amp a_{12} \amp a_{13} \amp u_1 \\ a_{21} \amp a_{22} \amp a_{23} \amp u_2 \\ a_{31} \amp a_{32} \amp a_{33} \amp u_3 \\ u_1 \amp u_2 \amp u_3 \amp 0 \end{vmatrix} = 0.
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            Equation <xref ref="ch10-eq-98-2" text="custom">(2)</xref> of the preceding section expresses the condition that the points <m>(x_1, x_2, x_3)</m> and <m>(x_1', x_2', x_3')</m> be conjugate with respect to the conic <xref ref="ch10-eq-99-1" text="custom">(1)</xref>.
+            If in this equation <m>(x_1', x_2', x_3')</m> be supposed given, while <m>(x_1, x_2, x_3)</m> is regarded as variable, this condition is satisfied by all the points of the polar of <m>(x_1', x_2', x_3')</m> with respect to the conic and by no others.
+            It is therefore the equation of this polar.
+            When arranged according to the variable coördinates <m>x_i</m>, it becomes
+            <!-- Original: (3), printed at the left of the first line -->
+            <md>
+                <mrow xml:id="ch10-eq-99-3">(a_{11}x_1' + a_{12}x_2' + a_{13}x_3')\, x_1 + (a_{12}x_1' + a_{22}x_2' + a_{23}x_3')\, x_2 \amp \tag{3}</mrow>
+                <mrow>{} + (a_{13}x_1' + a_{23}x_2' + a_{33}x_3')\, x_3 = 0; \amp</mrow>
+            </md>
+            while if we arrange it according to the coördinates <m>x_i'</m>, it becomes
+            <!-- Original: (4), printed at the left of the first line -->
+            <md>
+                <mrow xml:id="ch10-eq-99-4">(a_{11}x_1 + a_{12}x_2 + a_{13}x_3)\, x_1' + (a_{12}x_1 + a_{22}x_2 + a_{23}x_3)\, x_2' \amp \tag{4}</mrow>
+                <mrow>{} + (a_{13}x_1 + a_{23}x_2 + a_{33}x_3)\, x_3' = 0. \amp</mrow>
+            </md>
+        </p>
+
+        <p>
+            Now it is readily verified that the latter of these equations may be derived from the equation <xref ref="ch10-eq-99-1" text="custom">(1)</xref> of the conic by applying to the left-hand member of this equation the polar operator
+            <!-- page 285 (PDF 299) -->
+            <md>
+                x_1' \frac{\partial}{\partial x_1} + x_2' \frac{\partial}{\partial x_2} + x_3' \frac{\partial}{\partial x_3}
+            </md>
+            (§ 89<!-- XREF: ch9-sec-89 -->) and dividing the resulting equation by 2.
+            Furthermore, if we define the symbols <m>\dfrac{\partial f}{\partial x_1'}, \dfrac{\partial f}{\partial x_2'}, \dfrac{\partial f}{\partial x_3'}</m> to be the result of substituting <m>(x_1', x_2', x_3')</m> for <m>(x_1, x_2, x_3)</m> in the expressions <m>\dfrac{\partial f}{\partial x_1}, \dfrac{\partial f}{\partial x_2}, \dfrac{\partial f}{\partial x_3}</m> (<m>f</m> being any polynomial in <m>x_1</m>, <m>x_2</m>, <m>x_3</m>), it is readily seen that Equation <xref ref="ch10-eq-99-3" text="custom">(3)</xref> is equivalent to
+            <md>
+                x_1 \frac{\partial f}{\partial x_1'} + x_2 \frac{\partial f}{\partial x_2'} + x_3 \frac{\partial f}{\partial x_3'} = 0,
+            </md>
+            where now <m>f</m> is the left-hand member of <xref ref="ch10-eq-99-1" text="custom">(1)</xref>.
+        </p>
+
+        <p>
+            This leads to the following theorem:
+        </p>
+
+        <!-- Original: Theorem 11 -->
+        <theorem xml:id="ch10-theorem-11">
+            <statement>
+                <p>
+                    If <m>f = 0</m> is the equation of a conic in homogeneous point coördinates, the equation of the polar of any point <m>(x_1', x_2', x_3')</m> is given by either of the equations
+                    <md>
+                        x_1' \frac{\partial f}{\partial x_1} + x_2' \frac{\partial f}{\partial x_2} + x_3' \frac{\partial f}{\partial x_3} = 0 \quad\text{or}\quad x_1 \frac{\partial f}{\partial x_1'} + x_2 \frac{\partial f}{\partial x_2'} + x_3 \frac{\partial f}{\partial x_3'} = 0.
+                    </md>
+                    If the point <m>(x_1', x_2', x_3')</m> is a point on the conic, either of these equations represents the tangent to the conic <m>f = 0</m> at this point.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 100 -->
+    <section xml:id="ch10-sec-100">
+        <title>Various definitions of conics</title>
+
+        <p>
+            The definition of a (point) conic as the locus of the intersections of homologous lines of two projective flat pencils in the same plane was first given by <em>Steiner</em> in 1832 and used about the same time by <em>Chasles</em>.
+            The considerations of the preceding sections at once suggest two other methods of definition, one synthetic, the other analytic.
+            The former begins by the synthetic definition of a polarity (cf. <xref ref="ch10-definition-polarity" text="custom">p. 263</xref>), and then defines <em>a point conic as the set of all self-conjugate points of a polarity</em>, and a line conic as the set of all self-conjugate lines of a polarity.
+            This definition was first given by <em>von Staudt</em> in 1847.
+            From it he derived the fundamental properties of conics and showed easily that his definition is equivalent to Steiner's.
+            The analytic method is to define a (point) conic as the set of all points satisfying any equation of the second degree, homogeneous in three variables <m>x_1</m>, <m>x_2</m>, <m>x_3</m>.
+            This definition (at least in its nonhomogeneous form) dates back to <em>Descartes</em> and <em>Fermat</em> (1637) and the introduction of the notions of analytic geometry.
+        </p>
+
+        <!-- page 286 (PDF 300) -->
+        <!-- Printed in small type. -->
+        <p>
+            The oldest definition of conics is due to the ancient Greek geometers, who defined a conic as the plane section of a circular cone.
+            This definition involves metric ideas and hence does not concern us at this point.
+            We will return to it later.
+            It is of interest to note in passing, however, that from this definition Apollonius (about 200 B.C.) derived a theorem equivalent to the one that the equation of a conic in point coördinates is of the second degree.
+        </p>
+
+        <p>
+            The reader will find it a valuable exercise to derive for himself the fundamental properties of polarities synthetically, and thence to develop the theory of conics from von Staudt's definition, at least so far as to show that his definition is equivalent to Steiner's.
+            It may be noted that von Staudt's definition has the advantage over Steiner's of including, without reference to Proposition <m>\mathrm{K}_2</m>, conics consisting entirely of improper points (since there exist polarities which have no proper self-conjugate points).
+            The reader may in this connection refer to the original work of von Staudt, <pubtitle>Die Geometrie der Lage</pubtitle>, Nürnberg (1847); or to the textbook of Enriques, <pubtitle>Vorlesungen über projective Geometrie</pubtitle>, Leipzig (1903).
+        </p>
+
+        <exercises xml:id="ch10-exercises-100">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch10-exercise-100-1">
+                <statement>
+                    <p>
+                        Derive the condition of <xref ref="ch10-theorem-10"/> directly by imposing the condition that the quadratic which determines the intersections of the given line with the conic shall have equal roots.
+                        What is the dual of this theorem?
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch10-exercise-100-2">
+                <statement>
+                    <p>
+                        Verify analytically the fundamental properties of poles and polars with respect to a conic (Theorems 13<ndash/>18, Chap. V<!-- XREF: ch5, Theorems 13-18 -->).
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch10-exercise-100-3">
+                <statement>
+                    <p>
+                        State the dual of <xref ref="ch10-theorem-11"/>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch10-exercise-100-4">
+                <statement>
+                    <p>
+                        Show how to construct the correlation between a plane of points and a plane of lines, having given the homologous pairs <m>A, a'</m>; <m>B, b'</m>; <m>C, c'</m>; <m>D, d'</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 5 -->
+            <exercise xml:id="ch10-exercise-100-5">
+                <statement>
+                    <p>
+                        Show that a correlation between two planes is uniquely determined if two pencils of points in one plane are made projective respectively with two pencils of lines in the other, provided that in this projectivity the point of intersection of the axes of the two pencils of points corresponds to the line joining the two centers of the pencils of lines.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 6 -->
+            <exercise xml:id="ch10-exercise-100-6">
+                <statement>
+                    <p>
+                        Show that in our system of homogeneous point and line coördinates the pairs of points and lines with the same coördinates are poles and polars with respect to the conic <m>x_1^2 + x_2^2 + x_3^2 = 0</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 7 -->
+            <exercise xml:id="ch10-exercise-100-7">
+                <statement>
+                    <p>
+                        On a general line of a plane in which a polarity has been defined the pairs of conjugate points form an involution the double points of which are the (proper or improper) points of intersection of the line with the fundamental conic of the polarity.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 8 -->
+            <exercise xml:id="ch10-exercise-100-8">
+                <statement>
+                    <p>
+                        A polarity in a plane is completely defined if a self-polar triangle is given together with one pole and polar pair of which the point is not on a side nor the line on a vertex of the triangle.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- page 287 (PDF 301) -->
+            <!-- Original: Exercise 9 -->
+            <exercise xml:id="ch10-exercise-100-9">
+                <statement>
+                    <p>
+                        Prove <xref ref="ch10-theorem-3"/> analytically.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 10 -->
+            <exercise xml:id="ch10-exercise-100-10">
+                <statement>
+                    <p>
+                        Given a simple plane pentagon, there exists a polarity in which to each vertex corresponds the opposite side.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 11 -->
+            <exercise xml:id="ch10-exercise-100-11">
+                <statement>
+                    <p>
+                        The three points <m>A'</m>, <m>B'</m>, <m>C'</m> on the sides <m>BC</m>, <m>CA</m>, <m>AB</m> of a triangle that are conjugate in a polarity to the vertices <m>A</m>, <m>B</m>, <m>C</m> respectively are collinear (cf. Ex. 13, p. 125<!-- XREF: page 125 (PDF 139), Exercise 13 in ch5 -->).
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 12 -->
+            <exercise xml:id="ch10-exercise-100-12">
+                <statement>
+                    <p>
+                        Show that a polarity is completely determined when the two involutions of conjugate points on two conjugate lines are given.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 13 -->
+            <exercise xml:id="ch10-exercise-100-13">
+                <statement>
+                    <p>
+                        Construct the polarity determined by a self-polar triangle <m>ABC</m> and an involution of conjugate points on a line.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 14 -->
+            <exercise xml:id="ch10-exercise-100-14">
+                <statement>
+                    <p>
+                        Construct the polarity determined by two pole and polar pairs <m>A, a</m> and <m>B, b</m> and one pair of conjugate points <m>C, C'</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 15 -->
+            <exercise xml:id="ch10-exercise-100-15">
+                <statement>
+                    <p>
+                        If a triangle <m>STU</m> is self-polar with regard to a conic <m>C^2</m>, and <m>A</m> is any point of <m>C^2</m>, there are three triangles having <m>A</m> as a vertex which are inscribed to <m>C^2</m> and circumscribed to <m>STU</m> (Sturm, <pubtitle>Die Lehre von den geometrischen Verwandtschaften</pubtitle>, Vol. I, p. 147).
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 101 -->
+    <section xml:id="ch10-sec-101">
+        <title>Pairs of conics</title>
+
+        <p>
+            If two polarities, i.e. two conics (proper or improper), are given, their product is a collineation which leaves invariant any point or line which has the same polar or pole with regard to both conics.
+            Moreover, any point or line which is not left invariant by this collineation must have different polars or poles with regard to the two conics.
+            Hence the points and lines which have the same polars and poles with regard to two conics in the same plane form one of the five invariant figures of a nonidentical collineation.
+        </p>
+
+        <p>
+            <em>Type I.</em> If the common self-polar figure of the two conics is of Type <em>I</em>, it is a self-polar triangle for both conics.
+            Since any two conics are projectively equivalent (Theorem 9, Chap. VIII<!-- XREF: ch8, Theorem 9 -->), the coördinate system may be so chosen that the equation of one of the conics, <m>A^2</m>, is
+            <!-- Original: (1) -->
+            <md xml:id="ch10-eq-101-1">
+                x_1^2 - x_2^2 + x_3^2 = 0. \tag{1}
+            </md>
+            With regard to this conic the triangle <m>(0, 0, 1)</m>, <m>(0, 1, 0)</m>, <m>(1, 0, 0)</m> is self-polar.
+            The general equation of a conic with respect to which this triangle is self-polar is clearly
+            <!-- Original: (2) -->
+            <md xml:id="ch10-eq-101-2">
+                a_1x_1^2 - a_2x_2^2 + a_3x_3^2 = 0. \tag{2}
+            </md>
+            An equation of the form <xref ref="ch10-eq-101-2" text="custom">(2)</xref> may therefore be taken as the equation of the other conic, <m>B^2</m>, if <xref ref="ch10-eq-101-1" text="custom">(1)</xref> and <xref ref="ch10-eq-101-2" text="custom">(2)</xref> have no other common self-polar elements than the fundamental triangle.
+            Consider the set of conics
+            <!-- Original: (3) -->
+            <md xml:id="ch10-eq-101-3">
+                a_1x_1^2 - a_2x_2^2 + a_3x_3^2 + \lambda\,(x_1^2 - x_2^2 + x_3^2) = 0. \tag{3}
+            </md>
+            <!-- page 288 (PDF 302) -->
+            The coördinates of any point which satisfy <xref ref="ch10-eq-101-1" text="custom">(1)</xref> and <xref ref="ch10-eq-101-2" text="custom">(2)</xref> also satisfy <xref ref="ch10-eq-101-3" text="custom">(3)</xref>.
+            Hence all conics <xref ref="ch10-eq-101-3" text="custom">(3)</xref> pass through the points common to <m>A^2</m> and <m>B^2</m>.
+            For the value <m>\lambda = -a_3</m>, <xref ref="ch10-eq-101-3" text="custom">(3)</xref> gives the pair of lines
+            <!-- Original: (4) -->
+            <md xml:id="ch10-eq-101-4">
+                (a_1 - a_3)\, x_1^2 - (a_2 - a_3)\, x_2^2 = 0, \tag{4}
+            </md>
+            which intersect in <m>(0, 0, 1)</m>.
+            The points of intersection of these lines with <xref ref="ch10-eq-101-1" text="custom">(1)</xref> are common to all the conics <xref ref="ch10-eq-101-3" text="custom">(3)</xref>.
+        </p>
+
+        <p>
+            The lines <xref ref="ch10-eq-101-4" text="custom">(4)</xref> are distinct, unless <m>a_1 = a_3</m> or <m>a_2 = a_3</m>.
+            But if <m>a_1 = a_3</m>, any point <m>(x_1', 0, x_3')</m> on the line <m>x_2 = 0</m> has the polar <m>x_1'x_1 + x_3'x_3 = 0</m> both with regard to <xref ref="ch10-eq-101-1" text="custom">(1)</xref> and with regard to <xref ref="ch10-eq-101-2" text="custom">(2)</xref>.
+            The self-polar figure is therefore of Type <em>IV</em>.
+            In order that this figure be of Type <em>I</em>, the three numbers <m>a_1</m>, <m>a_2</m>, <m>a_3</m> must all be distinct.
+            If this condition is satisfied, the lines <xref ref="ch10-eq-101-4" text="custom">(4)</xref> meet the conics <xref ref="ch10-eq-101-3" text="custom">(3)</xref> in four distinct points.
+        </p>
+
+        <!-- Original: Fig. 100 -->
+        <figure xml:id="ch10-figure-100">
+            <caption/>
+            <image source="ch10-figure-100" width="95%">
+                <description>
+                    <p>
+                        Two conics, a long ellipse lying across the figure and a rounder oval standing upright, cross in four points drawn as black dots and labelled (1 1 1), (1 -1 1), (1 1 -1) and (-1 1 1).
+                        The common self-polar triangle has the vertices (0 0 1), inside the conics, (1 0 0), far to the right, and (0 1 0), high above; its vertices are drawn as small open circles and its sides as dashed lines.
+                        Solid lines join the four common points in pairs and run on to the vertices of the triangle.
+                        Further short dashed lines touch the conics near the common points.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            The actual construction of the points is now a problem of the second degree.
+            We have thus established (<xref ref="ch10-figure-100"/>)
+        </p>
+
+        <!-- Original: Theorem 12 -->
+        <theorem xml:id="ch10-theorem-12">
+            <statement>
+                <p>
+                    If two conics have a common self-polar triangle (and no other common self-polar pair of point and line), they intersect in four distinct points (proper or improper).
+                    Any two conics of the pencil determined by these points have the same self-polar triangle.
+                    Dually, two such conics have four common tangents, and any two
+                    <!-- page 289 (PDF 303) -->
+                    conics of the range determined by these common tangents have the same self-polar triangle.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Corollary (of Theorem 12) -->
+        <corollary xml:id="ch10-corollary-12">
+            <statement>
+                <p>
+                    Any pencil of conics of Type I can be represented by<!-- Original: footnote * --><fn xml:id="ch10-fn-pencil-type-1">Equation <xref ref="ch10-eq-101-5" text="custom">(5)</xref> is typical for a pencil of conics of Type <em>I</em>, and <xref ref="ch10-theorem-12"/> is a sort of converse to the developments of § 47, Chap. V<!-- XREF: ch5-sec-47 -->. The reader will note that if the problem of finding the points of intersection of two conics is set up directly, it is of the fourth degree, but that it is here reduced to a problem of the third degree (the determination of a common self-polar triangle) followed by two quadratic constructions. This corresponds to the well-known solution of the general biquadratic equation (cf. Fine, <pubtitle>College Algebra</pubtitle>, p. 486). For a further discussion of the analytic geometry of pencils of conics, cf. Clebsch-Lindemann, <pubtitle>Vorlesungen über Geometrie</pubtitle>, 2d ed., Vol. I, Part I (1906), pp. 212 ff.</fn>
+                    <!-- Original: (5) -->
+                    <md xml:id="ch10-eq-101-5">
+                        (x_1^2 - x_2^2) + \lambda\,(x_2^2 - x_3^2) = 0, \tag{5}
+                    </md>
+                    the four common points being in this case <m>(1, 1, 1)</m>, <m>(1, 1, -1)</m>, <m>(1, -1, 1)</m>, and <m>(-1, 1, 1)</m>.
+                </p>
+            </statement>
+        </corollary>
+
+        <!-- Original: Fig. 101, set at the right of the paragraph that begins "Type II." -->
+        <figure xml:id="ch10-figure-101">
+            <caption/>
+            <image source="ch10-figure-101" width="60%">
+                <description>
+                    <p>
+                        Two conics, a wide ellipse and a taller oval, touching each other at the point A = (1 0 0) on the right, where the line a = [0 0 1] is their common tangent.
+                        They also cross at two points marked with black dots, (0 1 1) and (0 1 -1).
+                        The point B = (0 1 0), drawn as an open circle at the top right, lies on the tangent at A; the line b = [0 1 0] runs from the upper left through A, and a straight line through B passes through both crossing points.
+                        Two dashed lines start from the left end of the line b: one runs right along the top of the ellipse towards the label of a, the other runs down to the lower left of the oval.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            <em>Type II.</em> When the common self-polar figure is of Type <em>II</em>, one of the points lies on its polar, and therefore this polar is a tangent to each of the conics <m>A^2</m>, <m>B^2</m>.
+            Since two tangents cannot intersect in a point of contact, the two lines of the self-polar figure are not both tangents.
+            Hence the point <m>B</m> of the self-polar figure which is on only one of the lines is the pole <!-- As printed: "ot" (for "of"); the zoom shows an o and a t. -->ot the line <m>b</m> of the figure which is on only one of the points (<xref ref="ch10-figure-101"/>), and the line <m>a</m> on the two points is tangent to both conics at the point <m>A</m> which is on the two lines.
+        </p>
+
+        <p>
+            Choose a system of coördinates with <m>A = (1, 0, 0)</m>, <m>a = [0, 0, 1]</m>, <m>B = (0, 1, 0)</m>, and <m>b = [0, 1, 0]</m>.
+            The equation of any conic being
+            <md>
+                a_1x_1^2 + a_2x_2^2 + a_3x_3^2 + 2\,b_1x_2x_3 + 2\,b_2x_1x_3 + 2\,b_3x_1x_2 = 0,
+            </md>
+            the condition that <m>A</m> be on the conic is <m>a_1 = 0</m>; that <m>a</m> then be tangent is <m>b_3 = 0</m>; that <m>b</m> then be the polar of <m>B</m> is <m>b_1 = 0</m>.
+            Hence the general equation of a conic with the given self-polar figure is
+            <!-- Original: (6) -->
+            <md xml:id="ch10-eq-101-6">
+                a_2x_2^2 + a_3x_3^2 + 2\,b_2x_1x_3 = 0. \tag{6}
+            </md>
+        </p>
+
+        <!-- page 290 (PDF 304) -->
+        <p>
+            Since any two conics are projectively equivalent, <m>A^2</m> may be chosen to be
+            <!-- Original: (7) -->
+            <md xml:id="ch10-eq-101-7">
+                x_2^2 + x_3^2 + 2\,x_1x_3 = 0. \tag{7}
+            </md>
+            The equation of <m>B^2</m> then has the form <xref ref="ch10-eq-101-6" text="custom">(6)</xref>, with the condition that the two conics have no other common self-polar elements.
+            Since the figure in which <m>a</m> is polar to <m>A</m> and <m>b</m> to <m>B</m> can only reduce to Types <em>IV</em> or <em>V</em>, we must determine under what conditions each point on <m>a</m> or each point on <m>b</m> has the same polar with regard to <xref ref="ch10-eq-101-6" text="custom">(6)</xref> and <xref ref="ch10-eq-101-7" text="custom">(7)</xref>.
+            The polar of <m>(x_1', x_2', x_3')</m> with regard to <xref ref="ch10-eq-101-6" text="custom">(6)</xref> is given by
+            <md>
+                a_2x_2'x_2 + a_3x_3'x_3 + b_2x_3'x_1 + b_2x_1'x_3 = 0.
+            </md>
+            Hence the first case can arise only if <m>a_2 = b_2</m>; and the second only if <m>a_3 = b_2</m>.
+        </p>
+
+        <p>
+            Introducing the condition that <m>a_2</m>, <m>a_3</m>, <m>b_2</m> are all distinct, it is then clear that the set of conics
+            <md>
+                a_2x_2^2 + a_3x_3^2 + 2\,b_2x_1x_3 + \lambda\,(x_2^2 + x_3^2 + 2\,x_1x_3) = 0
+            </md>
+            contains a line pair for <m>\lambda = -a_2</m>, viz. the lines
+            <md>
+                (a_3 - a_2)\, x_3^2 + 2\,(b_2 - a_2)\, x_1x_3 = 0.
+            </md>
+            Hence the conics have in common the points of intersection with <xref ref="ch10-eq-101-7" text="custom">(7)</xref> of the line
+            <md>
+                (a_3 - a_2)\, x_3 + 2\,(b_2 - a_2)\, x_1 = 0.
+            </md>
+            This gives
+        </p>
+
+        <!-- Original: Theorem 13 -->
+        <theorem xml:id="ch10-theorem-13">
+            <statement>
+                <p>
+                    If two conics have a common self-polar figure of Type II, they have three points in common and a common tangent at one of them.
+                    Dually, they have three common tangents and a common point of contact on one of the tangents.
+                    The two conics determine a pencil and also a range of conics of Type II.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Corollary (of Theorem 13) -->
+        <corollary xml:id="ch10-corollary-13">
+            <statement>
+                <p>
+                    Any pencil of conics of Type II may be represented by the equation <m>x_2^2 - x_3^2 + \lambda x_3x_1 = 0</m>.
+                    The conics of this pencil all pass through the points <m>(0, 1, 1)</m>, <m>(0, 1, -1)</m>, <m>(1, 0, 0)</m> and are tangent to <m>x_3 = 0</m>.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            <em>Type III.</em> When the common self-polar figure is of Type <em>III</em>, the two conics evidently have a common tangent and a common point of contact, and only one of each.
+            Let the common tangent be <m>x_3 = 0</m>, its point of contact be <m>(1, 0, 0)</m>, and let <m>A^2</m> be given by
+            <!-- Original: (8) -->
+            <md xml:id="ch10-eq-101-8">
+                x_2^2 + 2\,x_3x_1 = 0. \tag{8}
+            </md>
+            <!-- page 291 (PDF 305) -->
+            The general equation of a conic tangent to <m>x_3 = 0</m> at <m>(1, 0, 0)</m> is
+            <!-- Original: (9) -->
+            <md xml:id="ch10-eq-101-9">
+                a_2x_2^2 + a_3x_3^2 + 2\,b_1x_2x_3 + 2\,b_2x_1x_3 = 0, \tag{9}
+            </md>
+            with regard to which the polar of any point <m>(x_1', x_2', 0)</m> on <m>x_3 = 0</m> is given by
+            <!-- Original: (10) -->
+            <md xml:id="ch10-eq-101-10">
+                a_2x_2'x_2 + b_1x_2'x_3 + b_2x_1'x_3 = 0. \tag{10}
+            </md>
+            This will be identical with the polar of <m>(x_1', x_2', 0)</m> with regard to <m>A^2</m> for all values of <m>x_1'</m>, <m>x_2'</m>, if <m>b_2 = a_2</m> and <m>b_1 = 0</m>.
+            Since <m>(1, 0, 0)</m> only is to have the same polar with regard to both conics, we impose at least one of the conditions <m>b_2 \neq a_2</m>, <m>b_1 \neq 0</m>.
+            The line <xref ref="ch10-eq-101-10" text="custom">(10)</xref> will now be identical with the polar of <xref ref="ch10-eq-101-8" text="custom">(8)</xref> for any point <m>(x_1', x_2', 0)</m> satisfying the condition
+            <md>
+                \frac{x_2'}{x_1'} = \frac{a_2x_2'}{b_1x_2' + b_2x_1'}.
+            </md>
+            This quadratic equation must have only one root if the self-polar figure is to be of Type <em>III</em>.
+            This requires <m>b_2 = a_2</m>, and as <m>b_2</m>, <m>a_2</m> cannot both be 0 unless <xref ref="ch10-eq-101-9" text="custom">(9)</xref> degenerates, the equation of <m>B^2</m> can be taken as
+            <!-- Original: (11) -->
+            <md xml:id="ch10-eq-101-11">
+                x_2^2 + 2\,x_3x_1 + a_3x_3^2 + 2\,b_1x_2x_3 = 0, \qquad (b_1 \neq 0). \tag{11}
+            </md>
+        </p>
+
+        <!-- Original: Fig. 102, set at the right of the paragraph that begins "The conics (8) and (11)" -->
+        <figure xml:id="ch10-figure-102">
+            <caption/>
+            <image source="ch10-figure-102" width="50%">
+                <description>
+                    <p>
+                        Two ovals, one inside the other, both touching the horizontal line a = [0 0 1] at the point A = (1 0 0), drawn as a black dot.
+                        They cross again at a second black dot labelled (0 0 1), at the upper right.
+                        A straight line runs from A up through (0 0 1), and a dashed line through (0 0 1) is drawn as a tangent there.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            The conics <xref ref="ch10-eq-101-8" text="custom">(8)</xref> and <xref ref="ch10-eq-101-11" text="custom">(11)</xref> now evidently have in common the points of intersection of <xref ref="ch10-eq-101-8" text="custom">(8)</xref> with the line pair
+            <md>
+                a_3x_3^2 + 2\,b_1x_2x_3 = 0,
+            </md>
+            and no other points.
+            Since <m>x_3 = 0</m> is a tangent, this gives two common points.
+            If the second common point is taken to be <m>(0, 0, 1)</m>, the set of conics which have in common the points <m>(0, 0, 1)</m> and <m>(1, 0, 0) = A</m> and the tangent <m>a</m> at <m>A</m>, and no other points, may be written (<xref ref="ch10-figure-102"/>)
+            <!-- Original: (12) -->
+            <md xml:id="ch10-eq-101-12">
+                x_2^2 + 2\,x_1x_3 + \lambda x_2x_3 = 0. \tag{12}
+            </md>
+        </p>
+
+        <!-- Original: Theorem 14 -->
+        <theorem xml:id="ch10-theorem-14">
+            <statement>
+                <p>
+                    If two conics have a common self-polar figure of Type III, they have two points in common and a common tangent at one of them, and one other common tangent.
+                    They determine a pencil and a range of conics of Type III.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- page 292 (PDF 306) -->
+        <!-- Original: Corollary (of Theorem 14) -->
+        <corollary xml:id="ch10-corollary-14">
+            <statement>
+                <p>
+                    A pencil of conics of Type III can be represented by the equation <m>x_2^2 + 2\,x_3x_1 + \lambda x_2x_3 = 0</m>.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            <em>Type IV.</em> When the common self-polar figure is of Type <em>IV</em>, let the line of fixed points be <m>x_3 = 0</m> and its pole be <m>(0, 0, 1)</m>.
+            The coördinates being chosen as they were for Type <em>I</em>, the conic <m>A^2</m> has the equation
+            <md>
+                x_1^2 - x_2^2 + x_3^2 = 0;
+            </md>
+            and any other conic having in common with <m>A^2</m> the self-polar triangle <m>(1, 0, 0)</m>, <m>(0, 1, 0)</m>, <m>(0, 0, 1)</m> has an equation of the form
+            <md>
+                a_1x_1^2 + a_2x_2^2 + a_3x_3^2 = 0.
+            </md>
+            The condition that every point on <m>x_3 = 0</m> shall have the same polar with regard to this conic as with regard to <m>A^2</m> is <m>a_1 = -a_2</m>.
+            Hence <m>B</m> may be written
+            <md>
+                x_1^2 - x_2^2 + \lambda x_3^2 = 0.
+            </md>
+            Any conic of this form has the same tangents as <m>A^2</m> at the points <m>(1, 1, 0)</m> and <m>(1, -1, 0)</m> (<xref ref="ch10-figure-103"/>).
+            Hence, if <m>\lambda</m> is a variable parameter, the last equation represents a pencil of conics of Type <em>IV</em> according to the classification previously made:
+        </p>
+
+        <!-- Original: Fig. 103, set at the left of the end of the paragraph and of Theorem 15 -->
+        <figure xml:id="ch10-figure-103">
+            <caption/>
+            <image source="ch10-figure-103" width="50%">
+                <description>
+                    <p>
+                        Two conics, a narrow upright ellipse and a wide oval, meet at two black dots, (1 1 0) above and (1 -1 0) below, and touch each other there.
+                        A dashed line labelled [0 0 1] joins the two points.
+                        The common tangents at the two points run to the left and meet at the open circle (0 0 1).
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Theorem 15 -->
+        <theorem xml:id="ch10-theorem-15">
+            <statement>
+                <p>
+                    If two conics have a common self-polar figure of Type IV, they have two points in common and the tangents at these points.
+                    They determine a pencil (which is also a range) of conics of Type IV.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Corollary (of Theorem 15) -->
+        <corollary xml:id="ch10-corollary-15">
+            <statement>
+                <p>
+                    A pencil of conics of Type IV may be represented by the equation
+                    <md>
+                        x_1^2 - x_2^2 + \lambda x_3^2 = 0;
+                    </md>
+                    and also by the equation
+                    <md>
+                        x_1^2 + \lambda x_2x_3 = 0.
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            <em>Type V.</em> When the common self-polar figure is of Type <em>V</em>, let the point of fixed lines be <m>(1, 0, 0)</m> and the line of fixed points be <m>x_3 = 0</m>.
+            As in Type <em>III</em>, let <m>A^2</m> be given by
+            <!-- Original: (8), the label of the display on page 290 printed again -->
+            <md>
+                x_2^2 + 2\,x_1x_3 = 0. \tag{8}
+            </md>
+            We have seen, in the discussion of that type, that all points of <m>x_3 = 0</m> have the same polars with respect to <xref ref="ch10-eq-101-8" text="custom">(8)</xref> and <xref ref="ch10-eq-101-9" text="custom">(9)</xref>, if in <xref ref="ch10-eq-101-9" text="custom">(9)</xref> we have
+            <!-- page 293 (PDF 307) -->
+            <m>b_2 = a_2</m> and <m>b_1 = 0</m>.
+            Hence, if <m>A^2</m> and <m>B^2</m> are to have a common self-polar figure of Type <em>V</em>, the equation of <m>B^2</m> must have the form
+            <!-- Original: (13) -->
+            <md xml:id="ch10-eq-101-13">
+                a_2(x_2^2 + 2\,x_1x_3) + a_3x_3^2 = 0. \tag{13}
+            </md>
+        </p>
+
+        <!-- Original: Fig. 104, set at the right of the paragraph that begins "From the form of equations" -->
+        <figure xml:id="ch10-figure-104">
+            <caption/>
+            <image source="ch10-figure-104" width="45%">
+                <description>
+                    <p>
+                        Two ovals, one inside the other, both touching the horizontal line a = [0 0 1] at the same point A = (1 0 0), drawn as a black dot; they have no other point in common.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <p>
+            From the form of equations <xref ref="ch10-eq-101-8" text="custom">(8)</xref> and <xref ref="ch10-eq-101-13" text="custom">(13)</xref> it is evident that the conics have in common only the point <m>(1, 0, 0)</m> and the tangent <m>x_3 = 0</m>, and that every point on <m>x_3 = 0</m> has the same polar with respect to both conics (<xref ref="ch10-figure-104"/>).
+            Hence they determine a pencil of Type <em>V</em>.
+        </p>
+
+        <!-- Original: Theorem 16 -->
+        <theorem xml:id="ch10-theorem-16">
+            <statement>
+                <p>
+                    If two conics have a common self-polar figure of Type V, they have a lineal element (and no other elements) in common and determine a pencil (which is also a range) of conics of Type V according to the classification already given.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Corollary (of Theorem 16) -->
+        <corollary xml:id="ch10-corollary-16">
+            <statement>
+                <p>
+                    A pencil of conics of Type V can be represented by the equation
+                    <md>
+                        x_2^2 + 2\,x_1x_3 + \lambda x_3^2 = 0.
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            As an immediate consequence of the corollaries of Theorems <xref ref="ch10-theorem-12" text="custom">12</xref><ndash/><xref ref="ch10-theorem-16" text="custom">16</xref> we have
+        </p>
+
+        <!-- Original: Theorem 17 -->
+        <theorem xml:id="ch10-theorem-17">
+            <statement>
+                <p>
+                    Any pencil of conics may be written in the form
+                    <md>
+                        f + \lambda g = 0,
+                    </md>
+                    where <m>f = 0</m> and <m>g = 0</m> are the equations of two conics (degenerate or not) of the pencil.
+                </p>
+            </statement>
+        </theorem>
+
+        <exercises xml:id="ch10-exercises-101">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch10-exercise-101-1">
+                <statement>
+                    <p>
+                        Prove analytically that the polars of a point <m>P</m> with respect to the conics of a pencil all pass through a point <m>Q</m>.
+                        The points <m>P</m> and <m>Q</m> are double points of the involution determined by the conics of the pencil on the line <m>PQ</m>.
+                        Give a linear construction for <m>Q</m> (cf. Ex. 3, p. 136<!-- XREF: page 136 (PDF 150), Exercise 3 in ch5 -->).
+                        The correspondence obtained by letting every point <m>P</m> correspond to the associated point <m>Q</m> is a <q>quadratic birational transformation.</q>
+                        Determine the equations representing this transformation.
+                        The point <m>Q</m>, which is conjugate to <m>P</m> with regard to all the conics of the pencil, is called the <em>conjugate</em> of <m>P</m> with respect to the pencil.
+                        The locus of the conjugates of the points of a line with regard to a pencil of conics is a conic (cf. Ex. 31, p. 140<!-- XREF: page 140 (PDF 154), Exercise 31 in ch5 -->).
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch10-exercise-101-2">
+                <statement>
+                    <p>
+                        One and only one conic passes through four given points and has two given <!-- The t of "points" is broken on the page. -->points as conjugate points, provided the two given points are not conjugate with respect to all the conics of the pencil determined by the given set of four.
+                        Show how to construct this conic.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- page 294 (PDF 308) -->
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch10-exercise-101-3">
+                <statement>
+                    <p>
+                        One conic in general, or a pencil of conics in a special case, passes through three given points and has two given pairs of points as conjugate points.
+                        Give the construction.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch10-exercise-101-4">
+                <statement>
+                    <p>
+                        One conic in general, or a pencil of conics in a special case, passes through two given points and has three pairs of given points as conjugate points; or passes through a given point and has four pairs of given points as conjugate points; or has five given pairs of conjugate points.
+                        Give the corresponding constructions for each case.
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
+    <!-- Original: § 102 -->
+    <!-- The heading carries the footnote mark *; PreTeXt allows no footnote in a title, so the footnote hangs on the first words of the section. -->
+    <section xml:id="ch10-sec-102">
+        <title>Problems of the third and fourth degrees</title>
+
+        <p>
+            The<!-- Original: footnote * on the heading --><fn>In this section we have made use of Amodeo, <pubtitle>Lezioni di Geometria Projettiva</pubtitle>, pp. 436, 437. Some of the exercises are taken from the same book, pp. 448<ndash/>451.</fn> problem of constructing the points of intersection of two conics in the same plane is, in general, of the fourth degree according to the classification of geometric problems described in § 83<!-- XREF: ch9-sec-83 -->.
+            Indeed, if one of the coördinates be eliminated between the equations of two conics, the resulting equation is, in general, an irreducible equation of the fourth degree.
+            Moreover, a little consideration will show that any equation of the fourth degree may be obtained in this way.
+            It results that every problem of the fourth degree in a plane may be reduced to the problem of constructing the common points (or by duality the common tangents) of two conics.
+            Further, the problem of finding the remaining intersections of two conics in a plane of which one point of intersection is given, is readily seen to be of the third degree, in general; and any problem of this degree can be reduced to that of finding the remaining intersections of two conics of which one point of intersection is known.
+            It follows that any problem of the third or fourth degree in a plane may be reduced to that of finding the common elements of two conics in the plane.<!-- Original: footnote † --><fn>Moreover, we have seen (<xref ref="ch10-fn-pencil-type-1" text="custom">p. 289, footnote</xref>) that any problem of the fourth degree may be reduced to one of the third degree, followed by two of the second degree.</fn>
+        </p>
+
+        <p>
+            A problem of the fourth (or third) degree cannot therefore be solved by the methods sufficient for the solution of problems of the first and second degrees (straight edge and compass).<!-- Original: footnote ‡ --><fn>With the usual representation of the ordinary real geometry we should require an instrument to draw conics.</fn>
+            In the case of problems of the second degree we have seen that any such problem could be solved by linear constructions if the intersections of
+            <!-- page 295 (PDF 309) -->
+            every line in the plane with a fixed conic in that plane were assumed known.
+            Similarly, any problem of the fourth (or third) degree can be solved by linear and quadratic constructions if the intersections of every conic in the plane with a fixed conic in this plane are assumed known.
+            This follows readily from the fact that any conic in the plane can be transformed by linear constructions into the fixed conic.
+            A problem of the third or fourth degree in a plane will then, in the future, be considered solved if it has been reduced to the finding of the intersections of two conics, combined with any linear or quadratic constructions.
+            As a typical problem of the third degree, for example, we give the following:
+        </p>
+
+        <!-- Original: unnumbered italic problem, page 295 (PDF 309), followed by "Solution." in italic -->
+        <problem xml:id="ch10-problem-double-points">
+            <statement>
+                <p>
+                    To find the double points of a nonperspective collineation in a plane which is determined by four pairs of homologous points.
+                </p>
+            </statement>
+            <solution>
+                <p>
+                    When four pairs of homologous elements are given, we can construct linearly the point or line homologous with any given point or line in the plane.
+                    Let the collineation be represented by <m>\Pi</m>, and let <m>A</m> be any point of the plane which is not on an invariant line.
+                    Let <m>\Pi(A) = A'</m> and <m>\Pi(A') = A''</m>.
+                    The points <m>A</m>, <m>A'</m>, <m>A''</m> are then not collinear.
+                    The pencil of lines at <m>A</m> is projective with the pencil at <m>A'</m>, and these two projective pencils generate a conic <m>C^2</m> which passes through all the double points of <m>\Pi</m>, and which is tangent at <m>A'</m> to the line <m>A'A''</m> (<xref ref="ch10-figure-105"/>).
+                    The conic <m>C^2</m> is transformed by the collineation <m>\Pi</m> into a conic <m>C_1^2</m> generated by the projective pencils of lines at <m>A'</m> and <m>A''</m>.
+                    <m>C_1^2</m> also passes through <m>A'</m> and is tangent at this point to the line <m>AA'</m>.
+                    The double points of <m>\Pi</m> are also points of <m>C_1^2</m>.
+                    The point <m>A'</m> is not a double point of <m>\Pi</m> by hypothesis.
+                    It is evident, however, that every other point common to the two conics <m>C^2</m> and <m>C_1^2</m> is a double point.
+                </p>
+
+                <p>
+                    If <m>C^2</m> and <m>C_1^2</m> intersect again in three distinct points <m>L</m>, <m>M</m>, <m>N</m>, the latter form a triangle and the collineation is of Type <em>I</em>.
+                    If <m>C^2</m> and <m>C_1^2</m> intersect in a point <m>N</m>, distinct from <m>A'</m>, and are tangent to each other at a third point <m>L = M</m>, the collineation has <m>M</m>, <m>N</m> for double points
+                    <!-- page 296 (PDF 310) -->
+                    and the line <m>MN</m> and the common tangent at <m>M</m> for double lines (<xref ref="ch10-figure-106"/>); it is then of Type <em>II</em>.
+                    If, finally, the two conics have contact of the second order at a point <m>L = M = N</m>, distinct from <m>A'</m>, the collineation has the single double line which is tangent to the conics at this point, and is of Type <em>III</em> (<xref ref="ch10-figure-107"/>).
+                </p>
+            </solution>
+        </problem>
+
+        <!-- Original: Fig. 105, set at the right of the solution on page 295 (PDF 309) -->
+        <figure xml:id="ch10-figure-105">
+            <caption/>
+            <image source="ch10-figure-105" width="45%">
+                <description>
+                    <p>
+                        Two conics crossing at four points: open circles L, M, N and a black dot A prime.
+                        A further black dot A lies on the smaller conic near the top, and a black dot A double prime lies on the larger conic at the right.
+                        A line through A and A prime and a line through A prime and A double prime are drawn, and the sides of the triangle L M N are drawn, the side M N extended as a long horizontal line.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Figs. 106 and 107 are printed side by side on page 296 (PDF 310). -->
+        <!-- Original: Fig. 106 -->
+        <figure xml:id="ch10-figure-106">
+            <caption/>
+            <image source="ch10-figure-106" width="45%">
+                <description>
+                    <p>
+                        Two conics, a wide ellipse and a tall oval, both touching a horizontal line at the same point, labelled L = M.
+                        They cross at two more points, A prime at the upper left and N at the right, both drawn as black dots; a straight line runs from L = M through N.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <!-- Original: Fig. 107 -->
+        <figure xml:id="ch10-figure-107">
+            <caption/>
+            <image source="ch10-figure-107" width="45%">
+                <description>
+                    <p>
+                        Two conics, leaning left and right like two loops, both touching a horizontal line at the same point, labelled L = M = N, and crossing at one other point, A prime, drawn as a black dot above it.
+                    </p>
+                </description>
+            </image>
+        </figure>
+
+        <exercises xml:id="ch10-exercises-102">
+            <title>Exercises</title>
+
+            <!-- Original: Exercise 1 -->
+            <exercise xml:id="ch10-exercise-102-1">
+                <statement>
+                    <p>
+                        Give a discussion of the problem above without making at the outset the hypothesis that the collineation is nonperspective.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 2 -->
+            <exercise xml:id="ch10-exercise-102-2">
+                <statement>
+                    <p>
+                        Construct the double pairs of a correlation in the plane, which is not a polarity.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 3 -->
+            <exercise xml:id="ch10-exercise-102-3">
+                <statement>
+                    <p>
+                        Given two polarities in a plane, construct their common pole and polar pairs.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 4 -->
+            <exercise xml:id="ch10-exercise-102-4">
+                <statement>
+                    <p>
+                        On a line tangent to a conic at a point <m>A</m> is given an involution <m>\mathrm{I}</m>, and from any pair of conjugates <m>P</m>, <m>P'</m> of <m>\mathrm{I}</m> are drawn the second tangents <m>p</m>, <m>p'</m> to the conic, their points of contact being <m>Q</m>, <m>Q'</m> respectively.
+                        Show that the locus of the point <m>pp'</m> is a line, <m>l</m>, passing through the conjugate, <m>A'</m>, of <m>A</m> in the involution <m>\mathrm{I}</m>; and that the line <m>QQ'</m> passes through the pole of <m>l</m> with respect to the conic.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 5 -->
+            <exercise xml:id="ch10-exercise-102-5">
+                <statement>
+                    <p>
+                        Construct the conic which is tangent at two points to a given conic and which passes through three given points.
+                        Dualize.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 6 -->
+            <exercise xml:id="ch10-exercise-102-6">
+                <statement>
+                    <p>
+                        The lines joining pairs of homologous points of a noninvolutoric projectivity on a conic <m>A^2</m> are tangent to a second conic <m>B^2</m> which is tangent to <m>A^2</m> at two points, or which hyperosculates <m>A^2</m>.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 7 -->
+            <exercise xml:id="ch10-exercise-102-7">
+                <statement>
+                    <p>
+                        A pencil of conics of Type <em>II</em> is determined by three points <m>A</m>, <m>B</m>, <m>C</m> and a line <m>c</m> through <m>C</m>.
+                        What is the locus of the points of contact of the conics of the pencil with the tangents drawn from a given point <m>P</m> of <m>c</m>?
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 8 -->
+            <exercise xml:id="ch10-exercise-102-8">
+                <statement>
+                    <p>
+                        Construct the conics which pass through a given point <m>P</m> and which are tangent at two points to each of two given conics.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 9 -->
+            <exercise xml:id="ch10-exercise-102-9">
+                <statement>
+                    <p>
+                        If <m>f = 0</m>, <m>g = 0</m>, <m>h = 0</m> are the equations of three conics in a plane not belonging to the same pencil, the system of conics given by the equation
+                        <md>
+                            \lambda f + \mu g + \nu h = 0,
+                        </md>
+                        <!-- page 297 (PDF 311) -->
+                        <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> being variable parameters, is called a <em>bundle</em> of conics.
+                        Through every point of the plane passes a pencil of conics belonging to this bundle; through any two distinct points passes in general one and only one conic of the bundle.
+                        If the conics <m>f</m>, <m>g</m>, <m>h</m> have a point in common, this point is common to all the conics of the bundle.
+                        Give a nonalgebraic definition of a bundle of conics.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 10 -->
+            <exercise xml:id="ch10-exercise-102-10">
+                <statement>
+                    <p>
+                        The set of all conics in a plane passing through the vertices of a triangle form a bundle.
+                        If the equations of the sides of this triangle are <m>l = 0</m>, <m>m = 0</m>, <m>n = 0</m>, show that the bundle may be represented by the equation
+                        <md>
+                            \lambda mn + \mu nl + \nu lm = 0.
+                        </md>
+                        What are the degenerate conics of this bundle?<!-- Original: footnote * --><fn>In connection with this and the two following exercises, cf. Castelnuovo, <pubtitle>Lezioni di Geometria Analitica e Projettiva</pubtitle>, Vol. I, p. 395.</fn>
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 11 -->
+            <exercise xml:id="ch10-exercise-102-11">
+                <statement>
+                    <p>
+                        The set of all conics in a plane which have a given triangle as a self-polar triangle forms a bundle.
+                        If the equations of the sides of this triangle are <m>l = 0</m>, <m>m = 0</m>, <m>n = 0</m>, show that the bundle may be represented by the equation
+                        <md>
+                            \lambda l^2 + \mu m^2 + \nu n^2 = 0.
+                        </md>
+                        What are the degenerate conics of this bundle?
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 12 -->
+            <exercise xml:id="ch10-exercise-102-12">
+                <statement>
+                    <p>
+                        The conics of the bundle described in <xref ref="ch10-exercise-102-11" text="custom">Ex. 11</xref> which pass through a general point <m>P</m> of the plane pass through the other three vertices of the quadrangle, of which one vertex is <m>P</m> and of which the given triangle is the diagonal triangle.
+                        What happens when <m>P</m> is on a side of the given triangle?
+                        Dualize.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 13 -->
+            <exercise xml:id="ch10-exercise-102-13">
+                <statement>
+                    <p>
+                        The reflections whose centers and axes are the vertices and opposite sides of a triangle form a commutative group.
+                        Any point of the plane not on a side of the triangle is transformed by the operations of this group into the other three vertices of a complete quadrangle of which the given triangle is the diagonal triangle.
+                        If this triangle is taken as the reference triangle, what are the equations of transformation?
+                        What conics are transformed into themselves by the group, and how is it associated with the quadrangle-quadrilateral configuration?
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 14 -->
+            <exercise xml:id="ch10-exercise-102-14">
+                <statement>
+                    <p>
+                        The necessary and sufficient condition that two reflections be commutative is that the center of each shall be on the axis of the other.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 15 -->
+            <exercise xml:id="ch10-exercise-102-15">
+                <statement>
+                    <p>
+                        The invariant figure of a collineation may be regarded as composed of two lineal elements, the five types corresponding to various special relations between the two lineal elements.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 16 -->
+            <exercise xml:id="ch10-exercise-102-16">
+                <statement>
+                    <p>
+                        A correlation which transforms a lineal element <m>Aa</m> into a lineal element <m>Bb</m> and also transforms <m>Bb</m> into <m>Aa</m> is a polarity.
+                    </p>
+                </statement>
+            </exercise>
+
+            <!-- Original: Exercise 17 -->
+            <exercise xml:id="ch10-exercise-102-17">
+                <statement>
+                    <p>
+                        How many collineations and correlations are in the group generated by the reflections whose centers and axes are the vertices and opposite sides of a triangle and a polarity with regard to which the triangle is self-polar?
+                    </p>
+                </statement>
+            </exercise>
+        </exercises>
+    </section>
+
 </chapter>
