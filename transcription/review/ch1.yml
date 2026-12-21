@@ -1,0 +1,47 @@
+entry: ch1
+decisions:
+  - pdf_page: 30
+    pdf_pages: [30, 32, 33, 34, 35, 36, 37]
+    where: "Figs. 3-13, empty caption with the printed label inside the image"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt always numbers a figure, so its own label cannot be suppressed; the printed 'Fig. n' is part of the scanned drawing and the description says so. Removing it would mean recropping every image, a book-wide choice, not an error in this entry."
+  - pdf_page: 39
+    where: "§ 10, Corollary 5 of extension, S_3"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "The page does set an italic S here (the whole statement is italic), but it is the same three-space symbol the conventions write \\mathsf{S}; the file already keeps a comment recording the italic glyph."
+  - pdf_page: 39
+    where: "§ 10, Exercise 4, run-in 'Definition.'"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "Already a separate paragraph opening with 'Definition.' and a comment noting the small capitals, as with the other run-in small-cap heads in this chapter; a definition block cannot stand inside an exercise statement."
+  - pdf_page: 43
+    where: "§ 11, Theorem 12, after 'terminology'"
+    reviewers: [claude, codex]
+    severity: minor
+    verdict: fixed
+    note: "The page prints a clear period before lower-case 'when' (a misprint for the comma of Theorems 11 and 13). Kept as printed, with a comment saying so."
+  - pdf_page: 43
+    where: "§ 12, footnote * on the section heading"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt allows no footnote in a section title; the note hangs on the first word, and the comments before the section and at the fn record that the mark is on the number."
+  - pdf_page: 45
+    pdf_pages: [45, 46]
+    where: "§ 12, proof of Theorem S_n1 c and d; corollary explanation on PDF 46"
+    reviewers: [codex]
+    severity: minor
+    verdict: fixed
+    note: "References to the chapter's Theorem S_n1 (parts b, a, f) were plain math; now xrefs to ch1-theorem-sn1 with the printed text, as already done for 'Theorem S_n1, Cor.'. References to S_{n-1}1, S_k1, S_{r-1}1 stay plain: they name the induction hypothesis, not a target."
+  - pdf_page: 47
+    where: "§ 12, Exercise *3 and its footnote"
+    reviewers: [codex]
+    severity: minor
+    verdict: rejected
+    note: "PreTeXt exercises have no printed label to carry the asterisk; the note hangs on the first word and the comment records that the * belongs to the exercise number."
+summary: "Two real findings fixed: the printed period in Theorem 12 is now kept as printed with a comment, and the in-chapter references to Theorem S_n1 are xrefs. The other five findings ask for things PreTeXt cannot express or that the file already records in comments."

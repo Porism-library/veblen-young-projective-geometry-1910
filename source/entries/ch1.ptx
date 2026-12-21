@@ -1121,9 +1121,9 @@
         <theorem xml:id="ch1-theorem-12">
             <title>The Theorem of Duality in a Plane</title>
             <statement>
-                <!-- After "terminology" the page shows a mark that looks like a period; read as the comma Theorems 11 and 13 print at the same place. -->
+                <!-- As printed: a clear period after "terminology", though "when" follows in lower case; Theorems 11 and 13 print a comma at the same place. -->
                 <p>
-                    Any proposition deducible from Assumptions A and E concerning the points and lines of a plane remains valid, if stated in the <q>on</q> terminology, when the words <q>point</q> and <q>line</q> are interchanged. (A, E)
+                    Any proposition deducible from Assumptions A and E concerning the points and lines of a plane remains valid, if stated in the <q>on</q> terminology. when the words <q>point</q> and <q>line</q> are interchanged. (A, E)
                 </p>
             </statement>
         </theorem>
@@ -1257,13 +1257,13 @@
                 </p>
                 <p>
                     <em>c.</em> This may be proved by induction with respect to <m>r</m>.
-                    For <m>r = 1</m> it reduces to Theorem <m>\mathsf{S}_n1\,b</m>.
+                    For <m>r = 1</m> it reduces to <xref ref="ch1-theorem-sn1" text="custom">Theorem <m>\mathsf{S}_n1\,b</m></xref>.
                     If the proposition is true for <m>r = k - 1</m>, all the points of an <m>\mathsf{S}_k</m> on <m>k + 1</m> independent points of <m>\mathsf{S}_n</m> are, by definition and Theorem <m>\mathsf{S}_k1\,f</m>, on lines joining one of these points to the points of the <m>\mathsf{S}_{k-1}</m> determined by the remaining <m>k</m> points.
-                    But under the hypothesis of the induction this <m>\mathsf{S}_{k-1}</m> is on <m>\mathsf{S}_n</m>, and hence, by Theorem <m>\mathsf{S}_n1\,b</m>, all points of <m>\mathsf{S}_k</m> are on <m>\mathsf{S}_n</m>.
+                    But under the hypothesis of the induction this <m>\mathsf{S}_{k-1}</m> is on <m>\mathsf{S}_n</m>, and hence, by <xref ref="ch1-theorem-sn1" text="custom">Theorem <m>\mathsf{S}_n1\,b</m></xref>, all points of <m>\mathsf{S}_k</m> are on <m>\mathsf{S}_n</m>.
                 </p>
                 <p>
                     <em>d.</em> Let <m>r + 1</m> independent points of <m>\mathsf{S}_n</m> be <m>P_0, P_1, \cdots, P_r</m> and let <m>P_0</m> be not on <m>\mathsf{R}_{n-1}</m>.
-                    Each of the lines <m>P_0P_k</m> <m>(k = 1, \cdots, r)</m> has a point <m>Q_k</m> in common with <m>\mathsf{R}_{n-1}</m> (by <m>\mathsf{S}_n1\,b</m>).
+                    Each of the lines <m>P_0P_k</m> <m>(k = 1, \cdots, r)</m> has a point <m>Q_k</m> in common with <m>\mathsf{R}_{n-1}</m> (by <xref ref="ch1-theorem-sn1" text="custom"><m>\mathsf{S}_n1\,b</m></xref>).
                     The points <m>Q_1, Q_2, \cdots, Q_r</m> are independent; for if not, they would all be on the same <m>\mathsf{S}_{r-2}</m>, which, together with <m>P_0</m>, would determine an <m>\mathsf{S}_{r-1}</m> containing all the points <m>P_k</m> (by <m>\mathsf{S}_{r-1}1\,b</m>).
                     <!-- As printed: "on both S_r and S_n" (the statement of d speaks of R_{n-1}); checked on a zoom. -->
                     Hence, by <m>\mathsf{S}_{r-1}1\,a</m>, there is an <m>\mathsf{S}_{r-1}</m> on <m>Q_1, Q_2, \cdots, Q_r</m> which, by <em>c</em>, is on both <m>\mathsf{S}_r</m> and <m>\mathsf{S}_n</m>.
@@ -1315,7 +1315,7 @@
         </corollary>
 
         <p>
-            This is a consequence of Theorem <m>\mathsf{S}_n1\,a</m> and <m>\mathsf{S}_n1\,f</m>.
+            This is a consequence of <xref ref="ch1-theorem-sn1" text="custom">Theorem <m>\mathsf{S}_n1\,a</m></xref> and <xref ref="ch1-theorem-sn1" text="custom"><m>\mathsf{S}_n1\,f</m></xref>.
             The formal proof is left as an exercise.
         </p>
 
