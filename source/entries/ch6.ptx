@@ -1296,7 +1296,7 @@
             This statement is readily verified by writing down the above ratio in terms of the nonhomogeneous coördinates of the four points.
         </p>
 
-        <p>
+        <p xml:id="ch6-p-geometrical-significance">
             We will close this section by giving to the two homogeneous coördinates of a point on a line an explicit geometrical significance.
             In view of the fact that the coördinates of such a point are not uniquely determined, a factor of proportionality being entirely arbitrary, there may be many such interpretations.
             On account of the existence of this arbitrary factor, we may impose a further condition on the coördinates <m>(x_1,\, x_2)</m> of a point, in addition to the defining relation <m>x_1/x_2 = x</m>, where <m>x</m> is the nonhomogeneous coördinate of the point in question.

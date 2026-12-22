@@ -740,7 +740,7 @@
             It is sometimes convenient, moreover, to adopt the notation <m>A + \lambda B</m> to denote any point of the pencil whose base points are <m>A</m>, <m>B</m> or to denote the pencil itself; also, to use the notation <m>m + \mu n</m> to denote the pencil of lines or any line of this pencil whose base lines are <m>m</m>, <m>n</m>.
         </p>
 
-        <p>
+        <p xml:id="ch7-p-analytic-representation">
             In order to derive an analytic representation of a projectivity between two one-dimensional primitive forms in the plane, we seek first the condition that the point <m>\lambda</m> of a pencil of points <m>A + \lambda B</m> be on the line <m>\mu</m> of a pencil of lines <m>m + \mu n</m>.
             By <xref ref="ch7-theorem-3" text="custom">Theorem 3</xref> the condition that the point <m>\lambda</m> be on the line <m>\mu</m> is the relation
             <!-- page 183 (PDF 197) -->
@@ -760,7 +760,7 @@
             <md>
                 C\mu\lambda + D\mu - A\lambda - B = 0,
             </md>
-            which may also be written<!-- Original: footnote * --><fn>The determinant <m>\begin{vmatrix} A \amp B \\ C \amp D \end{vmatrix}</m> does not vanish because the correspondence between <m>\lambda</m> and <m>\mu</m> is <m>(1, 1)</m>.</fn>
+            which may also be written<!-- Original: footnote * --><fn xml:id="ch7-fn-determinant">The determinant <m>\begin{vmatrix} A \amp B \\ C \amp D \end{vmatrix}</m> does not vanish because the correspondence between <m>\lambda</m> and <m>\mu</m> is <m>(1, 1)</m>.</fn>
             <!-- Original: (1) -->
             <md xml:id="ch7-eq-65-1">
                 \mu = \frac{A\lambda + B}{C\lambda + D}. \tag{1}
