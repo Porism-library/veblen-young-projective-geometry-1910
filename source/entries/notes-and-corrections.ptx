@@ -4,8 +4,8 @@
     <!-- page 343 (PDF 357) -->
 
     <p xml:id="notes-and-corrections-p22">
-        Page 22.<!-- XREF: page 22 (PDF 36), proof of Theorem 9 in ch1 -->
-        In the proof of Theorem 9<!-- XREF: ch1, Theorem 9 -->, under the heading 2, it is assumed that <m>A</m> is not on <m>a</m>.
+        <xref ref="ch1-theorem-9" text="custom">Page 22</xref>.
+        In the proof of <xref ref="ch1-theorem-9" text="custom">Theorem 9</xref>, under the heading 2, it is assumed that <m>A</m> is not on <m>a</m>.
         But if <m>A</m> were on <m>a</m>, the theorem would be verified.
     </p>
 
@@ -25,11 +25,11 @@
     </p>
 
     <p xml:id="notes-and-corrections-p44">
-        Page 44, line 5 from bottom of page.<!-- XREF: page 44 (PDF 58), triple system in ch2 -->
+        <xref ref="ch2-p-triple-system" text="custom">Page 44, line 5 from bottom of page</xref>.
         The triple system referred to does not, of course, satisfy <m>E_3</m>.
         It is not difficult, however, to build up a system of triples which does satisfy all the assumptions <m>A</m> and <m>E</m>.
         Such a finite <m>S_3</m> would contain 15 <q>points</q> and 15 <q>planes</q> (of which the given triple system is one) and 35 <q>lines</q> (triples).
-        See Ex. 3, p. 25<!-- XREF: page 25 (PDF 39), Ex. 3 in ch1 -->, and <xref ref="ch7-exercise-72-15" text="custom">Ex. 15, p. 203</xref>.
+        See <xref ref="ch1-exercise-10-3" text="custom">Ex. 3, p. 25</xref>, and <xref ref="ch7-exercise-72-15" text="custom">Ex. 15, p. 203</xref>.
     </p>
 
     <p xml:id="notes-and-corrections-p47">
@@ -93,7 +93,7 @@
 
     <!-- page 344 (PDF 358) -->
     <p xml:id="notes-and-corrections-p165">
-        Page 165, last paragraph.<!-- XREF: page 165 (PDF 179), last paragraph in ch6 -->
+        <xref ref="ch6-p-geometrical-significance" text="custom">Page 165, last paragraph</xref>.
         The point <m>(-1, 1)</m> forms an exception in the definition of homogeneous coördinates subject to the condition <m>x_1 + x_2 = 1</m>.
         An exceptional point (or points) will always exist if homogeneous coördinates are subjected to a nonhomogeneous condition.
     </p>
@@ -104,8 +104,8 @@
     </p>
 
     <p xml:id="notes-and-corrections-p182">
-        Page 182, bottom of page.<!-- XREF: page 182 (PDF 196), bottom of page in ch7 -->
-        We assume that the center of the pencil of lines is not on the axis of the pencil of points (cf. the footnote on p. 183<!-- XREF: page 183 (PDF 197), footnote in ch7 -->).
+        <xref ref="ch7-p-analytic-representation" text="custom">Page 182, bottom of page</xref>.
+        We assume that the center of the pencil of lines is not on the axis of the pencil of points (cf. the <xref ref="ch7-fn-determinant" text="custom">footnote on p. 183</xref>).
     </p>
 
     <p xml:id="notes-and-corrections-p186">
@@ -130,13 +130,13 @@
     </p>
 
     <p xml:id="notes-and-corrections-p301a">
-        Page 301.<!-- XREF: page 301 (PDF 315), first sentence in ch11 -->
+        <xref ref="ch11-p-section-of-regulus" text="custom">Page 301</xref>.
         The first sentence is not correct under our original definition of section by a plane.
         We have accordingly changed this definition (cf. note to <xref ref="notes-and-corrections-p34b" text="custom">p. 34</xref>).
     </p>
 
     <p xml:id="notes-and-corrections-p301b">
-        Page 301.<!-- XREF: page 301 (PDF 315), sentence before Theorem 7 in ch11 -->
+        <xref ref="ch11-p-tangent-lines" text="custom">Page 301</xref>.
         In the sentence before <xref ref="ch11-theorem-7" text="custom">Theorem 7</xref> the tangent lines referred to are not lines of the quadric surface.
     </p>
 
@@ -158,7 +158,7 @@
     </p>
 
     <p xml:id="notes-and-corrections-p306">
-        Page 306, line 7.<!-- XREF: page 306 (PDF 320), line 7 in ch11 -->
+        <xref ref="ch11-p-theorem-11-regulus" text="custom">Page 306, line 7</xref>.
         After <q>sections,</q> insert <q>, unless <m>a</m> and <m>b</m> intersect, in which case they generate a cone of lines</q> (cf. note to <xref ref="notes-and-corrections-p304" text="custom">p. 304</xref>).
     </p>
 
@@ -173,12 +173,12 @@
     </p>
 
     <p xml:id="notes-and-corrections-p310">
-        Page 310, paragraph beginning <q>Now if nine points <ellipsis/></q>.<!-- XREF: page 310 (PDF 324), paragraph in ch11 -->
+        <xref ref="ch11-p-nine-points" text="custom">Page 310, paragraph beginning <q>Now if nine points <ellipsis/></q></xref>.
         It is obvious that no line of intersection of two of the planes <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> will contain one of the nine points, no matter how the notation is assigned.
     </p>
 
     <p xml:id="notes-and-corrections-p315">
-        Page 315, line 12 from bottom of page.<!-- XREF: page 315 (PDF 329), line 12 from bottom in ch11 -->
+        <xref ref="ch11-p-nondegenerate-congruence" text="custom">Page 315, line 12 from bottom of page</xref>.
         Neither <m>\pi_1</m> nor <m>\pi_2</m> must contain a directrix.
     </p>
 
@@ -191,7 +191,7 @@
     <p xml:id="notes-and-corrections-p320">
         <xref ref="ch11-theorem-20" text="custom">Pages 320, 321</xref>.
         In the proof of <xref ref="ch11-theorem-20" text="custom">Theorem 20</xref> the possibility that three of the vertices of the simple pentagon may be collinear is overlooked.
-        Therefore the third sentence of the last paragraph of page 320<!-- XREF: page 320 (PDF 334), last paragraph in ch11 --> and the third sentence of page 321<!-- XREF: page 321 (PDF 335) in ch11 --> are incorrect.
+        Therefore the third sentence of the <xref ref="ch11-p-theorem-20-coplanar" text="custom">last paragraph of page 320</xref> and the third sentence of <xref ref="ch11-p-theorem-20-four-vertices" text="custom">page 321</xref> are incorrect.
         It is not hard to restate the proof correctly, as all the facts needed are given in the text, but this restatement requires several verbal changes and is therefore left as an exercise to the reader.
     </p>
 </appendix>

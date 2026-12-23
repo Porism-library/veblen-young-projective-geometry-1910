@@ -79,7 +79,7 @@
         <definition xml:id="ch2-definition-correspondence">
             <statement>
                 <p>
-                    Two figures <m>\mathsf{F}_1</m>, <m>\mathsf{F}_2</m> are said to be <em>in</em> (1, 1) <em>correspondence</em> or to <em>correspond in a one-to-one reciprocal way</em>, if every element of <m>\mathsf{F}_1</m> corresponds (cf. footnote, p. 5<!-- XREF: page 5 (PDF 19), the footnote on the notion of correspondence in introduction-sec-2 -->) to a unique element of <m>\mathsf{F}_2</m> in such a way that every element of <m>\mathsf{F}_2</m> is the correspondent of a unique element of <m>\mathsf{F}_1</m>.
+                    Two figures <m>\mathsf{F}_1</m>, <m>\mathsf{F}_2</m> are said to be <em>in</em> (1, 1) <em>correspondence</em> or to <em>correspond in a one-to-one reciprocal way</em>, if every element of <m>\mathsf{F}_1</m> corresponds (cf. <xref ref="introduction-fn-correspondence" text="custom">footnote, p. 5</xref>) to a unique element of <m>\mathsf{F}_2</m> in such a way that every element of <m>\mathsf{F}_2</m> is the correspondent of a unique element of <m>\mathsf{F}_1</m>.
                     A figure is <em>in</em> (1, 1) <em>correspondence with itself</em>, if every element of the figure corresponds to a unique element of the same figure in such a way that every element of the figure is the correspondent of a unique element.
                     Two elements that are associated in this way are said to be <em>corresponding or homologous</em> elements.
                 </p>
@@ -654,7 +654,7 @@
             </statement>
         </definition>
 
-        <p>
+        <p xml:id="ch2-p-triple-system">
             The assumptions A and E on which all our reasoning is based do not suffice to prove that there are more than three points on any line.
             In fact, they are all satisfied by the triple system <xref ref="introduction-table-1" text="custom">(1), p. 3</xref> (cf. <xref ref="ch2-figure-17" text="custom">fig. 17</xref>).
             In a case like this the diagonal points of a complete quadrangle are collinear and the diagonal lines of a complete quadrilateral concurrent, as may readily be verified.
