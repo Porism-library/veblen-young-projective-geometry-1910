@@ -1,0 +1,9 @@
+figure: ch11-figure-115
+findings:
+  - kind: style
+    severity: minor
+    where: "the small circle at P34, about (611, 455), its left half where q and the dashed a', b' enter it"
+    scan_shows: "The circle's left/upper-left side is broken into short fragments (drawn partly dotted, the way the circle at R is), and only the right half is a continuous solid arc."
+    redraw_shows: "A full solid circle at P34. The circle at R is drawn half dotted, but the one at P34 is not."
+    confidence: low
+summary: "Faithful. Planes, q, the four dashed lines, both lines from P (solid, dashed and broken where the scan breaks them), the traces in pi and rho, all six circles and all labels match the scan in place and topology. The only doubtful point is that the P34 circle may be partly dotted in the scan. Note that the scan, the redraw and its annotations all have m through a' and a and l through b' and b; the transcription's description (and the running text) say l meets a' and a, so that description, not the redraw, disagrees with the printed figure."

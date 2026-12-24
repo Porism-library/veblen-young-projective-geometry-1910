@@ -1,0 +1,3 @@
+figure: ch4-figure-39
+findings: []
+summary: "The redraw is faithful. All seven lines and their end stubs match the scan within a line's width, including the overshoots past O, the tip of l2 above P and the end of R1 past A1. The six small circles and the two black dots sit at the scan's points, and each lies on the lines it should: Q A1 B2, Q B1 A2, P B1 C2 and P A1 A2 are collinear. The labels and annotations agree with the scan and the text."

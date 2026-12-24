@@ -1,0 +1,15 @@
+figure: ch4-figure-40
+findings:
+  - kind: style
+    severity: minor
+    where: "the segment B1 to B2, x = 733, y = 310 to 253"
+    scan_shows: "From B1 down to where it meets the line T A1 (y about 286) the stroke is unbroken; after a gap below T A1 it ends in one short stroke into B2. So the part above T A1 reads as solid."
+    redraw_shows: "The whole of B1 B2 is dashed (dash 12 8): a short dash just below B1, then a gap just above the line T A1."
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "the figure annotation"
+    scan_shows: "Both planes are drawn with solid outlines. In the second plane only the lines S B2 A2, T C2 A2 and the hidden part of its far edge are dashed."
+    redraw_shows: "The annotation says 'In the solid plane lie A one, B one, C one ... in the other plane, drawn dashed, lie A two, B two, C two'. A listener could take this to mean the whole second plane is drawn dashed, and that only the first plane is solid."
+    confidence: medium
+summary: "The redraw matches the scan closely: all points, labels and lines are there, in place, with the same crossings and the same dashed far edges and partly drawn far edges. The only differences are that the stretch of B1 B2 above the line T A1 is dashed where the scan draws it solid, and that one phrase in the annotation is ambiguous."

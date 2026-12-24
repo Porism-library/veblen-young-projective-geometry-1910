@@ -1,0 +1,9 @@
+figure: ch6-figure-76
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotations for l and points (the eighth point on l, x = 935)"
+    scan_shows: "the eighth point is labelled P_{(xy)z} = P_{x(yz)}"
+    redraw_shows: "the l and figure annotations call it 'P sub x y z', with no brackets, which a listener cannot tell from P_{x(yz)} or a single index xyz; only the labels annotation reads the brackets ('P sub open x y close z ...'). Say 'P sub open x y close z' in all of them."
+    confidence: medium
+summary: "Every line, point, crossing and label of the scan is in the redraw, in the right place: Z and the unlabelled point l1' ∩ l∞ sit within a unit of the scan's, and the line ends match. The only finding is a minor annotation wording for P_{(xy)z}."

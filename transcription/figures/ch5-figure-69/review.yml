@@ -1,0 +1,9 @@
+figure: ch5-figure-69
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation of conic-one"
+    scan_shows: "The two ovals are about the same size: the left one is about 466 units wide and 263 tall, the right one about 455 wide and 280 tall."
+    redraw_shows: "The annotation calls conic-one 'the larger oval on the left'. It is not clearly larger, so 'the oval on the left' would be more accurate."
+    confidence: low
+summary: "The redraw is faithful. Both lines, both conics and the solid dot at P0 match the scan within a line's width. That covers the tangencies to q at x≈285 and x≈475, the crossing at (340,337), the osculation at P0, and where each conic leaves p0. The only note is a doubtful 'larger' in one annotation."

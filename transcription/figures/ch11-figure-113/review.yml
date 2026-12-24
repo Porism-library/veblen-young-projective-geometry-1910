@@ -1,0 +1,15 @@
+figure: ch11-figure-113
+findings:
+  - kind: place
+    severity: minor
+    where: "left end of the dashed line D1C1, near (340, 416)"
+    scan_shows: "The dashed extension of C1D1 beyond D1 starts at about x = 340, y = 416."
+    redraw_shows: "It starts at (350, 415.4), about 10 units (a short dash) shorter on the left."
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "annotation of triangle-1"
+    scan_shows: "Besides the sides near C1, the side B1D1 is also solid where it runs past B1 below the bottom edge of pi two, from about (350, 134) to (367, 171). The redraw draws this correctly."
+    redraw_shows: "The annotation says the sides are 'dashed where pi two hides them and solid near C one'. That leaves out the solid lower end of B1D1 past B1."
+    confidence: medium
+summary: "The redraw is faithful. Every line, plane edge, ring, dash pattern, crossing and label matches the scan, including the slight bend in pi two's top edge and where each line changes between solid and dashed. There are only two small differences: one dashed extension stops slightly short, and the annotation of triangle B1C1D1 leaves something out."

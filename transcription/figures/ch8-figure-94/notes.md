@@ -1,0 +1,25 @@
+# ch8-figure-94 (Fig. 94): notes
+
+- Two conics, plus straight lines from the involution centre. Each conic is now a true ellipse, drawn as a `parametric-curve`. The earlier many-knot splines wobbled, which the review flagged.
+  - Left: fitted to `sample` columns every 20 units. Vertical half-chords follow h² = k(x − 34.5)(557 − x) with k ≈ 0.48. Chord midpoints rise about 0.02 per unit. Centre (295.75, 261.5), semi-axes 261.25 and 180.6, with a slight shear.
+  - Right: fitted to zoom readings and the earlier traced points (the paper on the right half is too dark for `sample`). x runs from 694 to 1214, centre (954, 252), half-height 180.3, midpoints rising 0.016 per unit. The two conics come out almost the same size, which suggests the engraver drew both from one template.
+  - Away from the places below, the ellipses lie within about 2 units of the scan's ink.
+- Where the ellipse and the scan differ:
+  - Left: the top is slightly flatter in the scan. The ellipse is about 2 units high at x ≈ 300 and 2 to 3 units low at x ≈ 140 and 400–440.
+  - Lower right, both conics: the scan bulges outward by about 4 units, at the left near the x circle (x ≈ 510–540) and at the right near (1160–1190, 145–170). I kept the plain ellipse rather than adding a bump.
+- Points: every point is placed on its ellipse, and where the text makes points collinear, on the line through the centre as well. So some circles sit a few units from where the scan prints them:
+  - Left x: (516.3, 168.2), where the scan has (513.8, 171.9).
+  - Right y: (1212.6, 237), where the scan has about (1209.5, 239).
+  - Others move by 2 units or less.
+- What the text fixed:
+  - Left: the tangent at ∞ and the line x y meet in the centre, and the line from the centre to 0 passes through x+y.
+  - Right: 0, ∞ and the centre are collinear, x, y and the centre are collinear, and the line from the centre to 1 passes through xy.
+- Dots and circles:
+  - Black dots: ∞, 0 and 1 in each half.
+  - Open circles: both centres, x+y, y and x on the left, and xy, x and y on the right.
+- Labels:
+  - Italic x, y, x+y and xy, the symbol ∞, and the digits 0 and 1. The product is printed with a small space and drawn as `x\,y`.
+  - "Fig. 94" is kept as plain text. The scan sets it in small caps, which the redraw does not.
+- Not settled:
+  - The faint specks before the left "1" and above the right centre are taken as dirt on the scan and left out.
+  - On the right half of `compare.png` the overlay is unreadable, because the dark paper there counts as ink.

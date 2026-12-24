@@ -221,7 +221,8 @@
         <!-- Original: Fig. 1 -->
         <figure xml:id="introduction-figure-1">
             <caption/>
-            <image source="introduction-figure-1" width="50%">
+            <image width="50%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/introduction-figure-1.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Seven points joined in threes by seven lines.
@@ -229,6 +230,80 @@
                         The lines are A F E, A B D, A C G, B C E, B F G, D E G, all straight, and C D F, drawn as a broken, dashed line bending at a point near C.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="introduction-figure-1-diagram">
+                    <diagram dimensions="(658,450)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,658,450)">
+                        <definition>A=(232.5,237.5)</definition>
+                        <definition>B=(358,172)</definition>
+                        <definition>C=(292,148)</definition>
+                        <definition>D=(570,61.4)</definition>
+                        <definition>E=(60,61.6)</definition>
+                        <definition>F=(382,391.5)</definition>
+                        <definition>G=(347,61.8)</definition>
+
+                        <group at="lines">
+                          <line at="line-EGD" endpoints="((22.5,61.6),(622.5,61.2))" thickness="3"/>
+                          <line at="line-AFE" endpoints="((31.5,31),(411,421.5))" thickness="3"/>
+                          <line at="line-ABD" endpoints="((197,256),(613.8,38.8))" thickness="3"/>
+                          <line at="line-ACG" endpoints="((210,270.6),(369.4,30))" thickness="3"/>
+                          <line at="line-BCE" endpoints="((23.8,48),B)" thickness="3"/>
+                          <line at="line-BFG" endpoints="((384.4,427.5),(343.8,23.8))" thickness="3"/>
+                          <polygon at="line-CDF" points="((396,431),F,C,(284.5,120.5),D,(622,51.5))" stroke="black" thickness="3" dash="13 8"/>
+                        </group>
+
+                        <group at="points">
+                          <point at="point-A" p="A" size="6" fill="black"/>
+                          <point at="point-B" p="B" size="6" fill="black"/>
+                          <point at="point-C" p="C" size="6" fill="black"/>
+                          <point at="point-D" p="D" size="6" fill="black"/>
+                          <point at="point-E" p="E" size="6" fill="black"/>
+                          <point at="point-F" p="F" size="6" fill="black"/>
+                          <point at="point-G" p="G" size="6" fill="black"/>
+                        </group>
+
+                        <group at="labels">
+                          <label anchor="(239,277.5)" alignment="c"><m>A</m></label>
+                          <label anchor="(273,247.5)" alignment="c"><m>0</m></label>
+                          <label anchor="(387,187)" alignment="c"><m>B</m></label>
+                          <label anchor="(372,137)" alignment="c"><m>1</m></label>
+                          <label anchor="(260,155)" alignment="c"><m>C</m></label>
+                          <label anchor="(266,116)" alignment="c"><m>2</m></label>
+                          <label anchor="(581,97.5)" alignment="c"><m>D</m></label>
+                          <label anchor="(564,30)" alignment="c"><m>3</m></label>
+                          <label anchor="(66,24)" alignment="c"><m>E</m></label>
+                          <label anchor="(56,94)" alignment="c"><m>4</m></label>
+                          <label anchor="(356,402.5)" alignment="c"><m>F</m></label>
+                          <label anchor="(417,395)" alignment="c"><m>5</m></label>
+                          <label anchor="(322,28)" alignment="c"><m>G</m></label>
+                          <label anchor="(387.5,33)" alignment="c"><m>6</m></label>
+                        </group>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Seven points, A to G, each also numbered 0 to 6, joined in threes by seven lines representing the m-classes. Six of the lines are straight; the seventh, through C, D and F, is dashed and bends near C.">
+                          <annotation ref="lines" text="The seven lines, one for each m-class.">
+                            <annotation ref="line-EGD" text="The straight line through E, G and D, horizontal along the bottom of the figure."/>
+                            <annotation ref="line-AFE" text="The straight line through E, A and F, rising from lower left to upper right."/>
+                            <annotation ref="line-ABD" text="The straight line through A, B and D, descending from A to the right."/>
+                            <annotation ref="line-ACG" text="The straight line through A, C and G, descending steeply from A."/>
+                            <annotation ref="line-BCE" text="The straight line through E, C and B, rising gently from E and ending at B."/>
+                            <annotation ref="line-BFG" text="The straight line through F, B and G, nearly vertical."/>
+                            <annotation ref="line-CDF" text="The dashed line through F, C and D, the one line that is not straight: it runs from F down through C, bends just below C, and runs right to D."/>
+                          </annotation>
+                          <annotation ref="points" text="The seven points, drawn as dots.">
+                            <annotation ref="point-A" text="Point A, numbered 0."/>
+                            <annotation ref="point-B" text="Point B, numbered 1."/>
+                            <annotation ref="point-C" text="Point C, numbered 2."/>
+                            <annotation ref="point-D" text="Point D, numbered 3, at the lower right."/>
+                            <annotation ref="point-E" text="Point E, numbered 4, at the lower left."/>
+                            <annotation ref="point-F" text="Point F, numbered 5, at the top."/>
+                            <annotation ref="point-G" text="Point G, numbered 6, on the bottom line."/>
+                          </annotation>
+                          <annotation ref="labels" text="Each point is labelled with its letter and its digit."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -516,7 +591,8 @@
         <!-- Original: Fig. 2 -->
         <figure xml:id="introduction-figure-2">
             <caption/>
-            <image source="introduction-figure-2" width="80%">
+            <image width="80%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/introduction-figure-2.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A line m rising to the right and a horizontal line m-prime below it, with a point P above m-prime and to the left of where m ends.
@@ -525,6 +601,90 @@
                         Two braces marked with the sign of infinity show where lines meet at infinity: one at the top joins the upper end of m to the upper end of the dashed line through P parallel to m, and one at the right joins the right end of m-prime to the right end of the dashed horizontal line through P.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="introduction-figure-2-diagram">
+                    <diagram dimensions="(1092,638)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1092,638)">
+                        <definition>P=(575,435.6)</definition>
+                        <definition>A=(548.6,207.9)</definition>
+                        <definition>B=(618.3,261.7)</definition>
+                        <definition>C=(680.4,309.7)</definition>
+                        <definition>Ap=(530.5,51.4)</definition>
+                        <definition>Bp=(670.4,52.4)</definition>
+                        <definition>Cp=(894.4,54.0)</definition>
+                        <definition>M=(344.4,50.0)</definition>
+                        <definition>D=(73.7,48.0)</definition>
+
+                        <line at="m-prime" endpoints="((0,47.5),(961,54.5))" thickness="4"/>
+                        <line at="m" endpoints="((301,16.5),(900,479.3))" thickness="4"/>
+                        <group at="horizontal-dashed">
+                          <line endpoints="((21.5,435.6),(546,435.6))" thickness="6" dash="23 12"/>
+                          <line endpoints="((552,435.6),(597.5,435.6))" thickness="6"/>
+                          <line endpoints="((609,435.6),(959,435.6))" thickness="6" dash="21 14.8"/>
+                        </group>
+                        <group at="parallel-dashed">
+                          <line endpoints="((25.8,11.1),(42.5,24.0))" thickness="6"/>
+                          <line endpoints="((52.3,31.4),(96,65.2))" thickness="6"/>
+                          <line endpoints="((106.3,73.0),(546,413.0))" thickness="6" dash="23 11.8"/>
+                          <line endpoints="((554,419.4),(594,450.3))" thickness="6"/>
+                          <line endpoints="((603.1,459.7),(792,605.7))" thickness="6" dash="21 14"/>
+                        </group>
+
+                        <line at="ray-A" endpoints="((525.7,10),(579.9,477.5))" thickness="4"/>
+                        <line at="ray-B" endpoints="((680.9,10),(564.9,476))" thickness="4"/>
+                        <line at="ray-C" endpoints="((923.7,19),(549.6,466))" thickness="4"/>
+
+                        <group at="circles">
+                          <circle center="P" radius="6.2" stroke="black" thickness="3" fill="white"/>
+                          <circle center="A" radius="6.2" stroke="black" thickness="3" fill="white"/>
+                          <circle center="B" radius="6.2" stroke="black" thickness="3" fill="white"/>
+                          <circle center="C" radius="6.2" stroke="black" thickness="3" fill="white"/>
+                          <circle center="Ap" radius="6.2" stroke="black" thickness="3" fill="white"/>
+                          <circle center="Bp" radius="6.2" stroke="black" thickness="3" fill="white"/>
+                          <circle center="Cp" radius="6.2" stroke="black" thickness="3" fill="white"/>
+                          <circle center="M" radius="6.2" stroke="black" thickness="3" fill="white"/>
+                          <circle center="D" radius="6.2" stroke="black" thickness="3" fill="white"/>
+                        </group>
+
+                        <group at="brace-top">
+                          <spline points="((806.9,609.9),(821.3,604.9),(837.5,594.3),(852.5,579.3),(865,567.4),(874.4,565.5))" stroke="black" thickness="3.5"/>
+                          <spline points="((874.4,565.5),(872.5,558),(880,543),(890,528),(898.8,511.8),(900.6,499.3),(898.8,488))" stroke="black" thickness="3.5"/>
+                        </group>
+                        <group at="brace-right">
+                          <spline points="((975.6,412.2),(989.9,394.4),(1000.6,370.6),(1004.1,335),(1007.7,287.5),(1013.6,259),(1022.6,242.4))" stroke="black" thickness="3.5"/>
+                          <spline points="((1022.6,242.4),(1016,235.2),(1008.9,221),(1005.3,192.5),(1003,145),(998.2,109.4),(988.7,88),(972.1,72.6))" stroke="black" thickness="3.5"/>
+                        </group>
+
+                        <label at="label-P" anchor="(533,467.5)" alignment="c" scale="2.4"><m>P</m></label>
+                        <label at="label-A" anchor="(517,228)" alignment="c" scale="2.4"><m>A</m></label>
+                        <label at="label-Ap" anchor="(501,76)" alignment="c" scale="2.4"><m>A'</m></label>
+                        <label at="label-m" anchor="(788,360)" alignment="c" scale="2.4"><m>m</m></label>
+                        <label at="label-mp" anchor="(790,29)" alignment="c" scale="2.4"><m>m'</m></label>
+                        <label at="label-inf-top" anchor="(898.8,571)" alignment="c" scale="1.6"><m>\infty</m></label>
+                        <label at="label-inf-right" anchor="(1050.4,240)" alignment="c" scale="1.6"><m>\infty</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Perspective correspondence between two lines m and m prime with center P. Lines from P meet m in points such as A and m prime in the corresponding points such as A prime.">
+                          <annotation ref="m-prime" text="The line m prime, horizontal, at the bottom."/>
+                          <annotation ref="m" text="The line m, rising to the right and crossing m prime."/>
+                          <annotation ref="horizontal-dashed" text="A dashed horizontal line through P, parallel to m prime, drawn solid for a short stretch at P."/>
+                          <annotation ref="parallel-dashed" text="A dashed line through P parallel to m, drawn solid for a short stretch at P and where it meets m prime; it meets m prime in the point corresponding to the point at infinity of m."/>
+                          <annotation ref="ray-A" text="The line joining P to A on m, meeting m prime at A prime."/>
+                          <annotation ref="ray-B" text="A second line from P, meeting m and then m prime."/>
+                          <annotation ref="ray-C" text="A third line from P, meeting m and then m prime farther right."/>
+                          <annotation ref="circles" text="Small open circles marking P and the points where the lines from P meet m and m prime, and where m and the dashed parallel meet m prime."/>
+                          <annotation ref="brace-top" text="A brace marked infinity joining the upper end of the dashed line through P parallel to m to the upper end of m: these lines meet at infinity."/>
+                          <annotation ref="brace-right" text="A brace marked infinity joining the right end of the dashed horizontal line through P to the right end of m prime: these lines meet at infinity."/>
+                          <annotation ref="label-P" text="Label P."/>
+                          <annotation ref="label-A" text="Label A."/>
+                          <annotation ref="label-Ap" text="Label A prime."/>
+                          <annotation ref="label-m" text="Label m."/>
+                          <annotation ref="label-mp" text="Label m prime."/>
+                          <annotation ref="label-inf-top" text="Infinity sign at the top brace."/>
+                          <annotation ref="label-inf-right" text="Infinity sign at the right brace."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

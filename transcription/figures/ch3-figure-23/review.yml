@@ -1,0 +1,9 @@
+figure: ch3-figure-23
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation ref=\"labels\""
+    scan_shows: "The label S sits to the left of the point S."
+    redraw_shows: "The annotation reads \"S at the left of S\", which is ambiguous when spoken; it should say \"S at the left of the point S\" (or \"to the left of its point\")."
+    confidence: high
+summary: "All nine points, the six lines, their crossings, their ends (l prime stops near x = 560 where the print stops; the pencil part beyond is rightly left out) and all nine labels match the scan to within a line's width. The only issue is one awkwardly worded annotation."

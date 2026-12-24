@@ -1,0 +1,15 @@
+figure: ch10-figure-102
+findings:
+  - kind: style
+    severity: minor
+    where: "the rounder conic, its left side (about x = 130-170, y = 100-160) and its right side just below (0 0 1) (about x = 460-480, y = 240-258)"
+    scan_shows: "a smooth, evenly curving oval all round; below (0 0 1) the right side runs smoothly down and to the right from the dot"
+    redraw_shows: "the spline through many hand-placed points is visibly lumpy: flat stretches and slight corners on the left side near (150, 115) and (130, 150), and a small wiggle where the curve leaves (0 0 1) down to the right. Place and extent match the scan (leftmost about x = 126, top about y = 297, rightmost about x = 512)"
+    confidence: medium
+  - kind: style
+    severity: minor
+    where: "the flatter conic, its lower-left end (about x = 188-200, y = 95-130)"
+    scan_shows: "the flatter oval turns smoothly round its leftmost point (about x = 187, y = 122) and runs down into the rounder oval, joining it at about (218, 81) before both go on to A"
+    redraw_shows: "same place and same joining point, but the turn at the leftmost point looks like a corner and not a smooth curve"
+    confidence: medium
+summary: "Faithful in content, placement and topology: both conics touch a at A, cross at (0 0 1), the line from A goes through (0 0 1), the dashed second tangent passes just above (0 0 1) and touches each oval on the correct side, and all labels and annotations are correct. The only differences are slight lumps and corners in the hand-fitted splines of the two ovals."

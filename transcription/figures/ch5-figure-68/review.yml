@@ -1,0 +1,21 @@
+figure: ch5-figure-68
+findings:
+  - kind: place
+    severity: minor
+    where: "the inner conic's right end, near x = 325, y = 245"
+    scan_shows: "The inner conic turns through its rightmost part in one smooth, even arc."
+    redraw_shows: "The spline has a visible corner around (320,250)-(328,240)-(334,220), so the turn looks slightly angular. It stays within a line's width of the scan's arc (the overlay is black there)."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "the outer conic where it runs into the line p0 right of P0, near x = 295-315, y = 137-150"
+    scan_shows: "The outer conic comes down smoothly and merges into the line, so the outer conic, the inner conic and the line form a narrow, smoothly closing wedge that meets at about x = 280-290."
+    redraw_shows: "The outer conic has a slight kink near (310,148), and the overlay shows a little red scan ink beside it near (300,143). The order and tangency are right, but the merge is less smooth."
+    confidence: low
+  - kind: place
+    severity: minor
+    where: "the outer conic left of and below Q, near x = 40-60, y = 190-215"
+    scan_shows: "Running from Q down to its leftmost point, the outer conic is an almost straight, steadily curving diagonal."
+    redraw_shows: "The redraw has a faint bend here, flatter just left of Q and then turning down more sharply. It is close in position (overlay mostly black, with a hairline of red on the outside)."
+    confidence: low
+summary: "The redraw is faithful: two conics through Q, both tangent to the line p0 at P0 and to each other there without crossing. The order of the curves on each side of P0 matches, both points are present, and there are no extra parts or labels. The only differences are slight angularities in the splines (the inner conic's right end, the outer conic near where it joins the line, and left of Q). They stay within about a line's width of the scan."

@@ -1,0 +1,9 @@
+figure: ch5-figure-61
+findings:
+  - kind: place
+    severity: minor
+    where: "open circles E (about 508,307) and F (about 291,78)"
+    scan_shows: "The printed lines cross a little off the open circles: sides AB and CD cross about 7 units left of circle E (near 500,305), and sides AD and BC cross about 6 units above circle F (near 292,84). Each circle sits just beside its crossing, not on it."
+    redraw_shows: "Both sides pass exactly through the centre of each circle. This is geometrically correct and only visible side by side."
+    confidence: medium
+summary: "Faithful redraw. Both conics, the four solid vertices, all six sides with their stubs, the three open diagonal points and the three dashed lines match the scan in place, shape and crossings, including the small loop below CD and the two curves between B and C. The only difference is that the printer's slightly offset circles at E and F are centred on their crossings in the redraw."

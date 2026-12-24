@@ -1,0 +1,9 @@
+figure: ch5-figure-49
+findings:
+  - kind: annotation
+    severity: minor
+    where: "open-points annotation; the two open points between the bottom center and the right center, near (310, 92) and (369, 129)"
+    scan_shows: "Going counterclockwise from the right center, after the lower-left point the order is the bottom center, then the point just right of the bottom (about x = 310, y = 92), then the lower-right point (about x = 369, y = 129), and then back to the right center."
+    redraw_shows: "The annotation says '... lower left, lower right, and right of the bottom'. Read in that order, the point next to the bottom center is called 'lower right' and the one nearer the right center is called 'right of the bottom', so a listener gets the last two the wrong way round. Suggest '... lower left, then (past the bottom center) just right of the bottom, and lower right.'"
+    confidence: medium
+summary: "The oval, the two solid centers, the seven open points and all fourteen pencil lines match the scan in position, ending points and crossings (there is no A-B line in either). The only finding is a confusing order for the last two points in the open-points annotation."

@@ -1,0 +1,15 @@
+figure: ch10-figure-99
+findings:
+  - kind: style
+    severity: minor
+    where: "labels b (near x = 482, y = 321) and a (near x = 862, y = 421)"
+    scan_shows: "Side b and side a are broken where their labels sit: the line stops on each side of the letter, so the letter stands in a gap in the line."
+    redraw_shows: "Sides b and a are drawn unbroken, so the line runs straight through the letters b and a and partly covers them."
+    confidence: high
+  - kind: label
+    severity: minor
+    where: "label c = [Q], near x = 880-990, y = 670-720"
+    scan_shows: "c = [Q] is tilted to follow side c, and it sits just past the upper right end of side c, as if it carried on along the line."
+    redraw_shows: "c = [Q] is set level, centred at (913, 685). It is a little left of and below the scan's label and does not follow the line's direction. The characters are right."
+    confidence: medium
+summary: "All six lines, the seven small circles and every label are present and in place, and the lines cross where the scan's do: C P meets c at Q0, p meets c at (cp) and b at (bp), and three lines meet at C. The only differences are that sides a and b run through their letters instead of breaking around them, and that c = [Q] is set level instead of tilted along c."

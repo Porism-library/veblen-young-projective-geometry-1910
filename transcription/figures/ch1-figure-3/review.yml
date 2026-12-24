@@ -1,0 +1,9 @@
+figure: ch1-figure-3
+findings:
+  - kind: missing
+    severity: minor
+    where: "inside the circle of point F, at about (572, 117)"
+    scan_shows: "three small dark blobs inside F's open circle, looking like a face. Probably an ink blemish or a damaged plate, not a mark that means anything; no other point has them and the text gives F no special role in the figure."
+    redraw_shows: "a plain open circle at F, like the other five points."
+    confidence: low
+summary: "The six open circles, the four lines (where they end, how steep they are, and where they cross) and the six italic labels all match the scan to within about a line's width, and the annotations are correct. The only difference is the speckling inside F's circle, which is almost certainly a printing flaw, so leaving it out is right."

@@ -1,0 +1,21 @@
+# ch4-figure-41 (Fig. 41) — notes
+
+- **The overlay doesn't help much here.** The scan's paper gets darker toward the right, and from about x = 880 it is darker than the ink threshold. So `sample` and the red overlay count most of the right half as ink. All positions on the right come from zooms (`right`, `bottomright`), not from `sample`. In the build, 100% of the redraw's ink lies within 3 units of scan ink, and the overlay shows no blue. On the right that tells you little, because the dark paper counts as ink.
+- **Left out on purpose:** the end of Theorem 13's statement at the top of the crop ("R₁² and R₂². (A, E)"), the printed caption "Fig. 41", and a stray speck near (810, 190).
+- **Planes:** both parallelograms share the left corner (125.6, 151.9).
+  - The far edge of the upper plane breaks between x ≈ 513 and 830.
+  - The far edge of the lower plane is dashed in two pieces, two dashes near the upper-left corner and six dashes before it passes under the upper plane's right edge, then solid to the corner (1149, 492.7). All of these lie on one straight line.
+  - The six dashes are about 21 to 27 units long, with gaps of about 10 to 19 units. They are drawn as dash="25 13.4", which spans the measured run from x ≈ 844 to 1060.
+- **Which plane is which:** the lines from A and B are solid down to A₂, B₂, A₂′, B₂′, then dashed (hidden) to P₁ and P₁′. So the fully drawn front plane (the group `upper-plane`) is R₂², holding A₂, B₂, A₂′, B₂′ and the point where l meets it. The partly hidden plane (the group `lower-plane`) is R₁², holding P₁ and P₁′. The annotations name the planes as the text does, not as "upper" and "lower". After review, the `A2-R` and `small-circles` annotations were corrected: they had said the right point lies on the "lower plane". They now say it lies on the plane of R₂², as `line-l` does.
+- **What the text fixes, and the figure follows:**
+  - A, B and the small circle on the right (where l meets R₂²) are collinear. B falls on the line A–R within about half a unit.
+  - A₂ lies on P₁A, and A₂′ on P₁′A.
+  - The lines A₂B₂ and A₂′B₂′ each pass through the right point.
+  - B₂ is drawn where it was measured, (510, 266.3). That is about 3 units off the straight line B–P₁, which is the engraving's own error. B–B₂ and B₂–P₁ are drawn as separate segments.
+- **Dashed stubs:** the dash patterns of the four short continuations toward P₁ and P₁′ were measured one by one, so they are uneven on purpose.
+- **Not settled:** a short stroke runs down-left from A₂′, from (646, 407) to (639, 397). The text explains no line there. It is drawn as printed and annotated only as a stroke.
+- **Labels:**
+  - The upper-left label reads A₂ with no prime, even though the proof calls the point A₂′. It is copied as printed.
+  - B₂′ and P₁′ have primes.
+  - The subscripts are worn, but they read 2, 2, 1, 2, 2, 1.
+  - Labels are set at scale 2 to match the printed size.

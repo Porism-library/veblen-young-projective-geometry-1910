@@ -1,0 +1,9 @@
+figure: ch5-figure-51
+findings:
+  - kind: place
+    severity: minor
+    where: "the dashed conic's upper-left arc between B1 and the top, around x = 690-740, y = 540-620"
+    scan_shows: "the arc runs a little further right/inside, e.g. through about (700, 543) and (737, 600)"
+    redraw_shows: "the spline runs through (690.6, 543.8) and (746.9, 615.6), so the arc sits up to about 8-10 units outside the scan's, which shows as blue/red alternating along it in the overlay"
+    confidence: medium
+summary: "Faithful redraw: all six solid points, six open points, seven lines (the dashed ABC line among them), the dashed conic, the labels and every crossing match the scan, and the annotations agree with the text. The only difference is a small outward bulge of the conic's upper-left arc."

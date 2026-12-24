@@ -1,0 +1,15 @@
+figure: ch7-figure-84
+findings:
+  - kind: label
+    severity: minor
+    where: "label U on the x-axis, near (650-680, 285-315)"
+    scan_shows: "The x-axis O U is broken where the label U sits: the line stops at about x = 650, just left of the U, and picks up again from the top right of the U (about x = 680, y = 300) up to the dot U. The letter stands clear of any line."
+    redraw_shows: "The x-axis runs straight through the label U (anchor (666.5,299); the line is at y of about 306 there), so the stroke covers the lower part of the letter and it reads poorly."
+    confidence: high
+  - kind: label
+    severity: minor
+    where: "label V beside the dashed line b P, near (320-340, 345-375)"
+    scan_shows: "The dashed line from b to P leaves a gap where the label V is: one dash ends below the V at about (315,345) and the next starts above it at about (345,385), so the V stands clear."
+    redraw_shows: "A dash of the line b P runs across the label V (anchor (327.5,359)) and partly covers the letter."
+    confidence: medium
+summary: "Every line, point, dashed line and label of the scan is in the redraw, in the right place and meeting the right things, and the annotations are correct. The only differences: the x-axis and one dash of the line b P are drawn over the labels U and V, where the scan breaks those lines to keep the letters clear."

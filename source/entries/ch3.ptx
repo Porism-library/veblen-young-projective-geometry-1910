@@ -222,7 +222,8 @@
         <!-- Original: Fig. 22 -->
         <figure xml:id="ch3-figure-22">
             <caption/>
-            <image source="ch3-figure-22" width="60%">
+            <image width="60%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch3-figure-22.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A horizontal line carries the points A, B, C and, further right, the point where it meets the line through A prime.
@@ -233,6 +234,73 @@
                         The printed label Fig. 22 is below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch3-figure-22-diagram">
+                    <diagram dimensions="(812,667)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,812,667)">
+                        <definition>S=(99,556)</definition>
+                        <definition>A=(150.3,120.5)</definition>
+                        <definition>B=(301,120.5)</definition>
+                        <definition>C=(431,120.5)</definition>
+                        <definition>D=(658,120.5)</definition>
+                        <definition>Ap=(121.5,365.5)</definition>
+                        <definition>Bp=(284.5,405)</definition>
+                        <definition>Cp=(348.5,421)</definition>
+                        <definition>Sp=(363,477)</definition>
+                        <definition>Bpp=(204.4,329)</definition>
+                        <definition>Cpp=(309.9,279.2)</definition>
+
+                        <line at="l" endpoints="((5,120.5),(765,120.5))" thickness="4.5"/>
+                        <line at="l-prime" endpoints="((38,344),(585,475))" thickness="4.5"/>
+                        <line at="l-double-prime" endpoints="((53,396),D)" thickness="4.5"/>
+                        <line at="SA" endpoints="((90.6,634),A)" thickness="4.5"/>
+                        <line at="SB" endpoints="((64.5,633),B)" thickness="4.5"/>
+                        <line at="SC" endpoints="((50,623),C)" thickness="4.5"/>
+                        <line at="SpB" endpoints="(Bpp,(432,537))" thickness="4.5"/>
+                        <line at="SpC" endpoints="(Cpp,(382.5,537))" thickness="4.5"/>
+
+                        <group at="points">
+                          <point p="S" size="6" fill="white"/>
+                          <point p="Sp" size="6" fill="white"/>
+                          <point p="Ap" size="6" fill="white"/>
+                          <point p="Bp" size="6" fill="white"/>
+                          <point p="Cp" size="6" fill="white"/>
+                          <point p="Bpp" size="6" fill="white"/>
+                          <point p="Cpp" size="6" fill="white"/>
+                          <point p="A" size="6" fill="white"/>
+                          <point p="B" size="6" fill="white"/>
+                          <point p="C" size="6" fill="white"/>
+                          <point p="D" size="6" fill="white"/>
+                        </group>
+
+                        <group at="labels">
+                          <label anchor="(61,555)" alignment="c" scale="1.8"><m>S</m></label>
+                          <label anchor="(336,492)" alignment="c" scale="1.8"><m>S'</m></label>
+                          <label anchor="(104,322)" alignment="c" scale="1.8"><m>A'</m></label>
+                          <label anchor="(288,370)" alignment="c" scale="1.8"><m>B'</m></label>
+                          <label anchor="(378,395)" alignment="c" scale="1.8"><m>C'</m></label>
+                          <label anchor="(186,301)" alignment="c" scale="1.8"><m>B''</m></label>
+                          <label anchor="(298,251)" alignment="c" scale="1.8"><m>C''</m></label>
+                          <label anchor="(152,84)" alignment="c" scale="1.8"><m>A</m></label>
+                          <label anchor="(299,84)" alignment="c" scale="1.8"><m>B</m></label>
+                          <label anchor="(430,84)" alignment="c" scale="1.8"><m>C</m></label>
+                        </group>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two centers of perspectivity S and S prime projecting A, B, C on line l into A prime, B prime, C prime on line l prime, by way of B double prime and C double prime on a third line l double prime through A prime.">
+                          <annotation ref="l" text="The horizontal line l at the bottom, carrying A, B, C and, further right, the point where l double prime meets it."/>
+                          <annotation ref="l-prime" text="The line l prime, rising to the right through A prime, B prime and C prime."/>
+                          <annotation ref="l-double-prime" text="The line l double prime, falling to the right from A prime through B double prime and C double prime to a point of l."/>
+                          <annotation ref="SA" text="The line from S through A prime to A."/>
+                          <annotation ref="SB" text="The line from S through B double prime to B."/>
+                          <annotation ref="SC" text="The line from S through C double prime to C."/>
+                          <annotation ref="SpB" text="The line from B double prime through B prime to S prime, and beyond."/>
+                          <annotation ref="SpC" text="The line from C double prime through C prime to S prime, and beyond."/>
+                          <annotation ref="points" text="Small open circles mark S, S prime, A, B, C, A prime, B prime, C prime, B double prime, C double prime, and the meeting point of l and l double prime."/>
+                          <annotation ref="labels" text="The letters S, S prime, A, B, C, A prime, B prime, C prime, B double prime and C double prime beside their points."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -296,7 +364,8 @@
         <!-- Original: Fig. 23 -->
         <figure xml:id="ch3-figure-23">
             <caption/>
-            <image source="ch3-figure-23" width="45%">
+            <image width="45%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch3-figure-23.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A horizontal line carries the points A, B, C, D.
@@ -307,6 +376,74 @@
                         The printed label Fig. 23 is below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch3-figure-23-diagram">
+                    <diagram dimensions="(658,517)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,658,517)">
+                        <definition>A=(37,146.8)</definition>
+                        <definition>B=(270.6,146.8)</definition>
+                        <definition>C=(389.9,146.8)</definition>
+                        <definition>D=(557.2,146.8)</definition>
+                        <definition>S=(402.3,439.9)</definition>
+                        <definition>Bp=(317.3,250.7)</definition>
+                        <definition>Cp=(395.5,279.7)</definition>
+                        <definition>Dp=(472.0,308.1)</definition>
+                        <definition>Cpp=(347.9,318.8)</definition>
+
+                        <line at="line-l" endpoints="(A,(635,146))" thickness="5"/>
+                        <line at="line-l-prime" endpoints="(A,(560,340))" thickness="5"/>
+                        <line at="line-SB" endpoints="(S,B)" thickness="5"/>
+                        <line at="line-SC" endpoints="(S,C)" thickness="5"/>
+                        <line at="line-SD" endpoints="(S,D)" thickness="5"/>
+                        <line at="line-DC" endpoints="(D,Cpp)" thickness="5"/>
+
+                        <group at="points">
+                          <circle at="point-A" center="A" radius="6.5" thickness="4" stroke="black" fill="white"/>
+                          <circle at="point-B" center="B" radius="6.5" thickness="4" stroke="black" fill="white"/>
+                          <circle at="point-C" center="C" radius="6.5" thickness="4" stroke="black" fill="white"/>
+                          <circle at="point-D" center="D" radius="6.5" thickness="4" stroke="black" fill="white"/>
+                          <circle at="point-S" center="S" radius="6.5" thickness="4" stroke="black" fill="white"/>
+                          <circle at="point-B-prime" center="Bp" radius="6.5" thickness="4" stroke="black" fill="white"/>
+                          <circle at="point-C-prime" center="Cp" radius="6.5" thickness="4" stroke="black" fill="white"/>
+                          <circle at="point-D-prime" center="Dp" radius="6.5" thickness="4" stroke="black" fill="white"/>
+                          <circle at="point-C-double-prime" center="Cpp" radius="6.5" thickness="4" stroke="black" fill="white"/>
+                        </group>
+
+                        <group at="labels">
+                          <label anchor="(33,112)" alignment="c" scale="2"><m>A</m></label>
+                          <label anchor="(267,113)" alignment="c" scale="2"><m>B</m></label>
+                          <label anchor="(397,113)" alignment="c" scale="2"><m>C</m></label>
+                          <label anchor="(567,113)" alignment="c" scale="2"><m>D</m></label>
+                          <label anchor="(370,446)" alignment="c" scale="2"><m>S</m></label>
+                          <label anchor="(302,266)" alignment="c" scale="2"><m>B'</m></label>
+                          <label anchor="(428,316)" alignment="c" scale="2"><m>C'</m></label>
+                          <label anchor="(492,332)" alignment="c" scale="2"><m>D'</m></label>
+                          <label anchor="(336,344)" alignment="c" scale="2"><m>C''</m></label>
+                        </group>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Figure 23. A horizontal line l carries the points A, B, C, D. From a point S above it, lines run down to B, C and D. A line l prime rises to the right from A and meets S B, S C and S D at B prime, C prime and D prime. A line from D through C prime meets S B at C double prime.">
+                          <annotation ref="line-l" text="The horizontal line l, carrying A, B, C and D from left to right."/>
+                          <annotation ref="line-l-prime" text="The line l prime through A, rising to the right through B prime, C prime and D prime."/>
+                          <annotation ref="line-SB" text="The line S B, from S down to B, passing through C double prime and B prime."/>
+                          <annotation ref="line-SC" text="The line S C, nearly vertical, from S down to C through C prime."/>
+                          <annotation ref="line-SD" text="The line S D, from S down to D through D prime."/>
+                          <annotation ref="line-DC" text="The line from D through C prime, ending at C double prime on the line S B."/>
+                          <annotation ref="points" text="The nine points, drawn as small open circles.">
+                            <annotation ref="point-A" text="Point A, on l, where l prime starts."/>
+                            <annotation ref="point-B" text="Point B, on l."/>
+                            <annotation ref="point-C" text="Point C, on l."/>
+                            <annotation ref="point-D" text="Point D, on l, at the right."/>
+                            <annotation ref="point-S" text="Point S, the center of projection, at the top."/>
+                            <annotation ref="point-B-prime" text="Point B prime, where l prime meets S B."/>
+                            <annotation ref="point-C-prime" text="Point C prime, where l prime meets S C."/>
+                            <annotation ref="point-D-prime" text="Point D prime, where l prime meets S D."/>
+                            <annotation ref="point-C-double-prime" text="Point C double prime, where the line D C prime meets S B."/>
+                          </annotation>
+                          <annotation ref="labels" text="The labels A, B, C, D below l; S at the left of S; B prime, C prime, D prime and C double prime beside their points."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -377,7 +514,8 @@
         <!-- Original: Fig. 24 -->
         <figure xml:id="ch3-figure-24">
             <caption/>
-            <image source="ch3-figure-24" width="80%">
+            <image width="80%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch3-figure-24.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Three lines leave the point O at the lower left: a horizontal line carrying P sub 1, P sub 2, P sub 3, and two lines rising to the right, one carrying P sub 1 prime, P sub 2 prime, P sub 3 prime and the other P sub 1 double prime, P sub 2 double prime, P sub 3 double prime.
@@ -386,6 +524,135 @@
                         The printed label Fig. 24 is below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch3-figure-24-diagram">
+                    <diagram dimensions="(1075,750)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1075,750)">
+                        <definition>O=(75,114.4)</definition>
+                        <definition>P1=(461,111)</definition>
+                        <definition>P2=(747.3,110.2)</definition>
+                        <definition>P3=(941,110.5)</definition>
+                        <definition>Lend=(1020,110)</definition>
+                        <definition>Sp=(25,642)</definition>
+                        <definition>Spp=(424.4,670.3)</definition>
+                        <definition>S=(811.3,699.4)</definition>
+                        <definition>P1pp=(452.8,253.5)</definition>
+                        <definition>P2pp=(629.4,314.4)</definition>
+                        <definition>P3pp=(721.9,349.8)</definition>
+                        <definition>Lppend=(985,443.6)</definition>
+                        <definition>P1p=(514.6,198.1)</definition>
+                        <definition>P2p=(762.1,246.3)</definition>
+                        <definition>P3p=(905.6,271)</definition>
+                        <definition>Lpend=(1028,293)</definition>
+
+                        <group at="lines">
+                          <line at="l" endpoints="(O,Lend)" thickness="5"/>
+                          <line at="l-prime" endpoints="(O,Lpend)" thickness="5"/>
+                          <line at="l-double-prime" endpoints="(O,Lppend)" thickness="5"/>
+                          <line at="centers-line" endpoints="(Sp,S)" thickness="5"/>
+                        </group>
+                        <group at="rays-S">
+                          <line at="S-P1" endpoints="(S,P1)" thickness="5"/>
+                          <line at="S-P2" endpoints="(S,P2)" thickness="5"/>
+                          <line at="S-P3" endpoints="(S,P3)" thickness="5"/>
+                        </group>
+                        <group at="rays-S-double-prime">
+                          <line at="Spp-P1" endpoints="(Spp,P1)" thickness="5"/>
+                          <line at="Spp-P2" endpoints="(Spp,P2)" thickness="5"/>
+                          <line at="Spp-P3" endpoints="(Spp,P3)" thickness="5"/>
+                        </group>
+                        <group at="rays-S-prime">
+                          <line at="Sp-P1p" endpoints="(Sp,P1p)" thickness="5"/>
+                          <line at="Sp-P2p" endpoints="(Sp,P2p)" thickness="5"/>
+                          <line at="Sp-P3p" endpoints="(Sp,P3p)" thickness="5"/>
+                        </group>
+                        <group at="points">
+                          <point at="pt-O" p="O" size="6" fill="white" stroke="black" thickness="3"/>
+                          <point at="pt-P1" p="P1" size="6" fill="white" stroke="black" thickness="3"/>
+                          <point at="pt-P2" p="P2" size="6" fill="white" stroke="black" thickness="3"/>
+                          <point at="pt-P3" p="P3" size="6" fill="white" stroke="black" thickness="3"/>
+                          <point at="pt-P1p" p="P1p" size="6" fill="white" stroke="black" thickness="3"/>
+                          <point at="pt-P2p" p="P2p" size="6" fill="white" stroke="black" thickness="3"/>
+                          <point at="pt-P3p" p="P3p" size="6" fill="white" stroke="black" thickness="3"/>
+                          <point at="pt-P1pp" p="P1pp" size="6" fill="white" stroke="black" thickness="3"/>
+                          <point at="pt-P2pp" p="P2pp" size="6" fill="white" stroke="black" thickness="3"/>
+                          <point at="pt-P3pp" p="P3pp" size="6" fill="white" stroke="black" thickness="3"/>
+                          <point at="pt-Sp" p="Sp" size="6" fill="white" stroke="black" thickness="3"/>
+                          <point at="pt-Spp" p="Spp" size="6" fill="white" stroke="black" thickness="3"/>
+                          <point at="pt-S" p="S" size="6" fill="white" stroke="black" thickness="3"/>
+                        </group>
+                        <group at="labels">
+                          <label at="lab-O" anchor="(77,79)" alignment="c" scale="1.6"><m>O</m></label>
+                          <label at="lab-P1" anchor="(484,76)" alignment="c" scale="1.6"><m>P_1</m></label>
+                          <label at="lab-P2" anchor="(771,76)" alignment="c" scale="1.6"><m>P_2</m></label>
+                          <label at="lab-P3" anchor="(947,76)" alignment="c" scale="1.6"><m>P_3</m></label>
+                          <label at="lab-Sp" anchor="(48,672)" alignment="c" scale="1.6"><m>S'</m></label>
+                          <label at="lab-Spp" anchor="(450,707)" alignment="c" scale="1.6"><m>S''</m></label>
+                          <label at="lab-S" anchor="(839,726)" alignment="c" scale="1.6"><m>S</m></label>
+                          <label at="lab-P1pp" anchor="(483,292)" alignment="c" scale="1.6"><m>P_1''</m></label>
+                          <label at="lab-P2pp" anchor="(654,345)" alignment="c" scale="1.6"><m>P_2''</m></label>
+                          <label at="lab-P3pp" anchor="(747,384)" alignment="c" scale="1.6"><m>P_3''</m></label>
+                          <label at="lab-P1p" anchor="(537,173)" alignment="c" scale="1.6"><m>P_1'</m></label>
+                          <label at="lab-P2p" anchor="(787,218)" alignment="c" scale="1.6"><m>P_2'</m></label>
+                          <label at="lab-P3p" anchor="(951,247)" alignment="c" scale="1.6"><m>P_3'</m></label>
+                        </group>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Three concurrent lines l, l prime, l double prime meeting at O, with points P one, P two, P three on l, their images P one prime, P two prime, P three prime on l prime, and P one double prime, P two double prime, P three double prime on l double prime; the centers of perspectivity S prime, S double prime and S lie on one line across the top.">
+                          <annotation ref="lines" text="The three lines through O and the line of the centers.">
+                            <annotation ref="l" text="The line l, horizontal along the bottom from O, carrying P one, P two, P three."/>
+                            <annotation ref="l-prime" text="The line l prime, rising gently to the right from O, carrying P one prime, P two prime, P three prime."/>
+                            <annotation ref="l-double-prime" text="The line l double prime, rising more steeply to the right from O, carrying P one double prime, P two double prime, P three double prime."/>
+                            <annotation ref="centers-line" text="The line across the top through S prime, S double prime and S."/>
+                          </annotation>
+                          <annotation ref="rays-S" text="Lines from S joining each P sub i to P sub i prime.">
+                            <annotation ref="S-P1" text="The line from S through P one prime to P one."/>
+                            <annotation ref="S-P2" text="The line from S through P two prime to P two."/>
+                            <annotation ref="S-P3" text="The line from S through P three prime to P three."/>
+                          </annotation>
+                          <annotation ref="rays-S-double-prime" text="Lines from S double prime joining each P sub i to P sub i double prime.">
+                            <annotation ref="Spp-P1" text="The line from S double prime through P one double prime to P one."/>
+                            <annotation ref="Spp-P2" text="The line from S double prime through P two double prime to P two."/>
+                            <annotation ref="Spp-P3" text="The line from S double prime through P three double prime to P three."/>
+                          </annotation>
+                          <annotation ref="rays-S-prime" text="Lines from S prime joining each P sub i double prime to P sub i prime.">
+                            <annotation ref="Sp-P1p" text="The line from S prime through P one double prime to P one prime."/>
+                            <annotation ref="Sp-P2p" text="The line from S prime through P two double prime to P two prime."/>
+                            <annotation ref="Sp-P3p" text="The line from S prime through P three double prime to P three prime."/>
+                          </annotation>
+                          <annotation ref="points" text="Small open circles marking the thirteen points.">
+                            <annotation ref="pt-O" text="The point O, common point of l, l prime, l double prime, at the lower left."/>
+                            <annotation ref="pt-P1" text="The point P one on l."/>
+                            <annotation ref="pt-P2" text="The point P two on l."/>
+                            <annotation ref="pt-P3" text="The point P three on l."/>
+                            <annotation ref="pt-P1p" text="The point P one prime on l prime."/>
+                            <annotation ref="pt-P2p" text="The point P two prime on l prime."/>
+                            <annotation ref="pt-P3p" text="The point P three prime on l prime."/>
+                            <annotation ref="pt-P1pp" text="The point P one double prime on l double prime."/>
+                            <annotation ref="pt-P2pp" text="The point P two double prime on l double prime."/>
+                            <annotation ref="pt-P3pp" text="The point P three double prime on l double prime."/>
+                            <annotation ref="pt-Sp" text="The center S prime, at the upper left."/>
+                            <annotation ref="pt-Spp" text="The center S double prime, at the top middle."/>
+                            <annotation ref="pt-S" text="The center S, at the upper right."/>
+                          </annotation>
+                          <annotation ref="labels" text="The labels of the points.">
+                            <annotation ref="lab-O" text="Label O."/>
+                            <annotation ref="lab-P1" text="Label P one."/>
+                            <annotation ref="lab-P2" text="Label P two."/>
+                            <annotation ref="lab-P3" text="Label P three."/>
+                            <annotation ref="lab-Sp" text="Label S prime."/>
+                            <annotation ref="lab-Spp" text="Label S double prime."/>
+                            <annotation ref="lab-S" text="Label S."/>
+                            <annotation ref="lab-P1pp" text="Label P one double prime."/>
+                            <annotation ref="lab-P2pp" text="Label P two double prime."/>
+                            <annotation ref="lab-P3pp" text="Label P three double prime."/>
+                            <annotation ref="lab-P1p" text="Label P one prime."/>
+                            <annotation ref="lab-P2p" text="Label P two prime."/>
+                            <annotation ref="lab-P3p" text="Label P three prime."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -415,7 +682,8 @@
         <!-- Original: Fig. 25 -->
         <figure xml:id="ch3-figure-25">
             <caption/>
-            <image source="ch3-figure-25" width="95%">
+            <image width="95%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch3-figure-25.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A horizontal line, labelled l sub 1 = l sub 3, leaves the point O at the left and carries the points A sub 1 = A sub 3, B sub 1, B sub 3, C sub 1 and C sub 3.
@@ -425,6 +693,126 @@
                         The printed label Fig. 25 is below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch3-figure-25-diagram">
+                    <diagram dimensions="(1300,688)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1300,688)">
+                        <definition>O=(100,139)</definition>
+                        <definition>A1=(490.3,139)</definition>
+                        <definition>B1=(627.5,139)</definition>
+                        <definition>B3=(682.3,139)</definition>
+                        <definition>C1=(839.3,139)</definition>
+                        <definition>C3=(1072.1,139)</definition>
+                        <definition>A2=(468.4,212.8)</definition>
+                        <definition>B2=(573.2,233.8)</definition>
+                        <definition>A4=(635.8,245.6)</definition>
+                        <definition>C2=(714.6,262.1)</definition>
+                        <definition>B4=(767.6,272.7)</definition>
+                        <definition>C4=(933.4,305.9)</definition>
+                        <definition>S12=(343.8,632.9)</definition>
+                        <definition>S23=(423.7,366.5)</definition>
+                        <definition>S34=(848.5,404.6)</definition>
+                        <definition>S41=(1103.1,596.1)</definition>
+
+                        <group at="lines-l">
+                          <line at="l1" endpoints="((40.6,139),(1237.9,139))" thickness="4.5"/>
+                          <line at="l2" endpoints="((42.7,127.5),(1167.4,352.8))" thickness="4.5"/>
+                        </group>
+
+                        <group at="rays-S12">
+                          <line at="S12-A1" endpoints="((335,662.5),A1)" thickness="3.5"/>
+                          <line at="S12-B1" endpoints="((326.5,663),B1)" thickness="3.5"/>
+                          <line at="S12-C1" endpoints="((317,659.5),C1)" thickness="3.5"/>
+                        </group>
+
+                        <group at="rays-S23">
+                          <line at="S23-B3" endpoints="(S23,B3)" thickness="3.5"/>
+                          <line at="S23-C3" endpoints="(S23,(772.8,244))" thickness="3.5"/>
+                          <line endpoints="((805.6,229.8),C3)" thickness="3.5"/>
+                        </group>
+
+                        <group at="rays-S34">
+                          <line at="S34-B3" endpoints="(S34,B3)" thickness="3.5"/>
+                          <line at="S34-C3" endpoints="(S34,(950,283.5))" thickness="3.5"/>
+                          <line endpoints="((975.4,253.3),C3)" thickness="3.5"/>
+                        </group>
+
+                        <group at="rays-S41">
+                          <line at="S41-A1" endpoints="(S41,A1)" thickness="3.5"/>
+                          <line at="S41-B1" endpoints="(S41,(729,236.6))" thickness="3.5"/>
+                          <line endpoints="((706.3,214.7),B1)" thickness="3.5"/>
+                          <line at="S41-C1" endpoints="(S41,C1)" thickness="3.5" dash="17 9"/>
+                        </group>
+
+                        <group at="points">
+                          <point p="O" size="6" fill="white" thickness="2.5"/>
+                          <point p="A1" size="6" fill="white" thickness="2.5"/>
+                          <point p="B1" size="6" fill="white" thickness="2.5"/>
+                          <point p="B3" size="6" fill="white" thickness="2.5"/>
+                          <point p="C1" size="6" fill="white" thickness="2.5"/>
+                          <point p="C3" size="6" fill="white" thickness="2.5"/>
+                          <point p="A2" size="6" fill="white" thickness="2.5"/>
+                          <point p="B2" size="6" fill="white" thickness="2.5"/>
+                          <point p="A4" size="6" fill="white" thickness="2.5"/>
+                          <point p="C2" size="6" fill="white" thickness="2.5"/>
+                          <point p="B4" size="6" fill="white" thickness="2.5"/>
+                          <point p="C4" size="6" fill="white" thickness="2.5"/>
+                          <point p="S12" size="6" fill="white" thickness="2.5"/>
+                          <point p="S23" size="6" fill="white" thickness="2.5"/>
+                          <point p="S34" size="6" fill="white" thickness="2.5"/>
+                          <point p="S41" size="6" fill="white" thickness="2.5"/>
+                        </group>
+
+                        <group at="labels">
+                          <label anchor="(105,105)" alignment="c" scale="2"><m>O</m></label>
+                          <label anchor="(498.9,103.3)" alignment="c" scale="2"><m>A_1 = A_3</m></label>
+                          <label anchor="(628.4,110.3)" alignment="c" scale="2"><m>B_1</m></label>
+                          <label anchor="(689.7,110.3)" alignment="c" scale="2"><m>B_3</m></label>
+                          <label anchor="(840.6,110.3)" alignment="c" scale="2"><m>C_1</m></label>
+                          <label anchor="(1074.7,110.3)" alignment="c" scale="2"><m>C_3</m></label>
+                          <label anchor="(453,176.4)" alignment="c" scale="2"><m>A_2</m></label>
+                          <label anchor="(552.5,198.8)" alignment="c" scale="2"><m>B_2</m></label>
+                          <label anchor="(652.5,210.9)" alignment="c" scale="2"><m>A_4</m></label>
+                          <label anchor="(711.6,226.3)" alignment="c" scale="2"><m>C_2</m></label>
+                          <label anchor="(788.1,243.8)" alignment="c" scale="2"><m>B_4</m></label>
+                          <label anchor="(967.5,278.8)" alignment="c" scale="2"><m>C_4</m></label>
+                          <label anchor="(388,359.2)" alignment="c" scale="2"><m>S_{23}</m></label>
+                          <label anchor="(309,632.2)" alignment="c" scale="2"><m>S_{12}</m></label>
+                          <label anchor="(1106.4,625.7)" alignment="c" scale="2"><m>S_{41}</m></label>
+                          <label anchor="(840.6,430.1)" alignment="c" scale="2"><m>S_{34}</m></label>
+                          <label anchor="(1146.9,377.2)" alignment="c" scale="2"><m>l_2 = l_4</m></label>
+                          <label anchor="(1212.5,154.1)" alignment="c" scale="2"><m>l_1 = l_3</m></label>
+                        </group>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two lines l one equals l three and l two equals l four meeting at O, with four centers of perspectivity S one two, S two three, S three four and S four one joined to corresponding points of the two lines.">
+                          <annotation ref="lines-l" text="The two lines through O.">
+                            <annotation ref="l1" text="The horizontal line l one equals l three, carrying O, A one equals A three, B one, B three, C one and C three from left to right."/>
+                            <annotation ref="l2" text="The line l two equals l four, rising slowly to the right from O, carrying A two, B two, A four, C two, B four and C four from left to right."/>
+                          </annotation>
+                          <annotation ref="rays-S12" text="The lines from S one two, the perspectivity from l one to l two.">
+                            <annotation ref="S12-A1" text="The line from S one two through S two three and A two to A one."/>
+                            <annotation ref="S12-B1" text="The line from S one two through B two to B one."/>
+                            <annotation ref="S12-C1" text="The line from S one two through C two to C one."/>
+                          </annotation>
+                          <annotation ref="rays-S23" text="The lines from S two three, the perspectivity from l two to l three; its line to A three is the line S one two A one.">
+                            <annotation ref="S23-B3" text="The line from S two three through B two to B three."/>
+                            <annotation ref="S23-C3" text="The line from S two three through C two to C three, broken beside the label B four."/>
+                          </annotation>
+                          <annotation ref="rays-S34" text="The lines from S three four, the perspectivity from l three to l four; its line to A three is the line S four one A one.">
+                            <annotation ref="S34-B3" text="The line from S three four through B four to B three."/>
+                            <annotation ref="S34-C3" text="The line from S three four through C four to C three, broken beside the label C four."/>
+                          </annotation>
+                          <annotation ref="rays-S41" text="The lines from S four one, the intersection of A one A four and B one B four.">
+                            <annotation ref="S41-A1" text="The line from S four one through S three four and A four to A one."/>
+                            <annotation ref="S41-B1" text="The line from S four one through B four to B one, broken beside the label C two."/>
+                            <annotation ref="S41-C1" text="The dashed line from S four one through C four to C one."/>
+                          </annotation>
+                          <annotation ref="points" text="The sixteen points, drawn as small open circles: O, the points A, B, C on the two lines, and the four centers."/>
+                          <annotation ref="labels" text="Labels of the points and of the two lines."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -524,7 +912,8 @@
         <!-- Original: Fig. 26 -->
         <figure xml:id="ch3-figure-26">
             <caption/>
-            <image source="ch3-figure-26" width="45%">
+            <image width="45%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch3-figure-26.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Four nearly horizontal lines labelled at the right l sub 3, l sub 1, l sub 2 and l.
@@ -533,6 +922,48 @@
                         The printed label Fig. 26 is below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch3-figure-26-diagram">
+                    <diagram dimensions="(625,429)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,625,429)">
+                        <definition>A=(93.5,121.2)</definition>
+                        <definition>B=(127.3,323.8)</definition>
+                        <definition>C=(467.8,199.4)</definition>
+
+                        <spline at="line-l" points="((12,127.8),A,(330,100.5),(570,83))" stroke="black" thickness="6"/>
+                        <polygon at="line-l1" points="((10,103.8),A,C,(562,215.5))" stroke="black" thickness="5"/>
+                        <polygon at="line-l2" points="((39,356.5),B,C,(541,171))" stroke="black" thickness="5"/>
+                        <polygon at="line-l3" points="((19,315),B,(550,352))" stroke="black" thickness="5"/>
+                        <line at="line-l1p" endpoints="((85.0,70),(136.4,377))" thickness="5"/>
+
+                        <circle at="point-ll1" center="A" radius="5.8" stroke="black" fill="white" thickness="3"/>
+                        <circle at="point-l2l3" center="B" radius="5.8" stroke="black" fill="white" thickness="3"/>
+                        <circle at="point-l1l2" center="C" radius="5.8" stroke="black" fill="white" thickness="3"/>
+
+                        <label at="label-l3" anchor="(565,345)" alignment="c"><m>l_3</m></label>
+                        <label at="label-l1" anchor="(580,209)" alignment="c"><m>l_1</m></label>
+                        <label at="label-l2" anchor="(563,163)" alignment="c"><m>l_2</m></label>
+                        <label at="label-l" anchor="(581,81)" alignment="c"><m>l</m></label>
+                        <label at="label-l1p" anchor="(108,75)" alignment="c"><m>l_1'</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Four nearly horizontal lines l three, l one, l two and l, and the line l one prime joining the point l l one to the point l two l three.">
+                          <annotation ref="line-l" text="The line l, lowest at the right, falling gently from left to right through the point l l one."/>
+                          <annotation ref="line-l1" text="The line l one, rising from the lower left through the point l l one to the point l one l two at the right."/>
+                          <annotation ref="line-l2" text="The line l two, falling from the upper left through the point l two l three to the point l one l two at the right."/>
+                          <annotation ref="line-l3" text="The line l three, highest, rising gently from left to right through the point l two l three."/>
+                          <annotation ref="line-l1p" text="The steep line l one prime, joining the point l l one at the lower left to the point l two l three at the upper left."/>
+                          <annotation ref="point-ll1" text="The point l l one, where l meets l one, marked with a small circle."/>
+                          <annotation ref="point-l2l3" text="The point l two l three, where l two meets l three, marked with a small circle."/>
+                          <annotation ref="point-l1l2" text="The point l one l two, where l one meets l two, marked with a small circle at the right."/>
+                          <annotation ref="label-l3" text="Label l three at the right end of l three."/>
+                          <annotation ref="label-l1" text="Label l one at the right end of l one."/>
+                          <annotation ref="label-l2" text="Label l two at the right end of l two."/>
+                          <annotation ref="label-l" text="Label l at the right end of l."/>
+                          <annotation ref="label-l1p" text="Label l one prime at the foot of l one prime."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -888,7 +1319,8 @@
             <!-- Original: Fig. 27 -->
             <figure xml:id="ch3-figure-27">
                 <caption/>
-                <image source="ch3-figure-27" width="95%">
+                <image width="95%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/ch3-figure-27.pdf, which stays beside it. -->
                     <description>
                         <p>
                             A horizontal line l carries, from left to right, the points M, B, B prime, B double prime, A, A prime, A double prime and N.
@@ -897,6 +1329,105 @@
                             The crop also holds, at its upper left, the four short lines of text that the page sets beside the figure, and the printed label Fig. 27 is below the drawing; the short pencil strokes under M, B prime and A prime are a reader's marks.
                         </p>
                     </description>
+                    <prefigure xmlns="https://prefigure.org" label="ch3-figure-27-diagram">
+                        <diagram dimensions="(1283,675)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,1283,675)">
+                            <definition>M=(83.2,111.4)</definition>
+                            <definition>B=(437.5,110.9)</definition>
+                            <definition>Bp=(517.6,110.5)</definition>
+                            <definition>Bpp=(666.6,110.2)</definition>
+                            <definition>A=(883,110.2)</definition>
+                            <definition>Ap=(949.6,110.2)</definition>
+                            <definition>App=(1036.7,110.2)</definition>
+                            <definition>N=(1177.5,110.5)</definition>
+                            <definition>S=(1055.7,590.1)</definition>
+                            <definition>S1=(796.9,462)</definition>
+                            <definition>S2=(703.5,416)</definition>
+                            <definition>S3=(632.3,381.9)</definition>
+                            <definition>B1=(645,271.3)</definition>
+                            <definition>B2=(684.8,258.1)</definition>
+                            <definition>A1=(913.5,189.5)</definition>
+                            <definition>A2=(964,174.3)</definition>
+
+                            <line at="line-l" endpoints="((22.8,111),(1242.4,110.3))" thickness="3.5"/>
+                            <line at="line-m" endpoints="((35.8,88.2),(1157,640))" thickness="3.5"/>
+                            <line at="line-n" endpoints="((330.3,364.6),N)" thickness="3.5"/>
+
+                            <group at="from-S">
+                              <line endpoints="(S,B)" thickness="3"/>
+                              <line endpoints="(S,Bp)" thickness="3"/>
+                              <line endpoints="(S,A)" thickness="3"/>
+                              <line endpoints="(S,Ap)" thickness="3"/>
+                            </group>
+                            <group at="from-S1">
+                              <line endpoints="(S1,Bp)" thickness="3"/>
+                              <line endpoints="(S1,Ap)" thickness="3"/>
+                            </group>
+                            <group at="from-S2">
+                              <line endpoints="(S2,Bpp)" thickness="3"/>
+                              <line endpoints="(S2,App)" thickness="3"/>
+                            </group>
+                            <group at="from-S3">
+                              <line endpoints="(S3,Bpp)" thickness="3"/>
+                              <line endpoints="(S3,App)" thickness="3"/>
+                            </group>
+
+                            <group at="points">
+                              <circle center="M" radius="5.5" stroke="black" fill="white" thickness="2.5"/>
+                              <circle center="B" radius="5.5" stroke="black" fill="white" thickness="2.5"/>
+                              <circle center="Bp" radius="5.5" stroke="black" fill="white" thickness="2.5"/>
+                              <circle center="Bpp" radius="5.5" stroke="black" fill="white" thickness="2.5"/>
+                              <circle center="A" radius="5.5" stroke="black" fill="white" thickness="2.5"/>
+                              <circle center="Ap" radius="5.5" stroke="black" fill="white" thickness="2.5"/>
+                              <circle center="App" radius="5.5" stroke="black" fill="white" thickness="2.5"/>
+                              <circle center="N" radius="5.5" stroke="black" fill="white" thickness="2.5"/>
+                              <circle center="S" radius="5.5" stroke="black" fill="white" thickness="2.5"/>
+                              <circle center="S1" radius="5.5" stroke="black" fill="white" thickness="2.5"/>
+                              <circle center="S2" radius="5.5" stroke="black" fill="white" thickness="2.5"/>
+                              <circle center="S3" radius="5.5" stroke="black" fill="white" thickness="2.5"/>
+                              <circle center="B1" radius="5.5" stroke="black" fill="white" thickness="2.5"/>
+                              <circle center="B2" radius="5.5" stroke="black" fill="white" thickness="2.5"/>
+                              <circle center="A1" radius="5.5" stroke="black" fill="white" thickness="2.5"/>
+                              <circle center="A2" radius="5.5" stroke="black" fill="white" thickness="2.5"/>
+                            </group>
+
+                            <group at="labels">
+                              <label anchor="(84,75)" alignment="c"><m>M</m></label>
+                              <label anchor="(435.5,75)" alignment="c"><m>B</m></label>
+                              <label anchor="(519,75)" alignment="c"><m>B'</m></label>
+                              <label anchor="(674,75)" alignment="c"><m>B''</m></label>
+                              <label anchor="(880.6,75)" alignment="c"><m>A</m></label>
+                              <label anchor="(952,75)" alignment="c"><m>A'</m></label>
+                              <label anchor="(1042,75)" alignment="c"><m>A''</m></label>
+                              <label anchor="(1172.5,75)" alignment="c"><m>N</m></label>
+                              <label anchor="(1227,125)" alignment="c"><m>l</m></label>
+                              <label anchor="(1179,645)" alignment="c"><m>m</m></label>
+                              <label anchor="(306,373)" alignment="c"><m>n</m></label>
+                              <label anchor="(1042.6,621)" alignment="c"><m>S</m></label>
+                              <label anchor="(790,484)" alignment="c"><m>S_1</m></label>
+                              <label anchor="(704,444)" alignment="c"><m>S_2</m></label>
+                              <label anchor="(629.6,415)" alignment="c"><m>S_3</m></label>
+                              <label anchor="(617.5,296)" alignment="c"><m>B_1</m></label>
+                              <label anchor="(730,265)" alignment="c"><m>B_2</m></label>
+                              <label anchor="(870,168)" alignment="c"><m>A_1</m></label>
+                              <label anchor="(998.5,192)" alignment="c"><m>A_2</m></label>
+                            </group>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Figure 27. A horizontal line l carries M, B, B prime, B double prime, A, A prime, A double prime and N. The line m rises from M to the upper right through S three, S two, S one and S. The line n descends from the left to N and carries B one, B two, A one and A two. Lines from S, S one, S two and S three to points of l give the perspectivities that construct the projectivities pi one, pi two and their product pi three.">
+                              <annotation ref="line-l" text="The line l, horizontal, carrying from left to right M, B, B prime, B double prime, A, A prime, A double prime and N."/>
+                              <annotation ref="line-m" text="The line m, through M, rising to the upper right and carrying S three, S two, S one and S."/>
+                              <annotation ref="line-n" text="The line n, descending from the left to N, carrying B one, B two, A one and A two."/>
+                              <annotation ref="from-S" text="Four lines from S: to B through B one, to B prime through B two, to A through A one, and to A prime through A two."/>
+                              <annotation ref="from-S1" text="Two lines from S one: to B prime through B one, and to A prime through A one. These give pi one, taking A to A prime and B to B prime."/>
+                              <annotation ref="from-S2" text="Two lines from S two: to B double prime through B two, and to A double prime through A two. These give pi two, taking A prime to A double prime and B prime to B double prime."/>
+                              <annotation ref="from-S3" text="Two lines from S three: to B double prime through B one, and to A double prime through A one. These give pi three, taking A to A double prime and B to B double prime."/>
+                              <annotation ref="points" text="Each of the sixteen points is marked by a small open circle."/>
+                              <annotation ref="labels" text="Labels of the points and of the lines l, m and n."/>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
 
@@ -911,7 +1442,8 @@
         <!-- Original: Fig. 28 -->
         <figure xml:id="ch3-figure-28">
             <caption/>
-            <image source="ch3-figure-28" width="95%">
+            <image width="95%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch3-figure-28.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A horizontal line l carries, from left to right, the points M, A, A prime, A sub 1 prime and A double prime.
@@ -920,6 +1452,108 @@
                         The crop also holds, at its upper left, the lines of text that the page sets beside the figure, and the printed label Fig. 28 is below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch3-figure-28-diagram">
+                    <diagram dimensions="(1283,750)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1283,750)">
+                        <definition>M=(80,121)</definition>
+                        <definition>A=(489,117.5)</definition>
+                        <definition>Ap=(622,118)</definition>
+                        <definition>A1p=(723,118.5)</definition>
+                        <definition>App=(1132.6,117.4)</definition>
+                        <definition>S=(880.4,571.9)</definition>
+                        <definition>Sx=(874,564)</definition>
+                        <definition>S1=(693.6,468.6)</definition>
+                        <definition>S2=(629,431)</definition>
+                        <definition>A1=(662,320)</definition>
+                        <definition>A2=(755,353.6)</definition>
+                        <definition>A2p=(812,373)</definition>
+
+                        <line at="l" endpoints="((28,119.5),(1212.4,117.3))" thickness="4"/>
+                        <line at="m" endpoints="((29,90.6),(1063.8,675))" thickness="3.5"/>
+                        <line at="m-prime" endpoints="((29,103.7),(1098.8,468.8))" thickness="3.5"/>
+
+                        <group at="rays-S">
+                          <line at="S-A" endpoints="(Sx,A)" thickness="3.5"/>
+                          <line at="S-Ap" endpoints="(Sx,Ap)" thickness="3.5"/>
+                          <line at="S-A1p" endpoints="(Sx,A1p)" thickness="3.5"/>
+                        </group>
+                        <group at="rays-S1">
+                          <line at="S1-Ap" endpoints="(S1,Ap)" thickness="3.5"/>
+                          <line at="S1-App" endpoints="(S1,App)" thickness="3.5"/>
+                        </group>
+                        <group at="rays-S2">
+                          <line at="S2-A1p" endpoints="(S2,A1p)" thickness="3.5"/>
+                          <line at="S2-App" endpoints="(S2,App)" thickness="3.5"/>
+                        </group>
+
+                        <group at="points">
+                          <circle at="pt-M" center="M" radius="6" stroke="black" fill="white" thickness="3"/>
+                          <circle at="pt-A" center="A" radius="6" stroke="black" fill="white" thickness="3"/>
+                          <circle at="pt-Ap" center="Ap" radius="6" stroke="black" fill="white" thickness="3"/>
+                          <circle at="pt-A1p" center="A1p" radius="6" stroke="black" fill="white" thickness="3"/>
+                          <circle at="pt-App" center="App" radius="6" stroke="black" fill="white" thickness="3"/>
+                          <circle at="pt-S" center="S" radius="6" stroke="black" fill="white" thickness="3"/>
+                          <circle at="pt-S1" center="S1" radius="6" stroke="black" fill="white" thickness="3"/>
+                          <circle at="pt-S2" center="S2" radius="6" stroke="black" fill="white" thickness="3"/>
+                          <circle at="pt-A1" center="A1" radius="6" stroke="black" fill="white" thickness="3"/>
+                          <circle at="pt-A2" center="A2" radius="6" stroke="black" fill="white" thickness="3"/>
+                          <circle at="pt-A2p" center="A2p" radius="6" stroke="black" fill="white" thickness="3"/>
+                        </group>
+
+                        <group at="labels">
+                          <label anchor="(84,89)" alignment="c"><m>M</m></label>
+                          <label anchor="(490,73)" alignment="c"><m>A</m></label>
+                          <label anchor="(624,74)" alignment="c"><m>A'</m></label>
+                          <label anchor="(728,73)" alignment="c"><m>A_1'</m></label>
+                          <label anchor="(1130,82)" alignment="c"><m>A''</m></label>
+                          <label anchor="(1224,117)" alignment="c"><m>l</m></label>
+                          <label anchor="(1090,684)" alignment="c"><m>m</m></label>
+                          <label anchor="(1127,484)" alignment="c"><m>m'</m></label>
+                          <label anchor="(875,606)" alignment="c"><m>S</m></label>
+                          <label anchor="(692,500)" alignment="c"><m>S_1</m></label>
+                          <label anchor="(619,460)" alignment="c"><m>S_2</m></label>
+                          <label anchor="(626,338)" alignment="c"><m>A_1</m></label>
+                          <label anchor="(761,321)" alignment="c"><m>A_2</m></label>
+                          <label anchor="(853,412)" alignment="c"><m>A_2'</m></label>
+                        </group>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Figure 28: commutative projectivities. A horizontal line l carries M, A, A prime, A sub 1 prime and A double prime. Two lines m and m prime rise to the right from M. S, S sub 1 and S sub 2 lie on m; A sub 1, A sub 2 and A sub 2 prime lie on m prime. Lines from S, S sub 1 and S sub 2 show the perspectivities of the construction.">
+                          <annotation ref="l" text="The line l, horizontal, carrying from left to right M, A, A prime, A sub 1 prime and A double prime."/>
+                          <annotation ref="m" text="The line m, rising steeply to the right from M, carrying S sub 2, S sub 1 and S."/>
+                          <annotation ref="m-prime" text="The line m prime, rising less steeply to the right from M, carrying A sub 1, A sub 2 and A sub 2 prime."/>
+                          <annotation ref="rays-S" text="Three lines from S down to l.">
+                            <annotation ref="S-A" text="The line from S through A sub 1 to A."/>
+                            <annotation ref="S-Ap" text="The line from S through A sub 2 to A prime."/>
+                            <annotation ref="S-A1p" text="The line from S through A sub 2 prime to A sub 1 prime."/>
+                          </annotation>
+                          <annotation ref="rays-S1" text="Two lines from S sub 1 down to l.">
+                            <annotation ref="S1-Ap" text="The line from S sub 1 through A sub 1 to A prime."/>
+                            <annotation ref="S1-App" text="The line from S sub 1 through A sub 2 prime to A double prime."/>
+                          </annotation>
+                          <annotation ref="rays-S2" text="Two lines from S sub 2 down to l.">
+                            <annotation ref="S2-A1p" text="The line from S sub 2 through A sub 1 to A sub 1 prime."/>
+                            <annotation ref="S2-App" text="The line from S sub 2 through A sub 2 to A double prime."/>
+                          </annotation>
+                          <annotation ref="points" text="The eleven points of the figure, each drawn as a small open circle.">
+                            <annotation ref="pt-M" text="M, where l, m and m prime meet."/>
+                            <annotation ref="pt-A" text="A, on l."/>
+                            <annotation ref="pt-Ap" text="A prime, on l."/>
+                            <annotation ref="pt-A1p" text="A sub 1 prime, on l."/>
+                            <annotation ref="pt-App" text="A double prime, on l, near its right end."/>
+                            <annotation ref="pt-S" text="S, on m, the highest point."/>
+                            <annotation ref="pt-S1" text="S sub 1, on m."/>
+                            <annotation ref="pt-S2" text="S sub 2, on m."/>
+                            <annotation ref="pt-A1" text="A sub 1, on m prime."/>
+                            <annotation ref="pt-A2" text="A sub 2, on m prime."/>
+                            <annotation ref="pt-A2p" text="A sub 2 prime, on m prime."/>
+                          </annotation>
+                          <annotation ref="labels" text="Labels of the points and of the lines l, m and m prime."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1091,7 +1725,8 @@
         <!-- Original: Fig. 29 (set on page 72, PDF 86, to the left of the statement of Theorem 9) -->
         <figure xml:id="ch3-figure-29">
             <caption/>
-            <image source="ch3-figure-29" width="45%">
+            <image width="45%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch3-figure-29.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A horizontal line carries the points A, O and A prime.
@@ -1100,6 +1735,66 @@
                         The printed label Fig. 29 is below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch3-figure-29-diagram">
+                    <diagram dimensions="(633,500)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,633,500)">
+                        <definition>C=(249.6,445.6)</definition>
+                        <definition>B1=(174.4,335.6)</definition>
+                        <definition>B=(277.9,276.5)</definition>
+                        <definition>A=(290.9,198.5)</definition>
+                        <definition>O=(419.6,199.4)</definition>
+                        <definition>Ap=(500,200)</definition>
+                        <definition>Bp=(597.5,100)</definition>
+                        <definition>X=(81.9,198.2)</definition>
+
+                        <line at="line-AA" endpoints="((19.4,197.6),Ap)" thickness="3"/>
+                        <polygon at="axis-o" points="(C,B1,X,(46.9,147.5))" stroke="black" thickness="3"/>
+                        <polygon at="line-CBA" points="(C,B,A,(302.8,123))" stroke="black" thickness="3"/>
+                        <polygon at="line-CAp" points="(C,Ap,Bp)" stroke="black" thickness="3"/>
+                        <polygon at="line-OB" points="(B1,B,O,Bp)" stroke="black" thickness="3"/>
+
+                        <group at="circles">
+                          <circle at="pt-C" center="C" radius="6.5" stroke="black" thickness="3" fill="white"/>
+                          <circle at="pt-B1" center="B1" radius="6.5" stroke="black" thickness="3" fill="white"/>
+                          <circle at="pt-B" center="B" radius="6.5" stroke="black" thickness="3" fill="white"/>
+                          <circle at="pt-A" center="A" radius="6.5" stroke="black" thickness="3" fill="white"/>
+                          <circle at="pt-O" center="O" radius="6.5" stroke="black" thickness="3" fill="white"/>
+                          <circle at="pt-Ap" center="Ap" radius="6.5" stroke="black" thickness="3" fill="white"/>
+                          <circle at="pt-Bp" center="Bp" radius="6.5" stroke="black" thickness="3" fill="white"/>
+                        </group>
+
+                        <group at="labels">
+                          <label anchor="(216,450)" alignment="c" scale="1.6"><m>C</m></label>
+                          <label anchor="(150,355)" alignment="c" scale="1.6"><m>B_1</m></label>
+                          <label anchor="(245,255)" alignment="c" scale="1.6"><m>B</m></label>
+                          <label anchor="(262,165)" alignment="c" scale="1.6"><m>A</m></label>
+                          <label anchor="(401,160)" alignment="c" scale="1.6"><m>O</m></label>
+                          <label anchor="(534,205)" alignment="c" scale="1.6"><m>A'</m></label>
+                          <label anchor="(565,80)" alignment="c" scale="1.6"><m>B'</m></label>
+                          <label anchor="(45,121)" alignment="c" scale="1.6"><m>o</m></label>
+                        </group>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Construction of the point B prime homologous to B in a perspective collineation with center O and axis o, given the homologous points A and A prime.">
+                          <annotation ref="line-AA" text="A horizontal line carrying, from left to right, the points A, O and A prime; it crosses the axis o at the left."/>
+                          <annotation ref="axis-o" text="The axis o, rising from lower left through its crossing with line A A prime, through B one, to C at the top."/>
+                          <annotation ref="line-CBA" text="The line A B, from C through B and A, continuing a little below A."/>
+                          <annotation ref="line-CAp" text="The line A prime C, from C through A prime down to B prime at the lower right."/>
+                          <annotation ref="line-OB" text="The line O B, from B one through B and O to B prime."/>
+                          <annotation ref="circles" text="Small open circles mark the points C, B one, B, A, O, A prime and B prime.">
+                            <annotation ref="pt-C" text="The point C, where line A B meets the axis o."/>
+                            <annotation ref="pt-B1" text="The point B one, where line O B meets the axis o."/>
+                            <annotation ref="pt-B" text="The point B."/>
+                            <annotation ref="pt-A" text="The point A."/>
+                            <annotation ref="pt-O" text="The center O."/>
+                            <annotation ref="pt-Ap" text="The point A prime, homologous to A."/>
+                            <annotation ref="pt-Bp" text="The point B prime, homologous to B, the intersection of O B and A prime C."/>
+                          </annotation>
+                          <annotation ref="labels" text="Labels C, B one, B, A, O, A prime, B prime, and o for the axis."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1215,7 +1910,8 @@
         <!-- Original: Fig. 30 (set on page 74, PDF 88, inside the first paragraph of the proof) -->
         <figure xml:id="ch3-figure-30">
             <caption/>
-            <image source="ch3-figure-30" width="90%">
+            <image width="90%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch3-figure-30.pdf, which stays beside it. -->
                 <description>
                     <p>
                         The construction of the proof of Theorem 10, drawn with solid and dashed lines.
@@ -1226,6 +1922,130 @@
                         The printed label Fig. 30 is below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch3-figure-30-diagram">
+                    <diagram dimensions="(1271,979)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1271,979)">
+                        <definition>O1=(332.8,896.9)</definition>
+                        <definition>O2=(880.6,887)</definition>
+                        <definition>O3=(1169.5,850.5)</definition>
+                        <definition>A=(476.6,695.3)</definition>
+                        <definition>B=(453,606)</definition>
+                        <definition>C=(359.4,654.7)</definition>
+                        <definition>D=(319.4,577.5)</definition>
+                        <definition>D1=(313.4,352.2)</definition>
+                        <definition>C1=(411,231)</definition>
+                        <definition>B1=(572.2,318)</definition>
+                        <definition>D2=(615.7,641)</definition>
+                        <definition>C2=(582.8,472)</definition>
+                        <definition>Bp=(734,616)</definition>
+                        <definition>Cp=(916.4,688.4)</definition>
+                        <definition>D3=(850.4,728.4)</definition>
+                        <definition>Db=(862,582)</definition>
+                        <definition>Dp=(1094.5,520)</definition>
+                        <definition>Ap=(902.5,97.5)</definition>
+                        <definition>E1=(88,134)</definition>
+                        <definition>E2=(337.8,123.5)</definition>
+                        <definition>E3=(469,117.6)</definition>
+
+                        <line at="o-one" endpoints="((56,433),(1163,433))" thickness="3"/>
+                        <line at="o-two" endpoints="((34,136.3),(1171,85))" thickness="3.5"/>
+                        <line at="o-three" endpoints="((667.7,820),(918.8,53))" thickness="3"/>
+                        <line at="line-ApCp" endpoints="((919.5,784),(903,52.5))" thickness="3"/>
+                        <line at="line-BpCp" endpoints="((691,598),(977,711))" thickness="3"/>
+
+                        <group at="pencil-one">
+                          <polygon at="O1-D1" points="(O1,D,D1)" stroke="black" thickness="3.5" dash="22 7"/>
+                          <polygon at="O1-C1" points="(O1,C,C1)" stroke="black" thickness="3" dash="30 8"/>
+                          <polygon at="O1-B1" points="(O1,B,B1)" stroke="black" thickness="3" dash="20 7"/>
+                          <polygon at="O1-Ap" points="(O1,A,Ap)" stroke="black" thickness="3" dash="26 8"/>
+                        </group>
+                        <group at="pencil-two">
+                          <polygon at="E1-O2" points="(E1,D1,D2,O2)" stroke="black" thickness="3.5" dash="15 8"/>
+                          <polygon at="E2-O2" points="(E2,C1,C2,O2)" stroke="black" thickness="3" dash="15 8"/>
+                          <polygon at="E3-O2" points="(E3,B1,Bp,O2)" stroke="black" thickness="3" dash="15 8"/>
+                        </group>
+                        <group at="pencil-three">
+                          <polygon at="C2-O3" points="(C2,Cp,O3)" stroke="black" thickness="3" dash="18 7"/>
+                          <polygon at="D2-O3" points="(D2,D3,O3)" stroke="black" thickness="3" dash="26 8"/>
+                        </group>
+                        <polygon at="D3-Ap" points="(D3,Db,Ap)" stroke="black" thickness="3" dash="28 8"/>
+                        <polygon at="Bp-Dp" points="(Bp,Db,Dp)" stroke="black" thickness="3" dash="24 8"/>
+
+                        <group at="points">
+                          <point at="pt-O1" p="O1" size="6.5" fill="white"/>
+                          <point at="pt-O2" p="O2" size="6.5" fill="white"/>
+                          <point at="pt-O3" p="O3" size="6.5" fill="white"/>
+                          <point at="pt-A" p="A" size="6.5" fill="white"/>
+                          <point at="pt-B" p="B" size="6.5" fill="white"/>
+                          <point at="pt-C" p="C" size="6.5" fill="white"/>
+                          <point at="pt-D" p="D" size="6.5" fill="white"/>
+                          <point at="pt-D1" p="D1" size="6.5" fill="white"/>
+                          <point at="pt-C1" p="C1" size="6.5" fill="white"/>
+                          <point at="pt-B1" p="B1" size="6.5" fill="white"/>
+                          <point at="pt-D2" p="D2" size="6.5" fill="white"/>
+                          <point at="pt-C2" p="C2" size="6.5" fill="white"/>
+                          <point at="pt-Bp" p="Bp" size="6.5" fill="white"/>
+                          <point at="pt-Cp" p="Cp" size="6.5" fill="white"/>
+                          <point at="pt-D3" p="D3" size="6.5" fill="white"/>
+                          <point at="pt-Db" p="Db" size="6.5" fill="white"/>
+                          <point at="pt-Dp" p="Dp" size="6.5" fill="white"/>
+                          <point at="pt-Ap" p="Ap" size="6.5" fill="white"/>
+                        </group>
+
+                        <group at="labels">
+                          <label anchor="(371,897)" alignment="c" scale="2"><m>O_1</m></label>
+                          <label anchor="(915,901)" alignment="c" scale="2"><m>O_2</m></label>
+                          <label anchor="(1169,879)" alignment="c" scale="2"><m>O_3</m></label>
+                          <label anchor="(510,711)" alignment="c" scale="2"><m>A</m></label>
+                          <label anchor="(480,612)" alignment="c" scale="2"><m>B</m></label>
+                          <label anchor="(386,661)" alignment="c" scale="2"><m>C</m></label>
+                          <label anchor="(345,574)" alignment="c" scale="2"><m>D</m></label>
+                          <label anchor="(342,341)" alignment="c" scale="2"><m>D_1</m></label>
+                          <label anchor="(445,222)" alignment="c" scale="2"><m>C_1</m></label>
+                          <label anchor="(608,310)" alignment="c" scale="2"><m>B_1</m></label>
+                          <label anchor="(644,618)" alignment="c" scale="2"><m>D_2</m></label>
+                          <label anchor="(609,453)" alignment="c" scale="2"><m>C_2</m></label>
+                          <label anchor="(756,648)" alignment="c" scale="2"><m>B'</m></label>
+                          <label anchor="(944,668)" alignment="c" scale="2"><m>C'</m></label>
+                          <label anchor="(860,760)" alignment="c" scale="2"><m>D_3</m></label>
+                          <label anchor="(840,558)" alignment="c" scale="2"><m>\bar{D}</m></label>
+                          <label anchor="(1133,508)" alignment="c" scale="2"><m>D'</m></label>
+                          <label anchor="(946,115)" alignment="c" scale="2"><m>A'</m></label>
+                          <label anchor="(1183,431)" alignment="c" scale="2"><m>o_1</m></label>
+                          <label anchor="(1194,82)" alignment="c" scale="2"><m>o_2</m></label>
+                          <label anchor="(666,840)" alignment="c" scale="2"><m>o_3</m></label>
+                        </group>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The construction of the proof of Theorem 10: three perspective collineations with centers O one, O two, O three and axes o one, o two, o three carry the quadrangle A B C D step by step toward A prime B prime C prime D prime.">
+                          <annotation ref="o-one" text="The axis o one, a solid horizontal line across the middle."/>
+                          <annotation ref="o-two" text="The axis o two, a solid line along the bottom, falling slightly to the right, through A prime."/>
+                          <annotation ref="o-three" text="The axis o three, the solid line A prime B prime, steep, from upper middle down through B prime to A prime."/>
+                          <annotation ref="line-ApCp" text="The solid line from A prime up through C prime, nearly vertical."/>
+                          <annotation ref="line-BpCp" text="The solid line through B prime and C prime."/>
+                          <annotation ref="pencil-one" text="Dashed lines from the center O one, at the upper left.">
+                            <annotation ref="O1-D1" text="Dashed line from O one through D to D one."/>
+                            <annotation ref="O1-C1" text="Dashed line from O one through C to C one."/>
+                            <annotation ref="O1-B1" text="Dashed line from O one through B to B one."/>
+                            <annotation ref="O1-Ap" text="Dashed line from O one through A to A prime."/>
+                          </annotation>
+                          <annotation ref="pencil-two" text="Dashed lines to the center O two, at the top, each starting on the axis o two.">
+                            <annotation ref="E1-O2" text="Dashed line from o two through D one and D two to O two."/>
+                            <annotation ref="E2-O2" text="Dashed line from o two through C one and C two to O two."/>
+                            <annotation ref="E3-O2" text="Dashed line from o two through B one and B prime to O two."/>
+                          </annotation>
+                          <annotation ref="pencil-three" text="Dashed lines to the center O three, at the upper right.">
+                            <annotation ref="C2-O3" text="Dashed line from C two through C prime to O three."/>
+                            <annotation ref="D2-O3" text="Dashed line from D two through D three to O three."/>
+                          </annotation>
+                          <annotation ref="D3-Ap" text="Dashed line from D three through D bar to A prime."/>
+                          <annotation ref="Bp-Dp" text="Dashed line from B prime through D bar to D prime."/>
+                          <annotation ref="points" text="Small open circles mark the points O one, O two, O three, A, B, C, D, D one, C one, B one, D two, C two, B prime, C prime, D three, D bar, D prime and A prime."/>
+                          <annotation ref="labels" text="Each point is labeled beside its circle, and the axes o one, o two, o three at their ends."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1301,7 +2121,8 @@
         <!-- Original: Fig. 31 (set on page 76, PDF 90, inside the proof of Theorem 11) -->
         <figure xml:id="ch3-figure-31">
             <caption/>
-            <image source="ch3-figure-31" width="90%">
+            <image width="90%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch3-figure-31.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A plane drawn in perspective as a parallelogram, with a line across it carrying L and two further marked points.
@@ -1310,13 +2131,82 @@
                         The printed label Fig. 31 is below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch3-figure-31-diagram">
+                    <diagram dimensions="(1271,642)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1271,642)">
+                        <definition>L=(378,193.4)</definition>
+                        <definition>M=(594.4,193.5)</definition>
+                        <definition>K=(864.4,193.6)</definition>
+                        <definition>A=(831.6,294.3)</definition>
+                        <definition>O=(787.6,428.3)</definition>
+                        <definition>Ap=(773.7,470.9)</definition>
+                        <definition>Bp=(887.5,549.8)</definition>
+                        <definition>B=(642.4,252.6)</definition>
+
+                        <group at="plane">
+                          <polygon at="plane-left" points="((501.4,316.4),(414.8,316.4),(100,94),(1020.8,88.5),(1151.9,327.3),(905,322.7))" stroke="black" thickness="4"/>
+                        </group>
+
+                        <line at="line-in-plane" endpoints="((322.7,193.2),(1012,193.8))" thickness="4"/>
+                        <line at="line-AO" endpoints="(K,(744.5,561))" thickness="4"/>
+                        <line at="line-LA" endpoints="(L,A)" thickness="4"/>
+                        <line at="line-LBp" endpoints="(L,Bp)" thickness="4"/>
+                        <line at="line-BO" endpoints="(M,(930.3,601))" thickness="4"/>
+
+                        <group at="points">
+                          <circle at="point-L" center="L" radius="6" thickness="2.2" stroke="black" fill="white"/>
+                          <circle at="point-M" center="M" radius="6" thickness="2.2" stroke="black" fill="white"/>
+                          <circle at="point-K" center="K" radius="6" thickness="2.2" stroke="black" fill="white"/>
+                          <circle at="point-A" center="A" radius="6" thickness="2.2" stroke="black" fill="white"/>
+                          <circle at="point-B" center="B" radius="6" thickness="2.2" stroke="black" fill="white"/>
+                          <circle at="point-O" center="O" radius="6" thickness="2.2" stroke="black" fill="white"/>
+                          <circle at="point-Ap" center="Ap" radius="6" thickness="2.2" stroke="black" fill="white"/>
+                          <circle at="point-Bp" center="Bp" radius="6" thickness="2.2" stroke="black" fill="white"/>
+                        </group>
+
+                        <label at="label-L" anchor="(375,160)" alignment="c" scale="2.2"><m>\boldsymbol{L}</m></label>
+                        <label at="label-B" anchor="(622,280)" alignment="c" scale="2.2"><m>\boldsymbol{B}</m></label>
+                        <label at="label-A" anchor="(864,298)" alignment="c" scale="2.2"><m>\boldsymbol{A}</m></label>
+                        <label at="label-Ap" anchor="(738,477)" alignment="c" scale="2.2"><m>\boldsymbol{A'}</m></label>
+                        <label at="label-O" anchor="(825.3,426)" alignment="c" scale="2.2"><m>\boldsymbol{O}</m></label>
+                        <label at="label-Bp" anchor="(922,537)" alignment="c" scale="2.2"><m>\boldsymbol{B'}</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="A plane drawn in perspective as a parallelogram, with a line in it carrying L and two further marked points. Above the plane, A, O and A prime lie on one line, which meets the line in the plane at its right-hand marked point. The lines from L through B to A and from L through A prime to B prime are drawn, and the line through B, O and B prime meets the line in the plane at its middle marked point.">
+                          <annotation ref="plane" text="The plane, drawn as a parallelogram whose far edge is broken where the lines above the plane pass behind it."/>
+                          <annotation ref="line-in-plane" text="A line in the plane, carrying L on the left, a middle marked point, and a right-hand marked point."/>
+                          <annotation ref="line-AO" text="The line through A, O and A prime, meeting the line in the plane at its right-hand marked point and extending above A prime."/>
+                          <annotation ref="line-LA" text="The line from L through B to A."/>
+                          <annotation ref="line-LBp" text="The line from L through A prime to B prime."/>
+                          <annotation ref="line-BO" text="The line through B, O and B prime, meeting the line in the plane at its middle marked point and extending beyond B prime."/>
+                          <annotation ref="points" text="The marked points, drawn as small open circles.">
+                            <annotation ref="point-L" text="The point L, on the line in the plane."/>
+                            <annotation ref="point-M" text="The middle marked point on the line in the plane, unlabelled, where the line B O meets it."/>
+                            <annotation ref="point-K" text="The right-hand marked point on the line in the plane, unlabelled, where the line A O meets it."/>
+                            <annotation ref="point-A" text="The point A."/>
+                            <annotation ref="point-B" text="The point B, where the line L A crosses the line O B."/>
+                            <annotation ref="point-O" text="The point O, where the line A A prime crosses the line B B prime."/>
+                            <annotation ref="point-Ap" text="The point A prime, where the line A O crosses the line L B prime."/>
+                            <annotation ref="point-Bp" text="The point B prime, where the line L A prime meets the line O B."/>
+                          </annotation>
+                          <annotation ref="label-L" text="Label L."/>
+                          <annotation ref="label-B" text="Label B."/>
+                          <annotation ref="label-A" text="Label A."/>
+                          <annotation ref="label-Ap" text="Label A prime."/>
+                          <annotation ref="label-O" text="Label O."/>
+                          <annotation ref="label-Bp" text="Label B prime."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
         <!-- Original: Fig. 32 -->
         <figure xml:id="ch3-figure-32">
             <caption/>
-            <image source="ch3-figure-32" width="90%">
+            <image width="90%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch3-figure-32.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A plane drawn in perspective as a parallelogram, with a line across it carrying L, M, a third marked point and K.
@@ -1325,6 +2215,78 @@
                         The printed label Fig. 32 is below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch3-figure-32-diagram">
+                    <diagram dimensions="(1271,583)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1271,583)">
+                        <definition>L=(267.5,136.3)</definition>
+                        <definition>M=(482.5,138.8)</definition>
+                        <definition>N=(655.5,141)</definition>
+                        <definition>K=(920.3,144.3)</definition>
+                        <definition>C=(682.6,213.6)</definition>
+                        <definition>B=(824,266.4)</definition>
+                        <definition>A=(842.6,244.4)</definition>
+                        <definition>O=(741,371)</definition>
+                        <definition>Bp=(709.4,410)</definition>
+                        <definition>Ap=(690.2,436.8)</definition>
+                        <definition>Cp=(791,509.6)</definition>
+
+                        <group at="plane">
+                          <polygon at="plane-near" points="((392.7,271),(309.6,269.8),(61.4,65.6),(1072.3,67.8),(1186,287.7),(906.6,281.3))" stroke="black" thickness="4"/>
+                        </group>
+
+                        <line at="omega" endpoints="((181,131.3),(1040.3,143.9))" thickness="4"/>
+
+                        <line at="line-LAp" endpoints="(L,(844.6,546))" thickness="4"/>
+                        <line at="line-LA" endpoints="(L,A)" thickness="4"/>
+                        <line at="line-MB" endpoints="(M,B)" thickness="4"/>
+                        <line at="line-MBp" endpoints="(M,(826.7,550.5))" thickness="4"/>
+                        <line at="line-NC" endpoints="(N,(807,550.5))" thickness="4"/>
+                        <line at="line-KA" endpoints="(K,(634,504.2))" thickness="4"/>
+
+                        <group at="points">
+                          <circle at="pt-L" center="L" radius="7" stroke="black" thickness="3" fill="white"/>
+                          <circle at="pt-M" center="M" radius="7" stroke="black" thickness="3" fill="white"/>
+                          <circle at="pt-N" center="N" radius="7" stroke="black" thickness="3" fill="white"/>
+                          <circle at="pt-K" center="K" radius="7" stroke="black" thickness="3" fill="white"/>
+                          <circle at="pt-C" center="C" radius="7" stroke="black" thickness="3" fill="white"/>
+                          <circle at="pt-B" center="B" radius="7" stroke="black" thickness="3" fill="white"/>
+                          <circle at="pt-A" center="A" radius="7" stroke="black" thickness="3" fill="white"/>
+                          <circle at="pt-O" center="O" radius="7" stroke="black" thickness="3" fill="white"/>
+                          <circle at="pt-Bp" center="Bp" radius="7" stroke="black" thickness="3" fill="white"/>
+                          <circle at="pt-Ap" center="Ap" radius="7" stroke="black" thickness="3" fill="white"/>
+                          <circle at="pt-Cp" center="Cp" radius="7" stroke="black" thickness="3" fill="white"/>
+                        </group>
+
+                        <group at="labels">
+                          <label anchor="(254,104)" alignment="c" scale="1.7"><m>L</m></label>
+                          <label anchor="(479,106)" alignment="c" scale="1.7"><m>M</m></label>
+                          <label anchor="(912,108)" alignment="c" scale="1.7"><m>K</m></label>
+                          <label anchor="(702,192)" alignment="c" scale="1.7"><m>C</m></label>
+                          <label anchor="(854,286)" alignment="c" scale="1.7"><m>B</m></label>
+                          <label anchor="(875,250)" alignment="c" scale="1.7"><m>A</m></label>
+                          <label anchor="(711,362)" alignment="c" scale="1.7"><m>O</m></label>
+                          <label anchor="(676,399)" alignment="c" scale="1.7"><m>B'</m></label>
+                          <label anchor="(650,445)" alignment="c" scale="1.7"><m>A'</m></label>
+                          <label anchor="(818,495)" alignment="c" scale="1.7"><m>C'</m></label>
+                        </group>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Figure 32. A plane drawn in perspective as a parallelogram, with a line omega across it carrying L, M, an unlabelled point and K. Above the plane the points A, B, O, B prime, A prime lie on one line through K. Lines from L through C and A, and from L through A prime to C prime; lines from M through C and B, and from M through B prime to C prime; and the line through C, O and C prime, which meets omega at its unlabelled point.">
+                          <annotation ref="plane" text="The plane, drawn in perspective as a parallelogram; its far edge is broken where the lines rise above it."/>
+                          <annotation ref="omega" text="A line in the plane carrying, from left to right, the points L, M, an unlabelled point, and K."/>
+                          <annotation ref="line-LAp" text="The line from L through A prime to C prime, continuing a little beyond C prime."/>
+                          <annotation ref="line-LA" text="The line from L through C to A."/>
+                          <annotation ref="line-MB" text="The line from M through C to B."/>
+                          <annotation ref="line-MBp" text="The line from M through B prime to C prime, continuing a little beyond C prime."/>
+                          <annotation ref="line-NC" text="The line from the unlabelled point on omega through C and O to C prime, continuing a little beyond C prime."/>
+                          <annotation ref="line-KA" text="The line from K through A, B, O, B prime and A prime, continuing a little beyond A prime."/>
+                          <annotation ref="points" text="Small open circles mark the points L, M, the unlabelled point, K, C, B, A, O, B prime, A prime and C prime."/>
+                          <annotation ref="labels" text="The labels L, M, K, C, B, A, O, B prime, A prime and C prime beside their points."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

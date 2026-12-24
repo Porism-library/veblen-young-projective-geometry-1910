@@ -1,0 +1,3 @@
+figure: ch7-figure-83
+findings: []
+summary: "I zoomed into every vertex (-1_z, -1_x, -1_y, U, V, 1_z) and the T and 1_y region. Every line, how far it runs past its points, where it breaks (at the label of T, and the separate short stroke beyond U on [100]), every open point circle and every label match the scan. The annotations describe the redraw correctly in the text's terms."

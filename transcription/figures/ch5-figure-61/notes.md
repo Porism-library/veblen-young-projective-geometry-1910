@@ -1,0 +1,11 @@
+# Fig. 61: notes
+
+- **Overlay can't be used.** The scan's paper is mid-grey, so at the folder's ink threshold `./fig sample` reads nearly every column as one solid run, and the overlay is red almost everywhere. Its scores (21% / 100%) mean nothing. I couldn't run `init` again with a lower `--ink` from inside the sandbox. I measured everything from `./fig zoom` images (5–8 px per unit) and checked by comparing `redraw.png` with `grid.png` by eye. Re-initialising with `--ink` around 150–160 would give a reviewer a usable overlay.
+- **Lines and points.** I traced each of the six sides by its two drawn ends (the short stubs beyond the vertices), and checked that each passes through its two vertex dots to within about 1 unit. I placed the vertices where the sides cross. The three diagonal points are the computed crossings AB∩CD, AD∩BC and AC∩BD, which fall within 1 unit of the open circles in the scan. One exception: the bottom circle (F) is printed a few units above the place where the two zoomed strokes appear to cross. The full traced lines, though, meet at the circle, so I used that.
+- **Conics.** The text fixes that both conics pass through the four vertices (a pencil of Type I). I matched the arcs to the conics by how smoothly the tangent continues through each vertex:
+  - **Wide oval:** the arc just above side AB, the outer bulge between B and C, the arc lying almost on side DC (which makes that stretch look heavier), and the long loop out to the left.
+  - **Tall conic:** the high arc over A and B, the inner arc just right of side BC, the small arc dipping below D–C, and the near arc left of AD.
+  - Both are closed splines through measured knots.
+- **Dashed lines.** All three sides of the diagonal triangle are dashed: G–E, G–F and F–E. The transcription's description says only two dashed lines; the scan shows three. Dash patterns are estimated from the zooms: F–E has short heavy dashes, about 9 on and 9 off.
+- **Labels.** There are no point labels. I left out the caption "Fig. 61" at the bottom of the crop, since the PreTeXt figure supplies its own caption.
+- **Unsure:** the exact course of the two conic arcs between C and D, which crowd together near the heavy side DC, and the dash lengths.

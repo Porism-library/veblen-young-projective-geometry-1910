@@ -1,0 +1,9 @@
+figure: ch10-figure-107
+findings:
+  - kind: place
+    severity: minor
+    where: "both conics, notably the left conic's leftmost point near (48, 232), the stretch from (80,169) to (150,105), and the right conic around (455,155)-(479,225) and next to A' at (264,222)"
+    scan_shows: "smooth, evenly curved ovals with no corners; the left conic is round at its leftmost point"
+    redraw_shows: "the splines read as slightly faceted: a visible corner at the left conic's leftmost point (48.5,232), short straight-looking runs between control points, and small bends where both curves enter and leave A'. Same course and extent as the scan, but the curves are less smooth"
+    confidence: medium
+summary: "Faithful. Both conics, the tangent line, the dots at A' and L = M = N, and both labels match the scan in place, shape and topology: both conics touch the line at L = M = N and cross only at A'. The one difference is that the spline curves look slightly faceted, with a corner at the left conic's leftmost point."

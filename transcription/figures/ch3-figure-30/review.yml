@@ -1,0 +1,9 @@
+figure: ch3-figure-30
+findings:
+  - kind: label
+    severity: minor
+    where: "label B prime, about (756, 648), beside the dashed line from B prime to O2"
+    scan_shows: "B' is set just left of the dashed line from B prime up to O2. That line has a gap where the letter is, so the B reads cleanly."
+    redraw_shows: "The dashed line B1 to B' to O2 runs straight through the B of the label, so the glyph is crossed by dashes and harder to read. Moving the label a few units left (about x = 742) or up-left would clear it."
+    confidence: medium
+summary: "Every line, point, dash style, crossing and label of the scan is in the redraw, in place, with nothing added. That includes the three pencils, the solid axes and lines through A', B', C', the D-bar construction, and the solid lines running past A' below o2. The only difference is that the B' label sits on the dashed line to O2 instead of beside it."

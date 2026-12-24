@@ -1,0 +1,3 @@
+figure: ch1-figure-8
+findings: []
+summary: "The overlay in compare.png didn't work: the scan's gray background shows as solid red, so the redraw was checked against the gridded crop and zooms instead. All seven open circles (P, B, A, R, B', Q and the unlabelled common point of a and b), all four line ends and all nine labels lie within about one unit of the scan. The incidences, label sides and annotations match the scan and the text."

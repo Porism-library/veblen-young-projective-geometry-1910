@@ -1,0 +1,3 @@
+figure: ch7-figure-80
+findings: []
+summary: "Every line, extension stub, solid and open point, dashed line and label in the scan is in the redraw, in the same place, with the same crossings (the three dashed lines pass through -1_y, 1_x and the open a on the x-axis and meet at the open point on UV produced; only the a-to-a dashed line runs on past it, as in the scan). Labels and annotations match the text."

@@ -1,0 +1,2424 @@
+# The figures of this book: redrawn in PreFigure, or still the scan's crop.
+# Written by porism-worker's figures job; the catalog reads it.  A figure is settled
+# when it is redrawn, or after 2 jobs without a redraw that passed its review.
+count: 115
+settled: 115
+figures:
+  ch1-figure-3:
+    entry: ch1
+    original: Fig. 3
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.88
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.457
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: The six open circles, the four lines (where they end, how steep they are, and where they cross) and the six italic labels all match the scan to within about a line's width, and the annotations are correct. The only difference is the speckling inside F's circle, which is almost certainly a printing flaw, so leaving it out is right.
+  ch1-figure-4:
+    entry: ch1
+    original: Fig. 4
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.74
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.229
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "The redraw matches the scan: all four lines, six open-circle points, seven labels, the crossings, and the line ends are in place, and the annotations are correct. The only difference is the speckle inside T's circle, which is almost certainly a printing flaw and fine to leave out. The 'Fig. 4' caption is left to the book's own caption."
+  ch1-figure-5:
+    entry: ch1
+    original: Fig. 5
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.76
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.095
+      redraw_ink_matched: 0.963
+      renderer: rsvg-convert
+    note: Faithful. The overlay in compare.png is unusable because the scan's grey background shows as solid red, so I checked against the grid instead. All six point circles (P, A, A', Q, B', B), all eight line ends and every label (including the primes on A' and B', the italic l and the Fig. 5 caption) fall within about a line's width of the scan, and every line crosses and meets where the scan's does. The annotations match the text.
+  ch1-figure-6:
+    entry: ch1
+    original: Fig. 6
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.06
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.102
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: All four lines, six open-circle points and eight labels (a = l, b, P, A', R, B, B', A) match the scan. Checked against the grid and zooms at P, A and B', every point centre and line end is within about a unit of the scan, and the crossings and annotations are correct. The overlay is solid red only because the scan has a grey background. The printed 'Fig. 6' caption is left out, as it should be.
+  ch1-figure-7:
+    entry: ch1
+    original: Fig. 7
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.92
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.606
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: All four lines (l, a, b, and the line P B B'), the six open-circle points P, A, B, R, B', A' and the labels P, A, B, R, B', A', a, b, l match the scan in where they sit, where they end, what they cross and which side each label is on. The red in the overlay comes only from the scan's blurred, thicker ink and from the printed caption 'Fig. 7', which the book supplies separately. The annotations are correct.
+  ch1-figure-8:
+    entry: ch1
+    original: Fig. 8
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.86
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.095
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "The overlay in compare.png didn't work: the scan's gray background shows as solid red, so the redraw was checked against the gridded crop and zooms instead. All seven open circles (P, B, A, R, B', Q and the unlabelled common point of a and b), all four line ends and all nine labels lie within about one unit of the scan. The incidences, label sides and annotations match the scan and the text."
+  ch1-figure-9:
+    entry: ch1
+    original: Fig. 9
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.84
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.533
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: Faithful. I zoomed in to check that the vertical line, l, m, the six open circles (P, Q, the l crossing, B, A, the l-m meet) and the labels P, Q, B, A, l, m all match the scan in place, endpoints and crossings, to within a line's width. The annotations are also correct. The left-out 'Fig. 9' caption and the stray speck near (45,186) are not part of the drawing.
+  ch1-figure-10:
+    entry: ch1
+    original: Fig. 10
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.16
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.185
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: Every line, point, gap and label of the scan is in the redraw, in place within a line's width, and A, B, M and M', B', A are collinear as printed. The only differences are the line stubs printed inside three rings and a loosely worded plane annotation.
+  ch1-figure-11:
+    entry: ch1
+    original: Fig. 11
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.94
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.855
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: The redraw matches the scan. The plane outline with its broken back edge, the lines PB', PA', AB to C and B'A'C, the crossing above P, the six open circles and the labels P, B, A, C, A', B', pi all line up with the crop within a line's width, and the annotations are correct. The printed 'Fig. 11' caption is left out on purpose because it is the caption.
+  ch1-figure-12:
+    entry: ch1
+    original: Fig. 12
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.14
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.113
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "Faithful. Both parallelograms (alpha and pi), the lines l, m, AB and a, the four open-circle points A, B, M, Q and all nine labels match the scan in place and shape to within a line's width. The dashed segments of AB (from just below B down to pi's front edge) and of a (from just below M down to pi's front edge) start and stop where the scan's do, both lines run on past Q to the same ends, and the annotations are correct. (The redraw leaves out the 'Fig. 12' caption, as intended; the overlay is "
+  ch1-figure-13:
+    entry: ch1
+    original: Fig. 13
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 2.22
+    review:
+      findings: 2
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: place
+          where: the line from P to A, where it changes from dashed to solid at the lower-left edge of pi prime, near (166-173, 228-236)
+          what: "scan shows: One straight line. The last dash ends at about (171,240), and the solid part starts right at the edge of pi prime, at about (166,228), in line with the dashes. Nothing pokes above the edge. Below that, the line runs through the centre of A's circle (118.8,110.6). redraw shows: The dashed part stops at X1=(167.8,236), and the solid polyline then starts at (172.5,236), 4.7 units to its r"
+    match:
+      scan_ink_matched: 0.834
+      redraw_ink_matched: 0.994
+      renderer: rsvg-convert
+    note: "The redraw is faithful: every line, open-circle point, dashed hidden segment, crossing, and label (P, P', pi, pi', A, A') matches the scan in place, topology, and style. The only notes are an annotation that leaves out that A' lies on the line across pi prime, and a slight bow in the engraved line near A."
+  ch10-figure-99:
+    entry: ch10
+    original: Fig. 99
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.97
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.337
+      redraw_ink_matched: 0.977
+      renderer: rsvg-convert
+    note: "All six lines, the seven small circles and every label are present and in place, and the lines cross where the scan's do: C P meets c at Q0, p meets c at (cp) and b at (bp), and three lines meet at C. The only differences are that sides a and b run through their letters instead of breaking around them, and that c = [Q] is set level instead of tilted along c."
+  ch10-figure-100:
+    entry: ch10
+    original: Fig. 100
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 2.59
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.258
+      redraw_ink_matched: 0.993
+      renderer: rsvg-convert
+    note: "Checked part by part against zooms of the scan: both conics, all six solid lines with their stubs past the points, the three dashed triangle sides, the four dashed common tangents (the two right-hand ones cross on the side (0 0 1)-(1 0 0) as in the scan), the dots, the open vertices and all seven labels. All match within a line's width. The only difference is a dash crossing the (1 1 1) label."
+  ch10-figure-101:
+    entry: ch10
+    original: Fig. 101, set at the right of the paragraph that begins "Type II."
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.93
+    review:
+      findings: 3
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.823
+      redraw_ink_matched: 0.957
+      renderer: rsvg-convert
+    note: "All parts, crossings, points, dashes, the arrowhead and the labels match the scan. The differences are small: the lower-left arc of the ellipse sits a few units inside the scan's, the splines show slight kinks, and the label b runs into the arrowhead."
+  ch10-figure-102:
+    entry: ch10
+    original: Fig. 102, set at the right of the paragraph that begins "The conics (8) and (11)"
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 1.88
+    review:
+      findings: 2
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: place
+          where: the flatter conic's left end, x = 188-215, y = 85-130
+          what: 'scan shows: A smooth, evenly rounded elliptical tip: leftmost near (187,122), curving without any corner into its lower branch, which runs down to join the rounder conic near (217,81). redraw shows: A lumpy tip. The spline through (196,100),(190,114),(189,128),(193,140) makes a visible near-corner at about (190,115), and the lower branch has a second bend near (200,95) before it flattens toward A.'
+    match:
+      scan_ink_matched: 0.918
+      redraw_ink_matched: 0.994
+      renderer: rsvg-convert
+    note: 'Faithful in content, placement and topology: both conics touch a at A, cross at (0 0 1), the line from A goes through (0 0 1), the dashed second tangent passes just above (0 0 1) and touches each oval on the correct side, and all labels and annotations are correct. The only differences are slight lumps and corners in the hand-fitted splines of the two ovals.'
+  ch10-figure-103:
+    entry: ch10
+    original: Fig. 103, set at the left of the end of the paragraph and of Theorem 15
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.37
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.877
+      redraw_ink_matched: 0.992
+      renderer: rsvg-convert
+    note: "Every line, point, label and the dashed polar with its extensions is there and in place, and the annotations are correct. The only difference is how the narrow conic meets the two points: at (1 -1 0) above all, it reaches the point along a flat shelf above the tangent with a corner, where the scan's arc blends into the tangent."
+  ch10-figure-104:
+    entry: ch10
+    original: Fig. 104, set at the right of the paragraph that begins "From the form of equations"
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 6
+      cost_usd: 2.69
+    review:
+      findings: 2
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: place
+          where: outer oval, left side, from about (27, 190) up to (65, 245), and lower left near (35-55, 115-135)
+          what: "scan shows: The outer conic's left end is one smooth, evenly curving arc. Its leftmost point is at about x = 24-26, y = 170, and it curves smoothly up into the top and down toward A. redraw shows: The spline is lumpy here. Between about (31, 201), (40.5, 219) and (49.2, 230) it bends in short flat pieces with visible corners, and there is a second shallow corner near (38.8, 135)-(51, 117.5). At no"
+        - job: 1
+          round: 1
+          kind: place
+          where: inner oval, lower left, from about (87, 160) down to (130, 80)
+          what: "scan shows: The inner conic's left end is a smooth round arc. Its leftmost point is at about (87, 142), and it sweeps evenly down to the right toward A. redraw shows: The left side is nearly straight from about (87.5, 160) to (90, 125), with a corner at each end. There is another visible corner around (97.5, 111)-(120, 85), where the curve suddenly turns from steep to shallow. The oval looks angul"
+        - job: 1
+          round: 2
+          kind: place
+          where: the outer oval's upper left, from about (30, 200) to (105, 272)
+          what: 'scan shows: A smooth, evenly bending conic arc. Points traced on the scan: (27.5, 200), (37.5, 216), (50, 232.5), (60, 244), (75, 256), (87.5, 265), (106, 275), (125, 281), (144, 287.5). redraw shows: The spline runs almost straight from about (31, 200) through (42, 220) to (62, 245), then turns sharply at about (62-78, 245-257), so there is a visible corner on what should be a conic. Past the cor'
+    match:
+      scan_ink_matched: 0.81
+      redraw_ink_matched: 0.997
+      renderer: rsvg-convert
+    note: "Every part is there, in the right place, and touches in the right way: two nested ovals tangent to line a only at the dot A, with correct labels and annotations. The only problems are two small kinks in the spline on the left sides of the ovals, where the scan's curves are smooth."
+  ch10-figure-105:
+    entry: ch10
+    original: Fig. 105, set at the right of the solution on page 295 (PDF 309)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.09
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.906
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: Both conics, the five lines, the three open circles L, M, N and the three black dots A, A', A'' match the scan in position, extent and crossing structure (checked by zoom at L, M, N and A'); labels and annotations are correct and agree with the text (C^2 through A tangent to A'A'', C_1^2 through A'' tangent to AA').
+  ch10-figure-106:
+    entry: ch10
+    original: Fig. 106
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.95
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.923
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: The redraw matches the scan. It has the horizontal tangent, the wide and the tall conic both touching it at L = M, the line through L = M and N reaching just past both, and black dots at L = M, A' and N, with labels on the same sides. Zooms at L = M, A', N and the fan of curves right of L = M show the curves within a line's width of the scan's, and the crossings and contact are the same.
+  ch10-figure-107:
+    entry: ch10
+    original: Fig. 107
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.94
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.125
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "Faithful. Both conics, the tangent line, the dots at A' and L = M = N, and both labels match the scan in place, shape and topology: both conics touch the line at L = M = N and cross only at A'. The one difference is that the spline curves look slightly faceted, with a corner at the left conic's leftmost point."
+  ch11-figure-108:
+    entry: ch11
+    original: Fig. 108
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 4.48
+    review:
+      findings: 3
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.842
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: 'The redraw is faithful. The outline, the rim, the hatching, all the rulings, the sixteen circled crossings at l_i ∩ m_j, and the labels l1–l4 and m1–m4 all match the scan. There are only small differences: one unlabelled ruling drifts a few units left in the lower part and sticks out past the left outline, l4 runs into its label, and one annotation wrongly calls l1 and l2 parallel.'
+  ch11-figure-109:
+    entry: ch11
+    original: Fig. 109 (page 305, PDF 319)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.7
+    review:
+      findings: 3
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.312
+      redraw_ink_matched: 0.898
+      renderer: rsvg-convert
+    note: "Every line, point, dashed line and label of the scan is in the redraw, in the right place and with the right topology, and the annotations are correct. The only problems are with the shape of the conics: the left conic merges with the dashed line U–P' between U and B double bar and has a kink on its lower-left arc, and the right conic has a small corner just below A."
+  ch11-figure-110:
+    entry: ch11
+    original: Fig. 110 (page 307, PDF 321)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.48
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.915
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: "The redraw matches the scan in every line, conic, point, arrowhead and label, and in where and how they meet: the conics touch l near B, a crosses l just below B, and the lines from A and from A' meet l at its foot. The only issue is a minor one in the annotations, which don't name AP as the tangent at A or the lower line as the continuation of A''A'."
+  ch11-figure-111:
+    entry: ch11
+    original: Fig. 111 (page 309, PDF 323)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 3.74
+    review:
+      findings: 3
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: label
+          where: labels a (308,230), b (490,775) and c (1000,521), set directly on their lines
+          what: 'scan shows: Each of the italic letters a, b, c sits on its own line, and the line is broken around the letter (a gap in line b at y ~ 770, in line a at y ~ 230, and in c between x ~ 990 and 1010), so the letter reads clearly. redraw shows: The line is drawn straight through each label. In redraw.png the b is half covered by line b and looks like a thickened stroke; a and c are crossed by their lin'
+    match:
+      scan_ink_matched: 0.45
+      redraw_ink_matched: 0.979
+      renderer: rsvg-convert
+    note: The redraw is faithful. All three planes, the lines a, b, c, the conics A², B², C², the nine numbered points, O, P, P', Q, Q', R, R' and every label match the scan in place, style and how they cross. The only differences are that dashed b stops slightly short of the upright plane's lower edge and two annotations are slightly imprecise.
+  ch11-figure-112:
+    entry: ch11
+    original: Fig. 112 (page 314, PDF 328)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.97
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.32
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: The redraw is faithful. Every line, dashed hidden segment, the point markers, the labels A, B, C, D, a and the annotations match the scan and the text. The only difference is the lower-left corner of the parallelogram, which sits a few units to the right.
+  ch11-figure-113:
+    entry: ch11
+    original: Fig. 113 (page 316, PDF 330)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 2.14
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.333
+      redraw_ink_matched: 0.997
+      renderer: rsvg-convert
+    note: "The redraw is faithful. Every line, plane edge, ring, dash pattern, crossing and label matches the scan, including the slight bend in pi two's top edge and where each line changes between solid and dashed. There are only two small differences: one dashed extension stops slightly short, and the annotation of triangle B1C1D1 leaves something out."
+  ch11-figure-114:
+    entry: ch11
+    original: Fig. 114 (page 321, PDF 335)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 2.01
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.404
+      redraw_ink_matched: 0.993
+      renderer: rsvg-convert
+    note: Faithful. Both planes, q (through R and P34, broken at its label), p1-p5 with their label gaps and overhangs (p1 above P12, p3 past P23, p4 past P45), the dashed directrices a, a', b, b' (a ending in a solid stroke past its label), the six circled points and all eighteen labels match the scan in place, topology and style; the annotations agree with the text.
+  ch11-figure-115:
+    entry: ch11
+    original: Fig. 115 (page 322, PDF 336)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.99
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.315
+      redraw_ink_matched: 0.993
+      renderer: rsvg-convert
+    note: Faithful. Planes, q, the four dashed lines, both lines from P (solid, dashed and broken where the scan breaks them), the traces in pi and rho, all six circles and all labels match the scan in place and topology. The only doubtful point is that the P34 circle may be partly dotted in the scan. Note that the scan, the redraw and its annotations all have m through a' and a and l through b' and b; the transcription's description (and the running text) say l meets a' and a, so that description, not th
+  ch2-figure-14:
+    entry: ch2
+    original: Fig. 14
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.45
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.205
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: Faithful. Every line, dashed projector, point and label of the scan is present, in place, with the right incidences and the right dashed/solid style. The only doubt is whether the heavy dots at O, A3, B3, C3 and the heavier A3-C3 line copy a reader's pencil marks rather than the print.
+  ch2-figure-15:
+    entry: ch2
+    original: Fig. 15
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.19
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.25
+      redraw_ink_matched: 0.991
+      renderer: rsvg-convert
+    note: All five black points, ten trace circles, ten dashed lines P_iP_j (each through P_j to P_ij) and ten solid lines l_ijk match the scan in place, incidence and style, and the labels sit on the same sides; the red in the overlay is background grey from the scan, not missing ink. The annotations correctly describe the configuration in the text's notation.
+  ch2-figure-16:
+    entry: ch2
+    original: Fig. 16, printed between the statement of Theorem 2 and its proof
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.58
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.264
+      redraw_ink_matched: 0.998
+      renderer: rsvg-convert
+    note: Faithful. All 8 vertices, 6 circled points, 4 rays through O, 12 solid edges, 12 dashed continuations, the 4 lines in the plane, the broken plane outline and every label match the scan in place and in which lines meet. The only difference is that the ray through P3' runs on a shorter way below P3'.
+  ch2-figure-17:
+    entry: ch2
+    original: Fig. 17, set at the right of Assumption H_0 and the paragraph after it
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.05
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.897
+      redraw_ink_matched: 0.997
+      renderer: rsvg-convert
+    note: The redraw is faithful. All seven points, the six solid sides, both dashed parts of the diagonal line, and every crossing and meeting match the scan within a line's width, and the annotations are correct. The only differences are the missing 'Fig. 17' caption text, which is probably intended, and the dashed line touching the apex dot where the scan leaves a small gap.
+  ch2-figure-18:
+    entry: ch2
+    original: Fig. 18
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.38
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.15
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: Faithful. All 13 lines and their stopping points match the scan, as do the 4 circles, 3 triangles (apex up), 6 black dots and every incidence. That includes the gaps in p1 (y 535-572), p2 (466-491) and p4 (between A and the P3 label). Positions agree to within about 3 units, and labels and annotations match the text. The printed 'Fig. 18' caption is left out as expected. The stray specks at (315,630), at (778,380) and left of P1 are page marks, not figure.
+  ch2-figure-19:
+    entry: ch2
+    original: Fig. 19, printed in the middle of the second paragraph of the proof
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.3
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.195
+      redraw_ink_matched: 0.997
+      renderer: rsvg-convert
+    note: The redraw is faithful. All 8 vertices, the 6 points on l, O, the 12 sides, the 4 dashed joins (with their overhangs), and every label match the scan in place and topology. The line running past P14 to the left edge is the reader's red pencil and is rightly left out. The only doubt is whether P2'P4' is really heavier than the other sides, as the redraw and its annotation say.
+  ch2-figure-20:
+    entry: ch2
+    original: Fig. 20
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.1
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.171
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: All 14 points, the base line, the 12 sides of the two quadrangles (including the short C-to-vertex pieces), every crossing and the labels A to F match the scan in place and topology, and the annotations are correct. The only difference is that the caption is drawn about 40 units right of where the scan prints it.
+  ch2-figure-21:
+    entry: ch2
+    original: Fig. 21
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.29
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.172
+      redraw_ink_matched: 0.996
+      renderer: rsvg-convert
+    note: All 14 points and the axis, with its ends, lie where the scan's do, within a few units (checked against the grid). The 12 sides join the same vertices and pass through the same intermediate vertices as in the scan, including the near-collinear runs A-P4-P3, P2-P3-F, A-Q1-Q2, Q2-Q3-E and Q1-Q3-F; the zoomed crossings at the two close lower-left vertices match. Labels, caption and annotations are correct, and the specks and dark page edge are rightly left out.
+  ch3-figure-22:
+    entry: ch3
+    original: Fig. 22
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.08
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.74
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: All eight lines, the eleven open circles and the ten printed labels match the scan in where they sit, where they end and how they meet (A′ lies on l′, l″ and SA; B″ and C″ lie on l″ and on SB and SC; S′ is where B′B″ meets C′C″). The redraw correctly leaves out the reader's pencilled l, l′, l″ and the caption, and the annotations match the redraw.
+  ch3-figure-23:
+    entry: ch3
+    original: Fig. 23
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.96
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.6
+      redraw_ink_matched: 0.998
+      renderer: rsvg-convert
+    note: All nine points, the six lines, their crossings, their ends (l prime stops near x = 560 where the print stops; the pencil part beyond is rightly left out) and all nine labels match the scan to within a line's width. The only issue is one awkwardly worded annotation.
+  ch3-figure-24:
+    entry: ch3
+    original: Fig. 24
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.2
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.355
+      redraw_ink_matched: 0.998
+      renderer: rsvg-convert
+    note: "All 13 points, the four base lines (l, l', l'', the line of centers) and the nine perspectivity rays are present. Each lies where the scan's does, within a line's width, and stops where the scan's stops, with the same incidences and crossings (e.g. the ray S-P1 passes left of P2'' by the same margin as in the scan). The labels match the text: the scan's 'Γ2′' and odd-looking primes are damaged type for P2′ and P_i″. The red in the overlay is the scan's grey page background, not missing ink."
+  ch3-figure-25:
+    entry: ch3
+    original: Fig. 25
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.09
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.251
+      redraw_ink_matched: 0.997
+      renderer: rsvg-convert
+    note: All 16 points, the two lines l1 = l3 and l2 = l4, the eleven rays (with the scan's three short ends past S12, its three breaks beside the labels C2, B4 and C4, and the dashed S41-C1 line), and all labels are where the scan has them, with the same crossings and incidences. The annotations match the redraw and the text.
+  ch3-figure-26:
+    entry: ch3
+    original: Fig. 26
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.1
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.794
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "Faithful. All five lines, the three circled intersection points, the line ends, the incidences (l1' through ll1 and l2l3, with l1 and l2 meeting at the right) and the labels l3, l1, l2, l, l1' match the scan within a line's width. The only point is a cosmetic one: l is drawn as a slightly heavier spline with a small artefact at its left end."
+  ch3-figure-27:
+    entry: ch3
+    original: Fig. 27
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.23
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.276
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: Every line, point, label, crossing and line end of the scan is in the redraw, in place, with nothing added. The annotations match the construction in the text. The only doubt is whether the scan's subscripts on B_2 and A_2 are 2 or 3; the redraw follows the text.
+  ch3-figure-28:
+    entry: ch3
+    original: Fig. 28
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.08
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.15
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "The redraw has every line, point and label of the scan's Fig. 28. Each line passes through the same points: the lines from S through A1, A2 and A2' meet just below-left of S, as in the scan, and the stubs of l, m and m' run past M to the left. The labels and annotations are correct (the side text and the 'Fig. 28' caption are correctly left out)."
+  ch3-figure-29:
+    entry: ch3
+    original: Fig. 29 (set on page 72, PDF 86, to the left of the statement of Theorem 9)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.87
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.177
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "The redraw matches the scan on every line, end, crossing and open circle: the axis o crosses AA' at about x = 82 with no circle there, CBA runs on a little below A, and C-A'-B' and B1-B-O-B' meet at B'. Labels C, B1, B, A, O, A', B', o sit on the same sides as in the scan, and the annotations describe the figure correctly. The red in the overlay comes from the scan's grey background, not from any missing ink."
+  ch3-figure-30:
+    entry: ch3
+    original: Fig. 30 (set on page 74, PDF 88, inside the first paragraph of the proof)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.55
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.208
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: Every line, point, dash style, crossing and label of the scan is in the redraw, in place, with nothing added. That includes the three pencils, the solid axes and lines through A', B', C', the D-bar construction, and the solid lines running past A' below o2. The only difference is that the B' label sits on the dashed line to O2 instead of beside it.
+  ch3-figure-31:
+    entry: ch3
+    original: Fig. 31 (set on page 76, PDF 90, inside the proof of Theorem 11)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.1
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.172
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "The geometry, points, labels and topology match the scan within a line's width: the line in the plane with L and two unlabelled points, the lines AO and BO meeting it, L-B-A, L-A'-B', the broken far edge, and every end point. The only issue is one annotation that says the lines pass behind the plane's far edge when they pass in front of it."
+  ch3-figure-32:
+    entry: ch3
+    original: Fig. 32
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.29
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.341
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "Geometry, points, labels and topology match the scan within a line's width throughout. That covers the plane outline with its broken far edge, the three lines that run past C′, the lines through A′, B′ and O, and C, B and A with the unlabelled point on the line in the plane. The one problem is the annotations: they call the unlabelled line in the plane 'omega', but the text uses omega for the plane."
+  ch4-figure-33:
+    entry: ch4
+    original: Fig. 33
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 1.58
+    review:
+      findings: 0
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: annotation
+          where: annotation of the group dashed-lines
+          what: "scan shows: Six dashed lines from P: P A, P B, P C (sides of the quadrangle P A B C) and three lines from P to the points where a, b, c meet l. The text says the sides of P A B C meet l in the same points as the lines of the quadrangular set. redraw shows: The annotation says the six dashed lines 'are the sides of the quadrangle P A B C'. Only P A, P B, P C are; the other three sides of P A B C ar"
+    match:
+      scan_ink_matched: 0.743
+      redraw_ink_matched: 0.981
+      renderer: rsvg-convert
+    note: All four sides, the six dashed lines from P, the eight small circles, the dot P and every label line up with the scan to within a few units on the grid and in zooms of A, B, C, P and the points on l. Crossings and the left-to-right order on l match, and the annotations are correct. The red in the overlay is either around labels or edge smudges, and the faint vertical line near x = 636 is a page artifact.
+  ch4-figure-34:
+    entry: ch4
+    original: Figs. 34 and 35, printed side by side on page 80 (PDF 94)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.03
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.495
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: All seven lines, the four open vertex circles, the four black dots A, B, C, D and their labels match the scan in place, ends and incidences (checked by zoom at the upper-left vertex with its two short extensions and the vertical's top end near y = 649, and at the two middle vertices near (236,518) and (216,460)). The annotations correctly describe the diagonal points A, C and the sides meeting the line in B, D. The printed 'Fig. 34' caption and the bit of Fig. 35 at the right edge are rightly le
+  ch4-figure-35:
+    entry: ch4
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.01
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.135
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: The redraw is faithful. All four sides, the four pencil lines, six open vertices, the center dot, the extensions past the vertices, the italic labels a, b, c, d and the caption match the scan in place and topology, and the annotations are correct. The only difference is a possible few-unit spread in the stubs above the dot.
+  ch4-figure-36:
+    entry: ch4
+    original: Fig. 36, set at the right of the paragraph above
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 1.84
+    review:
+      findings: 0
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: annotation
+          where: figure-level annotation
+          what: "scan shows: Small circles at the four vertices, at the two diagonal points D1 (P3P4 x P2P1) and the lower-left one (P3P2 x P4P1), and at the point where P3P1 crosses P2P4. That last circle is not a diagonal point: it is the third side of the diagonal triangle, not a vertex of it. redraw shows: The top annotation says 'three diagonal points marked by small circles'. Only two of the extra circles ar"
+    match:
+      scan_ink_matched: 0.775
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: The redraw is faithful. All six sides and their stubs, the seven small circles (P1-P4, D1, the lower-left diagonal point, and where P3P1 crosses P2P4) and the five labels match the scan in place, end points and crossings. The slight bow of P3P1 above its crossing with P2P4 is in the print too. The missing 'Fig. 36' is the caption, not part of the drawing, and the annotations are accurate.
+  ch4-figure-37:
+    entry: ch4
+    original: Fig. 37
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.14
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.159
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: The redraw has all of the scan's lines, points and labels, and places them within about a line's width. The same lines meet at X, A′, B′ and the vertices, the line ends match, and the labels (A₁, B₁, C₁, A′, B′, l) agree with the text and the annotations. The only difference is a thickened end on RS in the scan, which is probably a printing artifact.
+  ch4-figure-38:
+    entry: ch4
+    original: Fig. 38, printed in the middle of the proof of Theorem 10
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.2
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.17
+      redraw_ink_matched: 0.998
+      renderer: rsvg-convert
+    note: "All lines, points and labels match the scan. Every line has the same ends: R1 and R2 cross and run past O, l carries on above P, and the P- and Q-lines stop on R2. Each point lies on its lines, black dots and small circles are the same as printed, and the labels (A2', B2', subscripts) and annotations agree with the text. The only thing left out is the printed caption 'Fig. 38', which the book's figure caption supplies."
+  ch4-figure-39:
+    entry: ch4
+    original: Fig. 39, set at the left of the proof of Theorem 11
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.0
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.57
+      redraw_ink_matched: 0.997
+      renderer: rsvg-convert
+    note: "The redraw is faithful. All seven lines and their end stubs match the scan within a line's width, including the overshoots past O, the tip of l2 above P and the end of R1 past A1. The six small circles and the two black dots sit at the scan's points, and each lies on the lines it should: Q A1 B2, Q B1 A2, P B1 C2 and P A1 A2 are collinear. The labels and annotations agree with the scan and the text."
+  ch4-figure-40:
+    entry: ch4
+    original: Fig. 40
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.22
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.192
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: 'The redraw matches the scan closely: all points, labels and lines are there, in place, with the same crossings and the same dashed far edges and partly drawn far edges. The only differences are that the stretch of B1 B2 above the line T A1 is dashed where the scan draws it solid, and that one phrase in the annotation is ambiguous.'
+  ch4-figure-41:
+    entry: ch4
+    original: Fig. 41, printed between the statement of Theorem 13 and its proof
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 6
+      cost_usd: 3.41
+    review:
+      findings: 1
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: annotation
+          where: figure annotation and line-l annotation (the plane holding A2, B2, A2', B2' and the point near x = 905, y = 368)
+          what: "scan shows: The lines from A and B run solid down to A2, B2, A2', B2' and turn dashed (hidden) from there to P1 and P1'. So A2, B2, A2', B2' and the meeting point of l are where the lines go through the UPPER (front, fully drawn) plane, and P1, P1' lie hidden under it. The proof puts A2, B2 and the meeting point of l in R_2^2, and P1, P1' in R_1^2. redraw shows: The drawing is right, but the figur"
+        - job: 1
+          round: 2
+          kind: annotation
+          where: annotation of A2-R (the line A two B two continued to the circle near x = 905, y = 368)
+          what: "scan shows: The small circle on the right is where l meets the plane of R_2^2. The other annotations call this plane the front, fully drawn plane ('upper-plane'), and they call the 'lower-plane' the plane of R_1^2. redraw shows: The A2-R annotation says the line runs 'to the point where l meets the lower plane'. That contradicts line-l and the figure annotation, which both put this point on the pl"
+    match:
+      scan_ink_matched: 0.162
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: Faithful. Both planes, the broken and dashed far edges (including the small dash at the upper left, which lies on the lower plane's hidden edge), line l through B to the right-hand circle, every line from A and B, the dash patterns down to P1 and P1', the stub by A2', and every label (including the upper A2 printed without a prime) match the scan to within a line's width. The one difference is the minor point of where the strokes start inside the small circles.
+  ch4-figure-42:
+    entry: ch4
+    original: Figs. 42 and 43, printed side by side in the middle of the proof of Theorem 14
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.93
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.233
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: The redraw is faithful. Both parallelograms, their corners, the dashed hidden top edge (it turns solid at x ≈ 490, where the scan's does), the two lines from P with their short dashed continuations, the line S L1, the dashed line S L2 and all six small circles lie where the scan's do, within a line's width. P, A1, the unlabelled point, L1 and L2 sit on their lines. The labels P, l, A_1, L_1, L_2 and S match the scan and the text, and the annotations describe the drawing correctly.
+  ch4-figure-43:
+    entry: ch4
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.28
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.917
+      redraw_ink_matched: 0.992
+      renderer: rsvg-convert
+    note: "Everything in the scan is in the redraw, in the same place: both planes with the dashed hidden part of the lower plane's far edge (solid again right of the upper plane's edge), the line through A down to S, AB1 and AA1 with their short dashed continuations to B2 and A2, the solid line S B1 A1 and the dashed line S B2 A2, the six small circles, and the labels A, S, B_1, A_1, B_2, A_2 and Fig. 43. The crossings, line ends and dash patterns match the scan, and the annotations are correct."
+  ch4-figure-44:
+    entry: ch4
+    original: Fig. 44, printed between the statement of Theorem 21 and its proof
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.06
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.139
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "Faithful: all three base lines, the six cross joins, the nine open circles, the three black dots and every label match the scan in place, ends and incidence, and the annotations are correct. The only issues are small: the C'' label runs into its dot, and the open circles are a little small."
+  ch4-figure-45:
+    entry: ch4
+    original: Fig. 45, set at the right of the paragraph before Theorem 22 and of the theorem's first lines
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.93
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.724
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "All nine circled points, the three near-horizontal lines and the six joining lines lie on the scan within a line's width, with the same ends and the same incidences: B2, M and A2 each lie where their three lines meet, and the two lines through A1 and the two through B1 meet the top line in the circles P and Q. Labels A1, B1, C1, A2, B2, C2, a, b, c are on the same sides and match the text, and the annotations describe the configuration correctly; the printed 'Fig. 45' caption is left out because"
+  ch4-figure-46:
+    entry: ch4
+    original: Fig. 46, printed between the statement of Theorem 23 and its proof
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.83
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.12
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "Faithful. All six points on the line, O1, O2, A1, B1 and the seven lines are where the scan has them, within a line's width. The incidences hold: O1 on O2M, A1 and B1 on n, n ending at N, O1A and O1B crossing at O1. The heavier ends of the base line are reproduced, and the labels (A', B, M, A, B', N, O_1, O_2, A_1, B_1, n) and annotations match the scan and the text. The printed 'Fig. 46' is left out, which is correct because it becomes the caption."
+  ch4-figure-47:
+    entry: ch4
+    original: Fig. 47, printed in the middle of the proof
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.92
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.17
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: Every line, open circle and label of the scan is in the redraw, in place and within a line's width. The three pairs of joining lines meet in the circles P, Q and R on l, and the lines end where the scan's end. The only difference is the in-picture 'FIG. 47' caption, which is very likely meant to be left to the PreTeXt caption.
+  ch4-figure-48:
+    entry: ch4
+    original: Fig. 48, printed in the middle of the first paragraph of the section, page 106 (PDF 120)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.99
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.115
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: All five diagrams have the right lines, invariant points, crossings and italic numerals in the right places, and the annotations are correct. The one real slip is the base of Diagram I, which runs about 19 units too far past its right vertex. The missing 'Fig. 48' text is probably a deliberate choice.
+  ch5-figure-49:
+    entry: ch5
+    original: Fig. 49 (set on page 109, PDF 123, to the left of Fig. 50, inside the Definition)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.04
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.317
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: The oval, the two solid centers, the seven open points and all fourteen pencil lines match the scan in position, ending points and crossings (there is no A-B line in either). The only finding is a confusing order for the last two points in the open-points annotation.
+  ch5-figure-50:
+    entry: ch5
+    original: Fig. 50 (set on page 109, PDF 123, to the right of Fig. 49)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.95
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.881
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: Both base lines, all sixteen open circles and the eight joining lines (R1-H8 through R8-H1) are where the scan has them, with the same end points, the same crossings and the same envelope. The only difference is that the circles are a little smaller. The caption Fig. 50 is left to the PreTeXt caption, and the annotations are correct.
+  ch5-figure-51:
+    entry: ch5
+    original: Fig. 51 (set on page 110, PDF 124, inside the preceding paragraph)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.45
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.196
+      redraw_ink_matched: 0.994
+      renderer: rsvg-convert
+    note: "Faithful redraw: all six solid points, six open points, seven lines (the dashed ABC line among them), the dashed conic, the labels and every crossing match the scan, and the annotations agree with the text. The only difference is a small outward bulge of the conic's upper-left arc."
+  ch5-figure-52:
+    entry: ch5
+    original: Fig. 52 (set on page 113, PDF 127, inside the preceding paragraph)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.64
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.328
+      redraw_ink_matched: 0.991
+      renderer: rsvg-convert
+    note: 'The redraw is faithful. All points, lines, labels and dash styles match the scan, so do the incidences (C on A1B2 and B1A2, B on A1C2 and A2B2, T and A on the tangent, and the dashed line through B, A and C), and the annotations are correct. The only differences are small: the left part of the tangent, with T and A, sits about 5 units low, and the oval has a slight corner at B1.'
+  ch5-figure-53:
+    entry: ch5
+    original: Fig. 53
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.11
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.231
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: I checked every line end, the conic's path between each pair of points (including which side of the lines P5P1, P1P2 and P3P4 it runs on), the stub ends at A, the dashed and solid styles, the open and solid points, and all nine labels against the grid and zooms; all agree with the scan to within about a line's width. The annotations match the text's construction and name the labels as printed.
+  ch5-figure-54:
+    entry: ch5
+    original: Fig. 54
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.89
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.195
+      redraw_ink_matched: 0.998
+      renderer: rsvg-convert
+    note: Faithful redraw. All seven points, the nine lines (including the breaks at p1 and p4), the dashed conic and the dashed line ACB match the scan in place, ends, incidences and labels. The only difference is that label P1 sits slightly too close to the conic.
+  ch5-figure-55:
+    entry: ch5
+    original: Fig. 55
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.24
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.318
+      redraw_ink_matched: 0.986
+      renderer: rsvg-convert
+    note: The redraw matches the scan. The dashed conic, the dashed axis through A, B and C, the sides A-P3-P4 and A-P2-P1, the diagonals P3P1 and P2P4 with their short extensions, the tangents at P3 and P2 meeting at B, the four solid and three open points, and all labels are in place. The crossings at P2, P3, B and C agree with the scan, and the annotations are correct.
+  ch5-figure-56:
+    entry: ch5
+    original: Fig. 56
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.68
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.267
+      redraw_ink_matched: 0.997
+      renderer: rsvg-convert
+    note: Faithful. All seven lines, the dashed conic (including its arc between P1 and P3 on the p3 side of the chord), the three solid and three open points, the X-crossing of p1 and p4 at the apex, and all nine labels match the scan in place, style, and topology to within a line's width; annotations correctly describe A, B, C in the text's terms.
+  ch5-figure-57:
+    entry: ch5
+    original: Fig. 57 (set on page 117, PDF 131, inside the proof of Theorem 11)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 6
+      cost_usd: 5.78
+    review:
+      findings: 1
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: place
+          where: the conic, its whole outline; worst at the right end near (575..640, 600..660), the upper-left near (210..300, 590..670), and the lower arc between P1 and P2 near (300..500, 480..505)
+          what: 'scan shows: A smooth, convex oval, round like an ellipse. The right end is blunt and evenly rounded: it bulges out to about x = 636 between y = 590 and 610 and then curves into P3. Around (614, 637) the outline lies near y = 637. The upper-left arc rises from P1 in one even curve through about (225, 622), (276, 661) and (347, 684). The lower arc sags in one even, concave-up curve from P1 to its lo'
+        - job: 1
+          round: 2
+          kind: style
+          where: labels p (834,672), p1 (327,302), p2 (816,584), p3 (526,342), each set on its own tangent
+          what: "scan shows: Each tangent label sits in a gap in its line: the line stops at the letter and starts again after it, so no stroke crosses the glyph (zoom plabel, p1label: tangent p is cleanly broken around the 'p', p1 around the 'p1'). redraw shows: The tangent lines are drawn unbroken straight through the labels, so the heavy stroke runs across the bowl of each 'p'. In redraw.png the p, p1, p2 and p"
+    match:
+      scan_ink_matched: 0.345
+      redraw_ink_matched: 0.996
+      renderer: rsvg-convert
+    note: "Faithful redraw: all eight lines, the conic, the four solid and six open points, every crossing (the fans at Q, D, A and B, and the line through p p one, p two p three and Q), every line end, and all nine labels match the scan, as do the annotations. The only finding is a faint unevenness in the conic's curve, visible only close up."
+  ch5-figure-58:
+    entry: ch5
+    original: Fig. 58
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.42
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.166
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: Every line, the conic, the four solid and seven open points, both dashed lines and all eleven labels match the scan in place, crossings and style (checked by zooming at P1, P2, P3, P4, Q, P' and D1). The annotations name the parts correctly in the text's terms. The overlay's large red areas come from the scan's grey background, not from missing ink.
+  ch5-figure-59:
+    entry: ch5
+    original: Fig. 59 (set on page 122, PDF 136, inside the proof of Theorem 17)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 2.22
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.167
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "The redraw matches the scan: the conic, the four solid points P1–P4 on it, the open points P and Q, and the lines P2P1P, P3P4P, P1P3, P2P4 and the long line through Q are all present and in place to within a line width, including the long line's ends (76,397) and (966,534) and its slight bend at the left. Labels and annotations are correct. The thin blue edge along P2Q in the overlay stays within a line width, and the specks at about (104,330) and (970,527) are dirt on the page, rightly left out"
+  ch5-figure-60:
+    entry: ch5
+    original: Fig. 60
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 2.27
+    review:
+      findings: 0
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: topology
+          where: the tangent x and the conic near X (793.8, 376.9), from about y = 335 to y = 405
+          what: 'scan shows: x touches the conic only at X. Above X the conic comes down on the left of x and meets it at the dot (at y = 450 the conic is about 20 units left of x). Below X the conic bends away on the left of x, with a clear gap between them. redraw shows: X lies about 1.5% inside the ellipse (center (456,296), axes (356,244), rotated 4 degrees): substituting X into the ellipse equation gives 0.98'
+    match:
+      scan_ink_matched: 0.169
+      redraw_ink_matched: 0.998
+      renderer: rsvg-convert
+    note: "The redraw matches the scan: the oval conic, the tangents a and x, the line A X P, the line from Q through (ax) to P', and q all lie within a line's width of the scan's lines and end where they end. The solid dots A and X and the open circles (ax), Q, P', P are at the scan's positions (for example (ax) at about (622,743) and P' at about (645,904)). The same lines cross, the labels A, X, Q, P, P', a, x, q match the text and sit on the same sides, and the annotations describe the figure correctly,"
+  ch5-figure-61:
+    entry: ch5
+    original: Fig. 61
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.84
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.213
+      redraw_ink_matched: 0.996
+      renderer: rsvg-convert
+    note: Faithful redraw. Both conics, the four solid vertices, all six sides with their stubs, the three open diagonal points and the three dashed lines match the scan in place, shape and crossings, including the small loop below CD and the two curves between B and C. The only difference is that the printer's slightly offset circles at E and F are centred on their crossings in the redraw.
+  ch5-figure-62:
+    entry: ch5
+    original: Fig. 62
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 3.57
+    review:
+      findings: 0
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: topology
+          where: bottom of the upper conic, just left of the central vertex V34, near x = 370-385, y = 250
+          what: "scan shows: The upper conic's lower end rests on the fourth side (the line V24-V34-V14). Their strokes merge over roughly x = 367-386 just left of V34, so the conic is visibly tangent to that side, as it has to be for a conic of the range. redraw shows: The conic's bottom is at y = 253.5 near x = 372, while the fourth side there is at y of about 248. That leaves about 5 units centre to centre, so "
+        - job: 1
+          round: 1
+          kind: place
+          where: the lower conic near the lower-right vertex V14 (563.8, 166.2), around x = 540-565, y = 150-175
+          what: "scan shows: The lower conic runs along the fourth side all the way down to V14. It passes right against the vertex's circle on its lower-left side, crossing the nearly level dashed diagonal practically at V14, and then merges with the first side below it (y of about 120-160). redraw shows: The conic cuts the corner. It is about 12 units inside V14, near (548, 165), and crosses the dashed diagonal "
+    match:
+      scan_ink_matched: 0.761
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: Faithful. I zoomed into the scan at the upper conic, the right-middle vertex, the far-left diagonal point and the lower-left vertex. The redraw matches the scan in all four sides and their end points, the three dashed diagonals, all nine open circles and both conics, including each conic's tangencies (the upper conic touches the fourth side just left of the central vertex). The red and blue in the overlay come from where the dash gaps fall and from heavy scan ink where conic and side run togethe
+  ch5-figure-63:
+    entry: ch5
+    original: Fig. 63
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.69
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.155
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "All four lines, both conics, the three solid vertices and the open point on the extended base match the scan in place, extent and topology (curve order below the top vertex: side, tall conic, wide conic, tangent). The annotations correctly describe a Type II pencil. The overlay's red is the scan's grey paper, not missing ink."
+  ch5-figure-64:
+    entry: ch5
+    original: Fig. 64
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.6
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.865
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: The redraw is faithful. It has the triangle with its ends running past the vertices, the three open vertices, the solid point of contact, both conics touching all three sides and crossing at the same two points, and the dashed join with its short solid end above the top vertex and below the base, all in place. The scan has no labels besides the caption, and the redraw has none. The only differences are small corners in the tall conic's spline and a slight shift where the wide conic touches the l
+  ch5-figure-65:
+    entry: ch5
+    original: Fig. 65 (set on page 130, PDF 144, to the left of the Definition and Theorem 24)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.29
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.646
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: Faithful. The open vertex, two tangent lines, chord, two solid points, four oval arcs and both hyperbola branches all sit within a line's width of the scan (checked by zooming at both solid points, the left upper arcs and the right tangent), with the same tangencies, the same order of arcs and the same end points. The red in the overlay is only the scan's thicker, blurred stroke and the 'Fig. 65' caption, and the annotations match the text's Type IV pencil.
+  ch5-figure-66:
+    entry: ch5
+    original: Fig. 66 (set on page 132, PDF 146, to the left of the end of the statement of Theorem 25)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.14
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.643
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: Every line, point (solid P0, Q, P, P'; open R, T, S, T', S'), and label of the scan is in the redraw, in place within a line's width. That includes the gaps in p and p' at their labels and the ends of the two lines past P0 at the lower left. The incidences (P on QS and on P0P, P' on QS' and P0P, R on P0Q at the meeting of p and p') hold, and the annotations match the text's terms.
+  ch5-figure-67:
+    entry: ch5
+    original: Fig. 67 (set on page 133, PDF 147, inside the proof of Theorem 25)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.73
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.356
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: Every line, point, label, the dashed line S R, and the crossings at P sub 0, K, M, N sub 1 and L sub 1 match the scan, and the annotations are correct. The only difference is a slight offset in the middle of B squared's upper right branch, which you would see only side by side.
+  ch5-figure-68:
+    entry: ch5
+    original: Fig. 68
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.02
+    review:
+      findings: 3
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.884
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "The redraw is faithful: two conics through Q, both tangent to the line p0 at P0 and to each other there without crossing. The order of the curves on each side of P0 matches, both points are present, and there are no extra parts or labels. The only differences are slight angularities in the splines (the inner conic's right end, the outer conic near where it joins the line, and left of Q). They stay within about a line's width of the scan."
+  ch5-figure-69:
+    entry: ch5
+    original: Fig. 69
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.27
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.199
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: The redraw is faithful. Both lines, both conics and the solid dot at P0 match the scan within a line's width. That covers the tangencies to q at x≈285 and x≈475, the crossing at (340,337), the osculation at P0, and where each conic leaves p0. The only note is a doubtful 'larger' in one annotation.
+  ch5-figure-70:
+    entry: ch5
+    original: Fig. 70 (set on page 135, PDF 149, inside the proof of Theorem 27)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 2.19
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.363
+      redraw_ink_matched: 0.993
+      renderer: rsvg-convert
+    note: "The redraw is faithful. Every line, point, open point and label of the scan is there, in place within about a line's width, and the crossings, tangencies and collinearities are the same (P on P0P′, Q on P0Q′, P′ on l, the tangents meeting p0 at the shared open points). The annotations are correct. The only differences are cosmetic: a slightly lumpy top arc on B squared and the P prime label sitting close to its dot."
+  ch6-figure-71:
+    entry: ch6
+    original: Fig. 71
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.58
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.211
+      redraw_ink_matched: 0.996
+      renderer: rsvg-convert
+    note: "Every line, circle, dashed line and label of the scan is in the redraw, in the same place within a line's width. The crossings match: both dashed lines meet at the circled point on l sub infinity, and the dashed line from X crosses l sub 0 as it does in the scan. The ends of l, l sub infinity, l prime sub infinity and l sub 0 match, and the annotations describe the figure correctly. The short break in l sub 0 near its upper end (x about 790) is an ink gap in the print, not a feature, so the redr"
+  ch6-figure-72:
+    entry: ch6
+    original: Fig. 72, printed on page 142 (PDF 156) inside the footnote on "addition" in the definition above
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.88
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.195
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "The redraw matches the scan: same two horizontal lines, four slanted lines, six open-circle points, three braces with cusps on the same sides, and all labels. Crossings, end points and gaps at the braces agree to within a line's width. The subscript under the third point looks like z in the blurred scan, but it is the same glyph as the x in P_{x+y}, and the text calls it P_x, so the redraw's P_x is right. The printed 'Fig. 72' caption is left out on purpose because the book's caption replaces it"
+  ch6-figure-73:
+    entry: ch6
+    original: Fig. 73
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.1
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.368
+      redraw_ink_matched: 0.986
+      renderer: rsvg-convert
+    note: The geometry, points, dashed line A' Z P_{y+z}, crossings and labels all match the scan closely; the overlay is almost all black. The only gap is that the annotations don't say the line A' P_y passes through Y. The 'Fig. 73' caption is left out on purpose, since it is the figure's caption.
+  ch6-figure-74:
+    entry: ch6
+    original: Fig. 74, printed on page 144 (PDF 158) above the heading of § 49
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.05
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.223
+      redraw_ink_matched: 0.99
+      renderer: rsvg-convert
+    note: All seven lines, the eleven small circles (including the unlabelled l0 x l_inf crossing) and the thirteen labels match the scan in position, end points, incidences (three lines through A and Y, l_inf through X and B, PyB continued past B) and side of label; the only omission is the printed caption 'Fig. 74', which belongs to the figure caption rather than the drawing. Annotations agree with the text.
+  ch6-figure-75:
+    entry: ch6
+    original: Fig. 75, printed on page 145 (PDF 159) inside the footnote on "multiplication" in the definition above
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.01
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.193
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: The redraw is faithful. Every line, the five circles on l, the circles at A and Y, both braces (with their ends and cusps), the gap before the arrow, the arrowhead, and all ten labels match the scan within about a line's width. The crossings at A and Y and the annotations are correct; the only thing left out is the printed 'Fig. 75' caption, which belongs outside the drawing.
+  ch6-figure-76:
+    entry: ch6
+    original: Fig. 76
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.17
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.255
+      redraw_ink_matched: 0.994
+      renderer: rsvg-convert
+    note: "Every line, point, crossing and label of the scan is in the redraw, in the right place: Z and the unlabelled point l1' ∩ l∞ sit within a unit of the scan's, and the line ends match. The only finding is a minor annotation wording for P_{(xy)z}."
+  ch6-figure-77:
+    entry: ch6
+    original: Fig. 77
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.97
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.3
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: The geometry matches the scan within a line's width. All five points on l, X, B, A and Y lie where the scan's do, the line ends stop where the scan's stop, the crossings and incidences are the same, and every label (including the subscripts 1 and 0 on l, checked by zoom) is correct. The only finding is one vague sentence in the figure-level annotation.
+  ch7-figure-78:
+    entry: ch7
+    original: Fig. 78 (set on page 169, PDF 183, to the right of the paragraph above)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.01
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.847
+      redraw_ink_matched: 0.998
+      renderer: rsvg-convert
+    note: Faithful. All five lines, the five solid and three open points, and the nine labels match the scan in position, extent, side and character; the lines meet only where the scan's do (a, b on the axes, P at the crossing of a-infinity_y and b-infinity_x), the line ends match within a line's width, and the annotations describe the figure correctly in the text's terms.
+  ch7-figure-79:
+    entry: ch7
+    original: Fig. 79 (set on page 170, PDF 184, inside the paragraph above)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.21
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.242
+      redraw_ink_matched: 0.994
+      renderer: rsvg-convert
+    note: All eight lines, the three solid points and the two open points match the scan in where they lie, how far they run and where they cross, including the short ends past U, V and the lower open point. All eleven labels match the printed characters, sit on the same side of their lines or points, and use the text's notation; the annotations are correct.
+  ch7-figure-80:
+    entry: ch7
+    original: Fig. 80 (set on page 171, PDF 185, inside the paragraph above)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 2.64
+    review:
+      findings: 0
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: topology
+          where: dashed line dash-2 (from 1_y to the open point P), at the point 1_x, about (733, 394)
+          what: "scan shows: The dashed line from 1_y runs through the centre of the solid dot 1_x on the x-axis and on down to P. In the scan's geometry, 1_y, 1_x and P lie on one line, just as -1_y, -1_x, P and a_y, a_x, P do. redraw shows: dash-2 is drawn straight from Iy to P, so at x = 733.1 it is at y of about 400.4, roughly 6.6 units above the centre of 1_x (393.8). It only grazes the upper edge of the dot,"
+    match:
+      scan_ink_matched: 0.293
+      redraw_ink_matched: 0.985
+      renderer: rsvg-convert
+    note: Every line, extension stub, solid and open point, dashed line and label in the scan is in the redraw, in the same place, with the same crossings (the three dashed lines pass through -1_y, 1_x and the open a on the x-axis and meet at the open point on UV produced; only the a-to-a dashed line runs on past it, as in the scan). Labels and annotations match the text.
+  ch7-figure-81:
+    entry: ch7
+    original: Fig. 81 (set on page 173, PDF 187)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.4
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.244
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: The redraw matches the scan. It has all six lines, each running past its ends as in the scan (past U, past V, past -1/m, and below O with the short piece beyond the O label). It has the three solid and five open points, P on l, the same crossings, and the same labels on the same sides. The annotations describe the figure correctly in the text's terms.
+  ch7-figure-82:
+    entry: ch7
+    original: Fig. 82 (set on page 176, PDF 190)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.41
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.245
+      redraw_ink_matched: 0.998
+      renderer: rsvg-convert
+    note: All three sides, including where they run past the vertices, all seven construction lines, the fourteen open points and every label match the scan in position, in which lines meet at T, A, B and P, and in placement. The subscripts the scan blurs (0_x, 1_x, infinity_x) follow the text. The annotations are correct.
+  ch7-figure-83:
+    entry: ch7
+    original: Fig. 83 (set on page 178, PDF 192, inside the paragraph above)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.66
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.205
+      redraw_ink_matched: 0.982
+      renderer: rsvg-convert
+    note: I zoomed into every vertex (-1_z, -1_x, -1_y, U, V, 1_z) and the T and 1_y region. Every line, how far it runs past its points, where it breaks (at the label of T, and the separate short stroke beyond U on [100]), every open point circle and every label match the scan. The annotations describe the redraw correctly in the text's terms.
+  ch7-figure-84:
+    entry: ch7
+    original: Fig. 84 (set on page 191, PDF 205, to the right of the paragraph above)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.54
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.816
+      redraw_ink_matched: 0.996
+      renderer: rsvg-convert
+    note: 'Every line, point, dashed line and label of the scan is in the redraw, in the right place and meeting the right things, and the annotations are correct. The only differences: the x-axis and one dash of the line b P are drawn over the labels U and V, where the scan breaks those lines to keep the letters clear.'
+  ch8-figure-85:
+    entry: ch8
+    original: Fig. 85
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.11
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.324
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: The redraw is faithful. Every line, point (black dots at M and N, open circles elsewhere), line end, crossing and label matches the scan, and the annotations are correct. The only difference is that the line Q N passes slightly off the centre of A double prime, which is minor. The caption 'Fig. 85' is left out, as it should be.
+  ch8-figure-86:
+    entry: ch8
+    original: Fig. 86
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 2.7
+    review:
+      findings: 1
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: place
+          where: the conic C squared, its right and lower-right side, from about (609,300) through (600,253), (585,223) to about (500,134)
+          what: "scan shows: A smooth ellipse arc: the curve turns evenly from its rightmost point (about x = 605, y = 300) down and to the left toward B, with no corners or straight stretches. redraw shows: The spline has a visible corner near (598,245), and from there to about (500,134) it runs almost straight before bending again, so the oval looks dented and polygonal rather than like a conic. The spline's con"
+        - job: 1
+          round: 1
+          kind: place
+          where: the conic C one squared, its left side, from about (790,116) through (753,202) to (780,286)
+          what: 'scan shows: A smooth, evenly curved left end of the ellipse, leftmost at about (752,205). redraw shows: The left end is lumpy: there is a flattened, nearly straight stretch with corners near (760,166) and (760,236), and a bulge low on the left near (775,130), so the curve does not read as a smooth conic. Position is right (leftmost about x = 753), but the shape is wrong.'
+    match:
+      scan_ink_matched: 0.262
+      redraw_ink_matched: 0.984
+      renderer: rsvg-convert
+    note: "Faithful: every line, point, label and crossing of both conics matches the scan in place and topology, and the annotations are correct. The only difference is a slight corner in the left oval's outline at C."
+  ch8-figure-87:
+    entry: ch8
+    original: Fig. 87
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 2.63
+    review:
+      findings: 2
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: style
+          where: both ovals; most visible at the top of C sub 1 squared near (320, 397), the top of C squared near (390, 316), and the right side of C squared near (520, 290), (555, 258) and (562, 228)
+          what: "scan shows: Two smooth, evenly curved ovals with no corners anywhere. redraw shows: Both conics are drawn as visibly faceted outlines with corners at many of the spline's control points: a clear corner at the top of each oval, a corner where C squared meets x at the crossing, and a lumpy, angular right end of C squared around (555-562, 228-258). A reader sees bumpy polygons, not conics."
+    match:
+      scan_ink_matched: 0.711
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: 'The redraw is faithful: every line, point and label is present and in place. The two conics touch a at A, cross on the line x, and are touched by x and x prime meeting at the point on a. The only differences are slight unevenness in the spline ovals, chiefly a shoulder at the top right of C squared, and a possible tiny overshoot of C sub 1 squared across x prime at the point where they touch.'
+  ch8-figure-88:
+    entry: ch8
+    original: Fig. 88
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 2.24
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.367
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: "Faithful. Left: the conic, the six points, the seven chords (AA', A'B, AB', A'C, AC', BC', B'C) and the line o all match the scan in place and in how they cross. Right: the conic, the six tangents (each broken at its label, as printed), the six small circles, the three joins and the black dot O all match. Tangencies at the far right (c'), the lower right (c), the bottom (a') and the left (b') check out numerically from diagram.xml, and the joins meet at O as printed. All labels match. The printe"
+  ch8-figure-89:
+    entry: ch8
+    original: Fig. 89
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 2.4
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.314
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: The redraw is faithful. All six conic points, R, S, the four tangent intersections, the pole, every tangent, chord and axis line, the two dashed polars and all ten labels match the scan in place, in style and in which lines pass through which points. The only differences are a slightly lumpy spline and one line end about 9 units long.
+  ch8-figure-90:
+    entry: ch8
+    original: Fig. 90, printed on page 222 (PDF 236) to the left of the statement of Theorem 16
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.35
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.674
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: 'The redraw matches the scan: same points, lines, conic shape, crossings, dashed axis, labels and annotations. The only difference is that the dashed axis starts about one dash too far from the vertex on the left.'
+  ch8-figure-91:
+    entry: ch8
+    original: Fig. 91, printed on page 225 (PDF 239) to the right of the proof
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.28
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.84
+      redraw_ink_matched: 0.998
+      renderer: rsvg-convert
+    note: Faithful. Every point, line, the dashed axis, the black dot and every label (with subscripts and primes) matches the scan in place and topology, and the annotations are right. The only differences are small corners in the conic spline on the right side and at A prime.
+  ch8-figure-92:
+    entry: ch8
+    original: Fig. 92, printed on page 227 (PDF 241) to the right of the beginning of the proof
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.38
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.803
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: "The redraw is faithful: the conic, the ten line segments, the four open and three black points, and all seven labels (primes and subscripts included) match the scan in place and in how they meet, and the annotations are correct. The only differences are small style points: the open circles are a little smaller, and A_1A' may be slightly heavier in the scan."
+  ch8-figure-93:
+    entry: ch8
+    original: Fig. 93, printed on page 228 (PDF 242) to the left of the proof
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.38
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.678
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: The redraw matches the scan everywhere I checked. The conic, the axis l, the lines A A1' and A1 A', and the five small circles (A, A1, A', A1', and the unlabelled meeting point on l) all sit within a line's width of the scan's. The crossings are the same, the labels are the same and sit on the same sides, and the annotations are correct. The red in the overlay comes from scan blur and label type, not from any missing or misplaced part.
+  ch8-figure-94:
+    entry: ch8
+    original: Fig. 94
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 3.31
+    review:
+      findings: 0
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: place
+          where: both conics, especially the left conic's right end (x = 480-557, y = 175-395) and the right conic's right end (x = 1125-1212, y = 240-390) and around x y (808,401)
+          what: "scan shows: Both conics are smooth, evenly curving ovals (close to ellipses). The left one's right end is a single round arc through (522,359), (542,320), (558,262), (542,215), with no flat runs or corners. redraw shows: The splines through many control points wobble, so each conic shows visible shoulders, near-straight runs and sudden turns: the left conic's right end looks squared off (steep, th"
+    match:
+      scan_ink_matched: 0.228
+      redraw_ink_matched: 0.992
+      renderer: rsvg-convert
+    note: Both conics, all six lines, the black dots (infinity, 0, 1) and small circles (centers, x, y, x+y, xy), and every label match the scan in place, side and topology; the speck above the right center and the mark before the left '1' are print noise, and the overlay's red field on the right half is scan background, not missing ink. Annotations describe the construction correctly in the text's terms.
+  ch8-figure-95:
+    entry: ch8
+    original: Fig. 95
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.37
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.174
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: The redraw is faithful. All six points (filled and open), the three lines, the conic and the five labels match the scan in place, style and topology, and the line through the left-hand point is a true tangent at x. The only differences are italic versus upright numerals and a slightly shorter stretch where the tangent merges with the conic.
+  ch8-figure-96:
+    entry: ch8
+    original: Fig. 96, printed on page 233 (PDF 247) to the right of the end of the statement and the beginning of the proof
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.99
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.786
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: 'The redraw matches the scan: the conic, the three lines meeting at (16,344), the gap in line 1a beside the label 1, the black dots 0, 1 and infinity, the open circles a, x and x prime, the heavier stroke of the lines, and all ten labels are in the right places. The overlay shows red only at labels, at the caption Fig. 96 and at specks of dirt, and the annotations are correct.'
+  ch8-figure-97:
+    entry: ch8
+    original: Fig. 97, printed on page 234 (PDF 248) to the left of the text
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 3.03
+    review:
+      findings: 1
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: topology
+          where: the conic at O (147, 290), where it meets the y-axis
+          what: 'scan shows: The conic is a smooth oval tangent to the y-axis O N at O: above O its upper arc runs along the y-axis, merged with it for about 15 units (to y of about 305), before it curves away to the right toward A. Below O it carries on in the same direction, so there is no corner at O. The text needs this, because O N is the tangent at O. redraw shows: The upper arc leaves O along (157.5,312.5),'
+    match:
+      scan_ink_matched: 0.559
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: Every line, point, circle and label is present and in place, and all the collinearities (N-A-1x-minus 1, N-lambda-x-minus lambda, M-A-1y, M-lambda-y, minus 1-x-lambda squared) hold to within a dot's width. The only difference is that the conic is drawn with visible corners and flat stretches, where the scan's conic is smooth.
+  ch9-figure-98:
+    entry: ch9
+    original: Fig. 98
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.56
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.276
+      redraw_ink_matched: 0.997
+      renderer: rsvg-convert
+    note: The redraw is faithful. All points, open and solid dots, dashed lines, crossings and labels match the scan within a line's width. The only differences are that two annotations leave out the right-hand extensions of lines C'A and A'C, and one line end on the far left is slightly off.
+  introduction-figure-1:
+    entry: introduction
+    original: Fig. 1
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.96
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.453
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "All seven points, the seven lines with their extensions past the points, the fourteen labels and the dashed style of CDF match the scan, and the annotations are correct. The only differences: the bend of the dashed line below C is about 6 units too high and is a sharp corner instead of the scan's rounded hook, so the leg to D runs several units above the scan's."
+  introduction-figure-2:
+    entry: introduction
+    original: Fig. 2
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-24'
+      worker: porism-worker 0.1.0
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.3
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.515
+      redraw_ink_matched: 0.993
+      renderer: rsvg-convert
+    note: "The redraw has every line, open circle, brace and label of the scan, in the same places: m, m', the three rays through P with their short stubs above P, the dashed lines through P (with the solid stretches at P and at m'), the nine circles and both infinity braces. The crossings, the dash pattern and the labels P, A, A', m, m' and both infinity signs all match, and the annotations describe the figure correctly. The red in the overlay comes from the grey page background and the label type, not fr"

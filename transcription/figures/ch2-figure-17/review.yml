@@ -1,0 +1,15 @@
+figure: ch2-figure-17
+findings:
+  - kind: missing
+    severity: minor
+    where: "below the drawing, near x = 230-340, y = 10-25"
+    scan_shows: "The printed label 'Fig. 17' set inside the crop, below and right of the drawing."
+    redraw_shows: "No 'Fig. 17' text. This is probably intended, since PreTeXt numbers and captions the figure itself; noted only so that the decision is made on purpose."
+    confidence: low
+  - kind: place
+    severity: minor
+    where: "top of the dashed line P-Q, just below the apex dot, y = 420-432"
+    scan_shows: "The dashed line starts with a clear gap below the apex dot; its first dash begins near y = 420."
+    redraw_shows: "The dash pattern starts at the dot's centre, so the first dash runs right out of the apex dot with no gap."
+    confidence: medium
+summary: "The redraw is faithful. All seven points, the six solid sides, both dashed parts of the diagonal line, and every crossing and meeting match the scan within a line's width, and the annotations are correct. The only differences are the missing 'Fig. 17' caption text, which is probably intended, and the dashed line touching the apex dot where the scan leaves a small gap."

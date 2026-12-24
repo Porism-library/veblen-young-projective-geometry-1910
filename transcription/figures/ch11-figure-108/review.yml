@@ -1,0 +1,21 @@
+figure: ch11-figure-108
+findings:
+  - kind: place
+    severity: minor
+    where: "the unlabelled rising ruling from (363,696.5) to (38.5,106), lower half, x = 60 to 180, y = 110 to 360"
+    scan_shows: "This line matches the redraw at the top: it passes about (289,560) and (332,640). Lower down it runs at a slightly shallower slope (about 0.53): it passes about (180,357), (150,300) and (70,150), and it ends where it meets the left outline, at about y = 110."
+    redraw_shows: "One straight line with slope 0.55, so it drifts left of the scan's line toward the bottom: x = 145 at y = 300 (scan 150) and x = 63 at y = 150 (scan 70). The overlay is blue there. Its lower end, at (38.5,106), lies about 4 units outside the left outline (the outline is at about x = 43 at that height), so a small spur sticks out past the contour at the lower left. In the scan the line stops at the outline."
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "annotation of l-two"
+    scan_shows: "l1 and l2 both start together near the left end of the top rim and spread apart as they go down to the right. They are not parallel."
+    redraw_shows: "The redraw draws them correctly, with slopes of about -0.41 and -0.55. But the annotation says l two is 'next above l one and parallel to it in the drawing', which a screen-reader user would take as a fact about the figure."
+    confidence: high
+  - kind: place
+    severity: minor
+    where: "the end of l4 at its label, near (390,290)"
+    scan_shows: "The upper part of l4 stops at about (387,299), where the label l4 starts. It begins again below the label at about (400,271)."
+    redraw_shows: "The upper part goes on to (394.5,283), into the label set at (400,283), so the line runs into the type."
+    confidence: medium
+summary: "The redraw is faithful. The outline, the rim, the hatching, all the rulings, the sixteen circled crossings at l_i ∩ m_j, and the labels l1–l4 and m1–m4 all match the scan. There are only small differences: one unlabelled ruling drifts a few units left in the lower part and sticks out past the left outline, l4 runs into its label, and one annotation wrongly calls l1 and l2 parallel."

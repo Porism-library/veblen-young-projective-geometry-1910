@@ -1,0 +1,9 @@
+figure: ch3-figure-27
+findings:
+  - kind: label
+    severity: minor
+    where: "labels of the points on n right of B one (x = 730, y = 265) and right of A one (x = 998, y = 192)"
+    scan_shows: "The subscripts under these two labels are blurred blobs. They could be read as 2 or as 3, and the job description says the drawing prints B sub 3 and A sub 3. The text around the figure calls these points B_2 and A_2 (the quadrangle S S_2 B_2 A_2)."
+    redraw_shows: "B_2 and A_2, as the text names them. This is probably the right choice, since a printed 3 would be a misprint. It is noted here only because the scan's glyph can't be read for certain."
+    confidence: low
+summary: "Every line, point, label, crossing and line end of the scan is in the redraw, in place, with nothing added. The annotations match the construction in the text. The only doubt is whether the scan's subscripts on B_2 and A_2 are 2 or 3; the redraw follows the text."

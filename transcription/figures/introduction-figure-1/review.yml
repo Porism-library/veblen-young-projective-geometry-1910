@@ -1,0 +1,15 @@
+figure: introduction-figure-1
+findings:
+  - kind: place
+    severity: minor
+    where: "dashed line CDF, the bend below C and the lower leg from the bend to D, x = 285 to 420"
+    scan_shows: "After passing C, the dashed line goes down to about y = 114 (lowest point near (287, 114)) before turning right. The lower leg then runs through about (301, 106), (320, 102.5), (352, 97.5) and (399, 88) to D, crossing line BFG at about y = 98."
+    redraw_shows: "The bend is at (284.5, 120.5), about 6 to 7 units higher. The leg from there to D runs about 6 to 9 units above the scan's leg: y is about 117 at x = 300, about 107 where it crosses BFG, and about 97 at x = 400. The overlay shows scan ink just below the redrawn dashes there. The topology is unchanged."
+    confidence: high
+  - kind: style
+    severity: minor
+    where: "dashed line CDF, the bend near (286, 115)"
+    scan_shows: "The bend is a small rounded hook: the short dash below C curves smoothly into the first dash of the leg to D."
+    redraw_shows: "A sharp corner in a polygon at (284.5, 120.5)."
+    confidence: medium
+summary: "All seven points, the seven lines with their extensions past the points, the fourteen labels and the dashed style of CDF match the scan, and the annotations are correct. The only differences: the bend of the dashed line below C is about 6 units too high and is a sharp corner instead of the scan's rounded hook, so the leg to D runs several units above the scan's."

@@ -1,0 +1,9 @@
+figure: ch3-figure-32
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotations for the figure and for the line in the plane (ref omega), y about 131-144"
+    scan_shows: "The line in the plane that carries L, M, the unlabelled point and K has no label. In the text, omega is the plane of perspectivity: 'K is the point in which AO meets omega'. So omega names the plane, not this line."
+    redraw_shows: "The annotations call this line 'a line omega' and 'the line from the unlabelled point on omega ...'. So the screen reader names a symbol that the figure does not print, and puts it on the wrong object. The plane's own annotation does not mention omega."
+    confidence: medium
+summary: "Geometry, points, labels and topology match the scan within a line's width throughout. That covers the plane outline with its broken far edge, the three lines that run past C′, the lines through A′, B′ and O, and C, B and A with the unlabelled point on the line in the plane. The one problem is the annotations: they call the unlabelled line in the plane 'omega', but the text uses omega for the plane."

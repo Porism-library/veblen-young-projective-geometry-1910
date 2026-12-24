@@ -441,7 +441,8 @@
         <!-- Original: Fig. 98 -->
         <figure xml:id="ch9-figure-98">
             <caption/>
-            <image source="ch9-figure-98" width="100%">
+            <image width="100%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch9-figure-98.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A horizontal line at the bottom carries, from left to right, the points C prime, P, A prime, B prime, C, Q, B, A; the points P and Q are drawn as solid dots, the others as small circles.
@@ -452,6 +453,130 @@
                         The printed label Fig. 98 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch9-figure-98-diagram">
+                    <diagram dimensions="(1275,662)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1275,662)">
+                        <!-- the given line and its points -->
+                        <definition>bCp=(86,108.4)</definition>
+                        <definition>bP=(267,107.9)</definition>
+                        <definition>bAp=(382.4,107.6)</definition>
+                        <definition>bBp=(553,107.2)</definition>
+                        <definition>bC=(752.4,106.7)</definition>
+                        <definition>bQ=(849.3,106.4)</definition>
+                        <definition>bB=(880.3,106.3)</definition>
+                        <definition>bA=(981,106.1)</definition>
+                        <!-- the circle and the centre of projection O on it -->
+                        <definition>K=(738,437.7)</definition>
+                        <definition>O=(836,598.5)</definition>
+                        <!-- projections from O on the circle (second intersections of the lines O-X with the circle) -->
+                        <definition>cCp=(551.4,412.5)</definition>
+                        <definition>cP=(564.5,364.4)</definition>
+                        <definition>cAp=(585.4,327.3)</definition>
+                        <definition>cBp=(648.1,272.3)</definition>
+                        <definition>cC=(777.4,253.5)</definition>
+                        <definition>cQ=(844.5,282.4)</definition>
+                        <definition>cB=(863.1,297)</definition>
+                        <definition>cA=(907.5,355.7)</definition>
+                        <!-- cross-joins: L = AC' . A'C (left), M = AB' . A'B -->
+                        <definition>L=(256.3,454.4)</definition>
+                        <definition>M=(759.9,308.3)</definition>
+
+                        <line at="given-line" endpoints="((35.5,108.5),(1246.6,105.4))" thickness="3"/>
+                        <circle at="circle" center="K" radius="188.2" stroke="black" thickness="3"/>
+
+                        <group at="projecting-lines">
+                          <line at="O-Cp" endpoints="(O,bCp)" thickness="3"/>
+                          <line at="O-Ap" endpoints="(O,bAp)" thickness="3"/>
+                          <line at="O-Bp" endpoints="(O,bBp)" thickness="3"/>
+                          <line at="O-C" endpoints="(O,bC)" thickness="3"/>
+                          <line at="O-B" endpoints="(O,bB)" thickness="3"/>
+                          <line at="O-A" endpoints="(O,bA)" thickness="3"/>
+                          <line at="O-P" endpoints="(O,bP)" thickness="3" dash="12 8"/>
+                          <line at="O-Q" endpoints="(O,bQ)" thickness="3" dash="12 8"/>
+                        </group>
+
+                        <group at="cross-joins">
+                          <line at="line-CpA" endpoints="((184,465.4),(994.6,339.6))" thickness="3"/>
+                          <line at="line-ApC" endpoints="((200.5,476),(909,202.8))" thickness="3"/>
+                          <line at="line-ApB" endpoints="(cAp,cB)" thickness="3"/>
+                          <line at="line-BpA" endpoints="(cBp,cA)" thickness="3"/>
+                        </group>
+                        <line at="axis" endpoints="((190,473.8),(964.3,247.4))" thickness="3" dash="11 7"/>
+
+                        <group at="points">
+                          <point at="pt-O" p="O" size="8" fill="white"/>
+                          <point p="cCp" size="8" fill="white"/>
+                          <point p="cAp" size="8" fill="white"/>
+                          <point p="cBp" size="8" fill="white"/>
+                          <point p="cC" size="8" fill="white"/>
+                          <point p="cB" size="8" fill="white"/>
+                          <point p="cA" size="8" fill="white"/>
+                          <point at="pt-cP" p="cP" size="8" fill="black"/>
+                          <point at="pt-cQ" p="cQ" size="8" fill="black"/>
+                          <point at="pt-L" p="L" size="8" fill="white"/>
+                          <point at="pt-M" p="M" size="8" fill="white"/>
+                          <point p="bCp" size="8" fill="white"/>
+                          <point p="bAp" size="8" fill="white"/>
+                          <point p="bBp" size="8" fill="white"/>
+                          <point p="bC" size="8" fill="white"/>
+                          <point p="bB" size="8" fill="white"/>
+                          <point p="bA" size="8" fill="white"/>
+                          <point at="pt-bP" p="bP" size="8" fill="black"/>
+                          <point at="pt-bQ" p="bQ" size="8" fill="black"/>
+                        </group>
+
+                        <group at="labels">
+                          <label anchor="(872.6,612.6)" alignment="c" scale="1.8"><m>O</m></label>
+                          <label anchor="(526,445.2)" alignment="c" scale="1.8"><m>C'</m></label>
+                          <label anchor="(534,360.8)" alignment="c" scale="1.8"><m>P</m></label>
+                          <label anchor="(542,313.8)" alignment="c" scale="1.8"><m>A'</m></label>
+                          <label anchor="(613.6,254)" alignment="c" scale="1.8"><m>B'</m></label>
+                          <label anchor="(741,219.7)" alignment="c" scale="1.8"><m>C</m></label>
+                          <label anchor="(828.8,238)" alignment="c" scale="1.8"><m>Q</m></label>
+                          <label anchor="(888.6,285.9)" alignment="c" scale="1.8"><m>B</m></label>
+                          <label anchor="(946.7,373.5)" alignment="c" scale="1.8"><m>A</m></label>
+                          <label anchor="(87.8,70.5)" alignment="c" scale="1.8"><m>C'</m></label>
+                          <label anchor="(268,70.5)" alignment="c" scale="1.8"><m>P</m></label>
+                          <label anchor="(378.5,70.5)" alignment="c" scale="1.8"><m>A'</m></label>
+                          <label anchor="(551,70.5)" alignment="c" scale="1.8"><m>B'</m></label>
+                          <label anchor="(742.7,70.5)" alignment="c" scale="1.8"><m>C</m></label>
+                          <label anchor="(835.7,70.5)" alignment="c" scale="1.8"><m>Q</m></label>
+                          <label anchor="(884,70.5)" alignment="c" scale="1.8"><m>B</m></label>
+                          <label anchor="(979,70.5)" alignment="c" scale="1.8"><m>A</m></label>
+                        </group>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Finding the double points of a projectivity on a line with a circle and straightedge. A horizontal line carries the given points C prime, P, A prime, B prime, C, Q, B, A; above it is a circle with the point O on it. The given points are projected from O onto the circle, the axis of the resulting projectivity on the circle is drawn, and its intersections P and Q with the circle are projected back from O to the double points P and Q of the line.">
+                          <annotation ref="given-line" text="The given line, carrying from left to right C prime, P, A prime, B prime, C, Q, B and A. P and Q, the double points, are solid dots; the others are small circles."/>
+                          <annotation ref="circle" text="The circle, the given conic, with O near its top."/>
+                          <annotation ref="pt-O" text="The point O on the circle, centre of the projection."/>
+                          <annotation ref="projecting-lines" text="Lines from O to the points of the given line, each meeting the circle again in the point of the same name.">
+                            <annotation ref="O-Cp" text="Line from O to C prime on the given line, meeting the circle at C prime."/>
+                            <annotation ref="O-Ap" text="Line from O to A prime on the given line, meeting the circle at A prime."/>
+                            <annotation ref="O-Bp" text="Line from O to B prime on the given line, meeting the circle at B prime."/>
+                            <annotation ref="O-C" text="Line from O to C on the given line, meeting the circle at C."/>
+                            <annotation ref="O-B" text="Line from O to B on the given line, meeting the circle at B."/>
+                            <annotation ref="O-A" text="Line from O to A on the given line, meeting the circle at A."/>
+                            <annotation ref="O-P" text="Dashed line O P, from O through the point P of the circle to the double point P on the given line."/>
+                            <annotation ref="O-Q" text="Dashed line O Q, from O through the point Q of the circle to the double point Q on the given line."/>
+                          </annotation>
+                          <annotation ref="cross-joins" text="Lines joining pairs of points on the circle, used to construct the axis of the projectivity.">
+                            <annotation ref="line-CpA" text="Line through C prime and A on the circle, extended to the left."/>
+                            <annotation ref="line-ApC" text="Line through A prime and C on the circle, extended to the left, where it meets line C prime A."/>
+                            <annotation ref="line-ApB" text="Line from A prime to B on the circle."/>
+                            <annotation ref="line-BpA" text="Line from B prime to A on the circle."/>
+                          </annotation>
+                          <annotation ref="pt-L" text="At the far left, a small circle where the lines C prime A and A prime C and the axis meet."/>
+                          <annotation ref="pt-M" text="A small circle inside the circle where the lines A prime B and B prime A meet, on the axis."/>
+                          <annotation ref="axis" text="Dashed line, the axis of the projectivity on the circle, through the two cross points and meeting the circle in P and Q."/>
+                          <annotation ref="pt-cP" text="The point P, a solid dot where the axis meets the circle on the left."/>
+                          <annotation ref="pt-cQ" text="The point Q, a solid dot where the axis meets the circle on the right."/>
+                          <annotation ref="pt-bP" text="The double point P on the given line, a solid dot."/>
+                          <annotation ref="pt-bQ" text="The double point Q on the given line, a solid dot."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

@@ -358,7 +358,8 @@
         <!-- Original: Fig. 14 -->
         <figure xml:id="ch2-figure-14">
             <caption/>
-            <image source="ch2-figure-14" width="90%">
+            <image width="90%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-14.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A complete space five-point and its section by a plane, drawn as a large quadrilateral seen in perspective.
@@ -370,6 +371,117 @@
                         The printed label Fig. 14 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch2-figure-14-diagram">
+                    <diagram dimensions="(1308,883)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1308,883)">
+                        <definition>O1=(594,837)</definition>
+                        <definition>O2=(456,626)</definition>
+                        <definition>A=(556,591)</definition>
+                        <definition>B=(601,593)</definition>
+                        <definition>C=(668,439.4)</definition>
+                        <definition>O=(141.2,148.8)</definition>
+                        <definition>A1=(503.8,237.2)</definition>
+                        <definition>B1=(609.4,331)</definition>
+                        <definition>C1=(711.9,215.6)</definition>
+                        <definition>A2=(1114.4,390)</definition>
+                        <definition>B2=(1014.4,490.3)</definition>
+                        <definition>C2=(893.1,237.2)</definition>
+                        <definition>A3=(821.3,91.9)</definition>
+                        <definition>B3=(842.2,202.2)</definition>
+                        <definition>C3=(903.4,593.4)</definition>
+
+                        <polygon at="plane" points="((410,649.7),(294.4,648.8),(55.3,65.3),(1217,58.5),(1106,657.5),(719,653.6))" stroke="black" thickness="4"/>
+
+                        <group at="projectors-one">
+                          <line endpoints="(O1,O)" dash="14 8" thickness="2.5"/>
+                          <line endpoints="(O1,A1)" dash="14 8" thickness="2.5"/>
+                          <line endpoints="(O1,B1)" dash="14 8" thickness="2.5"/>
+                          <line endpoints="(O1,C1)" dash="14 8" thickness="2.5"/>
+                        </group>
+                        <group at="projectors-two">
+                          <line endpoints="(O2,A2)" dash="14 8" thickness="2.5"/>
+                          <line endpoints="(O2,B2)" dash="14 8" thickness="2.5"/>
+                          <line endpoints="(O2,C2)" dash="14 8" thickness="2.5"/>
+                        </group>
+                        <group at="sides-abc">
+                          <line endpoints="(A,C3)" dash="14 8" thickness="2.5"/>
+                          <line endpoints="(A,B3)" dash="14 8" thickness="2.5"/>
+                          <line endpoints="(B,A3)" dash="14 8" thickness="2.5"/>
+                        </group>
+
+                        <group at="lines-from-o">
+                          <line endpoints="(O,A2)" thickness="2"/>
+                          <line endpoints="(O,B2)" thickness="2"/>
+                          <line endpoints="(O,C2)" thickness="2"/>
+                        </group>
+                        <group at="side-extensions">
+                          <line endpoints="(B1,C3)" thickness="2"/>
+                          <line endpoints="(B2,C3)" thickness="2"/>
+                          <line endpoints="(C1,A3)" thickness="2"/>
+                          <line endpoints="(C2,A3)" thickness="2"/>
+                          <line endpoints="(C1,B3)" thickness="2"/>
+                          <line endpoints="(C2,B3)" thickness="2"/>
+                        </group>
+                        <polygon at="triangle-one" points="(A1,B1,C1)" closed="yes" stroke="black" thickness="4.5"/>
+                        <polygon at="triangle-two" points="(A2,B2,C2)" closed="yes" stroke="black" thickness="4.5"/>
+                        <line at="axis" endpoints="(A3,C3)" thickness="3.5"/>
+
+                        <group at="vertices">
+                          <point p="O1" size="6" fill="black"/>
+                          <point p="O2" size="6" fill="black"/>
+                          <point p="A" size="5" fill="black"/>
+                          <point p="B" size="5" fill="black"/>
+                          <point p="C" size="5" fill="black"/>
+                        </group>
+                        <group at="traces">
+                          <point p="A1" size="4.5" fill="white"/>
+                          <point p="B1" size="4.5" fill="white"/>
+                          <point p="C1" size="4.5" fill="white"/>
+                          <point p="A2" size="4.5" fill="white"/>
+                          <point p="B2" size="4.5" fill="white"/>
+                          <point p="C2" size="4.5" fill="white"/>
+                          <point p="O" size="8" fill="black"/>
+                          <point p="A3" size="8" fill="black"/>
+                          <point p="B3" size="8" fill="black"/>
+                          <point p="C3" size="8" fill="black"/>
+                        </group>
+
+                        <group at="labels">
+                          <label anchor="(554,847)" alignment="c"><m>O_1</m></label>
+                          <label anchor="(438,656)" alignment="c"><m>O_2</m></label>
+                          <label anchor="(530,577)" alignment="c"><m>A</m></label>
+                          <label anchor="(619,618)" alignment="c"><m>B</m></label>
+                          <label anchor="(698,457)" alignment="c"><m>C</m></label>
+                          <label anchor="(151,116)" alignment="c"><m>O</m></label>
+                          <label anchor="(494,205)" alignment="c"><m>A_1</m></label>
+                          <label anchor="(605,293)" alignment="c"><m>B_1</m></label>
+                          <label anchor="(695,179)" alignment="c"><m>C_1</m></label>
+                          <label anchor="(1120,349)" alignment="c"><m>A_2</m></label>
+                          <label anchor="(1049,499)" alignment="c"><m>B_2</m></label>
+                          <label anchor="(920,215)" alignment="c"><m>C_2</m></label>
+                          <label anchor="(862,87)" alignment="c"><m>A_3</m></label>
+                          <label anchor="(809,174)" alignment="c"><m>B_3</m></label>
+                          <label anchor="(949,604)" alignment="c"><m>C_3</m></label>
+                        </group>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The Desargues configuration as the section of a complete space five-point by a plane alpha, drawn in perspective as a large quadrilateral. Above the plane are O one, O two and the triangle A B C; their projections and traces in the plane form two triangles A one B one C one and A two B two C two, perspective from O, whose homologous sides meet in the collinear points A three, B three, C three.">
+                          <annotation ref="plane" text="The plane alpha, drawn as a quadrilateral in perspective, its far edge broken where the figure above it rises."/>
+                          <annotation ref="projectors-one" text="Dashed lines from O one: through O two down to O, and through A, B and C down to A one, B one and C one."/>
+                          <annotation ref="projectors-two" text="Dashed lines from O two through A, B and C down to A two, B two and C two."/>
+                          <annotation ref="sides-abc" text="The sides of triangle A B C, dashed and extended to the plane: A B to C three, A C to B three, B C to A three."/>
+                          <annotation ref="lines-from-o" text="Lines in the plane from O through A one and A two, through B one and B two, and through C one and C two; the traces of the planes A O one O two, B O one O two, C O one O two."/>
+                          <annotation ref="side-extensions" text="The sides of the two triangles extended: A one B one and A two B two meet at C three, B one C one and B two C two at A three, A one C one and A two C two at B three."/>
+                          <annotation ref="triangle-one" text="The triangle A one B one C one in heavy lines, the projection of A B C from O one."/>
+                          <annotation ref="triangle-two" text="The triangle A two B two C two in heavy lines, the projection of A B C from O two."/>
+                          <annotation ref="axis" text="The line through A three, B three and C three, the trace of the plane A B C."/>
+                          <annotation ref="vertices" text="The vertices of the five-point: O one at the top, O two below it on the left, and the triangle A, B, C."/>
+                          <annotation ref="traces" text="The points in the plane: A one, B one, C one, A two, B two, C two as small circles, and O, A three, B three, C three as heavy dots."/>
+                          <annotation ref="labels" text="Labels O one, O two, A, B, C, O, A one, B one, C one, A two, B two, C two, A three, B three, C three beside their points."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -467,7 +579,8 @@
         <!-- Original: Fig. 15 -->
         <figure xml:id="ch2-figure-15">
             <caption/>
-            <image source="ch2-figure-15" width="90%">
+            <image width="90%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-15.pdf, which stays beside it. -->
                 <description>
                     <p>
                         The Desargues configuration labelled in the notation of the text.
@@ -477,6 +590,144 @@
                         The printed label Fig. 15 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch2-figure-15-diagram">
+                    <diagram dimensions="(1300,812)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1300,812)">
+                        <definition>P1=(356.9,770.5)</definition>
+                        <definition>P2=(282.3,592.5)</definition>
+                        <definition>P3=(514.3,427.4)</definition>
+                        <definition>P4=(611.4,458.3)</definition>
+                        <definition>P5=(643.7,518.8)</definition>
+                        <definition>P12=(152,273.5)</definition>
+                        <definition>P13=(638.8,155.3)</definition>
+                        <definition>P14=(762.5,273.8)</definition>
+                        <definition>P15=(746.6,426.6)</definition>
+                        <definition>P23=(1014.2,66)</definition>
+                        <definition>P24=(1059,274.6)</definition>
+                        <definition>P25=(898.8,464.7)</definition>
+                        <definition>P34=(1128.4,628.1)</definition>
+                        <definition>P35=(840.9,659.4)</definition>
+                        <definition>P45=(722.2,672.5)</definition>
+
+                        <group at="dashed-lines">
+                          <line at="d12" endpoints="(P1,P12)" thickness="3" dash="13 7"/>
+                          <line at="d13" endpoints="(P1,P13)" thickness="3" dash="13 7"/>
+                          <line at="d14" endpoints="(P1,P14)" thickness="3" dash="13 7"/>
+                          <line at="d15" endpoints="(P1,P15)" thickness="3" dash="13 7"/>
+                          <line at="d23" endpoints="(P2,P23)" thickness="3" dash="13 7"/>
+                          <line at="d24" endpoints="(P2,P24)" thickness="3" dash="13 7"/>
+                          <line at="d25" endpoints="(P2,P25)" thickness="3" dash="13 7"/>
+                          <line at="d34" endpoints="(P3,P34)" thickness="3" dash="13 7"/>
+                          <line at="d35" endpoints="(P3,P35)" thickness="3" dash="13 7"/>
+                          <line at="d45" endpoints="(P4,P45)" thickness="3" dash="13 7"/>
+                        </group>
+
+                        <group at="solid-lines">
+                          <line at="l123" endpoints="(P12,P23)" thickness="2.5"/>
+                          <line at="l124" endpoints="(P12,P24)" thickness="2.5"/>
+                          <line at="l125" endpoints="(P12,P25)" thickness="2.5"/>
+                          <line at="l134" endpoints="(P13,P34)" thickness="2.5"/>
+                          <line at="l135" endpoints="(P13,P35)" thickness="2.5"/>
+                          <line at="l145" endpoints="(P45,P14)" thickness="2.5"/>
+                          <line at="l234" endpoints="(P23,P34)" thickness="2.5"/>
+                          <line at="l235" endpoints="(P23,P35)" thickness="2.5"/>
+                          <line at="l245" endpoints="(P24,P45)" thickness="2.5"/>
+                          <line at="l345" endpoints="(P45,P34)" thickness="2.5"/>
+                        </group>
+
+                        <group at="vertices">
+                          <point at="p1" p="P1" size="7" fill="black"/>
+                          <point at="p2" p="P2" size="7" fill="black"/>
+                          <point at="p3" p="P3" size="7" fill="black"/>
+                          <point at="p4" p="P4" size="7" fill="black"/>
+                          <point at="p5" p="P5" size="7" fill="black"/>
+                        </group>
+
+                        <group at="traces">
+                          <point at="p12" p="P12" size="6" fill="white" thickness="2.5"/>
+                          <point at="p13" p="P13" size="6" fill="white" thickness="2.5"/>
+                          <point at="p14" p="P14" size="6" fill="white" thickness="2.5"/>
+                          <point at="p15" p="P15" size="6" fill="white" thickness="2.5"/>
+                          <point at="p23" p="P23" size="6" fill="white" thickness="2.5"/>
+                          <point at="p24" p="P24" size="6" fill="white" thickness="2.5"/>
+                          <point at="p25" p="P25" size="6" fill="white" thickness="2.5"/>
+                          <point at="p34" p="P34" size="6" fill="white" thickness="2.5"/>
+                          <point at="p35" p="P35" size="6" fill="white" thickness="2.5"/>
+                          <point at="p45" p="P45" size="6" fill="white" thickness="2.5"/>
+                        </group>
+
+                        <group at="labels">
+                          <label anchor="(323.7,776)" alignment="c" scale="1.7"><m>P_1</m></label>
+                          <label anchor="(248,599)" alignment="c" scale="1.7"><m>P_2</m></label>
+                          <label anchor="(487.6,417.5)" alignment="c" scale="1.7"><m>P_3</m></label>
+                          <label anchor="(605.7,423)" alignment="c" scale="1.7"><m>P_4</m></label>
+                          <label anchor="(639.5,558)" alignment="c" scale="1.7"><m>P_5</m></label>
+                          <label anchor="(132.5,238.8)" alignment="c" scale="1.7"><m>P_{12}</m></label>
+                          <label anchor="(621.9,123)" alignment="c" scale="1.7"><m>P_{13}</m></label>
+                          <label anchor="(803,254)" alignment="c" scale="1.7"><m>P_{14}</m></label>
+                          <label anchor="(787.8,406.9)" alignment="c" scale="1.7"><m>P_{15}</m></label>
+                          <label anchor="(1003.4,33.6)" alignment="c" scale="1.7"><m>P_{23}</m></label>
+                          <label anchor="(1093,266)" alignment="c" scale="1.7"><m>P_{24}</m></label>
+                          <label anchor="(934.7,482)" alignment="c" scale="1.7"><m>P_{25}</m></label>
+                          <label anchor="(1134.7,658.4)" alignment="c" scale="1.7"><m>P_{34}</m></label>
+                          <label anchor="(848.8,686.6)" alignment="c" scale="1.7"><m>P_{35}</m></label>
+                          <label anchor="(712.8,695)" alignment="c" scale="1.7"><m>P_{45}</m></label>
+                          <label at="caption" anchor="(642,24)" alignment="c" scale="1.7">Fig. 15</label>
+                        </group>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="The Desargues configuration in the notation P sub i j. Five points P one to P five are joined by dashed lines; each dashed line P i P j runs to its trace P sub i j, a small circle. The ten traces lie in threes on ten solid lines, the traces l sub i j k of the planes P i P j P k.">
+                          <annotation ref="vertices" text="The five points P one to P five of the space five-point, drawn as black dots: P one at the top, P two below it to the left, P three, P four and P five near the middle.">
+                            <annotation ref="p1" text="The point P one, at the top."/>
+                            <annotation ref="p2" text="The point P two, below and left of P one."/>
+                            <annotation ref="p3" text="The point P three, the lowest of the three middle points."/>
+                            <annotation ref="p4" text="The point P four, right of and a little above P three."/>
+                            <annotation ref="p5" text="The point P five, above and right of P four."/>
+                          </annotation>
+                          <annotation ref="dashed-lines" text="Ten dashed lines, the lines P i P j, each drawn from P i through P j to the trace P sub i j.">
+                            <annotation ref="d12" text="The dashed line P one P two, from P one through P two to P sub one two."/>
+                            <annotation ref="d13" text="The dashed line P one P three, from P one through P three to P sub one three."/>
+                            <annotation ref="d14" text="The dashed line P one P four, from P one through P four to P sub one four."/>
+                            <annotation ref="d15" text="The dashed line P one P five, from P one through P five to P sub one five."/>
+                            <annotation ref="d23" text="The dashed line P two P three, from P two through P three to P sub two three."/>
+                            <annotation ref="d24" text="The dashed line P two P four, from P two through P four to P sub two four."/>
+                            <annotation ref="d25" text="The dashed line P two P five, from P two through P five to P sub two five."/>
+                            <annotation ref="d34" text="The dashed line P three P four, from P three through P four to P sub three four."/>
+                            <annotation ref="d35" text="The dashed line P three P five, from P three through P five to P sub three five."/>
+                            <annotation ref="d45" text="The dashed line P four P five, from P four through P five to P sub four five."/>
+                          </annotation>
+                          <annotation ref="traces" text="The ten traces P sub i j, drawn as small circles.">
+                            <annotation ref="p12" text="The trace P sub one two, at the far left."/>
+                            <annotation ref="p13" text="The trace P sub one three, at the bottom middle."/>
+                            <annotation ref="p14" text="The trace P sub one four, on the horizontal line, right of centre."/>
+                            <annotation ref="p15" text="The trace P sub one five, above P sub one four."/>
+                            <annotation ref="p23" text="The trace P sub two three, at the bottom right."/>
+                            <annotation ref="p24" text="The trace P sub two four, at the right end of the horizontal line."/>
+                            <annotation ref="p25" text="The trace P sub two five, right of P sub one five."/>
+                            <annotation ref="p34" text="The trace P sub three four, at the upper right."/>
+                            <annotation ref="p35" text="The trace P sub three five, at the top, between P sub four five and P sub three four."/>
+                            <annotation ref="p45" text="The trace P sub four five, at the top, left of P sub three five."/>
+                          </annotation>
+                          <annotation ref="solid-lines" text="Ten solid lines, the lines l sub i j k of the plane configuration, each through the three traces whose suffixes are among i, j, k.">
+                            <annotation ref="l123" text="The line l one two three, through P sub one two, P sub one three and P sub two three."/>
+                            <annotation ref="l124" text="The line l one two four, horizontal, through P sub one two, P sub one four and P sub two four."/>
+                            <annotation ref="l125" text="The line l one two five, through P sub one two, P sub one five and P sub two five."/>
+                            <annotation ref="l134" text="The line l one three four, through P sub one three, P sub one four and P sub three four."/>
+                            <annotation ref="l135" text="The line l one three five, through P sub one three, P sub one five and P sub three five."/>
+                            <annotation ref="l145" text="The line l one four five, through P sub four five, P sub one five and P sub one four."/>
+                            <annotation ref="l234" text="The line l two three four, through P sub two three, P sub two four and P sub three four."/>
+                            <annotation ref="l235" text="The line l two three five, through P sub two three, P sub two five and P sub three five."/>
+                            <annotation ref="l245" text="The line l two four five, through P sub two four, P sub two five and P sub four five."/>
+                            <annotation ref="l345" text="The line l three four five, through P sub four five, P sub three five and P sub three four."/>
+                          </annotation>
+                          <annotation ref="labels" text="The labels of the points and traces, and the caption.">
+                            <annotation ref="caption" text="The caption, Fig. 15, below the drawing."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -586,7 +837,8 @@
         <!-- Original: Fig. 16, printed between the statement of Theorem 2 and its proof -->
         <figure xml:id="ch2-figure-16">
             <caption/>
-            <image source="ch2-figure-16" width="90%">
+            <image width="90%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-16.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two perspective tetrahedra and their plane of perspectivity, drawn as a wide quadrilateral seen in perspective.
@@ -596,6 +848,146 @@
                         The printed label Fig. 16 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch2-figure-16-diagram">
+                    <diagram dimensions="(1308,1021)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1308,1021)">
+                        <definition>P1=(669.7,912.8)</definition>
+                        <definition>P2=(699.6,740.6)</definition>
+                        <definition>P3=(608.4,699.5)</definition>
+                        <definition>P4=(544,813)</definition>
+                        <definition>Q1=(608.4,392.1)</definition>
+                        <definition>Q2=(526.3,331.9)</definition>
+                        <definition>Q3=(725,95)</definition>
+                        <definition>Q4=(704.2,379.1)</definition>
+                        <definition>P12=(739.9,489.2)</definition>
+                        <definition>P13=(560.2,525.1)</definition>
+                        <definition>P14=(91.9,454.4)</definition>
+                        <definition>P23=(324.4,571.1)</definition>
+                        <definition>P24=(1170.5,512)</definition>
+                        <definition>P34=(692.5,545.8)</definition>
+
+                        <!-- the plane of perspectivity, drawn as a quadrilateral broken at the top -->
+                        <group at="plane">
+                          <polygon points="((216,591.5),(155.2,591.5),(39.5,421.5),(70,421.5))" stroke="black" thickness="3"/>
+                          <polygon points="((106.7,421.5),(1245.3,421.5),(1161.6,590.5),(1079.4,590.5))" stroke="black" thickness="3"/>
+                        </group>
+
+                        <!-- lines through O joining homologous vertices -->
+                        <group at="rays">
+                          <line at="ray-1" endpoints="((680.2,992.5),(569.8,74.4))" thickness="3"/>
+                          <line at="ray-2" endpoints="((772,910),(452,154))" thickness="3"/>
+                          <line at="ray-3" endpoints="((547.7,998.2),(730,80.9))" thickness="3"/>
+                          <line at="ray-4" endpoints="((494.6,947.5),(788.9,142.2))" thickness="3"/>
+                        </group>
+
+                        <!-- edges of the upper tetrahedron -->
+                        <group at="upper-edges">
+                          <line endpoints="(P1,P2)" thickness="3"/>
+                          <line endpoints="(P1,P3)" thickness="3"/>
+                          <line endpoints="(P1,P4)" thickness="3"/>
+                          <line endpoints="(P2,P3)" thickness="3"/>
+                          <line endpoints="(P2,P4)" thickness="3"/>
+                          <line endpoints="(P3,P4)" thickness="3"/>
+                        </group>
+
+                        <!-- edges of the lower tetrahedron -->
+                        <group at="lower-edges">
+                          <line endpoints="(Q1,Q2)" thickness="3"/>
+                          <line endpoints="(Q1,Q3)" thickness="3"/>
+                          <line endpoints="(Q1,Q4)" thickness="3"/>
+                          <line endpoints="(Q2,Q3)" thickness="3"/>
+                          <line endpoints="(Q2,Q4)" thickness="3"/>
+                          <line endpoints="(Q3,Q4)" thickness="3"/>
+                        </group>
+
+                        <!-- dashed continuations of the edges to the points P_ij -->
+                        <group at="dashed">
+                          <line endpoints="(P2,P12)" thickness="3" dash="12 8"/>
+                          <line endpoints="(Q1,P12)" thickness="3" dash="12 8"/>
+                          <line endpoints="(P3,P13)" thickness="3" dash="12 8"/>
+                          <line endpoints="(Q1,P13)" thickness="3" dash="12 8"/>
+                          <line endpoints="(P4,P14)" thickness="3" dash="12 8"/>
+                          <line endpoints="(Q1,P14)" thickness="3" dash="12 8"/>
+                          <line endpoints="(P3,P23)" thickness="3" dash="12 8"/>
+                          <line endpoints="(Q2,P23)" thickness="3" dash="12 8"/>
+                          <line endpoints="(P2,P24)" thickness="3" dash="12 8"/>
+                          <line endpoints="(Q4,P24)" thickness="3" dash="12 8"/>
+                          <line endpoints="(P3,P34)" thickness="3" dash="12 8"/>
+                          <line endpoints="(Q4,P34)" thickness="3" dash="12 8"/>
+                        </group>
+
+                        <!-- the four lines in the plane -->
+                        <group at="plane-lines">
+                          <line at="line-12-13-23" endpoints="(P23,P12)" thickness="3"/>
+                          <line at="line-12-14-24" endpoints="(P14,P24)" thickness="3"/>
+                          <line at="line-13-14-34" endpoints="(P14,P34)" thickness="3"/>
+                          <line at="line-23-24-34" endpoints="(P23,P24)" thickness="3"/>
+                        </group>
+
+                        <group at="vertices">
+                          <point p="P1" size="4" fill="black"/>
+                          <point p="P2" size="4" fill="black"/>
+                          <point p="P3" size="4" fill="black"/>
+                          <point p="P4" size="4" fill="black"/>
+                          <point p="Q1" size="4" fill="black"/>
+                          <point p="Q2" size="4" fill="black"/>
+                          <point p="Q3" size="4" fill="black"/>
+                          <point p="Q4" size="4" fill="black"/>
+                        </group>
+
+                        <group at="plane-points">
+                          <circle center="P12" radius="6" stroke="black" fill="white" thickness="2.5"/>
+                          <circle center="P13" radius="6" stroke="black" fill="white" thickness="2.5"/>
+                          <circle center="P14" radius="6" stroke="black" fill="white" thickness="2.5"/>
+                          <circle center="P23" radius="6" stroke="black" fill="white" thickness="2.5"/>
+                          <circle center="P24" radius="6" stroke="black" fill="white" thickness="2.5"/>
+                          <circle center="P34" radius="6" stroke="black" fill="white" thickness="2.5"/>
+                        </group>
+
+                        <group at="labels">
+                          <label anchor="(699.6,923.7)" alignment="c"><m>P_1</m></label>
+                          <label anchor="(734,753)" alignment="c"><m>P_2</m></label>
+                          <label anchor="(634.3,733.4)" alignment="c"><m>P_3</m></label>
+                          <label anchor="(516.7,825)" alignment="c"><m>P_4</m></label>
+                          <label anchor="(642.5,402.6)" alignment="c"><m>P_1'</m></label>
+                          <label anchor="(497.9,327.9)" alignment="c"><m>P_2'</m></label>
+                          <label anchor="(748,93.2)" alignment="c"><m>P_3'</m></label>
+                          <label anchor="(719.4,367)" alignment="c"><m>P_4'</m></label>
+                          <label anchor="(604.8,579.7)" alignment="c"><m>O</m></label>
+                          <label anchor="(765,500)" alignment="c"><m>P_{12}</m></label>
+                          <label anchor="(548.7,497.8)" alignment="c"><m>P_{13}</m></label>
+                          <label anchor="(88.7,418.4)" alignment="c"><m>P_{14}</m></label>
+                          <label anchor="(328.7,598.4)" alignment="c"><m>P_{23}</m></label>
+                          <label anchor="(1176.3,477.4)" alignment="c"><m>P_{24}</m></label>
+                          <label anchor="(711.1,571)" alignment="c"><m>P_{34}</m></label>
+                          <label anchor="(645.8,19.6)" alignment="c">FIG. 16</label>
+                        </group>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two tetrahedra perspective from a point O, and the plane in which their homologous edges meet, drawn in perspective as a wide quadrilateral.">
+                          <annotation ref="plane" text="The plane of perspectivity, drawn as a wide quadrilateral seen in perspective, its far edge left open in the middle."/>
+                          <annotation ref="rays" text="Four lines through the center O, each joining a vertex P sub i to its homologue P sub i prime.">
+                            <annotation ref="ray-1" text="The line P sub 1, P sub 1 prime, through O."/>
+                            <annotation ref="ray-2" text="The line P sub 2, P sub 2 prime, through O."/>
+                            <annotation ref="ray-3" text="The line P sub 3, P sub 3 prime, through O."/>
+                            <annotation ref="ray-4" text="The line P sub 4, P sub 4 prime, through O."/>
+                          </annotation>
+                          <annotation ref="upper-edges" text="The six edges of the tetrahedron P sub 1, P sub 2, P sub 3, P sub 4, above the plane, P sub 1 at the top."/>
+                          <annotation ref="lower-edges" text="The six edges of the tetrahedron P sub 1 prime, P sub 2 prime, P sub 3 prime, P sub 4 prime, below the plane, P sub 3 prime at the bottom."/>
+                          <annotation ref="dashed" text="Dashed continuations of the homologous edges P sub i P sub j and P sub i prime P sub j prime to their common point P sub i j in the plane."/>
+                          <annotation ref="plane-lines" text="The four lines in the plane, each through three of the points P sub i j.">
+                            <annotation ref="line-12-13-23" text="The line through P sub 23, P sub 13 and P sub 12."/>
+                            <annotation ref="line-12-14-24" text="The line through P sub 14, P sub 12 and P sub 24."/>
+                            <annotation ref="line-13-14-34" text="The line through P sub 14, P sub 13 and P sub 34."/>
+                            <annotation ref="line-23-24-34" text="The line through P sub 23, P sub 34 and P sub 24."/>
+                          </annotation>
+                          <annotation ref="vertices" text="The eight vertices of the two tetrahedra, drawn as dots."/>
+                          <annotation ref="plane-points" text="The six points P sub 12, P sub 13, P sub 14, P sub 23, P sub 24, P sub 34 in the plane, drawn as small circles."/>
+                          <annotation ref="labels" text="Labels of the vertices, of the center O, of the six points in the plane, and the caption Fig. 16."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -678,7 +1070,8 @@
         <!-- Original: Fig. 17, set at the right of Assumption H_0 and the paragraph after it -->
         <figure xml:id="ch2-figure-17">
             <caption/>
-            <image source="ch2-figure-17" width="45%">
+            <image width="45%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-17.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A complete quadrangle whose three diagonal points are collinear, as in the plane of seven points.
@@ -688,6 +1081,69 @@
                         The printed label Fig. 17 is inside the picture, below and to the right of the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch2-figure-17-diagram">
+                    <diagram dimensions="(617,488)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,617,488)">
+                        <definition>C=(11.3,51.3)</definition>
+                        <definition>A=(60.4,223.4)</definition>
+                        <definition>B=(230.3,187.2)</definition>
+                        <definition>E=(274.1,78.4)</definition>
+                        <definition>P=(125.6,440.6)</definition>
+                        <definition>Q=(167.4,151.6)</definition>
+                        <definition>R=(560,108)</definition>
+                        <group at="sides">
+                          <polygon at="side-CA" points="(C,A,P)" stroke="black" thickness="5"/>
+                          <polygon at="side-BE" points="(P,B,E)" stroke="black" thickness="5"/>
+                          <polygon at="side-AB" points="(A,B,R)" stroke="black" thickness="5"/>
+                          <polygon at="side-CE" points="((11.3,48.3),(274.1,76.6),R)" stroke="black" thickness="5"/>
+                          <polygon at="side-AE" points="(A,Q,E)" stroke="black" thickness="5"/>
+                          <polygon at="side-CB" points="((11.3,48.5),Q,B)" stroke="black" thickness="5"/>
+                        </group>
+                        <group at="diagonal-line">
+                          <spline at="dash-PQ" points="(P,(128.5,380),(131.2,330),(134.6,290),(137.8,242),(142.9,193),(151,171),Q)" stroke="black" thickness="5" dash="13 11"/>
+                          <spline at="dash-QR" points="((193,136.5),(240,126),(300,122),(400,116),(500,111.2),R)" stroke="black" thickness="5" dash="15 9.5"/>
+                        </group>
+                        <group at="vertices">
+                          <circle at="vertex-A" center="A" radius="8" stroke="black" thickness="4" fill="white"/>
+                          <circle at="vertex-B" center="B" radius="8" stroke="black" thickness="4" fill="white"/>
+                          <circle at="vertex-C" center="C" radius="8" stroke="black" thickness="4" fill="white"/>
+                          <circle at="vertex-E" center="E" radius="8" stroke="black" thickness="4" fill="white"/>
+                        </group>
+                        <group at="diagonal-points">
+                          <point at="diag-P" p="P" size="9" fill="black"/>
+                          <point at="diag-Q" p="Q" size="8" fill="black"/>
+                          <point at="diag-R" p="R" size="8" fill="black"/>
+                        </group>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="A complete quadrangle whose three diagonal points are collinear, as in the plane of seven points. Four open circles are the vertices; the six sides are solid lines meeting in three diagonal points, drawn as black dots, which are joined by a dashed line.">
+                          <annotation ref="vertices" text="The four vertices of the quadrangle, drawn as small open circles: one at the lower left corner, one on the left side of the tall triangle, one on its right side, and one on the base.">
+                            <annotation ref="vertex-C" text="The vertex at the lower left corner."/>
+                            <annotation ref="vertex-A" text="The vertex on the left side of the tall triangle."/>
+                            <annotation ref="vertex-B" text="The vertex on the right side of the tall triangle."/>
+                            <annotation ref="vertex-E" text="The vertex on the base, below and right of the inner diagonal point."/>
+                          </annotation>
+                          <annotation ref="sides" text="The six sides of the quadrangle, each joining two vertices and running on to a diagonal point.">
+                            <annotation ref="side-CA" text="The side through the lower left vertex and the left vertex, running up to the apex diagonal point."/>
+                            <annotation ref="side-BE" text="The side through the base vertex and the right vertex, running up to the apex diagonal point."/>
+                            <annotation ref="side-AB" text="The side through the left vertex and the right vertex, running on to the diagonal point far to the right."/>
+                            <annotation ref="side-CE" text="The base, through the lower left vertex and the base vertex, running on to the diagonal point far to the right."/>
+                            <annotation ref="side-AE" text="The side from the left vertex to the base vertex, passing through the inner diagonal point."/>
+                            <annotation ref="side-CB" text="The side from the lower left vertex to the right vertex, passing through the inner diagonal point."/>
+                          </annotation>
+                          <annotation ref="diagonal-points" text="The three diagonal points, drawn as black dots.">
+                            <annotation ref="diag-P" text="The diagonal point at the apex of the tall triangle."/>
+                            <annotation ref="diag-Q" text="The diagonal point inside the figure."/>
+                            <annotation ref="diag-R" text="The diagonal point far to the right, where the base meets the side through the left and right vertices."/>
+                          </annotation>
+                          <annotation ref="diagonal-line" text="A dashed line, drawn slightly curved, joining the three diagonal points: from the apex down to the inner dot, and on from the inner dot to the dot at the right. It shows the diagonal points collinear.">
+                            <annotation ref="dash-PQ" text="The dashed part from the apex down to the inner diagonal point."/>
+                            <annotation ref="dash-QR" text="The dashed part from the inner diagonal point to the diagonal point at the right."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -724,7 +1180,8 @@
         <!-- Original: Fig. 18 -->
         <figure xml:id="ch2-figure-18">
             <caption/>
-            <image source="ch2-figure-18" width="90%">
+            <image width="90%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-18.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A complete quadrangle with vertices P sub 1, P sub 2, P sub 3, P sub 4, drawn as small circles: P sub 1 and P sub 2 on a long horizontal line at the bottom, P sub 3 and P sub 4 close together above the middle.
@@ -733,6 +1190,128 @@
                         The printed label Fig. 18 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch2-figure-18-diagram">
+                    <diagram dimensions="(1300,725)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1300,725)">
+                        <definition>P1=(51.5,114.5)</definition>
+                        <definition>P2=(758.4,115)</definition>
+                        <definition>P3=(636.4,351.9)</definition>
+                        <definition>P4=(677.4,477.5)</definition>
+                        <definition>D12=(562.4,114.5)</definition>
+                        <definition>D13=(701,377)</definition>
+                        <definition>D14=(596,428)</definition>
+                        <definition>T=(625,701)</definition>
+                        <definition>R=(1223,114)</definition>
+                        <definition>Q=(787.7,541)</definition>
+                        <definition>M=(651.6,400)</definition>
+                        <definition>A=(584.8,330.9)</definition>
+                        <definition>B=(660.9,305.5)</definition>
+
+                        <group at="quadrangle">
+                          <line at="side-12" endpoints="(P1,R)" thickness="2.5"/>
+                          <line at="side-14" endpoints="(P1,Q)" thickness="2.5"/>
+                          <line at="side-13" endpoints="(P1,(701,374.5))" thickness="2.5"/>
+                          <line at="side-23" endpoints="(P2,D14)" thickness="2.5"/>
+                          <line at="side-24" endpoints="(P2,T)" thickness="2.5"/>
+                          <line at="side-34" endpoints="(D12,P4)" thickness="2.5"/>
+                        </group>
+
+                        <group at="diagonal-sides">
+                          <line at="diag-12-14" endpoints="(D12,T)" thickness="2.5"/>
+                          <line at="diag-12-13" endpoints="(D12,Q)" thickness="2.5"/>
+                          <line at="diag-13-14" endpoints="(D14,R)" thickness="2.5"/>
+                        </group>
+
+                        <group at="quadrilateral">
+                          <group at="p1">
+                            <line endpoints="(T,(636.5,572))" thickness="2.5"/>
+                            <line endpoints="((640,535),B)" thickness="2.5"/>
+                          </group>
+                          <group at="p2">
+                            <line endpoints="(Q,(740.5,491))" thickness="2.5"/>
+                            <line endpoints="((714.7,466),A)" thickness="2.5"/>
+                          </group>
+                          <line at="p3" endpoints="(T,R)" thickness="2.5"/>
+                          <group at="p4">
+                            <line endpoints="(A,(614.5,318.6))" thickness="2.5"/>
+                            <line endpoints="((642.5,308),R)" thickness="2.5"/>
+                          </group>
+                        </group>
+
+                        <group at="vertices">
+                          <circle at="P1" center="P1" radius="8" stroke="black" fill="white" thickness="2.5"/>
+                          <circle at="P2" center="P2" radius="8" stroke="black" fill="white" thickness="2.5"/>
+                          <circle at="P3" center="P3" radius="8" stroke="black" fill="white" thickness="2.5"/>
+                          <circle at="P4" center="P4" radius="8" stroke="black" fill="white" thickness="2.5"/>
+                        </group>
+
+                        <group at="diagonal-points">
+                          <polygon at="D12" points="((551.5,111.4),(573.4,111.4),(562.4,125.5))" closed="yes" stroke="black" fill="white" thickness="2.5"/>
+                          <polygon at="D13" points="((692,370.2),(711,370.2),(701,386))" closed="yes" stroke="black" fill="white" thickness="2.5"/>
+                          <polygon at="D14" points="((586,423.6),(606,423.6),(597,436))" closed="yes" stroke="black" fill="white" thickness="2.5"/>
+                        </group>
+
+                        <group at="quadrilateral-vertices">
+                          <point p="T" size="6" fill="black"/>
+                          <point p="R" size="6" fill="black"/>
+                          <point p="Q" size="6" fill="black"/>
+                          <point p="M" size="6" fill="black"/>
+                          <point p="A" size="6" fill="black"/>
+                          <point p="B" size="6" fill="black"/>
+                        </group>
+
+                        <group at="labels">
+                          <label anchor="(64,80.6)" alignment="c"><m>P_1</m></label>
+                          <label anchor="(759,79)" alignment="c"><m>P_2</m></label>
+                          <label anchor="(628.5,317.7)" alignment="c"><m>P_3</m></label>
+                          <label anchor="(692,512)" alignment="c"><m>P_4</m></label>
+                          <label anchor="(562,78)" alignment="c"><m>D_{12}</m></label>
+                          <label anchor="(743,379)" alignment="c"><m>D_{13}</m></label>
+                          <label anchor="(568.7,444)" alignment="c"><m>D_{14}</m></label>
+                          <label anchor="(637,555)" alignment="c"><m>p_1</m></label>
+                          <label anchor="(728.4,477.5)" alignment="c"><m>p_2</m></label>
+                          <label anchor="(967,391)" alignment="c"><m>p_3</m></label>
+                          <label anchor="(877.5,196.6)" alignment="c"><m>p_4</m></label>
+                        </group>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="A complete quadrangle P one, P two, P three, P four, with its diagonal triangle D one two, D one three, D one four, and the complete quadrilateral formed by the four polars p one, p two, p three, p four of the vertices, whose diagonal triangle is the same D one two, D one three, D one four.">
+                          <annotation ref="quadrangle" text="The six sides of the quadrangle.">
+                            <annotation ref="side-12" text="The side P one P two, the long bottom line, through D one two and P two, extended to the vertex of the quadrilateral where p three and p four meet."/>
+                            <annotation ref="side-14" text="The side P one P four, through D one four and P four, extended to the meeting point of p two and p three."/>
+                            <annotation ref="side-13" text="The side P one P three, through the meeting point of p two and p four and through P three, ending at D one three."/>
+                            <annotation ref="side-23" text="The side P two P three, through the meeting point of p one and p four and through P three, ending at D one four."/>
+                            <annotation ref="side-24" text="The side P two P four, through D one three and P four, extended to the top point, where p one and p three meet."/>
+                            <annotation ref="side-34" text="The side P three P four, from D one two through P three to P four."/>
+                          </annotation>
+                          <annotation ref="diagonal-sides" text="The sides of the diagonal triangle, each extended to a vertex of the quadrilateral.">
+                            <annotation ref="diag-12-14" text="The line D one two D one four, through the meeting point of p two and p four, extended to the top point."/>
+                            <annotation ref="diag-12-13" text="The line D one two D one three, extended to the meeting point of p two and p three."/>
+                            <annotation ref="diag-13-14" text="The line D one four D one three, through the meeting point of p one and p two, extended to the right end of the bottom line."/>
+                          </annotation>
+                          <annotation ref="quadrilateral" text="The four polars, sides of the complete quadrilateral.">
+                            <annotation ref="p1" text="The line p one, the polar of P one, from the top point down through the meeting point with p two to the meeting point with p four."/>
+                            <annotation ref="p2" text="The line p two, the polar of P two, from its meeting point with p three down through its meeting point with p one to its meeting point with p four."/>
+                            <annotation ref="p3" text="The line p three, the polar of P three, from the top point down to the right end of the bottom line, through its meeting point with p two."/>
+                            <annotation ref="p4" text="The line p four, the polar of P four, from its meeting point with p two through its meeting point with p one to the right end of the bottom line."/>
+                          </annotation>
+                          <annotation ref="vertices" text="The vertices of the quadrangle, drawn as small circles.">
+                            <annotation ref="P1" text="P one, at the left end of the bottom line."/>
+                            <annotation ref="P2" text="P two, on the bottom line, right of D one two."/>
+                            <annotation ref="P3" text="P three, near the middle, just below P four."/>
+                            <annotation ref="P4" text="P four, above P three."/>
+                          </annotation>
+                          <annotation ref="diagonal-points" text="The diagonal points, drawn as small triangles.">
+                            <annotation ref="D12" text="D one two, on the side P one P two and the side P three P four."/>
+                            <annotation ref="D13" text="D one three, on the side P one P three and the side P two P four."/>
+                            <annotation ref="D14" text="D one four, on the side P one P four and the side P two P three."/>
+                          </annotation>
+                          <annotation ref="quadrilateral-vertices" text="The six vertices of the quadrilateral, drawn as black dots: the top point, the right end of the bottom line, the meeting point of p two and p three at upper right, and three points near the middle."/>
+                          <annotation ref="labels" text="The labels of the points and lines."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -833,7 +1412,8 @@
         <!-- Original: Fig. 19, printed in the middle of the second paragraph of the proof -->
         <figure xml:id="ch2-figure-19">
             <caption/>
-            <image source="ch2-figure-19" width="90%">
+            <image width="90%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-19.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two complete quadrangles whose homologous sides meet on a horizontal line l.
@@ -844,6 +1424,116 @@
                         The printed label Fig. 19 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch2-figure-19-diagram">
+                    <diagram dimensions="(1317,871)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1317,871)">
+                        <definition>Q1=(615,657)</definition>
+                        <definition>Q2=(418,790)</definition>
+                        <definition>Q3=(653,503)</definition>
+                        <definition>Q4=(427.6,558.4)</definition>
+                        <definition>P1=(551,255.5)</definition>
+                        <definition>P2=(627.5,271)</definition>
+                        <definition>P3=(324.8,79.2)</definition>
+                        <definition>P4=(752.5,212.5)</definition>
+                        <definition>O=(574.5,402.5)</definition>
+                        <definition>P14=(57,366.5)</definition>
+                        <definition>P24=(436,365)</definition>
+                        <definition>P13=(686,364)</definition>
+                        <definition>P23=(765.5,363.8)</definition>
+                        <definition>P12=(1045.6,362.7)</definition>
+                        <definition>P34=(1216,362)</definition>
+
+                        <line at="line-l" endpoints="(P14,P34)" thickness="5"/>
+
+                        <line at="side-q2q4" endpoints="(Q2,P24)" thickness="4.5"/>
+                        <line at="side-q2q3" endpoints="(Q2,P23)" thickness="3.5"/>
+                        <line at="side-q1q2" endpoints="(Q2,P12)" thickness="3.5"/>
+                        <line at="side-q1q4" endpoints="(P14,Q1)" thickness="3.5"/>
+                        <line at="side-q1q3" endpoints="(Q1,P13)" thickness="3.5"/>
+                        <line at="side-q3q4" endpoints="(Q4,P34)" thickness="3.5"/>
+
+                        <line at="side-p1p2" endpoints="(P1,P12)" thickness="3"/>
+                        <line at="side-p1p3" endpoints="(P3,P13)" thickness="3"/>
+                        <line at="side-p1p4" endpoints="(P14,P4)" thickness="3"/>
+                        <line at="side-p2p3" endpoints="(P3,P23)" thickness="3"/>
+                        <line at="side-p2p4" endpoints="(P24,P4)" thickness="3"/>
+                        <line at="side-p3p4" endpoints="(P3,P34)" thickness="3"/>
+
+                        <line at="join-1" endpoints="((621,702),(524,98))" thickness="3.5" dash="17 10"/>
+                        <line at="join-2" endpoints="((401,834),(692,112))" thickness="3.5" dash="17 10"/>
+                        <line at="join-3" endpoints="((758,645),(290,30.5))" thickness="3.5" dash="17 10"/>
+                        <line at="join-4" endpoints="((414,573),(792,170))" thickness="3.5" dash="17 10"/>
+
+                        <point at="point-O" p="O" size="6" fill="black"/>
+                        <point at="vertex-q1" p="Q1" size="6" fill="white"/>
+                        <point at="vertex-q2" p="Q2" size="6" fill="white"/>
+                        <point at="vertex-q3" p="Q3" size="6" fill="white"/>
+                        <point at="vertex-q4" p="Q4" size="6" fill="white"/>
+                        <point at="vertex-p1" p="P1" size="6" fill="white"/>
+                        <point at="vertex-p2" p="P2" size="6" fill="white"/>
+                        <point at="vertex-p3" p="P3" size="6" fill="white"/>
+                        <point at="vertex-p4" p="P4" size="6" fill="white"/>
+                        <point at="point-p14" p="P14" size="6" fill="white"/>
+                        <point at="point-p24" p="P24" size="6" fill="white"/>
+                        <point at="point-p13" p="P13" size="6" fill="white"/>
+                        <point at="point-p23" p="P23" size="6" fill="white"/>
+                        <point at="point-p12" p="P12" size="6" fill="white"/>
+                        <point at="point-p34" p="P34" size="6" fill="white"/>
+
+                        <label anchor="(450,809)" alignment="c" scale="2"><m>P_2'</m></label>
+                        <label anchor="(651.5,672.6)" alignment="c" scale="2"><m>P_1'</m></label>
+                        <label anchor="(390,570)" alignment="c" scale="2"><m>P_4'</m></label>
+                        <label anchor="(693,492)" alignment="c" scale="2"><m>P_3'</m></label>
+                        <label anchor="(612.5,406)" alignment="c" scale="2"><m>O</m></label>
+                        <label anchor="(56,395.6)" alignment="c" scale="2"><m>P_{14}</m></label>
+                        <label anchor="(461,388.8)" alignment="c" scale="2"><m>P_{24}</m></label>
+                        <label anchor="(712.5,384)" alignment="c" scale="2"><m>P_{13}</m></label>
+                        <label anchor="(794,393)" alignment="c" scale="2"><m>P_{23}</m></label>
+                        <label anchor="(1070,380)" alignment="c" scale="2"><m>P_{12}</m></label>
+                        <label anchor="(1247,381)" alignment="c" scale="2"><m>P_{34}</m></label>
+                        <label anchor="(532.5,277.5)" alignment="c" scale="2"><m>P_1</m></label>
+                        <label anchor="(640,297.5)" alignment="c" scale="2"><m>P_2</m></label>
+                        <label anchor="(767.5,242.5)" alignment="c" scale="2"><m>P_4</m></label>
+                        <label anchor="(350,53.8)" alignment="c" scale="2"><m>P_3</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two complete quadrangles, P one prime P two prime P three prime P four prime above the line l and P one P two P three P four below it, whose homologous sides meet in six points of l; the lines joining homologous vertices are dashed and meet in the point O.">
+                          <annotation ref="line-l" text="The horizontal line l, carrying from left to right the points P one four, P two four, P one three, P two three, P one two, P three four."/>
+                          <annotation ref="side-q2q4" text="The side P two prime P four prime, drawn heavier, extended down to P two four on l."/>
+                          <annotation ref="side-q2q3" text="The side P two prime P three prime, extended to P two three on l."/>
+                          <annotation ref="side-q1q2" text="The side P one prime P two prime, extended to P one two on l."/>
+                          <annotation ref="side-q1q4" text="The side P one prime P four prime, extended to P one four on l."/>
+                          <annotation ref="side-q1q3" text="The side P one prime P three prime, extended to P one three on l."/>
+                          <annotation ref="side-q3q4" text="The side P three prime P four prime, extended to P three four on l."/>
+                          <annotation ref="side-p1p2" text="The side P one P two, extended to P one two on l."/>
+                          <annotation ref="side-p1p3" text="The side P one P three, extended to P one three on l."/>
+                          <annotation ref="side-p1p4" text="The side P one P four, extended to P one four on l."/>
+                          <annotation ref="side-p2p3" text="The side P two P three, extended to P two three on l."/>
+                          <annotation ref="side-p2p4" text="The side P two P four, extended to P two four on l."/>
+                          <annotation ref="side-p3p4" text="The side P three P four, extended to P three four on l."/>
+                          <annotation ref="join-1" text="Dashed line P one prime P one, through O."/>
+                          <annotation ref="join-2" text="Dashed line P two prime P two, through O."/>
+                          <annotation ref="join-3" text="Dashed line P three prime P three, through O."/>
+                          <annotation ref="join-4" text="Dashed line P four prime P four, through O."/>
+                          <annotation ref="point-O" text="The point O, a black dot just above l, where the four dashed lines meet."/>
+                          <annotation ref="vertex-q1" text="Vertex P one prime, upper right of the upper quadrangle."/>
+                          <annotation ref="vertex-q2" text="Vertex P two prime, at the top."/>
+                          <annotation ref="vertex-q3" text="Vertex P three prime, in the middle of the upper quadrangle."/>
+                          <annotation ref="vertex-q4" text="Vertex P four prime, on the left of the upper quadrangle."/>
+                          <annotation ref="vertex-p1" text="Vertex P one, below l."/>
+                          <annotation ref="vertex-p2" text="Vertex P two, below l, to the right of P one."/>
+                          <annotation ref="vertex-p3" text="Vertex P three, at the bottom left."/>
+                          <annotation ref="vertex-p4" text="Vertex P four, below and to the right of P two."/>
+                          <annotation ref="point-p14" text="P one four, on l, where P one P four and P one prime P four prime meet."/>
+                          <annotation ref="point-p24" text="P two four, on l, where P two P four and P two prime P four prime meet."/>
+                          <annotation ref="point-p13" text="P one three, on l, where P one P three and P one prime P three prime meet."/>
+                          <annotation ref="point-p23" text="P two three, on l, where P two P three and P two prime P three prime meet."/>
+                          <annotation ref="point-p12" text="P one two, on l, where P one P two and P one prime P two prime meet."/>
+                          <annotation ref="point-p34" text="P three four, on l, where P three P four and P three prime P four prime meet."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -925,7 +1615,8 @@
         <!-- Original: Fig. 20 -->
         <figure xml:id="ch2-figure-20">
             <caption/>
-            <image source="ch2-figure-20" width="90%">
+            <image width="90%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-20.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two quadrangles similarly placed with respect to a quadrangular set.
@@ -934,13 +1625,106 @@
                         The printed label Fig. 20 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch2-figure-20-diagram">
+                    <diagram dimensions="(1296,658)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1296,658)">
+                        <definition>A=(80,321.2)</definition>
+                        <definition>B=(486.9,319.4)</definition>
+                        <definition>C=(536.9,318.5)</definition>
+                        <definition>D=(766.3,316.9)</definition>
+                        <definition>E=(1025.2,315.8)</definition>
+                        <definition>F=(1170,315.8)</definition>
+                        <definition>P1=(593.8,631.1)</definition>
+                        <definition>P2=(676.3,479.8)</definition>
+                        <definition>P3=(905,402.8)</definition>
+                        <definition>P4=(543.8,368.1)</definition>
+                        <definition>Q1=(565,273.1)</definition>
+                        <definition>Q2=(930.6,237.3)</definition>
+                        <definition>Q3=(730.3,174.8)</definition>
+                        <definition>Q4=(701,54.5)</definition>
+
+                        <group at="line-of-set">
+                          <polygon at="base-line" points="((43,321.5),A,B,C,D,E,F,(1218,315.8))" stroke="black" thickness="3.5"/>
+                        </group>
+
+                        <group at="upper-quadrangle">
+                          <polygon at="upper-A" points="(A,P4,P3)" stroke="black" thickness="3.5"/>
+                          <polygon at="upper-B" points="(B,P4,P2)" stroke="black" thickness="3.5"/>
+                          <polygon at="upper-C" points="(C,P4,P1)" stroke="black" thickness="3.5"/>
+                          <polygon at="upper-D" points="(D,P2,P1)" stroke="black" thickness="3.5"/>
+                          <polygon at="upper-E" points="(E,P3,P1)" stroke="black" thickness="3.5"/>
+                          <polygon at="upper-F" points="(F,P3,P2)" stroke="black" thickness="3.5"/>
+                        </group>
+
+                        <group at="lower-quadrangle">
+                          <polygon at="lower-A" points="(A,Q1,Q2)" stroke="black" thickness="3.5"/>
+                          <polygon at="lower-B" points="(B,Q1,Q3)" stroke="black" thickness="3.5"/>
+                          <polygon at="lower-C" points="(C,Q1,Q4)" stroke="black" thickness="3.5"/>
+                          <polygon at="lower-D" points="(D,Q3,Q4)" stroke="black" thickness="3.5"/>
+                          <polygon at="lower-E" points="(E,Q2,Q4)" stroke="black" thickness="3.5"/>
+                          <polygon at="lower-F" points="(F,Q2,Q3)" stroke="black" thickness="3.5"/>
+                        </group>
+
+                        <group at="small-circles">
+                          <circle center="A" radius="6.5" stroke="black" thickness="3" fill="white"/>
+                          <circle center="B" radius="6.5" stroke="black" thickness="3" fill="white"/>
+                          <circle center="C" radius="6.5" stroke="black" thickness="3" fill="white"/>
+                          <circle center="D" radius="6.5" stroke="black" thickness="3" fill="white"/>
+                          <circle center="E" radius="6.5" stroke="black" thickness="3" fill="white"/>
+                          <circle center="F" radius="6.5" stroke="black" thickness="3" fill="white"/>
+                          <circle center="P1" radius="6.5" stroke="black" thickness="3" fill="white"/>
+                          <circle center="P2" radius="6.5" stroke="black" thickness="3" fill="white"/>
+                          <circle center="P3" radius="6.5" stroke="black" thickness="3" fill="white"/>
+                          <circle center="P4" radius="6.5" stroke="black" thickness="3" fill="white"/>
+                          <circle center="Q1" radius="6.5" stroke="black" thickness="3" fill="white"/>
+                          <circle center="Q2" radius="6.5" stroke="black" thickness="3" fill="white"/>
+                          <circle center="Q3" radius="6.5" stroke="black" thickness="3" fill="white"/>
+                          <circle center="Q4" radius="6.5" stroke="black" thickness="3" fill="white"/>
+                        </group>
+
+                        <group at="labels">
+                          <label anchor="(83,356)" alignment="c" scale="1.7"><m>A</m></label>
+                          <label anchor="(462.5,338)" alignment="c" scale="1.7"><m>B</m></label>
+                          <label anchor="(568.8,338.8)" alignment="c" scale="1.7"><m>C</m></label>
+                          <label anchor="(791.9,341.3)" alignment="c" scale="1.7"><m>D</m></label>
+                          <label anchor="(1050,333)" alignment="c" scale="1.7"><m>E</m></label>
+                          <label anchor="(1197,334.5)" alignment="c" scale="1.7"><m>F</m></label>
+                          <label at="caption" anchor="(632,18.5)" alignment="c" scale="1.6">FIG. 20</label>
+                        </group>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Figure 20: two complete quadrangles similarly placed with respect to a quadrangular set. A horizontal line carries the points A, B, C, D, E, F from left to right, drawn as small circles. One quadrangle has its four vertices above the line, the other below; the six sides of each meet the line in A, B, C, D, E, F.">
+                          <annotation ref="line-of-set" text="The line of the quadrangular set, carrying A, B, C, D, E, F from left to right."/>
+                          <annotation ref="upper-quadrangle" text="The upper quadrangle. Its vertices are a top vertex, a vertex below it to the right, a vertex at the right, and a low vertex just above C. Its six sides meet the line in A, B, C, D, E, F.">
+                            <annotation ref="upper-A" text="The side through the low vertex and the right vertex, meeting the line at A."/>
+                            <annotation ref="upper-B" text="The side through the low vertex and the middle vertex, meeting the line at B."/>
+                            <annotation ref="upper-C" text="The side through the low vertex and the top vertex, meeting the line at C."/>
+                            <annotation ref="upper-D" text="The side through the middle vertex and the top vertex, meeting the line at D."/>
+                            <annotation ref="upper-E" text="The side through the right vertex and the top vertex, meeting the line at E."/>
+                            <annotation ref="upper-F" text="The side through the right vertex and the middle vertex, meeting the line at F."/>
+                          </annotation>
+                          <annotation ref="lower-quadrangle" text="The lower quadrangle, nearly a mirror image of the upper one in the line. Its vertices are a bottom vertex, a vertex above it, a vertex at the right, and a high vertex just below C. Its six sides meet the line in A, B, C, D, E, F, so that the two quadrangles are similarly placed.">
+                            <annotation ref="lower-A" text="The side through the high vertex and the right vertex, meeting the line at A."/>
+                            <annotation ref="lower-B" text="The side through the high vertex and the middle vertex, meeting the line at B."/>
+                            <annotation ref="lower-C" text="The side through the high vertex and the bottom vertex, meeting the line at C."/>
+                            <annotation ref="lower-D" text="The side through the middle vertex and the bottom vertex, meeting the line at D."/>
+                            <annotation ref="lower-E" text="The side through the right vertex and the bottom vertex, meeting the line at E."/>
+                            <annotation ref="lower-F" text="The side through the right vertex and the middle vertex, meeting the line at F."/>
+                          </annotation>
+                          <annotation ref="small-circles" text="Small open circles mark the six points of the set and the eight vertices of the two quadrangles."/>
+                          <annotation ref="labels" text="The labels A, B, C, D, E, F above their points, and the caption Fig. 20 below the drawing."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
         <!-- Original: Fig. 21 -->
         <figure xml:id="ch2-figure-21">
             <caption/>
-            <image source="ch2-figure-21" width="90%">
+            <image width="90%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch2-figure-21.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two quadrangles oppositely placed with respect to a quadrangular set.
@@ -950,6 +1734,122 @@
                         The printed label Fig. 21 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch2-figure-21-diagram">
+                    <diagram dimensions="(1296,717)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1296,717)">
+                        <definition>A=(79,350.2)</definition>
+                        <definition>B=(393,349)</definition>
+                        <definition>C=(472,348)</definition>
+                        <definition>D=(762.5,346)</definition>
+                        <definition>E=(984.5,346)</definition>
+                        <definition>F=(1175,344.6)</definition>
+                        <definition>P1=(541,681)</definition>
+                        <definition>P2=(630,547)</definition>
+                        <definition>P3=(802,483.5)</definition>
+                        <definition>P4=(486,426)</definition>
+                        <definition>Q1=(538,209.5)</definition>
+                        <definition>Q2=(589,195)</definition>
+                        <definition>Q3=(737.5,251.5)</definition>
+                        <definition>Q4=(686,65)</definition>
+
+                        <line at="axis" endpoints="((34,350.4),(1219,343.6))" thickness="5"/>
+
+                        <group at="upper-quadrangle">
+                          <line at="side-A-upper" endpoints="(A,P3)" thickness="5"/>
+                          <line at="side-B-upper" endpoints="(B,P2)" thickness="5"/>
+                          <line at="side-C-upper" endpoints="(C,P1)" thickness="5"/>
+                          <line at="side-D-upper" endpoints="(D,P1)" thickness="5"/>
+                          <line at="side-E-upper" endpoints="(E,P1)" thickness="5"/>
+                          <line at="side-F-upper" endpoints="(F,P2)" thickness="5"/>
+                        </group>
+
+                        <group at="lower-quadrangle">
+                          <line at="side-A-lower" endpoints="(A,Q2)" thickness="5"/>
+                          <line at="side-B-lower" endpoints="(B,Q4)" thickness="5"/>
+                          <line at="side-C-lower" endpoints="(C,Q4)" thickness="5"/>
+                          <line at="side-D-lower" endpoints="(D,Q4)" thickness="5"/>
+                          <line at="side-E-lower" endpoints="(E,Q2)" thickness="5"/>
+                          <line at="side-F-lower" endpoints="(F,Q1)" thickness="5"/>
+                        </group>
+
+                        <group at="set-points">
+                          <point at="point-A" p="A" size="7.5" fill="white" stroke="black" thickness="3"/>
+                          <point at="point-B" p="B" size="7.5" fill="white" stroke="black" thickness="3"/>
+                          <point at="point-C" p="C" size="7.5" fill="white" stroke="black" thickness="3"/>
+                          <point at="point-D" p="D" size="7.5" fill="white" stroke="black" thickness="3"/>
+                          <point at="point-E" p="E" size="7.5" fill="white" stroke="black" thickness="3"/>
+                          <point at="point-F" p="F" size="7.5" fill="white" stroke="black" thickness="3"/>
+                        </group>
+
+                        <group at="upper-vertices">
+                          <point at="upper-vertex-1" p="P1" size="7.5" fill="white" stroke="black" thickness="3"/>
+                          <point at="upper-vertex-2" p="P2" size="7.5" fill="white" stroke="black" thickness="3"/>
+                          <point at="upper-vertex-3" p="P3" size="7.5" fill="white" stroke="black" thickness="3"/>
+                          <point at="upper-vertex-4" p="P4" size="7.5" fill="white" stroke="black" thickness="3"/>
+                        </group>
+
+                        <group at="lower-vertices">
+                          <point at="lower-vertex-1" p="Q1" size="7.5" fill="white" stroke="black" thickness="3"/>
+                          <point at="lower-vertex-2" p="Q2" size="7.5" fill="white" stroke="black" thickness="3"/>
+                          <point at="lower-vertex-3" p="Q3" size="7.5" fill="white" stroke="black" thickness="3"/>
+                          <point at="lower-vertex-4" p="Q4" size="7.5" fill="white" stroke="black" thickness="3"/>
+                        </group>
+
+                        <group at="labels">
+                          <label at="label-A" anchor="(70,387.5)" alignment="c" scale="2.5"><m>A</m></label>
+                          <label at="label-B" anchor="(385,381)" alignment="c" scale="2.5"><m>B</m></label>
+                          <label at="label-C" anchor="(506,380.6)" alignment="c" scale="2.5"><m>C</m></label>
+                          <label at="label-D" anchor="(791.6,374.6)" alignment="c" scale="2.5"><m>D</m></label>
+                          <label at="label-E" anchor="(1010,374)" alignment="c" scale="2.5"><m>E</m></label>
+                          <label at="label-F" anchor="(1194.5,374)" alignment="c" scale="2.5"><m>F</m></label>
+                          <label at="caption" anchor="(626,21)" alignment="c" scale="2.2">Fig. 21</label>
+                        </group>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Figure 21. Two complete quadrangles oppositely placed with respect to a quadrangular set. A horizontal line carries the six points A, B, C, D, E, F, from left to right, drawn as small circles. One quadrangle has its four vertices above the line, the other its four vertices below it; the six sides of each meet the line in A, B, C, D, E, F.">
+                          <annotation ref="axis" text="The horizontal line carrying the quadrangular set, the points A, B, C, D, E, F from left to right."/>
+                          <annotation ref="upper-quadrangle" text="The upper quadrangle: four vertices above the line, numbered here 1 at the top, 2 below and right of it, 3 farther right, 4 lowest and left, just above C. Its six sides run down to the six points of the line.">
+                            <annotation ref="side-A-upper" text="The side joining upper vertices 4 and 3, extended to A."/>
+                            <annotation ref="side-B-upper" text="The side joining upper vertices 4 and 2, extended to B."/>
+                            <annotation ref="side-C-upper" text="The side joining upper vertices 1 and 4, extended to C."/>
+                            <annotation ref="side-D-upper" text="The side joining upper vertices 1 and 2, extended to D."/>
+                            <annotation ref="side-E-upper" text="The side joining upper vertices 1 and 3, extended to E."/>
+                            <annotation ref="side-F-upper" text="The side joining upper vertices 2 and 3, extended to F."/>
+                          </annotation>
+                          <annotation ref="lower-quadrangle" text="The lower quadrangle: four vertices below the line, numbered here 1 and 2 close together on the left, 3 to the right and higher, 4 lowest, at the bottom. Its six sides run up to the six points of the line.">
+                            <annotation ref="side-A-lower" text="The side joining lower vertices 1 and 2, extended to A."/>
+                            <annotation ref="side-B-lower" text="The side joining lower vertices 1 and 4, extended to B."/>
+                            <annotation ref="side-C-lower" text="The side joining lower vertices 2 and 4, extended to C."/>
+                            <annotation ref="side-D-lower" text="The side joining lower vertices 3 and 4, extended to D."/>
+                            <annotation ref="side-E-lower" text="The side joining lower vertices 2 and 3, extended to E."/>
+                            <annotation ref="side-F-lower" text="The side joining lower vertices 1 and 3, extended to F."/>
+                          </annotation>
+                          <annotation ref="set-points" text="The six points A, B, C, D, E, F of the quadrangular set, small circles on the line.">
+                            <annotation ref="point-A" text="Point A, at the left."/>
+                            <annotation ref="point-B" text="Point B."/>
+                            <annotation ref="point-C" text="Point C."/>
+                            <annotation ref="point-D" text="Point D."/>
+                            <annotation ref="point-E" text="Point E."/>
+                            <annotation ref="point-F" text="Point F, at the right."/>
+                          </annotation>
+                          <annotation ref="upper-vertices" text="The four vertices of the upper quadrangle, small circles.">
+                            <annotation ref="upper-vertex-1" text="Upper vertex 1, the top of the figure, on the sides to C, D and E."/>
+                            <annotation ref="upper-vertex-2" text="Upper vertex 2, on the sides to B, D and F."/>
+                            <annotation ref="upper-vertex-3" text="Upper vertex 3, at the right, on the sides to A, E and F."/>
+                            <annotation ref="upper-vertex-4" text="Upper vertex 4, just above C, on the sides to A, B and C."/>
+                          </annotation>
+                          <annotation ref="lower-vertices" text="The four vertices of the lower quadrangle, small circles.">
+                            <annotation ref="lower-vertex-1" text="Lower vertex 1, on the sides to A, B and F."/>
+                            <annotation ref="lower-vertex-2" text="Lower vertex 2, just right of and below vertex 1, on the sides to A, C and E."/>
+                            <annotation ref="lower-vertex-3" text="Lower vertex 3, below D and to its left, on the sides to D, E and F."/>
+                            <annotation ref="lower-vertex-4" text="Lower vertex 4, the bottom of the figure, on the sides to B, C and D."/>
+                          </annotation>
+                          <annotation ref="labels" text="The labels A, B, C, D, E, F, each above its point, and the printed caption Fig. 21 below the drawing."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

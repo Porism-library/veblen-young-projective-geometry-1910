@@ -1,0 +1,15 @@
+figure: ch8-figure-92
+findings:
+  - kind: style
+    severity: minor
+    where: "the open circles at A, A', A_1, A_1'"
+    scan_shows: "Open circles with an outer radius of about 7 units (e.g. A' about 825-840 x, 339-354 y), clearly larger than the line width."
+    redraw_shows: "Open circles of radius 5.5, noticeably smaller than the scan's, particularly at A_1 and A_1', where several lines meet."
+    confidence: medium
+  - kind: style
+    severity: minor
+    where: "the line A_1 O_2 A', from x = 270 to 832 at y about 291-346"
+    scan_shows: "This side looks a little darker and heavier than the other lines, especially the segment A_1 to O_2 (zoom at x 270-370, y 290-305)."
+    redraw_shows: "The same 4.5 thickness as every other line."
+    confidence: low
+summary: "The redraw is faithful: the conic, the ten line segments, the four open and three black points, and all seven labels (primes and subscripts included) match the scan in place and in how they meet, and the annotations are correct. The only differences are small style points: the open circles are a little smaller, and A_1A' may be slightly heavier in the scan."

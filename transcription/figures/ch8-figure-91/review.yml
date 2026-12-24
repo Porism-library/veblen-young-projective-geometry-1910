@@ -1,0 +1,15 @@
+figure: ch8-figure-91
+findings:
+  - kind: place
+    severity: minor
+    where: "right side of the conic, x = 597-616, y = 260-420 (between A and B), worst at about (615, 330)"
+    scan_shows: "a smooth, evenly rounded arc from A down to B, its rightmost point near (615, 320). There is a small break in the ink near y = 315, which looks like a printing flaw."
+    redraw_shows: "the spline has a visible corner at its rightmost point, about (615, 330), and smaller bends at A and just above B, near (597, 260). The arc looks faceted, not round."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "conic at A prime, about (74, 180), and between A prime and B prime"
+    scan_shows: "the conic passes smoothly through A prime and bends gently toward B prime"
+    redraw_shows: "the curve turns slightly sharply at A prime, so a small corner shows there"
+    confidence: low
+summary: "Faithful. Every point, line, the dashed axis, the black dot and every label (with subscripts and primes) matches the scan in place and topology, and the annotations are right. The only differences are small corners in the conic spline on the right side and at A prime."

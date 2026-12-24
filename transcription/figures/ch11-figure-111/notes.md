@@ -1,0 +1,23 @@
+# Fig. 111 (ch11-figure-111): notes
+
+- I measured with zooms of each quarter, of the centre (O, P′, Q′) and of the left of B², and with `./fig sample 10 --rows` on the right half. The left third of the scan is blotchy, so `sample` there is mostly noise and the overlay shows it red. That red is paper, not missing lines.
+- Planes: the corners and edge crossings are measured. Which edge pieces are dashed follows the scan:
+  - upright plane: the bottom edge up to where the horizontal plane's right edge crosses it, and the left edge below the slanting plane's edge;
+  - horizontal plane: the back edge up to the upright plane's right edge, and the back part of the left edge;
+  - slanting plane: the right edge below the upright plane's top edge, and the lower edge above the horizontal plane's front edge.
+- What the text fixed:
+  - a, b and c all pass through O.
+  - a starts where the slanting plane's left edge meets the front edge of the horizontal plane. b starts where the slanting plane's edge meets the upright plane's top edge. c ends on the horizontal plane's side edges.
+  - R and R′ are on c, and P′ is on a.
+  - P, P′, R, R′ are on B². Q, Q′, R, R′ are on A². P, P′, Q, Q′ are on C².
+  - I traced the conics through the measured positions of these points. The hidden parts are dashed: A² below c, through Q′ and R; B² behind c, through P′ and R, and on round the left to P; C² from P under the plane, through Q′ and P′, up to Q.
+- Measured but not settled:
+  - In the scan, Q′ sits about 4 units right of the straight continuation of b. I put Q′ at the measured height, a little off the exact line. b is dashed below O to just under Q′, as the scan's dashes go.
+  - The scan's P′ mark is about 3 units right of a. I put P′ on a.
+- Markers: the scan prints 1–9 as open circles of radius about 9. O, P, Q, R′ are small circles with crosses, and R, P′, Q′ are smaller star-like marks. I drew them as open circles of radius 6 and 4. I did not copy the crosses.
+- Dash lengths are estimates (15/10 for plane edges, 12/9 for the conics and lines), so some dashes fall out of step with the scan.
+- Labels:
+  - The digits are italic old-style figures in the scan. I set them as math digits, which come out upright.
+  - The prime of Q′ is a faint stroke next to the slanting plane's dashed edge. The text gives Q′, so I used that.
+  - In the scan, the lines a, b and c break around their letters, and the dashed back edge of the horizontal plane has no dashes around the A of A². After the review I measured these gaps by zooming and left them open in the redraw: a from y 217.5 to 245.6, b from y 760 to 794, c from x 989.4 to 1011.3, and the back edge from x 916 to 955.
+  - The caption "FIG. 111", partly cut off at the bottom of the crop, is left out.

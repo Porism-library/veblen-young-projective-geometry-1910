@@ -1,0 +1,9 @@
+figure: ch2-figure-16
+findings:
+  - kind: place
+    severity: minor
+    where: "the line P3 P3' (ray-3) below P3', near x = 730, y = 50 to 95"
+    scan_shows: "the line runs on past the dot P3' by about 40 units, ending near (734, 54)"
+    redraw_shows: "the line stops about 14 units past P3', at (730, 81), so the stub beyond P3' is much shorter"
+    confidence: medium
+summary: "Faithful. All 8 vertices, 6 circled points, 4 rays through O, 12 solid edges, 12 dashed continuations, the 4 lines in the plane, the broken plane outline and every label match the scan in place and in which lines meet. The only difference is that the ray through P3' runs on a shorter way below P3'."

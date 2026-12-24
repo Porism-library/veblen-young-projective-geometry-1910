@@ -1,0 +1,15 @@
+figure: ch4-figure-44
+findings:
+  - kind: label
+    severity: minor
+    where: "label C double prime, at about (600, 269), left of the dot C'' at (617, 265)"
+    scan_shows: "The C stands clear to the left of the dot; its two primes sit above it, on the line A'B, just above the dot."
+    redraw_shows: "The label runs into the black dot: the double prime touches the dot C'' and the line A'B, so the primes are hard to read. Moving the anchor a few units left (around x = 594) would clear it."
+    confidence: medium
+  - kind: style
+    severity: minor
+    where: "all small circles (A, B, C, A1, A', B', C', B1, B1')"
+    scan_shows: "The open circles are about 16 units across, as wide as the black dots."
+    redraw_shows: "The open circles (size 6) are noticeably smaller than the scan's. They are still open circles, so they read the same."
+    confidence: low
+summary: "Faithful: all three base lines, the six cross joins, the nine open circles, the three black dots and every label match the scan in place, ends and incidence, and the annotations are correct. The only issues are small: the C'' label runs into its dot, and the open circles are a little small."

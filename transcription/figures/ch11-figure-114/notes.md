@@ -1,0 +1,11 @@
+# Fig. 114 (ch11-figure-114): notes
+
+- Figure is 1083 x 692 units. The overlay shows a big red area down the left side and under π. That is grey smudging on the paper, not drawing. The lines themselves overlay black.
+- **Planes.** π and ρ are measured as open broken lines that share the corner (420,160) at the bottom of q and the corner (735.7,609.5) where q crosses the top edge. The part of q between those two corners is the edge both planes share.
+- **q** was fitted through (419,160) and (729,600). Its top end is at (783,678). Below the planes it is broken by the label q: it runs solid to (387.5,114), then picks up again from (361.5,76.5) to (318.5,15).
+- **Points on lines.** The text puts R on q and on p1, and P34 on q (q lies in the pencil p3p4). I placed both exactly on q. P34 is at (675,523.5), about 2 units left of the printed circle's centre. R is at (455.3,211.5), about 2 units below where the lines meet in the scan, so that b (which the text defines as RP45) runs along its printed dashes. P51 is placed on the line through P12 and R.
+- **Edges.** p1 to p5 each stop short of their italic label, with a gap where the label sits, as printed. p1 runs on above P12 to (396,592). p3 runs past P23 to (862,282). p4 runs past P45 to (745.6,124). p2 and p5 end at their vertices.
+- **Directrices.** All dashed, about 36 long with gaps of 14 (measured on b). The dash phase only roughly follows the scan. a runs past P23, stops for its label, and ends with one more dash from (953,401) to (987,413.9). a′ and b′ start left of P12 and P51, beside their labels. b starts just outside R's circle and ends just short of the label b.
+- **Vertex circles.** Radius about 11.5, and 10 for P34, which is printed smaller. R's circle is worn: it prints as a partial ring with two dots on its left, which looks like a colon after the R. I drew it as a full circle of radius 11 and did not draw the two dots separately.
+- **Labels.** I settled the characters by zooming in. The subscripts of P34 and P23 are worn ("34" looks like "a4"), so I read them from the text. Labels are set at scale 2 to come near the printed size.
+- **Left out.** Inside several vertex circles the lines end in small hooks; I left these out and ran the lines to the circle centres.

@@ -1,0 +1,9 @@
+figure: ch2-figure-20
+findings:
+  - kind: place
+    severity: minor
+    where: "the caption Fig. 20, at the bottom, y about 18"
+    scan_shows: "The caption runs from about x = 578 to x = 686, centred near x = 632, below the bottom vertex at x = 701, so it sits slightly to its left."
+    redraw_shows: "The anchor is (632,18.5), but the rendered caption runs from about x = 636 to x = 709, centred near x = 672. That is about 40 units right of the scan, under the bottom vertex. The overlay in compare.png shows the same shift. The plain-text label may be anchored at its left end rather than centred, or measured wrongly."
+    confidence: medium
+summary: "All 14 points, the base line, the 12 sides of the two quadrangles (including the short C-to-vertex pieces), every crossing and the labels A to F match the scan in place and topology, and the annotations are correct. The only difference is that the caption is drawn about 40 units right of where the scan prints it."

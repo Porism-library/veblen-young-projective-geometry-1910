@@ -1,0 +1,9 @@
+figure: ch6-figure-77
+findings:
+  - kind: annotation
+    severity: minor
+    where: "figure-level annotation"
+    scan_shows: "l sub 1 meets l sub infinity in B and l sub 0 in A (the text and the transcription description say exactly this)."
+    redraw_shows: "The annotation says 'The lines l infinity, l zero and l one meet in B and A', which does not say which pair meets in which point and can be read as all three lines being concurrent. The per-point annotations (pt-B, pt-A) are correct; only the summary sentence is vague."
+    confidence: medium
+summary: "The geometry matches the scan within a line's width. All five points on l, X, B, A and Y lie where the scan's do, the line ends stop where the scan's stop, the crossings and incidences are the same, and every label (including the subscripts 1 and 0 on l, checked by zoom) is correct. The only finding is one vague sentence in the figure-level annotation."

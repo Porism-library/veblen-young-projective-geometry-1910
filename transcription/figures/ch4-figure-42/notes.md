@@ -1,0 +1,10 @@
+# ch4-figure-42 (Fig. 42)
+
+- The overlay can't be used here. The scan's paper is grey and blotchy, darker than the ink threshold, so `./fig sample` reports most columns as solid ink and the overlay comes out red almost everywhere. The build's numbers mean nothing for this figure: 23% / 100% only says the redraw lies on "ink", and nearly the whole page counts as ink. A setup with a lower `--ink` (about 160) would give a usable overlay. I could not do that from here.
+- So I took every position from `./fig zoom` images (the whole figure at 2.43 px/unit, and corners, labels and dashes at 8 px/unit), reading pixel positions by eye. Then I compared the redraw with the scan side by side. Expect errors of about 1–2 units.
+- What was measured: the two parallelograms share the left edge (28,50.6)–(137,274.9). The upper plane's other corners are at (519,364) and (432,131); the lower plane's are at (538,288) and (454,51). The lower plane's top edge is dashed (dash about 15, gap about 7) as far as where it crosses the upper plane's right edge (about (490,286)), and solid after that.
+- Points, all drawn as small open circles: P (210.7,479.4), A1 (251,191.4), L1 (339.9,210), S (78.2,154). S lies on the shared edge. There is an unlabelled point below A1 at (256.8,154) and L2 at (363.6,154).
+- Each of the two lines from P is one straight segment. It runs from its short stub above P (ends at (205.8,534) and (188.5,527)) through P down to A1, and down to L1 for l. Both stubs line up with their lines to within about 2 units.
+- The line from S through A1 and L1 runs solid to (406.6,223). The dashed line in the lower plane (dash about 14, gap about 6) runs from S to (405,154). The short dashed lines are A1 to the point below it, and L1 to L2.
+- Labels: P, l, A_1, L_1, L_2, S. In the 8 px/unit zoom, the subscript of L_2 is clearly 2. The subscripts 1 on A_1 and L_1 are small and worn; the text reads them as 1. The caption is printed in small capitals, "Fig. 42"; I set it as plain "FIG. 42".
+- The upper plane's top edge bows very slightly in the scan. I drew it straight.

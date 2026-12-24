@@ -1,0 +1,3 @@
+figure: ch5-figure-59
+findings: []
+summary: "The redraw matches the scan: the conic, the four solid points P1–P4 on it, the open points P and Q, and the lines P2P1P, P3P4P, P1P3, P2P4 and the long line through Q are all present and in place to within a line width, including the long line's ends (76,397) and (966,534) and its slight bend at the left. Labels and annotations are correct. The thin blue edge along P2Q in the overlay stays within a line width, and the specks at about (104,330) and (970,527) are dirt on the page, rightly left out."

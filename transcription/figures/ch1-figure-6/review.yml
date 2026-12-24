@@ -1,0 +1,3 @@
+figure: ch1-figure-6
+findings: []
+summary: "All four lines, six open-circle points and eight labels (a = l, b, P, A', R, B, B', A) match the scan. Checked against the grid and zooms at P, A and B', every point centre and line end is within about a unit of the scan, and the crossings and annotations are correct. The overlay is solid red only because the scan has a grey background. The printed 'Fig. 6' caption is left out, as it should be."

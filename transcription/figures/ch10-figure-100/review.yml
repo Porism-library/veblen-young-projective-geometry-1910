@@ -1,0 +1,9 @@
+figure: ch10-figure-100
+findings:
+  - kind: label
+    severity: minor
+    where: "label (1 1 1), near x = 290-330, y = 200-220"
+    scan_shows: "The dashed common tangent at the lower left runs just under the label; at the label it falls in a gap between dashes or touches only the foot of the first 1, so the label reads clearly."
+    redraw_shows: "The dashed tangent cuts through the opening parenthesis and the first 1 of '(1 1 1)'. The label is still legible, but ink lies over it. Moving the anchor a few units right or up would clear it."
+    confidence: low
+summary: "Checked part by part against zooms of the scan: both conics, all six solid lines with their stubs past the points, the three dashed triangle sides, the four dashed common tangents (the two right-hand ones cross on the side (0 0 1)-(1 0 0) as in the scan), the dots, the open vertices and all seven labels. All match within a line's width. The only difference is a dash crossing the (1 1 1) label."

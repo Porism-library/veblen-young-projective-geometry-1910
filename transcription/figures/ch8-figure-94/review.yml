@@ -1,0 +1,3 @@
+figure: ch8-figure-94
+findings: []
+summary: "Both conics, all six lines, the black dots (infinity, 0, 1) and small circles (centers, x, y, x+y, xy), and every label match the scan in place, side and topology; the speck above the right center and the mark before the left '1' are print noise, and the overlay's red field on the right half is scan background, not missing ink. Annotations describe the construction correctly in the text's terms."

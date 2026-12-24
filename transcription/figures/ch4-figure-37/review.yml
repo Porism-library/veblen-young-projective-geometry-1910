@@ -1,0 +1,9 @@
+figure: ch4-figure-37
+findings:
+  - kind: style
+    severity: minor
+    where: "left (upper) end of side RS, x = 486 to about 560, y = 350 to 382"
+    scan_shows: "the free end of RS is printed noticeably thicker, tapering down to normal width toward S; probably ink spread or a worn rule rather than an intended heavy stroke"
+    redraw_shows: "RS drawn at uniform 2.5 width along its whole length"
+    confidence: low
+summary: "The redraw has all of the scan's lines, points and labels, and places them within about a line's width. The same lines meet at X, A′, B′ and the vertices, the line ends match, and the labels (A₁, B₁, C₁, A′, B′, l) agree with the text and the annotations. The only difference is a thickened end on RS in the scan, which is probably a printing artifact."
