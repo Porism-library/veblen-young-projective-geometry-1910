@@ -12,6 +12,12 @@
             \newcommand{\persp}{\mathrel{\underset{\wedge}{=}}}
             \newcommand{\perspby}[1]{\mathrel{\overset{#1}{\underset{\wedge}{=}}}}
         </macros>
+        <!-- PreTeXt's PDF font lacks these characters, so these lines draw them in print. The -->
+        <!-- web edition shows them as they are.                                               -->
+        <latex-image-preamble>
+            \usepackage{newunicodechar}
+            \newunicodechar{′}{\texorpdfstring{\ensuremath{{}^{\prime}}}{\string′}}
+        </latex-image-preamble>
     </docinfo>
 
     <book xml:id="book-veblen-young-projective-geometry-1910">
