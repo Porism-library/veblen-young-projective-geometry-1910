@@ -1,0 +1,9 @@
+figure: ch6-figure-73
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation of line Ap-Py (A prime to P sub y), x about 545-578"
+    scan_shows: "The line from A prime to P sub y passes through the point Y (Y is where four lines meet: l sub infinity, l prime sub 0, X Y and A prime P sub y)."
+    redraw_shows: "The line is drawn correctly through Y, but its annotation says only 'The line from A prime to P sub y', and the annotation of Y names only l sub infinity and l prime sub 0. A screen-reader user would not learn that A prime P sub y passes through Y."
+    confidence: medium
+summary: "The geometry, points, dashed line A' Z P_{y+z}, crossings and labels all match the scan closely; the overlay is almost all black. The only gap is that the annotations don't say the line A' P_y passes through Y. The 'Fig. 73' caption is left out on purpose, since it is the figure's caption."

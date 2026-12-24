@@ -1,0 +1,9 @@
+figure: ch8-figure-90
+findings:
+  - kind: place
+    severity: minor
+    where: "left end of the dashed axis o, near the meeting point of A B and A prime B prime, x = 15 to 45, y = 197 to 210"
+    scan_shows: "The first dash of the axis starts almost at the vertex, at about x = 24 (it runs about x = 24 to 44), leaving a gap of under 10 units after the meeting point of A B and A prime B prime."
+    redraw_shows: "The axis starts at S = (42, 207.6), so the first dash begins about 24 units from the vertex. The scan's first dash is missing and the axis looks detached from the point it comes from. Moving S to about (24, 201) would fix it."
+    confidence: medium
+summary: "The redraw matches the scan: same points, lines, conic shape, crossings, dashed axis, labels and annotations. The only difference is that the dashed axis starts about one dash too far from the vertex on the left."

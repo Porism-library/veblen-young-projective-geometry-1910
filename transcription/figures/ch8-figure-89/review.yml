@@ -1,0 +1,15 @@
+figure: ch8-figure-89
+findings:
+  - kind: style
+    severity: minor
+    where: "the conic's upper arc, near x = 950-1100, y = 600-680, and its left side between B prime and C prime (x = 545-575, y = 360-460)"
+    scan_shows: "The conic is drawn as one smooth, evenly curving oval."
+    redraw_shows: "The spline runs through the right points (within about 2 units at x = 1000, 1100 and 1145) but shows faint flats and bumps at its control points: a nearly straight stretch around x = 1000-1050 on the upper right, and a slight polygonal look on the arc from B prime down to C prime. It is visible only at full size."
+    confidence: low
+  - kind: place
+    severity: minor
+    where: "lower end of the tangent at B prime, near (522, 140)"
+    scan_shows: "The nearly vertical tangent at B prime stops at about y = 144."
+    redraw_shows: "It stops at y = 135, about 9 units (two line widths) lower. The tangent at C prime also ends about 5 units lower than in the scan (136 against 141)."
+    confidence: medium
+summary: "The redraw is faithful. All six conic points, R, S, the four tangent intersections, the pole, every tangent, chord and axis line, the two dashed polars and all ten labels match the scan in place, in style and in which lines pass through which points. The only differences are a slightly lumpy spline and one line end about 9 units long."

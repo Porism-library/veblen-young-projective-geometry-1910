@@ -1,0 +1,21 @@
+figure: ch11-figure-111
+findings:
+  - kind: place
+    severity: minor
+    where: "lower end of the dashed part of line b, below Q', near (555, 355-375)"
+    scan_shows: "The dashed continuation of b runs on past Q' (last dash near (554,379)) and ends on the dashed lower edge of the upright plane at about (558,356), where it makes a small cross."
+    redraw_shows: "The dashed part of b stops at (551,375), about 20 units short of the upright plane's lower edge, so it does not reach that edge."
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "annotation for line-b"
+    scan_shows: "b is dashed below O through Q' and on to the lower edge of the upright plane."
+    redraw_shows: "The annotation says b is 'dashed below O to Q prime', which suggests it ends at Q'. Better: 'dashed below O through Q prime to the lower edge of the upright plane'."
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "annotation for upright-plane"
+    scan_shows: "The lower edge of the upright plane is dashed only as far as the right edge of the horizontal plane (about x = 938). From there to the corner it is solid."
+    redraw_shows: "The drawing is correct, but the annotation says the whole lower edge is dashed."
+    confidence: high
+summary: "The redraw is faithful. All three planes, the lines a, b, c, the conics A², B², C², the nine numbered points, O, P, P', Q, Q', R, R' and every label match the scan in place, style and how they cross. The only differences are that dashed b stops slightly short of the upright plane's lower edge and two annotations are slightly imprecise."

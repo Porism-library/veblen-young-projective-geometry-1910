@@ -1,0 +1,9 @@
+figure: ch8-figure-97
+findings:
+  - kind: place
+    severity: minor
+    where: "the conic: at the circle minus lambda (x = 650, y = 181), on the right side below M (x = 667-700, y = 300-400), along the top between lambda and lambda squared (x = 426-527, y = 467-476), at the lower right (x = 590, y = 128), and just below O (x = 145-150, y = 278-302)"
+    scan_shows: "The conic is a smooth oval with no corners. It passes through minus lambda without a break in direction, and its right side and its top bend evenly."
+    redraw_shows: "The conic spline has visible corners and flat stretches. There is a clear kink at minus lambda, short straight runs with corners on the right side below M and at the lower right, a flattened, faceted top around lambda and lambda squared, and a slight corner just below O. The points and the topology are correct, but the oval looks lumpy beside the scan's smooth curve. Fewer or more evenly spaced control points would fix it."
+    confidence: high
+summary: "Every line, point, circle and label is present and in place, and all the collinearities (N-A-1x-minus 1, N-lambda-x-minus lambda, M-A-1y, M-lambda-y, minus 1-x-lambda squared) hold to within a dot's width. The only difference is that the conic is drawn with visible corners and flat stretches, where the scan's conic is smooth."

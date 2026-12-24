@@ -1,0 +1,9 @@
+figure: ch5-figure-57
+findings:
+  - kind: style
+    severity: minor
+    where: "the conic's outline, upper left near (345, 684) and upper right near (600, 647) to (613, 635)"
+    scan_shows: "a smooth, evenly curving oval with no corners anywhere"
+    redraw_shows: "an oval in the right place, but the spline through many hand-placed points shows faint flats and slight corners at these spots, so the outline looks a little lumpy close up. Fewer control points, or a fitted ellipse, would remove this."
+    confidence: low
+summary: "Faithful redraw: all eight lines, the conic, the four solid and six open points, every crossing (the fans at Q, D, A and B, and the line through p p one, p two p three and Q), every line end, and all nine labels match the scan, as do the annotations. The only finding is a faint unevenness in the conic's curve, visible only close up."

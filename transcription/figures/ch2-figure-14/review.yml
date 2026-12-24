@@ -1,0 +1,9 @@
+figure: ch2-figure-14
+findings:
+  - kind: style
+    severity: minor
+    where: "the points O (141,149), A3 (821,92), B3 (842,202), C3 (903,593) and the line A3-C3"
+    scan_shows: "Large dark blobs at O, A3, B3 and C3, each with a lighter hollow centre and a small ring inside (A3 and C3 show this most clearly). These look like small printed open circles, like the ones at A1, B1, C1, A2, B2, C2, with a reader's red pencil drawn over them; job.yml says these four points are traced in red pencil. The A3-C3 line (heaviest from B3 to A3) also looks heavier than the other plain lines, which may be the same pencil."
+    redraw_shows: "Solid black dots of size 8 at O, A3, B3, C3, and the A3-C3 line at thickness 3.5 against 2 for the other plain lines. So the redraw may be copying the reader's pencil emphasis rather than what was printed: the four points may have been printed as small open circles, and the axis at ordinary weight. Doubtful: the grayscale scan cannot separate pencil from ink."
+    confidence: low
+summary: "Faithful. Every line, dashed projector, point and label of the scan is present, in place, with the right incidences and the right dashed/solid style. The only doubt is whether the heavy dots at O, A3, B3, C3 and the heavier A3-C3 line copy a reader's pencil marks rather than the print."

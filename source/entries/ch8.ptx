@@ -34,7 +34,8 @@
         <!-- Original: Fig. 85 -->
         <figure xml:id="ch8-figure-85">
             <caption/>
-            <image source="ch8-figure-85" width="90%">
+            <image width="90%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch8-figure-85.pdf, which stays beside it. -->
                 <description>
                     <p>
                         The proof of Theorem 1.
@@ -46,6 +47,88 @@
                         The printed label Fig. 85 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch8-figure-85-diagram">
+                    <diagram dimensions="(1275,567)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1275,567)">
+                        <definition>M=(157.5,103.8)</definition>
+                        <definition>N=(1066.3,114.4)</definition>
+                        <definition>A=(497.6,107.8)</definition>
+                        <definition>B=(708.5,110.2)</definition>
+                        <definition>Ap=(782,111.1)</definition>
+                        <definition>Bp=(926,112.8)</definition>
+                        <definition>S=(959.4,492.5)</definition>
+                        <definition>Sp=(649,342)</definition>
+                        <definition>Q=(581.8,309.6)</definition>
+                        <definition>App=(691.1,269)</definition>
+                        <definition>Bpp=(786.1,228.4)</definition>
+
+                        <line at="base-line" endpoints="((84,102.9),(1184,115.8))" thickness="5.5"/>
+                        <line at="line-MS" endpoints="((78,65.2),(1062,542.4))" thickness="5.5"/>
+                        <line at="line-QN" endpoints="((506,340.1),(1138,85.5))" thickness="5.5"/>
+                        <line at="line-SA" endpoints="(A,S)" thickness="5.5"/>
+                        <line at="line-SB" endpoints="(B,S)" thickness="5.5"/>
+                        <line at="line-SpAp" endpoints="((625,383.7),Ap)" thickness="5.5"/>
+                        <line at="line-SpBp" endpoints="((609,375.1),Bp)" thickness="5.5"/>
+
+                        <group at="double-points">
+                          <point at="point-M" p="M" size="11" fill="black"/>
+                          <point at="point-N" p="N" size="11" fill="black"/>
+                        </group>
+                        <group at="open-points">
+                          <point at="point-A" p="A" size="9" fill="white" stroke="black" thickness="4"/>
+                          <point at="point-B" p="B" size="9" fill="white" stroke="black" thickness="4"/>
+                          <point at="point-Ap" p="Ap" size="9" fill="white" stroke="black" thickness="4"/>
+                          <point at="point-Bp" p="Bp" size="9" fill="white" stroke="black" thickness="4"/>
+                          <point at="point-S" p="S" size="9" fill="white" stroke="black" thickness="4"/>
+                          <point at="point-Sp" p="Sp" size="9" fill="white" stroke="black" thickness="4"/>
+                          <point at="point-Q" p="Q" size="9" fill="white" stroke="black" thickness="4"/>
+                          <point at="point-App" p="App" size="9" fill="white" stroke="black" thickness="4"/>
+                          <point at="point-Bpp" p="Bpp" size="9" fill="white" stroke="black" thickness="4"/>
+                        </group>
+
+                        <group at="labels">
+                          <label anchor="(159,65)" alignment="c" scale="2.4"><m>M</m></label>
+                          <label anchor="(498,63)" alignment="c" scale="2.4"><m>A</m></label>
+                          <label anchor="(701,69)" alignment="c" scale="2.4"><m>B</m></label>
+                          <label anchor="(778,73)" alignment="c" scale="2.4"><m>A'</m></label>
+                          <label anchor="(921,73)" alignment="c" scale="2.4"><m>B'</m></label>
+                          <label anchor="(1060,77)" alignment="c" scale="2.4"><m>N</m></label>
+                          <label anchor="(946,531)" alignment="c" scale="2.4"><m>S</m></label>
+                          <label anchor="(670,392)" alignment="c" scale="2.4"><m>S'</m></label>
+                          <label anchor="(574,353)" alignment="c" scale="2.4"><m>Q</m></label>
+                          <label anchor="(690,230)" alignment="c" scale="2.4"><m>A''</m></label>
+                          <label anchor="(843,240)" alignment="c" scale="2.4"><m>B''</m></label>
+                        </group>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Figure 85, the proof that M N A A prime is projective with M N B B prime. A line carries M, A, B, A prime, B prime, N; a line through M carries Q, S prime and S. Lines from S to A and B and from S prime to A prime and B prime meet in A double prime and B double prime, and the line through them passes through Q and N.">
+                          <annotation ref="base-line" text="The given line, carrying from left to right the double point M, then A, B, A prime, B prime, and the double point N."/>
+                          <annotation ref="line-MS" text="A line through M, rising to the right through Q, S prime and S."/>
+                          <annotation ref="line-QN" text="The line A double prime B double prime, which meets the line S S prime in Q and passes through N."/>
+                          <annotation ref="line-SA" text="The line S A, from S down to A, through A double prime."/>
+                          <annotation ref="line-SB" text="The line S B, from S down to B, through B double prime."/>
+                          <annotation ref="line-SpAp" text="The line S prime A prime, from just above S prime down to A prime, through A double prime."/>
+                          <annotation ref="line-SpBp" text="The line S prime B prime, from just above S prime down to B prime, through B double prime."/>
+                          <annotation ref="double-points" text="The double points M and N, drawn as black dots on the given line.">
+                            <annotation ref="point-M" text="The double point M, at the left, where the line through S and S prime meets the given line."/>
+                            <annotation ref="point-N" text="The double point N, at the right, where the line A double prime B double prime meets the given line."/>
+                          </annotation>
+                          <annotation ref="open-points" text="The other points, drawn as small open circles.">
+                            <annotation ref="point-A" text="The point A on the given line."/>
+                            <annotation ref="point-B" text="The point B on the given line."/>
+                            <annotation ref="point-Ap" text="The point A prime on the given line, homologous to A."/>
+                            <annotation ref="point-Bp" text="The point B prime on the given line, homologous to B."/>
+                            <annotation ref="point-S" text="The point S, at the upper right, on the line through M."/>
+                            <annotation ref="point-Sp" text="The point S prime, on the line through M between Q and S."/>
+                            <annotation ref="point-Q" text="The point Q, where the line A double prime B double prime meets the line S S prime."/>
+                            <annotation ref="point-App" text="The point A double prime, where S A and S prime A prime meet."/>
+                            <annotation ref="point-Bpp" text="The point B double prime, where S B and S prime B prime meet."/>
+                          </annotation>
+                          <annotation ref="labels" text="The letters naming the points."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -644,7 +727,8 @@
         <!-- Original: Fig. 86 -->
         <figure xml:id="ch8-figure-86">
             <caption/>
-            <image source="ch8-figure-86" width="90%">
+            <image width="90%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch8-figure-86.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two conics, drawn side by side.
@@ -653,6 +737,92 @@
                         The printed label Fig. 86 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch8-figure-86-diagram">
+                    <diagram dimensions="(1283,450)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1283,450)">
+                        <definition>P=(96.7,96)</definition>
+                        <definition>A=(245,290.4)</definition>
+                        <definition>B=(344.5,93.5)</definition>
+                        <definition>C=(579,384)</definition>
+                        <definition>Ap=(879,88.6)</definition>
+                        <definition>Bp=(1143.5,295)</definition>
+                        <definition>Cp=(836,346.5)</definition>
+                        <definition>Pp=(1127.5,86)</definition>
+
+                        <group at="left-figure">
+                          <spline at="conic-left" closed="yes" N="400" stroke="black" thickness="4"
+                            points="(A,(290,336),(380,388),(480,411),(535,405),C,(598,345),(608,305),(605,269),(593,232),(570.5,196.5),(542,168),(506,142),(466,120),(420,102),(383,95.5),B,(290,104),(250,124),(225,160),(216,206),(222,250),A)"/>
+                          <line at="tangent-A" endpoints="((69.9,60.1),(310.8,373))" thickness="4"/>
+                          <line at="tangent-B" endpoints="((52.8,97.4),(462.3,92.6))" thickness="4"/>
+                          <line at="chord-AB" endpoints="((223.4,334.3),(364.8,52))" thickness="4"/>
+                          <circle at="point-A" center="A" radius="7.5" stroke="black" fill="white" thickness="4"/>
+                          <circle at="point-B" center="B" radius="7.5" stroke="black" fill="white" thickness="4"/>
+                          <circle at="point-C" center="C" radius="7.5" stroke="black" fill="white" thickness="4"/>
+                          <circle at="point-P" center="P" radius="7.5" stroke="black" fill="white" thickness="4"/>
+                          <label at="label-A" anchor="(252,336)" alignment="c" scale="2.2"><m>A</m></label>
+                          <label at="label-B" anchor="(327,58)" alignment="c" scale="2.2"><m>B</m></label>
+                          <label at="label-C" anchor="(611,393)" alignment="c" scale="2.2"><m>C</m></label>
+                          <label at="label-P" anchor="(107.7,62)" alignment="c" scale="2.2"><m>P</m></label>
+                          <label at="label-C2" anchor="(380,280)" alignment="c" scale="2.2"><m>C^2</m></label>
+                        </group>
+
+                        <group at="right-figure">
+                          <spline at="conic-right" closed="yes" N="400" stroke="black" thickness="4"
+                            points="(Ap,(849,91.5),(819,100),(790,116),(770,140),(758,170),(754,205),(759,235),(770,268),(790,300),(812,325),Cp,(870,371),(900,388),(950,405.8),(1000,412.5),(1050,407.5),(1100,390),(1130,358),(1141,335),Bp,(1130,242.5),(1100,194.8),(1050,148.5),(1000,118),(950,98.2),Ap)"/>
+                          <line at="tangent-Ap" endpoints="((801,89.6),(1184.6,84.5))" thickness="4"/>
+                          <line at="tangent-Bp" endpoints="((1123.5,34.3),(1151.3,373.6))" thickness="4"/>
+                          <line at="chord-ApBp" endpoints="((836,57),(1182.9,323.8))" thickness="4"/>
+                          <circle at="point-Ap" center="Ap" radius="7.5" stroke="black" fill="white" thickness="4"/>
+                          <circle at="point-Bp" center="Bp" radius="7.5" stroke="black" fill="white" thickness="4"/>
+                          <circle at="point-Cp" center="Cp" radius="7.5" stroke="black" fill="white" thickness="4"/>
+                          <circle at="point-Pp" center="Pp" radius="7.5" stroke="black" fill="white" thickness="4"/>
+                          <label at="label-Ap" anchor="(902,54.6)" alignment="c" scale="2.2"><m>A'</m></label>
+                          <label at="label-Bp" anchor="(1188,283.7)" alignment="c" scale="2.2"><m>B'</m></label>
+                          <label at="label-Cp" anchor="(805,362)" alignment="c" scale="2.2"><m>C'</m></label>
+                          <label at="label-Pp" anchor="(1165,54.6)" alignment="c" scale="2.2"><m>P'</m></label>
+                          <label at="label-C12" anchor="(948,255)" alignment="c" scale="2.2"><m>C_1^2</m></label>
+                        </group>
+
+                        <label at="caption" anchor="(625,18)" alignment="c" scale="1.8">Fig. 86</label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Two conics side by side, C squared on the left and C one squared on the right, each with three marked points, the tangents at two of them meeting in the pole of their chord.">
+                          <annotation ref="left-figure" text="The conic C squared with points A, B, C and the pole P of the chord A B.">
+                            <annotation ref="conic-left" text="The conic C squared, an oval tilted up to the right, passing through A, B and C."/>
+                            <annotation ref="tangent-A" text="The tangent to C squared at A, running down to the left through P."/>
+                            <annotation ref="tangent-B" text="The tangent to C squared at B, a nearly horizontal line through P."/>
+                            <annotation ref="chord-AB" text="The chord A B, the polar of P, extended a little beyond A and B."/>
+                            <annotation ref="point-A" text="The point A on C squared, at the upper left."/>
+                            <annotation ref="point-B" text="The point B on C squared, at the bottom."/>
+                            <annotation ref="point-C" text="The point C on C squared, at the upper right."/>
+                            <annotation ref="point-P" text="The point P, where the tangents at A and at B meet; the pole of A B."/>
+                            <annotation ref="label-A" text="Label A."/>
+                            <annotation ref="label-B" text="Label B."/>
+                            <annotation ref="label-C" text="Label C."/>
+                            <annotation ref="label-P" text="Label P."/>
+                            <annotation ref="label-C2" text="Label C squared, inside the conic."/>
+                          </annotation>
+                          <annotation ref="right-figure" text="The conic C one squared with points A prime, B prime, C prime and the pole P prime of the chord A prime B prime.">
+                            <annotation ref="conic-right" text="The conic C one squared, an oval tilted up to the right, passing through A prime, B prime and C prime."/>
+                            <annotation ref="tangent-Ap" text="The tangent to C one squared at A prime, a nearly horizontal line through P prime."/>
+                            <annotation ref="tangent-Bp" text="The tangent to C one squared at B prime, a nearly vertical line through P prime."/>
+                            <annotation ref="chord-ApBp" text="The chord A prime B prime, the polar of P prime, extended a little beyond both points."/>
+                            <annotation ref="point-Ap" text="The point A prime on C one squared, at the bottom."/>
+                            <annotation ref="point-Bp" text="The point B prime on C one squared, at the right."/>
+                            <annotation ref="point-Cp" text="The point C prime on C one squared, at the upper left."/>
+                            <annotation ref="point-Pp" text="The point P prime, where the tangents at A prime and at B prime meet; the pole of A prime B prime."/>
+                            <annotation ref="label-Ap" text="Label A prime."/>
+                            <annotation ref="label-Bp" text="Label B prime."/>
+                            <annotation ref="label-Cp" text="Label C prime."/>
+                            <annotation ref="label-Pp" text="Label P prime."/>
+                            <annotation ref="label-C12" text="Label C one squared, inside the conic."/>
+                          </annotation>
+                          <annotation ref="caption" text="The printed label Fig. 86, below the drawing."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -814,7 +984,8 @@
         <!-- Original: Fig. 87 -->
         <figure xml:id="ch8-figure-87">
             <caption/>
-            <image source="ch8-figure-87" width="60%">
+            <image width="60%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch8-figure-87.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two conics tangent to a common line a at the point A.
@@ -824,6 +995,52 @@
                         The printed label Fig. 87 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch8-figure-87-diagram">
+                    <diagram dimensions="(854,438)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,854,438)">
+                        <definition>A=(300.5,93.1)</definition>
+                        <definition>R=(786.2,95.5)</definition>
+                        <definition>T1=(504,330)</definition>
+                        <definition>X=(520,290.5)</definition>
+
+                        <line at="line-a" endpoints="((18.5,91.7),(826.9,95.7))" thickness="4"/>
+
+                        <spline at="conic-C1" stroke="black" N="1200" thickness="4" points="((320,397.5),(350,396),(380,392.5),(420,381),(462,361),T1,X,(527.5,252),(519,210),(499,179),(459.5,140),(424,120),(380,104),(340,96),A,(255,94.8),(210,104.2),(180,117.2),(150,134.5),(120,158.8),(100,189.5),(90,225),(91,256),(103.5,290),(123.8,320),(156.5,350),(200,373.2),(250,388.5),(285,394.8),(320,397.5))" closed="yes"/>
+
+                        <spline at="conic-C" stroke="black" N="1200" thickness="4" points="((390,316.2),(420,314.2),(455,310.5),(480,307.5),(503,302),X,(540,276.3),(556,256),(561,232),(557.8,210),(550,185),(536,167.5),(511,147.5),(484,132.5),(450,119),(420,110),(380,101),(340,95),A,(255,96),(230,103.5),(205,116),(183,130),(165.2,150),(159,170),(158.5,195),(168.8,220),(183.8,240),(204.8,260),(234.8,280),(265,293.3),(300,305),(350,313.5),(390,316.2))" closed="yes"/>
+
+                        <line at="tangent-x-prime" endpoints="((431.2,389.4),(823,65))" thickness="4"/>
+                        <line at="tangent-x" endpoints="((483.8,317.5),(824,68))" thickness="4"/>
+
+                        <point at="point-A" p="A" size="6" fill="white" stroke="black"/>
+                        <point at="point-R" p="R" size="6" fill="white" stroke="black"/>
+
+                        <label at="label-A" anchor="(302,58)" alignment="c"><m>A</m></label>
+                        <label at="label-a" anchor="(590,69)" alignment="c"><m>a</m></label>
+                        <label at="label-x" anchor="(617,188)" alignment="c"><m>x</m></label>
+                        <label at="label-x-prime" anchor="(642,248)" alignment="c"><m>x'</m></label>
+                        <label at="label-C1" anchor="(160,382)" alignment="c"><m>C_1^2</m></label>
+                        <label at="label-C" anchor="(258,320)" alignment="c"><m>C^2</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two conics C squared and C sub 1 squared, both tangent to the line a at the point A. From a further point of a, two tangents rise to the upper left: x, tangent to C squared, and x prime, tangent to C sub 1 squared.">
+                          <annotation ref="line-a" text="The common tangent a of the two conics, a nearly horizontal line along the bottom."/>
+                          <annotation ref="point-A" text="The point A on the line a, drawn as a small circle, where both conics touch a."/>
+                          <annotation ref="conic-C1" text="The conic C sub 1 squared, the larger oval, touching a at A and touched by x prime at its upper right."/>
+                          <annotation ref="conic-C" text="The conic C squared, an oval mostly inside C sub 1 squared, touching a at A; at the upper right it crosses C sub 1 squared and reaches beyond it, and it is touched there by x."/>
+                          <annotation ref="point-R" text="A point of a to the right, drawn as a small circle, where the tangents x and x prime meet a."/>
+                          <annotation ref="tangent-x" text="The tangent x of C squared, from the point on a up to the upper left, passing through the crossing of the two conics."/>
+                          <annotation ref="tangent-x-prime" text="The tangent x prime of C sub 1 squared, the homologous tangent of x, meeting x on a and rising more steeply to the upper left."/>
+                          <annotation ref="label-A" text="Label A."/>
+                          <annotation ref="label-a" text="Label a."/>
+                          <annotation ref="label-x" text="Label x."/>
+                          <annotation ref="label-x-prime" text="Label x prime."/>
+                          <annotation ref="label-C1" text="Label C sub 1 squared."/>
+                          <annotation ref="label-C" text="Label C squared."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -932,7 +1149,8 @@
         <!-- Original: Fig. 88 -->
         <figure xml:id="ch8-figure-88">
             <caption/>
-            <image source="ch8-figure-88" width="90%">
+            <image width="90%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch8-figure-88.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two diagrams side by side.
@@ -943,6 +1161,139 @@
                         The printed label Fig. 88 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch8-figure-88-diagram">
+                    <diagram dimensions="(1275,850)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1275,850)">
+                        <!-- Left: point conic -->
+                        <definition>A=(97.2,379.2)</definition>
+                        <definition>B=(212.8,638)</definition>
+                        <definition>C=(358.8,682.8)</definition>
+                        <definition>Cp=(480.8,518)</definition>
+                        <definition>Bp=(471.2,407.2)</definition>
+                        <definition>Ap=(382.8,244)</definition>
+                        <definition>f(t)=(289.2+0.179*257.5*sin(t)+189*cos(t), 430.5+257.5*sin(t))</definition>
+                        <parametric-curve at="conic-left" function="f" domain="(0,2*pi)" N="200" stroke="black" thickness="3.5"/>
+                        <line at="line-o" endpoints="((151.2,140),(539.2,735.2))" thickness="3"/>
+                        <line at="AAp" endpoints="(A,Ap)" thickness="3"/>
+                        <line at="ApB" endpoints="(Ap,B)" thickness="3"/>
+                        <line at="ABp" endpoints="(A,Bp)" thickness="3"/>
+                        <line at="ApC" endpoints="(Ap,C)" thickness="3"/>
+                        <line at="ACp" endpoints="(A,Cp)" thickness="3"/>
+                        <line at="BCp" endpoints="(B,Cp)" thickness="3"/>
+                        <line at="BpC" endpoints="(Bp,C)" thickness="3"/>
+                        <group at="points-left">
+                          <point p="A" size="6" fill="white" stroke="black" thickness="3"/>
+                          <point p="B" size="6" fill="white" stroke="black" thickness="3"/>
+                          <point p="C" size="6" fill="white" stroke="black" thickness="3"/>
+                          <point p="Cp" size="6" fill="white" stroke="black" thickness="3"/>
+                          <point p="Bp" size="6" fill="white" stroke="black" thickness="3"/>
+                          <point p="Ap" size="6" fill="white" stroke="black" thickness="3"/>
+                        </group>
+                        <label at="label-A" anchor="(62,382)" alignment="c" scale="2.4"><m>A</m></label>
+                        <label at="label-B" anchor="(184,652)" alignment="c" scale="2.4"><m>B</m></label>
+                        <label at="label-C" anchor="(364,720)" alignment="c" scale="2.4"><m>C</m></label>
+                        <label at="label-Cp" anchor="(514,520)" alignment="c" scale="2.4"><m>C'</m></label>
+                        <label at="label-Bp" anchor="(500,404)" alignment="c" scale="2.4"><m>B'</m></label>
+                        <label at="label-Ap" anchor="(414,228)" alignment="c" scale="2.4"><m>A'</m></label>
+                        <label at="label-o" anchor="(526,688)" alignment="c" scale="2.4"><m>o</m></label>
+
+                        <!-- Right: line conic -->
+                        <definition>P1=(679.6,426.8)</definition>
+                        <definition>P2=(796.8,285.8)</definition>
+                        <definition>P3=(983.8,236.4)</definition>
+                        <definition>P4=(1137.3,766.6)</definition>
+                        <definition>P5=(796.8,118.4)</definition>
+                        <definition>P6=(1112.4,103.5)</definition>
+                        <definition>O=(945,112.6)</definition>
+                        <definition>g(t)=(908+213*cos(t), 381-21*cos(t)+119*sin(t))</definition>
+                        <parametric-curve at="conic-right" function="g" domain="(0,2*pi)" N="200" stroke="black" thickness="3.5"/>
+                        <!-- Each tangent is broken where its label is set into it, as in the print. -->
+                        <group at="tangent-a">
+                          <line endpoints="((543.9,325.6),(839.3,545.2))" thickness="3"/>
+                          <line endpoints="((863.3,563),(1193.7,808.6))" thickness="3"/>
+                        </group>
+                        <group at="tangent-ap">
+                          <line endpoints="((533.3,360.1),(1047,218.6))" thickness="3"/>
+                          <line endpoints="((1067,213.1),(1220.3,170.9))" thickness="3"/>
+                        </group>
+                        <group at="tangent-b">
+                          <line endpoints="((581,410.4),(882.5,236.3))" thickness="3"/>
+                          <line endpoints="((900,226.2),(1203.8,50.7))" thickness="3"/>
+                        </group>
+                        <group at="tangent-bp">
+                          <line endpoints="((655.6,496.3),(756.3,224.4))" thickness="3"/>
+                          <line endpoints="((766.8,196.3),(814.9,66.3))" thickness="3"/>
+                        </group>
+                        <group at="tangent-c">
+                          <line endpoints="((740.5,84.9),(834.4,143))" thickness="3"/>
+                          <line endpoints="((853.8,154.9),(1200.1,369.1))" thickness="3"/>
+                        </group>
+                        <group at="tangent-cp">
+                          <line endpoints="((1136.4,826),(1126.7,498))" thickness="3"/>
+                          <line endpoints="((1126,474),(1114,63.6))" thickness="3"/>
+                        </group>
+                        <line at="join-1" endpoints="((635,480.6),(992.9,53))" thickness="3"/>
+                        <line at="join-2" endpoints="((1157.6,828.7),(926.5,37))" thickness="3"/>
+                        <line at="join-3" endpoints="((666.1,126.3),(1200.1,100.8))" thickness="3"/>
+                        <group at="points-right">
+                          <point p="P1" size="6" fill="white" stroke="black" thickness="3"/>
+                          <point p="P2" size="6" fill="white" stroke="black" thickness="3"/>
+                          <point p="P3" size="6" fill="white" stroke="black" thickness="3"/>
+                          <point p="P4" size="6" fill="white" stroke="black" thickness="3"/>
+                          <point p="P5" size="6" fill="white" stroke="black" thickness="3"/>
+                          <point p="P6" size="6" fill="white" stroke="black" thickness="3"/>
+                        </group>
+                        <point at="point-O" p="O" size="6" fill="black" stroke="black"/>
+                        <label at="label-a" anchor="(852,552.5)" alignment="c" scale="2.4"><m>a</m></label>
+                        <label at="label-ap" anchor="(1062,218)" alignment="c" scale="2.4"><m>a'</m></label>
+                        <label at="label-b" anchor="(893,236)" alignment="c" scale="2.4"><m>b</m></label>
+                        <label at="label-bp" anchor="(768,211)" alignment="c" scale="2.4"><m>b'</m></label>
+                        <label at="label-c" anchor="(843,149)" alignment="c" scale="2.4"><m>c</m></label>
+                        <label at="label-cp" anchor="(1130,488)" alignment="c" scale="2.4"><m>c'</m></label>
+                        <label at="label-O" anchor="(919,82.2)" alignment="c" scale="2.4"><m>O</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two diagrams side by side. On the left, a conic with six points A, B, C, C prime, B prime, A prime, the lines joining them crosswise, and the line o through their meeting points. On the right, a conic with six tangents a, a prime, b, b prime, c, c prime, their crosswise intersection points, and three lines joining those points through a common point O.">
+                          <annotation ref="conic-left" text="The left conic, an oval taller than it is wide."/>
+                          <annotation ref="points-left" text="The points A, B, C, C prime, B prime and A prime on the left conic, drawn as small circles. A is at the far left, B and C at the top, C prime and B prime on the right, A prime at the lower right."/>
+                          <annotation ref="AAp" text="The line A A prime."/>
+                          <annotation ref="ApB" text="The line A prime B."/>
+                          <annotation ref="ABp" text="The line A B prime, meeting A prime B on the line o."/>
+                          <annotation ref="ApC" text="The line A prime C."/>
+                          <annotation ref="ACp" text="The line A C prime, meeting A prime C on the line o."/>
+                          <annotation ref="BCp" text="The line B C prime."/>
+                          <annotation ref="BpC" text="The line B prime C, meeting B C prime on the line o."/>
+                          <annotation ref="line-o" text="The line o, running across the left conic from lower left to upper right through the meeting points of A prime B and A B prime, A prime C and A C prime, B C prime and B prime C."/>
+                          <annotation ref="label-A" text="Label A."/>
+                          <annotation ref="label-B" text="Label B."/>
+                          <annotation ref="label-C" text="Label C."/>
+                          <annotation ref="label-Cp" text="Label C prime."/>
+                          <annotation ref="label-Bp" text="Label B prime."/>
+                          <annotation ref="label-Ap" text="Label A prime."/>
+                          <annotation ref="label-o" text="Label o."/>
+                          <annotation ref="conic-right" text="The right conic, an oval wider than it is tall."/>
+                          <annotation ref="tangent-a" text="The tangent a, touching the conic at its upper left and rising to the upper right."/>
+                          <annotation ref="tangent-ap" text="The tangent a prime, touching the conic at its bottom and falling gently to the right."/>
+                          <annotation ref="tangent-b" text="The tangent b, touching the conic at its lower left and falling to the lower right."/>
+                          <annotation ref="tangent-bp" text="The tangent b prime, touching the conic at its left and falling steeply to the bottom."/>
+                          <annotation ref="tangent-c" text="The tangent c, touching the conic at its lower right and rising to the right."/>
+                          <annotation ref="tangent-cp" text="The tangent c prime, nearly vertical, touching the conic at its right end."/>
+                          <annotation ref="points-right" text="The six intersection points, drawn as small circles: a b prime at the upper left, a prime b at the bottom of the conic, a prime c below the conic to the right, a c prime at the top right, b prime c at the lower left and b c prime at the lower right."/>
+                          <annotation ref="join-1" text="The line joining a b prime and a prime b, passing through O."/>
+                          <annotation ref="join-2" text="The line joining a c prime and a prime c, passing through O."/>
+                          <annotation ref="join-3" text="The line joining b prime c and b c prime, passing through O."/>
+                          <annotation ref="point-O" text="The point O, drawn as a black dot below the conic, common to the three joining lines."/>
+                          <annotation ref="label-a" text="Label a."/>
+                          <annotation ref="label-ap" text="Label a prime."/>
+                          <annotation ref="label-b" text="Label b."/>
+                          <annotation ref="label-bp" text="Label b prime."/>
+                          <annotation ref="label-c" text="Label c."/>
+                          <annotation ref="label-cp" text="Label c prime."/>
+                          <annotation ref="label-O" text="Label O."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1086,7 +1437,8 @@
         <!-- Original: Fig. 89 -->
         <figure xml:id="ch8-figure-89">
             <caption/>
-            <image source="ch8-figure-89" width="90%">
+            <image width="90%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch8-figure-89.pdf, which stays beside it. -->
                 <description>
                     <p>
                         The proof of Theorem 14.
@@ -1097,6 +1449,110 @@
                         The printed label Fig. 89 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch8-figure-89-diagram">
+                    <diagram dimensions="(1275,775)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1275,775)">
+                        <definition>A=(875,689)</definition>
+                        <definition>Ap=(1114,406.6)</definition>
+                        <definition>B=(640.9,309)</definition>
+                        <definition>Bp=(541.5,463.8)</definition>
+                        <definition>C=(764.7,269)</definition>
+                        <definition>Cp=(573.8,354.7)</definition>
+                        <definition>R=(161.8,217)</definition>
+                        <definition>S=(338.3,96.3)</definition>
+                        <definition>TC=(290,689)</definition>
+                        <definition>TB=(552,689)</definition>
+                        <definition>UB=(969.5,156)</definition>
+                        <definition>UC=(1015.6,232)</definition>
+                        <definition>P=(797.4,374)</definition>
+
+                        <spline at="conic" stroke="black" thickness="4" closed="yes"
+                          points="(A,(945,681),(1000,662.5),(1050,642),(1100,604),(1133,560),(1145,510),(1138,450),Ap,(1075,361),(1026.5,320),(975,294),(900,274),(830,266),C,(700,286),B,(605,330),Cp,(555,398),(543,440),Bp,(545,500),(567.5,550),(605,590),(650,621),(700,648),(750,666),(800,680),A)"/>
+
+                        <line at="tangent-A" endpoints="((169,687),(1080,688.5))" thickness="4"/>
+                        <line at="tangent-Bp" endpoints="(TB,(522,135))" thickness="4"/>
+                        <line at="tangent-Cp" endpoints="(TC,(757,136))" thickness="4"/>
+                        <line at="tangent-B" endpoints="((277,473.5),UB)" thickness="4"/>
+                        <line at="tangent-C" endpoints="((235.5,343),UC)" thickness="4"/>
+                        <line at="tangent-Ap" endpoints="((927.5,74),(1208.7,563))" thickness="4"/>
+
+                        <line at="line-ABp" endpoints="((875,683.5),(161.8,214))" thickness="4"/>
+                        <line at="line-ApB" endpoints="(Ap,R)" thickness="4"/>
+                        <line at="line-ACp" endpoints="((875.3,680),S)" thickness="4"/>
+                        <line at="line-ApC" endpoints="(Ap,S)" thickness="4"/>
+                        <polygon at="axis" points="((44.5,303),R,S,(408.8,50))" stroke="black" thickness="4"/>
+
+                        <line at="polar-r" endpoints="((562.3,679),UB)" thickness="4" dash="28 16"/>
+                        <line at="polar-s" endpoints="((297.2,687),(1015.6,235.5))" thickness="4" dash="27 16"/>
+
+                        <circle at="point-A" center="A" radius="9.5" stroke="black" thickness="3" fill="white"/>
+                        <circle at="point-Ap" center="Ap" radius="9.5" stroke="black" thickness="3" fill="white"/>
+                        <circle at="point-B" center="B" radius="9.5" stroke="black" thickness="3" fill="white"/>
+                        <circle at="point-Bp" center="Bp" radius="9.5" stroke="black" thickness="3" fill="white"/>
+                        <circle at="point-C" center="C" radius="9.5" stroke="black" thickness="3" fill="white"/>
+                        <circle at="point-Cp" center="Cp" radius="9.5" stroke="black" thickness="3" fill="white"/>
+                        <circle at="point-R" center="R" radius="9.5" stroke="black" thickness="3" fill="white"/>
+                        <circle at="point-S" center="S" radius="9.5" stroke="black" thickness="3" fill="white"/>
+                        <circle at="meet-A-Cp" center="TC" radius="9.5" stroke="black" thickness="3" fill="white"/>
+                        <circle at="meet-A-Bp" center="TB" radius="9.5" stroke="black" thickness="3" fill="white"/>
+                        <circle at="meet-Ap-B" center="UB" radius="9.5" stroke="black" thickness="3" fill="white"/>
+                        <circle at="meet-Ap-C" center="UC" radius="9.5" stroke="black" thickness="3" fill="white"/>
+                        <point at="pole" p="P" size="8.5" fill="black"/>
+
+                        <label at="label-A" anchor="(878,724)" alignment="c"><m>A</m></label>
+                        <label at="label-Ap" anchor="(1145,394)" alignment="c"><m>A'</m></label>
+                        <label at="label-B" anchor="(653.4,348.7)" alignment="c"><m>B</m></label>
+                        <label at="label-Bp" anchor="(508,495)" alignment="c"><m>B'</m></label>
+                        <label at="label-C" anchor="(772,302)" alignment="c"><m>C</m></label>
+                        <label at="label-Cp" anchor="(584,416.3)" alignment="c"><m>C'</m></label>
+                        <label at="label-R" anchor="(113.8,211)" alignment="c"><m>R</m></label>
+                        <label at="label-S" anchor="(295,87.5)" alignment="c"><m>S</m></label>
+                        <label at="label-r" anchor="(751.5,477)" alignment="c"><m>r</m></label>
+                        <label at="label-s" anchor="(687,406)" alignment="c"><m>s</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Figure 89, the proof that the center of a projectivity of tangents on a conic and the axis of the corresponding projectivity of points are pole and polar. A conic carries the homologous pairs A and A prime, B and B prime, C and C prime. The lines A prime B and A B prime meet in R, the lines A prime C and A C prime meet in S, and R S is the axis. Tangents at the six points meet in four marked points, which the dashed polars r and s join; r and s meet in the pole of the axis.">
+                          <annotation ref="conic" text="The conic, an oval through A at the top, A prime at the right, and C, B, C prime and B prime along its lower left side."/>
+                          <annotation ref="point-A" text="The point A on the conic, at its top, drawn as a small circle."/>
+                          <annotation ref="point-Ap" text="The point A prime on the conic, at its right, drawn as a small circle."/>
+                          <annotation ref="point-B" text="The point B on the conic, drawn as a small circle."/>
+                          <annotation ref="point-Bp" text="The point B prime on the conic, at its left, drawn as a small circle."/>
+                          <annotation ref="point-C" text="The point C on the conic, near its bottom, drawn as a small circle."/>
+                          <annotation ref="point-Cp" text="The point C prime on the conic, between B prime and B, drawn as a small circle."/>
+                          <annotation ref="tangent-A" text="The tangent at A, a horizontal line across the top of the figure."/>
+                          <annotation ref="tangent-Bp" text="The tangent at B prime, a nearly vertical line meeting the tangent at A."/>
+                          <annotation ref="tangent-Cp" text="The tangent at C prime, descending from the tangent at A to the lower right."/>
+                          <annotation ref="tangent-B" text="The tangent at B, running from the left down to the tangent at A prime."/>
+                          <annotation ref="tangent-C" text="The tangent at C, running from the left, gently down, to the tangent at A prime."/>
+                          <annotation ref="tangent-Ap" text="The tangent at A prime, a steep line at the right."/>
+                          <annotation ref="meet-A-Bp" text="The intersection of the tangents at A and B prime, a small circle on the tangent at A."/>
+                          <annotation ref="meet-A-Cp" text="The intersection of the tangents at A and C prime, a small circle at the left of the tangent at A."/>
+                          <annotation ref="meet-Ap-B" text="The intersection of the tangents at A prime and B, a small circle on the tangent at A prime."/>
+                          <annotation ref="meet-Ap-C" text="The intersection of the tangents at A prime and C, a small circle on the tangent at A prime."/>
+                          <annotation ref="line-ABp" text="The line A B prime, from A through B prime to R."/>
+                          <annotation ref="line-ApB" text="The line A prime B, from A prime through B to R."/>
+                          <annotation ref="line-ACp" text="The line A C prime, from A through C prime to S."/>
+                          <annotation ref="line-ApC" text="The line A prime C, from A prime through C to S."/>
+                          <annotation ref="point-R" text="The point R, where A prime B and A B prime meet, at the lower left, drawn as a small circle."/>
+                          <annotation ref="point-S" text="The point S, where A prime C and A C prime meet, below R, drawn as a small circle."/>
+                          <annotation ref="axis" text="The axis R S of the projectivity of points, a line through R and S at the lower left."/>
+                          <annotation ref="polar-r" text="The dashed line r, the polar of R, joining the intersection of the tangents at A and B prime to the intersection of the tangents at A prime and B."/>
+                          <annotation ref="polar-s" text="The dashed line s, the polar of S, joining the intersection of the tangents at A and C prime to the intersection of the tangents at A prime and C."/>
+                          <annotation ref="pole" text="A black dot where r and s meet, inside the conic: the pole of the axis R S."/>
+                          <annotation ref="label-A" text="The label A."/>
+                          <annotation ref="label-Ap" text="The label A prime."/>
+                          <annotation ref="label-B" text="The label B."/>
+                          <annotation ref="label-Bp" text="The label B prime."/>
+                          <annotation ref="label-C" text="The label C."/>
+                          <annotation ref="label-Cp" text="The label C prime."/>
+                          <annotation ref="label-R" text="The label R."/>
+                          <annotation ref="label-S" text="The label S."/>
+                          <annotation ref="label-r" text="The label r, beside the dashed polar r."/>
+                          <annotation ref="label-s" text="The label s, beside the dashed polar s."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1264,7 +1720,8 @@
         <!-- Original: Fig. 90, printed on page 222 (PDF 236) to the left of the statement of Theorem 16 -->
         <figure xml:id="ch8-figure-90">
             <caption/>
-            <image source="ch8-figure-90" width="55%">
+            <image width="55%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch8-figure-90.pdf, which stays beside it. -->
                 <description>
                     <p>
                         An involution on a conic.
@@ -1274,6 +1731,68 @@
                         The printed label Fig. 90 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch8-figure-90-diagram">
+                    <diagram dimensions="(775,625)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,775,625)">
+                        <definition>O=(167.5,576.2)</definition>
+                        <definition>A=(179.8,336.2)</definition>
+                        <definition>Ap=(185.2,173.8)</definition>
+                        <definition>B=(300.2,440.6)</definition>
+                        <definition>Bp=(617.1,115)</definition>
+                        <definition>P=(18.6,196.4)</definition>
+                        <definition>X=(241.7,304.9)</definition>
+                        <definition>S=(42,207.6)</definition>
+                        <definition>E=(659.4,503.2)</definition>
+
+                        <spline at="conic" closed="yes" stroke="black" thickness="5"
+                          points="(A,(236,400),B,(380,466),(470,479),(560,467),(650,435.5),(705,390),(738,320),(742,270),(727,220),(690,169),Bp,(541,88),(420.5,70.5),(300,90),(226,131),Ap,(159,232),(160,295),A)"/>
+
+                        <line at="line-OAAp" endpoints="(O,Ap)" thickness="5"/>
+                        <line at="line-OBBp" endpoints="(O,Bp)" thickness="5"/>
+                        <line at="line-AB" endpoints="(P,B)" thickness="5"/>
+                        <line at="line-ApBp" endpoints="(P,Bp)" thickness="5"/>
+                        <line at="line-ABp" endpoints="(A,Bp)" thickness="5"/>
+                        <line at="line-ApB" endpoints="(Ap,B)" thickness="5"/>
+                        <line at="axis" endpoints="(S,E)" thickness="4.5" dash="21 12"/>
+
+                        <circle at="point-O" center="O" radius="10" stroke="black" fill="black"/>
+                        <circle at="point-A" center="A" radius="7.8" stroke="black" thickness="4.5" fill="white"/>
+                        <circle at="point-Ap" center="Ap" radius="7.8" stroke="black" thickness="4.5" fill="white"/>
+                        <circle at="point-B" center="B" radius="7.8" stroke="black" thickness="4.5" fill="white"/>
+                        <circle at="point-Bp" center="Bp" radius="7.8" stroke="black" thickness="4.5" fill="white"/>
+
+                        <label at="label-O" anchor="(131,553)" alignment="c" scale="2"><m>O</m></label>
+                        <label at="label-A" anchor="(144,355)" alignment="c" scale="2"><m>A</m></label>
+                        <label at="label-Ap" anchor="(167,133)" alignment="c" scale="2"><m>A'</m></label>
+                        <label at="label-B" anchor="(315,487)" alignment="c" scale="2"><m>B</m></label>
+                        <label at="label-Bp" anchor="(627,73)" alignment="c" scale="2"><m>B'</m></label>
+                        <label at="label-o" anchor="(676,507)" alignment="c" scale="2"><m>o</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="An involution on a conic. Two conjugate pairs A, A prime and B, B prime lie on a conic. The lines A A prime and B B prime meet in the center O; the lines A B and A prime B prime, and the lines A B prime and A prime B, meet on the dashed axis o.">
+                          <annotation ref="conic" text="The conic, an oval through A, B, B prime and A prime."/>
+                          <annotation ref="point-O" text="The center O of the involution, a black dot above the conic, where A A prime and B B prime meet."/>
+                          <annotation ref="point-A" text="The point A on the conic, a small circle."/>
+                          <annotation ref="point-Ap" text="The point A prime on the conic, a small circle, the conjugate of A."/>
+                          <annotation ref="point-B" text="The point B on the conic, a small circle."/>
+                          <annotation ref="point-Bp" text="The point B prime on the conic, a small circle, the conjugate of B."/>
+                          <annotation ref="line-OAAp" text="The line A A prime, drawn from O down through A to A prime."/>
+                          <annotation ref="line-OBBp" text="The line B B prime, drawn from O down through B to B prime."/>
+                          <annotation ref="line-AB" text="The line A B, drawn from its meeting point with A prime B prime, left of the conic, through A to B."/>
+                          <annotation ref="line-ApBp" text="The line A prime B prime, drawn from its meeting point with A B, left of the conic, through A prime to B prime."/>
+                          <annotation ref="line-ABp" text="The line A B prime."/>
+                          <annotation ref="line-ApB" text="The line A prime B, crossing A B prime on the axis."/>
+                          <annotation ref="axis" text="The axis o, dashed, running to the upper right from the meeting point of A B and A prime B prime through the meeting point of A B prime and A prime B."/>
+                          <annotation ref="label-O" text="Label O."/>
+                          <annotation ref="label-A" text="Label A."/>
+                          <annotation ref="label-Ap" text="Label A prime."/>
+                          <annotation ref="label-B" text="Label B."/>
+                          <annotation ref="label-Bp" text="Label B prime."/>
+                          <annotation ref="label-o" text="Label o, for the axis."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1458,7 +1977,8 @@
         <!-- Original: Fig. 91, printed on page 225 (PDF 239) to the right of the proof -->
         <figure xml:id="ch8-figure-91">
             <caption/>
-            <image source="ch8-figure-91" width="50%">
+            <image width="50%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch8-figure-91.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A projectivity on a conic as the product of two involutions.
@@ -1469,6 +1989,85 @@
                         The printed label Fig. 91 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch8-figure-91-diagram">
+                    <diagram dimensions="(683,646)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,683,646)">
+                        <definition>O1=(16.9,583.5)</definition>
+                        <definition>O2=(172.1,332.2)</definition>
+                        <definition>A1=(286.3,505.6)</definition>
+                        <definition>B1=(185,470.6)</definition>
+                        <definition>A=(590.4,419.7)</definition>
+                        <definition>B=(570,219)</definition>
+                        <definition>Ap=(74.4,180)</definition>
+                        <definition>Bp=(159.4,124)</definition>
+                        <definition>P=(262.6,194.8)</definition>
+
+                        <spline at="conic" stroke="black" thickness="3.5"
+                          points="(A1,(340,513.2),(400,515),(460,504.8),(520,480.8),(560,456.8),A,(612.2,360),(615.5,330),(610.2,300),(597,260),B,(520,173),(460,137.8),(400,115.2),(340,103.5),(290,100.8),(240,103.8),(200,111.5),Bp,(110,152.5),Ap,(50.5,220),(39.5,260),(39.5,300),(51.5,340),(75,380),(108,416),(140,445.2),B1)"/>
+                        <spline at="conic-arc" stroke="black" thickness="3.5"
+                          points="((212.5,485),(250,496),A1)"/>
+
+                        <line at="line-AA1" endpoints="(O1,A)" thickness="3.5"/>
+                        <line at="line-BB1" endpoints="(O1,B)" thickness="3.5"/>
+                        <line at="line-A1Ap" endpoints="(A1,Ap)" thickness="3.5"/>
+                        <line at="line-B1Bp" endpoints="(B1,Bp)" thickness="3.5"/>
+                        <line at="line-ABp" endpoints="(A,Bp)" thickness="3.5"/>
+                        <line at="line-ApB" endpoints="(Ap,B)" thickness="3.5"/>
+                        <line at="axis" endpoints="(O1,(341,63.6))" thickness="3.5" dash="23 11.7"/>
+
+                        <circle at="point-O1" center="O1" radius="7.5" stroke="black" thickness="3.5" fill="white"/>
+                        <circle at="point-O2" center="O2" radius="7" stroke="black" thickness="3.5" fill="white"/>
+                        <circle at="point-A1" center="A1" radius="7.5" stroke="black" thickness="3.5" fill="white"/>
+                        <circle at="point-B1" center="B1" radius="7.5" stroke="black" thickness="3.5" fill="white"/>
+                        <circle at="point-A" center="A" radius="7.5" stroke="black" thickness="3.5" fill="white"/>
+                        <circle at="point-B" center="B" radius="7.5" stroke="black" thickness="3.5" fill="white"/>
+                        <circle at="point-Ap" center="Ap" radius="7.5" stroke="black" thickness="3.5" fill="white"/>
+                        <circle at="point-Bp" center="Bp" radius="7.5" stroke="black" thickness="3.5" fill="white"/>
+                        <circle at="point-P" center="P" radius="9" stroke="black" thickness="1" fill="black"/>
+
+                        <label at="label-O1" anchor="(66,603)" alignment="c" scale="2"><m>O_1</m></label>
+                        <label at="label-O2" anchor="(219,329)" alignment="c" scale="2"><m>O_2</m></label>
+                        <label at="label-A1" anchor="(306,534)" alignment="c" scale="2"><m>A_1</m></label>
+                        <label at="label-B1" anchor="(193,499)" alignment="c" scale="2"><m>B_1</m></label>
+                        <label at="label-A" anchor="(627,423)" alignment="c" scale="2"><m>A</m></label>
+                        <label at="label-B" anchor="(600,206)" alignment="c" scale="2"><m>B</m></label>
+                        <label at="label-Ap" anchor="(42,170)" alignment="c" scale="2"><m>A'</m></label>
+                        <label at="label-Bp" anchor="(128,105)" alignment="c" scale="2"><m>B'</m></label>
+                        <label at="label-l" anchor="(235,231)" alignment="c" scale="2"><m>l</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="A projectivity on a conic as the product of two involutions. A conic carries the points A, B, A sub 1, B sub 1, A prime and B prime. The lines A A sub 1 and B B sub 1 meet in O sub 1 outside the conic; the lines A sub 1 A prime and B sub 1 B prime meet in O sub 2 inside it; the lines A B prime and A prime B meet in a black dot. The dashed axis l passes through O sub 1, O sub 2 and the black dot.">
+                          <annotation ref="conic" text="The conic, an oval through B sub 1, A, B, B prime and A prime, drawn as a closed curve except for a short gap beside B sub 1."/>
+                          <annotation ref="conic-arc" text="The short arc of the conic from A sub 1 toward B sub 1, ending a little before B sub 1."/>
+                          <annotation ref="line-AA1" text="The line A A sub 1, from O sub 1 through A sub 1 to A."/>
+                          <annotation ref="line-BB1" text="The line B B sub 1, from O sub 1 through B sub 1 to B."/>
+                          <annotation ref="line-A1Ap" text="The line A sub 1 A prime, passing through O sub 2."/>
+                          <annotation ref="line-B1Bp" text="The line B sub 1 B prime, passing through O sub 2."/>
+                          <annotation ref="line-ABp" text="The line A B prime, passing through the black dot."/>
+                          <annotation ref="line-ApB" text="The line A prime B, passing through the black dot."/>
+                          <annotation ref="axis" text="The dashed line l, the axis of the projectivity, from O sub 1 through O sub 2 and the black dot, continuing beyond the conic."/>
+                          <annotation ref="point-O1" text="O sub 1, the center of the involution I sub 1, a small circle outside the conic at the upper left."/>
+                          <annotation ref="point-O2" text="O sub 2, the center of the involution I sub 2, a small circle inside the conic."/>
+                          <annotation ref="point-A1" text="The point A sub 1 on the conic, at the top."/>
+                          <annotation ref="point-B1" text="The point B sub 1 on the conic, at the upper left."/>
+                          <annotation ref="point-A" text="The point A on the conic, at the right."/>
+                          <annotation ref="point-B" text="The point B on the conic, at the lower right."/>
+                          <annotation ref="point-Ap" text="The point A prime on the conic, at the lower left."/>
+                          <annotation ref="point-Bp" text="The point B prime on the conic, at the bottom left."/>
+                          <annotation ref="point-P" text="The black dot where the lines A B prime and A prime B meet, a point of the axis l."/>
+                          <annotation ref="label-O1" text="Label O sub 1."/>
+                          <annotation ref="label-O2" text="Label O sub 2."/>
+                          <annotation ref="label-A1" text="Label A sub 1."/>
+                          <annotation ref="label-B1" text="Label B sub 1."/>
+                          <annotation ref="label-A" text="Label A."/>
+                          <annotation ref="label-B" text="Label B."/>
+                          <annotation ref="label-Ap" text="Label A prime."/>
+                          <annotation ref="label-Bp" text="Label B prime."/>
+                          <annotation ref="label-l" text="Label l, naming the axis."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1582,7 +2181,8 @@
         <!-- Original: Fig. 92, printed on page 227 (PDF 241) to the right of the beginning of the proof -->
         <figure xml:id="ch8-figure-92">
             <caption/>
-            <image source="ch8-figure-92" width="60%">
+            <image width="60%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch8-figure-92.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two harmonic involutions on a conic.
@@ -1593,6 +2193,81 @@
                         The printed label Fig. 92 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch8-figure-92-diagram">
+                    <diagram dimensions="(896,533)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,896,533)">
+                        <definition>A=(470,456.2)</definition>
+                        <definition>Ap=(832,346.2)</definition>
+                        <definition>A1=(270.6,291.2)</definition>
+                        <definition>A1p=(284.5,182.5)</definition>
+                        <definition>O1=(52,113.2)</definition>
+                        <definition>O2=(367.5,301.4)</definition>
+                        <definition>O3=(237,520)</definition>
+
+                        <spline at="conic" stroke="black" thickness="4.5" points="(A1,(279,313),(290,333.8),(300,348.2),(320,374.5),(360,408),(400,430.5),(440,445),A,(520,465.2),(580,467.8),(620,464.5),(660,458.5),(700,446.8),(740,430),(780,405.5),(810,375.5),Ap,(846,322),(849.5,300),(851.5,280),(850.2,260),(845.8,240),(839.5,220),(829.2,200),(815.2,180),(799,160),(760,123),(720,97.8),(660,73.8),(600,62.5),(540,58.2),(480,61.5),(420,76.2),(368.8,98.8),(336.3,117.5),(303.8,145),A1p,(273.8,192.5),(266.9,217.5),(263.8,240),(264.4,260),(266.9,278.8),A1)"/>
+
+                        <group at="lines">
+                          <line at="line-AAp" endpoints="(O3,A)" thickness="4.5"/>
+                          <line at="line-AAp-2" endpoints="(A,Ap)" thickness="4.5"/>
+                          <line at="line-A1A1p" endpoints="(O3,A1)" thickness="4.5"/>
+                          <line at="line-A1A1p-2" endpoints="(A1,A1p)" thickness="4.5"/>
+                          <line at="line-AA1" endpoints="(O1,A1)" thickness="4.5"/>
+                          <line at="line-AA1-2" endpoints="(A1,A)" thickness="4.5"/>
+                          <line at="line-ApA1p" endpoints="(O1,A1p)" thickness="4.5"/>
+                          <line at="line-ApA1p-2" endpoints="(A1p,Ap)" thickness="4.5"/>
+                          <line at="line-A1Ap" endpoints="(A1,Ap)" thickness="4.5"/>
+                          <line at="line-AA1p" endpoints="(A,A1p)" thickness="4.5"/>
+                        </group>
+
+                        <circle at="pt-A" center="A" radius="5.5" stroke="black" fill="white" thickness="2.5"/>
+                        <circle at="pt-Ap" center="Ap" radius="5.5" stroke="black" fill="white" thickness="2.5"/>
+                        <circle at="pt-A1" center="A1" radius="5.5" stroke="black" fill="white" thickness="2.5"/>
+                        <circle at="pt-A1p" center="A1p" radius="5.5" stroke="black" fill="white" thickness="2.5"/>
+                        <circle at="pt-O1" center="O1" radius="8.5" stroke="black" fill="black"/>
+                        <circle at="pt-O2" center="O2" radius="8.5" stroke="black" fill="black"/>
+                        <circle at="pt-O3" center="O3" radius="8.5" stroke="black" fill="black"/>
+
+                        <label at="lab-A" anchor="(487,490)" alignment="c" scale="2"><m>A</m></label>
+                        <label at="lab-Ap" anchor="(825,305)" alignment="c" scale="2"><m>A'</m></label>
+                        <label at="lab-A1" anchor="(237,303)" alignment="c" scale="2"><m>A_1</m></label>
+                        <label at="lab-A1p" anchor="(268,140)" alignment="c" scale="2"><m>A_1'</m></label>
+                        <label at="lab-O1" anchor="(50,150)" alignment="c" scale="2"><m>O_1</m></label>
+                        <label at="lab-O2" anchor="(392,259)" alignment="c" scale="2"><m>O_2</m></label>
+                        <label at="lab-O3" anchor="(215,492)" alignment="c" scale="2"><m>O_3</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two harmonic involutions on a conic. Four points A, A prime, A one and A one prime on the conic form a quadrangle whose diagonal points O one, O two, O three form a self-polar triangle.">
+                          <annotation ref="conic" text="The conic, an oval through A at the top, A prime at the right, A one at the left and A one prime below it."/>
+                          <annotation ref="lines" text="The six sides of the quadrangle A, A one, A prime, A one prime.">
+                            <annotation ref="line-AAp" text="The line A A prime, drawn from O three through A."/>
+                            <annotation ref="line-AAp-2" text="The line A A prime, from A to A prime."/>
+                            <annotation ref="line-A1A1p" text="The line A one A one prime, drawn from O three down to A one."/>
+                            <annotation ref="line-A1A1p-2" text="The line A one A one prime, from A one to A one prime."/>
+                            <annotation ref="line-AA1" text="The line A A one, drawn from O one to A one."/>
+                            <annotation ref="line-AA1-2" text="The line A A one, from A one to A."/>
+                            <annotation ref="line-ApA1p" text="The line A prime A one prime, drawn from O one to A one prime."/>
+                            <annotation ref="line-ApA1p-2" text="The line A prime A one prime, from A one prime to A prime."/>
+                            <annotation ref="line-A1Ap" text="The side A one A prime, passing through O two."/>
+                            <annotation ref="line-AA1p" text="The side A A one prime, passing through O two."/>
+                          </annotation>
+                          <annotation ref="pt-A" text="The point A on the conic, a small circle."/>
+                          <annotation ref="pt-Ap" text="The point A prime on the conic, a small circle."/>
+                          <annotation ref="pt-A1" text="The point A one on the conic, a small circle."/>
+                          <annotation ref="pt-A1p" text="The point A one prime on the conic, a small circle."/>
+                          <annotation ref="pt-O1" text="O one, the center of the involution I one, a black dot outside the conic at the lower left where the lines A A one and A prime A one prime meet."/>
+                          <annotation ref="pt-O2" text="O two, the center of the involution I two, a black dot inside the conic where the lines A one A prime and A A one prime meet."/>
+                          <annotation ref="pt-O3" text="O three, a black dot above the conic where the lines A A prime and A one A one prime meet."/>
+                          <annotation ref="lab-A" text="Label A."/>
+                          <annotation ref="lab-Ap" text="Label A prime."/>
+                          <annotation ref="lab-A1" text="Label A one."/>
+                          <annotation ref="lab-A1p" text="Label A one prime."/>
+                          <annotation ref="lab-O1" text="Label O one."/>
+                          <annotation ref="lab-O2" text="Label O two."/>
+                          <annotation ref="lab-O3" text="Label O three."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1651,7 +2326,8 @@
         <!-- Original: Fig. 93, printed on page 228 (PDF 242) to the left of the proof -->
         <figure xml:id="ch8-figure-93">
             <caption/>
-            <image source="ch8-figure-93" width="55%">
+            <image width="55%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch8-figure-93.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two projectivities with a common axis l.
@@ -1661,6 +2337,54 @@
                         The printed label Fig. 93 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch8-figure-93-diagram">
+                    <diagram dimensions="(783,558)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,783,558)">
+                        <definition>A=(276.9,461.9)</definition>
+                        <definition>A1=(362.5,471.6)</definition>
+                        <definition>Ap=(98.1,125.6)</definition>
+                        <definition>A1p=(365,68.1)</definition>
+                        <definition>O=(294.7,382.3)</definition>
+
+                        <spline at="conic" stroke="black" thickness="6" closed="yes"
+                          points="((628.4,294.4),(625.6,322.5),(621.5,339),(612.5,359.5),(600.5,380),(582.5,400),(540,432),(500,453),(450,467),(410,472.6),A1,(320,470),A,(232,450),(207,440),(185.8,430),(167.2,420),(137,400),(112.8,380),(95.2,360),(80.5,340),(68.5,320),(59,300),(52,280),(48.2,260),(46.2,240),(46.8,220),(51.2,200),(57.5,180),(68,160),(82.2,140),Ap,(142.5,96.3),(195,74.4),(247.5,63.9),(300,59.5),(343.8,63),A1p,(436.3,84.4),(492.5,106.9),(539.4,138.8),(576.9,172.5),(605,210),(621.9,256.9),(628.4,294.4))"/>
+
+                        <line at="axis-l" endpoints="((0,424.5),(728.5,323.5))" thickness="6"/>
+                        <line at="line-A-A1p" endpoints="(A,A1p)" thickness="5"/>
+                        <line at="line-A1-Ap" endpoints="(A1,Ap)" thickness="5"/>
+
+                        <circle at="point-A" center="A" radius="7.5" stroke="black" thickness="3.5" fill="white"/>
+                        <circle at="point-A1" center="A1" radius="7.5" stroke="black" thickness="3.5" fill="white"/>
+                        <circle at="point-Ap" center="Ap" radius="7.5" stroke="black" thickness="3.5" fill="white"/>
+                        <circle at="point-A1p" center="A1p" radius="7.5" stroke="black" thickness="3.5" fill="white"/>
+                        <circle at="point-O" center="O" radius="7.5" stroke="black" thickness="3.5" fill="white"/>
+
+                        <label at="label-A" anchor="(278,503)" alignment="c" scale="2.5"><m>A</m></label>
+                        <label at="label-A1" anchor="(380,500)" alignment="c" scale="2.5"><m>A_1</m></label>
+                        <label at="label-Ap" anchor="(162,141)" alignment="c" scale="2.5"><m>A'</m></label>
+                        <label at="label-A1p" anchor="(410,104)" alignment="c" scale="2.5"><m>A_1'</m></label>
+                        <label at="label-l" anchor="(742,330)" alignment="c" scale="2.5"><m>l</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="A conic with four points on it, A and A sub 1 at the top, A prime and A sub 1 prime at the bottom, and the common axis l of two projectivities crossing the conic. The lines A A sub 1 prime and A sub 1 A prime meet on l.">
+                          <annotation ref="conic" text="The conic on which the projectivities are given, an oval filling most of the figure."/>
+                          <annotation ref="axis-l" text="The line l, the common axis of the two projectivities, crossing the conic from upper left to right."/>
+                          <annotation ref="line-A-A1p" text="The line joining A to A sub 1 prime, passing through its intersection with the axis l."/>
+                          <annotation ref="line-A1-Ap" text="The line joining A sub 1 to A prime, meeting the line A A sub 1 prime on the axis l."/>
+                          <annotation ref="point-A" text="The point A on the conic, at the top left."/>
+                          <annotation ref="point-A1" text="The point A sub 1 on the conic, at the top right of A."/>
+                          <annotation ref="point-Ap" text="The point A prime on the conic, at the lower left."/>
+                          <annotation ref="point-A1p" text="The point A sub 1 prime on the conic, at the bottom."/>
+                          <annotation ref="point-O" text="The point on the axis l where the lines A A sub 1 prime and A sub 1 A prime meet."/>
+                          <annotation ref="label-A" text="Label A."/>
+                          <annotation ref="label-A1" text="Label A sub 1."/>
+                          <annotation ref="label-Ap" text="Label A prime."/>
+                          <annotation ref="label-A1p" text="Label A sub 1 prime."/>
+                          <annotation ref="label-l" text="Label l."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1994,7 +2718,8 @@
         <!-- Original: Fig. 94 -->
         <figure xml:id="ch8-figure-94">
             <caption/>
-            <image source="ch8-figure-94" width="90%">
+            <image width="90%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch8-figure-94.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two diagrams side by side, the sum and the product of two points on a conic.
@@ -2005,6 +2730,114 @@
                         The printed label Fig. 94 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch8-figure-94-diagram">
+                    <diagram dimensions="(1283,621)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1283,621)">
+                        <!-- Left: the sum x + y -->
+                        <definition>LC=(298,560)</definition>
+                        <definition>LInf=(82,361)</definition>
+                        <definition>LSum=(297.7,442.1)</definition>
+                        <definition>LY=(366.6,436.8)</definition>
+                        <definition>LX=(516.3,168.2)</definition>
+                        <definition>LZero=(297,80.9)</definition>
+                        <definition>LOne=(389,94.7)</definition>
+                        <!-- ellipse fitted to the scan's vertical chords: x from 34.5 to 557, chord midpoints rising 0.02 per unit -->
+                        <definition>fL(t)=(295.75+261.25*cos(t), 261.5+5.225*cos(t)+180.6*sin(t))</definition>
+
+                        <parametric-curve at="left-conic" function="fL" domain="(0,2*pi)" N="400" closed="yes" stroke="black" thickness="5"/>
+                        <line at="left-tangent" endpoints="(LC,LInf)" thickness="5"/>
+                        <line at="left-zero-line" endpoints="(LC,LZero)" thickness="5"/>
+                        <line at="left-xy-line" endpoints="(LC,LX)" thickness="5"/>
+
+                        <point at="left-inf" p="LInf" size="6" fill="black"/>
+                        <point at="left-zero" p="LZero" size="6" fill="black"/>
+                        <point at="left-one" p="LOne" size="6" fill="black"/>
+                        <point at="left-center" p="LC" size="6" fill="white"/>
+                        <point at="left-sum" p="LSum" size="6" fill="white"/>
+                        <point at="left-y" p="LY" size="6" fill="white"/>
+                        <point at="left-x" p="LX" size="6" fill="white"/>
+
+                        <label at="left-inf-label" anchor="(116,360)" alignment="c" scale="1.8"><m>\infty</m></label>
+                        <label at="left-sum-label" anchor="(250,411)" alignment="c" scale="1.8"><m>x+y</m></label>
+                        <label at="left-y-label" anchor="(358,408)" alignment="c" scale="1.8"><m>y</m></label>
+                        <label at="left-x-label" anchor="(527,141)" alignment="c" scale="1.8"><m>x</m></label>
+                        <label at="left-zero-label" anchor="(295,48)" alignment="c" scale="1.8"><m>0</m></label>
+                        <label at="left-one-label" anchor="(393,66)" alignment="c" scale="1.8"><m>1</m></label>
+
+                        <!-- Right: the product x y -->
+                        <definition>RC=(674,591)</definition>
+                        <definition>RInf=(737,347.7)</definition>
+                        <definition>RZero=(799.6,105.9)</definition>
+                        <definition>RXY=(808.9,399.6)</definition>
+                        <definition>RX=(918.8,430.1)</definition>
+                        <definition>RY=(1212.6,237)</definition>
+                        <definition>ROne=(1033,81.5)</definition>
+                        <!-- ellipse fitted the same way: x from 694 to 1214, chord midpoints rising 0.016 per unit -->
+                        <definition>fR(t)=(954+260*cos(t), 252+4.16*cos(t)+180.3*sin(t))</definition>
+
+                        <parametric-curve at="right-conic" function="fR" domain="(0,2*pi)" N="400" closed="yes" stroke="black" thickness="5"/>
+                        <line at="right-zero-inf-line" endpoints="(RC,RZero)" thickness="5"/>
+                        <line at="right-one-line" endpoints="(RC,ROne)" thickness="5"/>
+                        <line at="right-xy-line" endpoints="(RC,RY)" thickness="5"/>
+
+                        <point at="right-inf" p="RInf" size="6" fill="black"/>
+                        <point at="right-zero" p="RZero" size="6" fill="black"/>
+                        <point at="right-one" p="ROne" size="6" fill="black"/>
+                        <point at="right-center" p="RC" size="6" fill="white"/>
+                        <point at="right-product" p="RXY" size="6" fill="white"/>
+                        <point at="right-x" p="RX" size="6" fill="white"/>
+                        <point at="right-y" p="RY" size="6" fill="white"/>
+
+                        <label at="right-inf-label" anchor="(770.6,347.7)" alignment="c" scale="1.8"><m>\infty</m></label>
+                        <label at="right-product-label" anchor="(857,393)" alignment="c" scale="1.8"><m>x\,y</m></label>
+                        <label at="right-x-label" anchor="(946,453)" alignment="c" scale="1.8"><m>x</m></label>
+                        <label at="right-y-label" anchor="(1231,221)" alignment="c" scale="1.8"><m>y</m></label>
+                        <label at="right-zero-label" anchor="(797,72)" alignment="c" scale="1.8"><m>0</m></label>
+                        <label at="right-one-label" anchor="(1036,46)" alignment="c" scale="1.8"><m>1</m></label>
+
+                        <label at="caption" anchor="(580,21)" alignment="e" scale="2.6">Fig. 94</label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Figure 94: two diagrams side by side. Left, the sum x plus y of two points on a conic; right, the product x y.">
+                          <annotation ref="left-conic" text="The left conic, an oval, carrying the points infinity, zero, one, x, y and x plus y."/>
+                          <annotation ref="left-tangent" text="The tangent to the left conic at infinity, running up to the center of the involution."/>
+                          <annotation ref="left-xy-line" text="The line joining x and y, which passes through the center above the conic, where it meets the tangent at infinity."/>
+                          <annotation ref="left-zero-line" text="The line from the center to the point zero; it meets the conic again in x plus y."/>
+                          <annotation ref="left-center" text="The center of the involution, a small circle above the conic, where the tangent at infinity meets the line x y."/>
+                          <annotation ref="left-inf" text="The point infinity, a black dot on the upper left of the conic."/>
+                          <annotation ref="left-zero" text="The point zero, a black dot at the bottom of the conic."/>
+                          <annotation ref="left-one" text="The point one, a black dot on the bottom of the conic, right of zero."/>
+                          <annotation ref="left-sum" text="The point x plus y, a small circle at the top of the conic, directly above zero."/>
+                          <annotation ref="left-y" text="The point y, a small circle on the top of the conic, right of x plus y."/>
+                          <annotation ref="left-x" text="The point x, a small circle on the lower right of the conic."/>
+                          <annotation ref="left-inf-label" text="Label infinity."/>
+                          <annotation ref="left-sum-label" text="Label x plus y."/>
+                          <annotation ref="left-y-label" text="Label y."/>
+                          <annotation ref="left-x-label" text="Label x."/>
+                          <annotation ref="left-zero-label" text="Label zero."/>
+                          <annotation ref="left-one-label" text="Label one."/>
+                          <annotation ref="right-conic" text="The right conic, an oval, carrying the points infinity, zero, one, x, y and x y."/>
+                          <annotation ref="right-zero-inf-line" text="The line zero infinity, running from zero through infinity up to the center of the involution at the upper left."/>
+                          <annotation ref="right-xy-line" text="The line joining x and y, which passes through the same center."/>
+                          <annotation ref="right-one-line" text="The line from the center to the point one; it meets the conic in x y."/>
+                          <annotation ref="right-center" text="The center of the involution, a small circle above and left of the conic, where the lines zero infinity and x y meet."/>
+                          <annotation ref="right-inf" text="The point infinity, a black dot on the upper left of the conic."/>
+                          <annotation ref="right-zero" text="The point zero, a black dot on the lower left of the conic."/>
+                          <annotation ref="right-one" text="The point one, a black dot at the bottom of the conic."/>
+                          <annotation ref="right-product" text="The point x y, a small circle on the upper left of the conic, between infinity and x."/>
+                          <annotation ref="right-x" text="The point x, a small circle at the top of the conic."/>
+                          <annotation ref="right-y" text="The point y, a small circle on the right of the conic."/>
+                          <annotation ref="right-inf-label" text="Label infinity."/>
+                          <annotation ref="right-product-label" text="Label x y."/>
+                          <annotation ref="right-x-label" text="Label x."/>
+                          <annotation ref="right-y-label" text="Label y."/>
+                          <annotation ref="right-zero-label" text="Label zero."/>
+                          <annotation ref="right-one-label" text="Label one."/>
+                          <annotation ref="caption" text="The printed label Fig. 94, below the drawing."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -2018,7 +2851,8 @@
         <!-- Original: Fig. 95 -->
         <figure xml:id="ch8-figure-95">
             <caption/>
-            <image source="ch8-figure-95" width="85%">
+            <image width="85%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch8-figure-95.pdf, which stays beside it. -->
                 <description>
                     <p>
                         The square root of a number on a conic.
@@ -2027,6 +2861,56 @@
                         The printed label Fig. 95 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch8-figure-95-diagram">
+                    <diagram dimensions="(1267,533)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1267,533)">
+                        <definition>P=(165,327)</definition>
+                        <definition>A=(1035,341)</definition>
+                        <definition>Inf=(937,93.5)</definition>
+                        <definition>X=(681,453)</definition>
+                        <definition>One=(492.5,332.3)</definition>
+                        <definition>Zero=(472.5,234)</definition>
+
+                        <ellipse at="conic" center="(766,258)" axes="(296,203)" stroke="black" thickness="3"/>
+
+                        <line at="line-0-inf" endpoints="(P,Inf)" thickness="4"/>
+                        <line at="line-1-a" endpoints="(P,A)" thickness="4"/>
+                        <line at="tangent" endpoints="(P,X)" thickness="4"/>
+
+                        <point at="point-0" p="Zero" size="8" fill="black"/>
+                        <point at="point-1" p="One" size="8" fill="black"/>
+                        <point at="point-inf" p="Inf" size="8.5" fill="black"/>
+                        <point at="point-a" p="A" size="7" fill="white" thickness="3"/>
+                        <point at="point-x" p="X" size="7" fill="white" thickness="3"/>
+                        <point at="point-P" p="P" size="7" fill="white" thickness="3"/>
+
+                        <label at="label-x" anchor="(687.5,490.5)" alignment="c" scale="2.5"><m>x</m></label>
+                        <label at="label-a" anchor="(1075.5,347)" alignment="c" scale="2.5"><m>a</m></label>
+                        <label at="label-1" anchor="(505,297.5)" alignment="c" scale="2.5"><m>1</m></label>
+                        <label at="label-0" anchor="(448,208)" alignment="c" scale="2.5"><m>0</m></label>
+                        <label at="label-inf" anchor="(943,66)" alignment="c" scale="2.5"><m>\infty</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The square root of a number on a conic. A conic carries the points 0, 1 and infinity, marked by black dots, and the points a and x, marked by small circles. The lines 0 infinity and 1 a meet in a small circle to the left of the conic, and from this point a tangent touches the conic at x.">
+                          <annotation ref="conic" text="The conic, an oval wider than it is tall."/>
+                          <annotation ref="line-0-inf" text="The line 0 infinity, from the point of intersection on the left, through the point 0 on the left of the conic, to the point infinity at the lower right of the conic."/>
+                          <annotation ref="line-1-a" text="The line 1 a, nearly horizontal, from the point of intersection, through the point 1 on the left of the conic, to the point a on the right of the conic."/>
+                          <annotation ref="tangent" text="The tangent from the point of intersection of the lines 0 infinity and 1 a, touching the conic at the point x near the top."/>
+                          <annotation ref="point-0" text="The point 0 on the conic, a black dot, on the left."/>
+                          <annotation ref="point-1" text="The point 1 on the conic, a black dot, on the left above 0."/>
+                          <annotation ref="point-inf" text="The point infinity on the conic, a black dot, at the lower right."/>
+                          <annotation ref="point-a" text="The point a on the conic, a small circle, on the right."/>
+                          <annotation ref="point-x" text="The point x on the conic, a small circle, near the top, where the tangent touches."/>
+                          <annotation ref="point-P" text="The point of intersection of the lines 0 infinity and 1 a, a small circle to the left of the conic."/>
+                          <annotation ref="label-x" text="Label x."/>
+                          <annotation ref="label-a" text="Label a."/>
+                          <annotation ref="label-1" text="Label 1."/>
+                          <annotation ref="label-0" text="Label 0."/>
+                          <annotation ref="label-inf" text="Label infinity."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -2077,7 +2961,8 @@
         <!-- Original: Fig. 96, printed on page 233 (PDF 247) to the right of the end of the statement and the beginning of the proof -->
         <figure xml:id="ch8-figure-96">
             <caption/>
-            <image source="ch8-figure-96" width="65%">
+            <image width="65%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch8-figure-96.pdf, which stays beside it. -->
                 <description>
                     <p>
                         The proof of Theorem 24.
@@ -2086,6 +2971,70 @@
                         The printed label Fig. 96 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch8-figure-96-diagram">
+                    <diagram dimensions="(908,475)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,908,475)">
+                        <definition>V=(16,344.5)</definition>
+                        <definition>P0=(264.4,246.9)</definition>
+                        <definition>P1=(276.2,319.4)</definition>
+                        <definition>Pinf=(655.6,84.4)</definition>
+                        <definition>Pa=(823.8,270)</definition>
+                        <definition>Px=(318.8,381.2)</definition>
+                        <definition>Pxp=(694.4,426.2)</definition>
+
+                        <line at="line-x-xprime" endpoints="(V,Pxp)" thickness="4"/>
+                        <line at="line-V-1" endpoints="(V,P1)" thickness="4"/>
+                        <line at="line-0-inf" endpoints="(V,Pinf)" thickness="4"/>
+                        <line at="line-1-a" endpoints="((310,317.5),Pa)" thickness="4"/>
+
+                        <spline at="conic" closed="yes" stroke="black" thickness="3"
+                          points="(P0,(271,220),(283,200),(294,180),(309,160),(327,140),(354,120),(389,100),(444,80),(500,68.5),(550,65.5),(600,68),(640,75),(680,86.5),(708,100),(741,120),(766,140),(786,160),(799,180),(812,200),(820,220),(826,240),(826.5,258),Pa,(820,300),(812,320),(801,340),(785,360),(766,380),(740,400),Pxp,(653,440),(600,451),(550,457),(500,456),(440,444.4),(390,428),(355,408.5),Px,(299,360),(286,340),P1,(268,300),(263.5,280),(263.5,262),P0)"/>
+
+                        <point at="dot-0" p="P0" size="9" fill="black"/>
+                        <point at="dot-1" p="P1" size="9" fill="black"/>
+                        <point at="dot-inf" p="Pinf" size="9" fill="black"/>
+                        <circle at="circle-a" center="Pa" radius="8" stroke="black" thickness="3" fill="white"/>
+                        <circle at="circle-x" center="Px" radius="8" stroke="black" thickness="3" fill="white"/>
+                        <circle at="circle-xprime" center="Pxp" radius="8" stroke="black" thickness="3" fill="white"/>
+
+                        <label at="label-x" anchor="(318.8,412.5)" alignment="c"><m>x</m></label>
+                        <label at="label-xprime" anchor="(698,390)" alignment="c"><m>x'</m></label>
+                        <label at="label-1" anchor="(302.5,332.5)" alignment="c"><m>1</m></label>
+                        <label at="label-B" anchor="(238.8,302.5)" alignment="c"><m>B</m></label>
+                        <label at="label-0" anchor="(293.8,261.9)" alignment="c"><m>0</m></label>
+                        <label at="label-A" anchor="(230,214)" alignment="c"><m>A</m></label>
+                        <label at="label-Aprime" anchor="(676,124)" alignment="c"><m>A'</m></label>
+                        <label at="label-inf" anchor="(682.5,58)" alignment="c"><m>\infty</m></label>
+                        <label at="label-a" anchor="(855,267)" alignment="c"><m>a</m></label>
+                        <label at="label-Bprime" anchor="(797,240)" alignment="c"><m>B'</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="A conic carrying the points 0, 1 and infinity as black dots, also labelled A, B and A prime, and the points a, x and x prime as small circles, a also labelled B prime. The lines 0 infinity, 1 a and x x prime meet in a point to the left of the conic.">
+                          <annotation ref="conic" text="The conic, an oval on which the involution is taken."/>
+                          <annotation ref="line-0-inf" text="The line 0 infinity, from the common point at the left through the point 0 to the point infinity."/>
+                          <annotation ref="line-V-1" text="The line from the common point at the left to the point 1."/>
+                          <annotation ref="line-1-a" text="The line 1 a, drawn from just beyond the point 1 across the conic to the point a."/>
+                          <annotation ref="line-x-xprime" text="The line x x prime, from the common point at the left through x to x prime."/>
+                          <annotation ref="dot-0" text="The point 0, also labelled A, a black dot on the left of the conic."/>
+                          <annotation ref="dot-1" text="The point 1, also labelled B, a black dot on the conic just above 0."/>
+                          <annotation ref="dot-inf" text="The point infinity, also labelled A prime, a black dot at the lower right of the conic."/>
+                          <annotation ref="circle-a" text="The point a, also labelled B prime, a small circle at the right end of the conic."/>
+                          <annotation ref="circle-x" text="The point x, a small circle at the upper left of the conic."/>
+                          <annotation ref="circle-xprime" text="The point x prime, a small circle at the upper right of the conic."/>
+                          <annotation ref="label-x" text="Label x."/>
+                          <annotation ref="label-xprime" text="Label x prime."/>
+                          <annotation ref="label-1" text="Label 1."/>
+                          <annotation ref="label-B" text="Label B."/>
+                          <annotation ref="label-0" text="Label 0."/>
+                          <annotation ref="label-A" text="Label A."/>
+                          <annotation ref="label-Aprime" text="Label A prime."/>
+                          <annotation ref="label-inf" text="Label infinity."/>
+                          <annotation ref="label-a" text="Label a."/>
+                          <annotation ref="label-Bprime" text="Label B prime."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -2167,7 +3116,8 @@
         <!-- Original: Fig. 97, printed on page 234 (PDF 248) to the left of the text -->
         <figure xml:id="ch8-figure-97">
             <caption/>
-            <image source="ch8-figure-97" width="55%">
+            <image width="55%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch8-figure-97.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Coördinates on a conic.
@@ -2179,6 +3129,107 @@
                         The printed label Fig. 97 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch8-figure-97-diagram">
+                    <diagram dimensions="(829,762)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,829,762)">
+                        <definition>N=(240.5,710.5)</definition>
+                        <definition>M=(638,421)</definition>
+                        <definition>O=(147,290)</definition>
+                        <definition>A=(300,442.5)</definition>
+                        <definition>Oney=(184.4,450)</definition>
+                        <definition>Y=(199,527)</definition>
+                        <definition>Onex=(323.7,339.5)</definition>
+                        <definition>X=(494.5,383)</definition>
+                        <definition>L=(426,471.9)</definition>
+                        <definition>L2=(526.5,466.9)</definition>
+                        <definition>Lm=(650.6,180.6)</definition>
+                        <definition>Mone=(378,80)</definition>
+
+                        <line at="x-axis" endpoints="((10,253.4),(746,449.8))" thickness="4.5"/>
+                        <line at="y-axis" endpoints="(O,N)" thickness="3.5"/>
+                        <line at="tangent-M" endpoints="(N,(804,300.1))" thickness="4.5"/>
+                        <line at="line-N-minus-one" endpoints="(N,Mone)" thickness="3.5"/>
+                        <line at="line-N-minus-lambda" endpoints="(N,Lm)" thickness="3.5"/>
+                        <line at="line-M-1y" endpoints="(Oney,M)" thickness="3.5"/>
+                        <line at="line-M-y" endpoints="(Y,M)" thickness="3.5"/>
+                        <line at="line-minus-one-lambda-squared" endpoints="(Mone,L2)" thickness="3.5"/>
+
+                        <spline at="conic" closed="yes" stroke="black" thickness="4"
+                          points="(O,(150.2,302),(153.8,316),(161.3,330),(172.5,348.7),(187.5,367.5),(207.5,387.5),(240,412.5),(270,429),A,(340,456),(380,467),L,(470,476),L2,(560,464),(590,453.5),(615,437),M,(667,399.3),(686.9,370.3),(699,347),(706,315),(707,288),(702,260),(693,236),(682,217),(668,198.4),Lm,(640,167.5),(628.7,156.2),(590,127.8),(558.7,112.1),(503.7,95.6),(448.7,84.6),(410,80.5),Mone,(330,86),(274,100),(250,110),(231,120),(203,140),(182,160),(165,185),(151.3,217.5),(146.3,242.5),(145.4,262),(145.2,278),O)"/>
+
+                        <point at="dot-N" p="N" size="9" fill="black"/>
+                        <point at="dot-M" p="M" size="8" fill="black"/>
+                        <point at="dot-O" p="O" size="8.5" fill="black"/>
+                        <point at="dot-A" p="A" size="8.5" fill="black"/>
+                        <point at="dot-1y" p="Oney" size="8" fill="black"/>
+                        <point at="dot-1x" p="Onex" size="8" fill="black"/>
+                        <point at="dot-minus-one" p="Mone" size="8" fill="black"/>
+                        <circle at="circle-y" center="Y" radius="6.5" stroke="black" thickness="2.5" fill="white"/>
+                        <circle at="circle-x" center="X" radius="6.5" stroke="black" thickness="2.5" fill="white"/>
+                        <circle at="circle-lambda" center="L" radius="6.5" stroke="black" thickness="2.5" fill="white"/>
+                        <circle at="circle-lambda-squared" center="L2" radius="6.5" stroke="black" thickness="2.5" fill="white"/>
+                        <circle at="circle-minus-lambda" center="Lm" radius="6.5" stroke="black" thickness="2.5" fill="white"/>
+
+                        <label at="label-inf-y" anchor="(200,706)" alignment="c"><m>\infty_y</m></label>
+                        <label at="label-N" anchor="(300.5,709)" alignment="c"><m>N</m></label>
+                        <label at="label-M" anchor="(629.5,381)" alignment="c"><m>M</m></label>
+                        <label at="label-inf-x" anchor="(699.5,406.5)" alignment="c"><m>\infty_x</m></label>
+                        <label at="label-0" anchor="(126,319)" alignment="c"><m>0</m></label>
+                        <label at="label-O" anchor="(178.5,263)" alignment="c"><m>O</m></label>
+                        <label at="label-y" anchor="(171,531)" alignment="c"><m>y</m></label>
+                        <label at="label-1y" anchor="(150,448)" alignment="c"><m>1_y</m></label>
+                        <label at="label-1" anchor="(275,472)" alignment="c"><m>1</m></label>
+                        <label at="label-A" anchor="(280,401.5)" alignment="c"><m>A</m></label>
+                        <label at="label-lambda" anchor="(433,497.5)" alignment="c"><m>\lambda</m></label>
+                        <label at="label-lambda-squared" anchor="(534,503)" alignment="c"><m>\lambda^2</m></label>
+                        <label at="label-x" anchor="(500,347)" alignment="c"><m>x</m></label>
+                        <label at="label-1x" anchor="(311,300.5)" alignment="c"><m>1_x</m></label>
+                        <label at="label-minus-one" anchor="(337,106)" alignment="c"><m>-1</m></label>
+                        <label at="label-minus-lambda" anchor="(609,177)" alignment="c"><m>-\lambda</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Coordinates on a conic. The conic passes through O at the lower left and M at the right; the tangents at O and M meet in N at the top. The line O M is the x-axis and the line O N the y-axis. Lines from N, from M and from the point minus 1 on the conic carry the points of the conic to the axes.">
+                          <annotation ref="conic" text="The conic, an oval through O, A, lambda, lambda squared, M, minus lambda and minus 1, touching the y-axis at O and the line N M at M."/>
+                          <annotation ref="x-axis" text="The x-axis, the line O M, carrying 0 at O, the point 1 sub x, the point x, and infinity sub x at M; it runs on beyond O and beyond M."/>
+                          <annotation ref="y-axis" text="The y-axis, the line O N, tangent to the conic at O, carrying 0 at O, the points 1 sub y and y, and infinity sub y at N."/>
+                          <annotation ref="tangent-M" text="The tangent to the conic at M, from N through M and on beyond it."/>
+                          <annotation ref="line-N-minus-one" text="The line from N through A, the point 1 on the conic, and through 1 sub x on the x-axis, to the point minus 1 on the conic."/>
+                          <annotation ref="line-N-minus-lambda" text="The line from N through lambda on the conic and x on the x-axis to minus lambda on the conic."/>
+                          <annotation ref="line-M-1y" text="The line from M through A, meeting the y-axis in 1 sub y."/>
+                          <annotation ref="line-M-y" text="The line from M through lambda, meeting the y-axis in y."/>
+                          <annotation ref="line-minus-one-lambda-squared" text="The line from minus 1 on the conic through x on the x-axis, meeting the conic again in lambda squared."/>
+                          <annotation ref="dot-N" text="The point N, infinity sub y, a black dot at the top."/>
+                          <annotation ref="dot-M" text="The point M, infinity sub x, a black dot on the conic at the right."/>
+                          <annotation ref="dot-O" text="The point O, 0, a black dot on the conic at the lower left."/>
+                          <annotation ref="dot-A" text="The point A, 1 on the conic, a black dot."/>
+                          <annotation ref="dot-1y" text="The point 1 sub y on the y-axis, a black dot."/>
+                          <annotation ref="dot-1x" text="The point 1 sub x on the x-axis, a black dot."/>
+                          <annotation ref="dot-minus-one" text="The point minus 1 on the conic, a black dot at the bottom."/>
+                          <annotation ref="circle-y" text="The point y on the y-axis, a small circle."/>
+                          <annotation ref="circle-x" text="The point x on the x-axis, a small circle."/>
+                          <annotation ref="circle-lambda" text="The point lambda on the conic, a small circle."/>
+                          <annotation ref="circle-lambda-squared" text="The point lambda squared on the conic, a small circle."/>
+                          <annotation ref="circle-minus-lambda" text="The point minus lambda on the conic, a small circle at the lower right."/>
+                          <annotation ref="label-inf-y" text="Label infinity sub y."/>
+                          <annotation ref="label-N" text="Label N."/>
+                          <annotation ref="label-M" text="Label M."/>
+                          <annotation ref="label-inf-x" text="Label infinity sub x."/>
+                          <annotation ref="label-0" text="Label 0."/>
+                          <annotation ref="label-O" text="Label O."/>
+                          <annotation ref="label-y" text="Label y."/>
+                          <annotation ref="label-1y" text="Label 1 sub y."/>
+                          <annotation ref="label-1" text="Label 1."/>
+                          <annotation ref="label-A" text="Label A."/>
+                          <annotation ref="label-lambda" text="Label lambda."/>
+                          <annotation ref="label-lambda-squared" text="Label lambda squared."/>
+                          <annotation ref="label-x" text="Label x."/>
+                          <annotation ref="label-1x" text="Label 1 sub x."/>
+                          <annotation ref="label-minus-one" text="Label minus 1."/>
+                          <annotation ref="label-minus-lambda" text="Label minus lambda."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

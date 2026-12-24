@@ -1,0 +1,15 @@
+figure: ch5-figure-70
+findings:
+  - kind: place
+    severity: minor
+    where: "top of B squared, x = 610 to 830, y about 460 to 491"
+    scan_shows: "A smooth, evenly curving elliptical arc, highest at about (722, 488), falling steadily to P prime."
+    redraw_shows: "The arc runs through the scan's points to within about 3 units, but it looks slightly lumpy: a hump peaking near (715, 491), then a flatter shoulder near (776, 480) before it drops to P prime. A side-by-side look shows it is not a clean ellipse. Adding or evening out the spline points would smooth it."
+    confidence: low
+  - kind: label
+    severity: minor
+    where: "label P prime, near (898, 420)"
+    scan_shows: "P prime sits clearly to the right of its dot (centre near x = 904), with white space between the dot and the line l."
+    redraw_shows: "The P prime label nearly touches the dot at (869, 427). Moving it about 8 units to the right would leave the same clear gap."
+    confidence: medium
+summary: "The redraw is faithful. Every line, point, open point and label of the scan is there, in place within about a line's width, and the crossings, tangencies and collinearities are the same (P on P0P′, Q on P0Q′, P′ on l, the tangents meeting p0 at the shared open points). The annotations are correct. The only differences are cosmetic: a slightly lumpy top arc on B squared and the P prime label sitting close to its dot."

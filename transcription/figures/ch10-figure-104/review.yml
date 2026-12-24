@@ -1,0 +1,15 @@
+figure: ch10-figure-104
+findings:
+  - kind: place
+    severity: minor
+    where: "outer oval, upper-left arc between about (60, 242) and (30, 200)"
+    scan_shows: "a smooth, evenly curving elliptical arc running into the leftmost point (x about 26, y about 167)"
+    redraw_shows: "the spline goes through the right points, but it runs nearly straight from about (64, 246) to (40, 217) and then turns sharply into the left side, so the oval has a visible corner on its upper left"
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "inner oval, left side near (89, 150)"
+    scan_shows: "a smooth rounded leftmost part (x about 87, y about 142)"
+    redraw_shows: "a slight point or bump where the spline turns between (90.8, 160) and (88, 141), so the left end looks pinched instead of round"
+    confidence: medium
+summary: "Every part is there, in the right place, and touches in the right way: two nested ovals tangent to line a only at the dot A, with correct labels and annotations. The only problems are two small kinks in the spline on the left sides of the ovals, where the scan's curves are smooth."

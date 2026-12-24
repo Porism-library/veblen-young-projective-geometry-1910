@@ -1,0 +1,7 @@
+# ch3-figure-29 (Fig. 29), notes
+
+- Crop is 633 x 500 units. The paper is mid-grey, so `./fig sample` and the overlay count most of the paper as ink: `sample` output was useless, the overlay is red nearly everywhere, and the coverage figures (18% / 100%) mean nothing. I couldn't re-init with a lower `--ink` because only `./fig` commands are allowed. Every position was measured from `./fig zoom` images (8 px/unit) and checked by eye in the scan and redraw panels of compare.png.
+- Open-circle centres (measured): C (249.6,445.6), B1 (174.4,335.6), B (277.9,276.5), A (290.9,198.5), O (419.6,199.4), A' (500,200), B' (597.5,100). Drawn as white-filled circles, radius 6.5, stroke 3. All lines have stroke 3.
+- Lines: AA' runs from x=19.4 (left end, y 197.6) to A' and stops there. The axis o runs from C through B1 and the crossing (81.9,198.2) to its lower end (46.9,147.5). C–B–A continues to (302.8,123). C–A'–B'. B1–B–O–B'. The text says B' lies on OB and on A'C, and that C lies on AB and on o. The measured points are collinear to within about 1.5 units, so I drew each line as a polygon through the measured points rather than forcing them straight.
+- Labels (zoomed): C, B with subscript 1, B, A, O, A', B', and a lowercase italic o for the axis. On B' the prime is a curved stroke touching the circle. The labels use scale 1.6 to match the bold type of the scan, which is about 27 units tall.
+- Left out: the printed caption "Fig. 29" below the drawing, since PreTeXt numbers and captions the figure itself.

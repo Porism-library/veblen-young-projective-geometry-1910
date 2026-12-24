@@ -1,0 +1,9 @@
+figure: ch1-figure-4
+findings:
+  - kind: missing
+    severity: minor
+    where: "inside the circle at T, (224, 177)"
+    scan_shows: "three small ink dots inside the open circle at T (two above, one below), which none of the other point circles have; most likely a flaw in the printing plate, not a mark that means anything"
+    redraw_shows: "an empty open circle at T, like the other points"
+    confidence: low
+summary: "The redraw matches the scan: all four lines, six open-circle points, seven labels, the crossings, and the line ends are in place, and the annotations are correct. The only difference is the speckle inside T's circle, which is almost certainly a printing flaw and fine to leave out. The 'Fig. 4' caption is left to the book's own caption."

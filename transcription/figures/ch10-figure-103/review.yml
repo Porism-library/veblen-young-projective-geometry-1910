@@ -1,0 +1,15 @@
+figure: ch10-figure-103
+findings:
+  - kind: place
+    severity: minor
+    where: "the narrow conic's right arc where it reaches (1 -1 0), x = 405 to 450, y = 60 to 75"
+    scan_shows: "The right arc of the narrow conic comes down from the upper right at a slant (about (465, 82)) and runs into the lower tangent line at a shallow angle near x = 430 to 440, y = 60, so it seems to touch the tangent and blend into it at the dot."
+    redraw_shows: "The spline flattens to a horizontal shelf at y = 63.5 (points (450,69.5), (428,63.5)) about 7 units above the tangent (which is at y = 56.5 at x = 428). It then joins Q with a visible corner against the steep left arc (Q to (392,80)). The narrow conic looks as if it sits on top of the tangent instead of touching it, which works against the figure's point that both conics share that tangent. The overlay shows red scan ink along the tangent just to the right of the dot."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "the narrow conic leaving (1 1 0) to the right, x = 455 to 485, y around 314"
+    scan_shows: "The narrow conic's right arc leaves the dot along the upper tangent and drops away from it near x = 480 to 485."
+    redraw_shows: "The arc leaves P almost horizontally ((480,314)), about 7 units below the tangent at x = 480, so there is a slight corner at P against the left arc, which comes up at a slope of about 0.7. You only see this side by side."
+    confidence: low
+summary: "Every line, point, label and the dashed polar with its extensions is there and in place, and the annotations are correct. The only difference is how the narrow conic meets the two points: at (1 -1 0) above all, it reaches the point along a flat shelf above the tangent with a corner, where the scan's arc blends into the tangent."

@@ -1,0 +1,15 @@
+figure: ch1-figure-13
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation pi-prime-line (the line Q to X4 on pi prime)"
+    scan_shows: "The line across pi prime, parallel to its upper edge, passes through both the point where line P A meets pi prime (near (209,340)) and the point A prime (near (282,283)); A prime lies on it."
+    redraw_shows: "The geometry is right (A prime sits on the line), but the annotation says only that the line goes 'through the point where the line P A meets pi prime'. It does not say that A prime lies on it too, though that is what the figure is for (the line on pi prime through A prime)."
+    confidence: high
+  - kind: place
+    severity: minor
+    where: "the solid lower part of the line from P, between where it crosses pi prime's lower edge (about (166,228)) and A (about (118,111))"
+    scan_shows: "The engraved stroke bows slightly to the left, about 3 to 4 units at y = 165, so it reaches A along a slight curve."
+    redraw_shows: "A straight segment. It lies about a line's width to the right of the scan's ink at mid-length. This is probably an engraving wobble, and the straight line is the right geometry."
+    confidence: low
+summary: "The redraw is faithful: every line, open-circle point, dashed hidden segment, crossing, and label (P, P', pi, pi', A, A') matches the scan in place, topology, and style. The only notes are an annotation that leaves out that A' lies on the line across pi prime, and a slight bow in the engraved line near A."

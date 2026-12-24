@@ -1,0 +1,9 @@
+figure: ch8-figure-86
+findings:
+  - kind: place
+    severity: minor
+    where: "the conic C squared just right of and below C, x = 580 to 608, y = 300 to 384"
+    scan_shows: "The oval rounds off smoothly through C and runs down its right side as one even curve (through about (607, 283))."
+    redraw_shows: "The spline turns a visible corner at C and runs almost straight down to about (608, 305), then bulges slightly before curving in. It stays within a line's width of the scan's curve, so only a side-by-side look shows the lumpier outline."
+    confidence: low
+summary: "Faithful: every line, point, label and crossing of both conics matches the scan in place and topology, and the annotations are correct. The only difference is a slight corner in the left oval's outline at C."

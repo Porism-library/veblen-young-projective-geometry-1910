@@ -1,0 +1,3 @@
+figure: ch6-figure-72
+findings: []
+summary: "The redraw matches the scan: same two horizontal lines, four slanted lines, six open-circle points, three braces with cusps on the same sides, and all labels. Crossings, end points and gaps at the braces agree to within a line's width. The subscript under the third point looks like z in the blurred scan, but it is the same glyph as the x in P_{x+y}, and the text calls it P_x, so the redraw's P_x is right. The printed 'Fig. 72' caption is left out on purpose because the book's caption replaces it."

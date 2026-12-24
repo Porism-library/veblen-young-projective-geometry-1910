@@ -1,0 +1,11 @@
+# ch11-figure-115 (Fig. 115): notes
+
+- Measured with `sample` (columns and rows, every 10 units) and zooms of the P/a′ area, the R/l/m area, the right half, the q label, the R circle and the vertex of ρ.
+- The scan's paper grows dark grey towards the right (x > ~830), so there `sample` and the overlay count the whole background as ink: the overlay is solid red there and the "31% of scan ink matched" figure means little. I placed the right side of ρ, the a/b label ends, the end of the ρ trace and the dashed end of m from zooms (`zoom/right.png`, `zoom/rhov.png`) instead.
+- Lines l and m each fit one straight line from their top end, through P, to their lower end (l: slope −3.0; m: about −1.36), and both pass through P at (377.2, 607). Each is solid above the top edge of π, dashed from that edge to its circle on a′ or b′, solid from there on (with a gap for its label), and dashed past its circle on a or b. l turns solid again below the lower edge of ρ.
+- **Labelling as printed:** the line through the circles on a′ and a is labelled *m*, and the line through the circles on b′ and b is labelled *l*. The text says the reverse (l meets a and a′, m meets b and b′). I kept the scan's labels and wrote the annotations from the drawing.
+- P₃₄ is placed on q. R (457, 227) also lies on q. Its circle is a little smaller than the others; its right and lower part is solid and its upper-left part is a row of dots, drawn here as a solid arc and a dashed arc.
+- The line q has a gap where its label stands (between y ≈ 78 and 109).
+- Slight bends kept as drawn: a and b run through their circles with small changes of slope (R→circle and circle→end), so they are drawn as two-segment broken lines. The trace of the plane lm in π (from the point of q at (432.6, 192.5) up through the circles on b′ and a′ to a short stub above) also bends slightly at the b′ circle. The circle on b′ is placed where l meets b′. The trace runs about 3 units from it.
+- Labels are set at scale 2.4 to match the size of the scan's type. They are in a different typeface from the scan's.
+- Not settled: the exact dash lengths (I used 24/10 for a, a′, b, b′ and 20/10 for the dashed parts of l and m), and whether the circle at P₃₄ is broken on its left like R's (it looks partly blotted; drawn as a full circle).

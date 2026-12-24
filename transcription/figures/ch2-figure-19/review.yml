@@ -1,0 +1,9 @@
+figure: ch2-figure-19
+findings:
+  - kind: annotation
+    severity: minor
+    where: "the side P2'P4', x = 418 to 436, y = 365 to 790"
+    scan_shows: "The near-vertical line from P2' down through P4' to P24 looks about as heavy as the other sides of the upper quadrangle. At most it is a little darker near P24, which may be ink spread in the scan."
+    redraw_shows: "The line is drawn at thickness 4.5 against 3.5 for the other sides, and its annotation says it is 'drawn heavier'. A screen-reader user is told about an emphasis the printed figure may not have."
+    confidence: low
+summary: "The redraw is faithful. All 8 vertices, the 6 points on l, O, the 12 sides, the 4 dashed joins (with their overhangs), and every label match the scan in place and topology. The line running past P14 to the left edge is the reader's red pencil and is rightly left out. The only doubt is whether P2'P4' is really heavier than the other sides, as the redraw and its annotation say."

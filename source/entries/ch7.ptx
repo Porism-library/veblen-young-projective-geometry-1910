@@ -19,7 +19,8 @@
         <!-- Original: Fig. 78 (set on page 169, PDF 183, to the right of the paragraph above) -->
         <figure xml:id="ch7-figure-78">
             <caption/>
-            <image source="ch7-figure-78" width="75%">
+            <image width="75%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch7-figure-78.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two lines, the axes, meet at the lower left in a solid point labelled O = 0 sub x = 0 sub y.
@@ -30,6 +31,69 @@
                         The printed label Fig. 78 is below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch7-figure-78-diagram">
+                    <diagram dimensions="(950,567)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,950,567)">
+                        <definition>O=(104,128)</definition>
+                        <definition>Ix=(788,134.5)</definition>
+                        <definition>Iy=(698,471)</definition>
+                        <definition>One_x=(309,130)</definition>
+                        <definition>A=(403,131)</definition>
+                        <definition>One_y=(284,232)</definition>
+                        <definition>B=(493,352.5)</definition>
+                        <definition>P=(555,306.5)</definition>
+
+                        <polygon at="x-axis" points="((15,127.2),O,Ix,(890,137.5))" stroke="black" thickness="6"/>
+                        <polygon at="y-axis" points="((19,78),O,Iy,(820,542))" stroke="black" thickness="6"/>
+                        <line at="l-infinity" endpoints="((699.5,471),(790,134.5))" thickness="6"/>
+                        <line at="line-a" endpoints="(A,Iy)" thickness="6"/>
+                        <line at="line-b" endpoints="(B,Ix)" thickness="6"/>
+
+                        <group at="points">
+                          <point at="point-O" p="O" size="10" fill="black"/>
+                          <point at="point-1x" p="One_x" size="10" fill="black"/>
+                          <point at="point-inf-x" p="Ix" size="10" fill="black"/>
+                          <point at="point-1y" p="One_y" size="10" fill="black"/>
+                          <point at="point-inf-y" p="Iy" size="10" fill="black"/>
+                          <point at="point-a" p="A" size="9.5" fill="white" thickness="4"/>
+                          <point at="point-b" p="B" size="9.5" fill="white" thickness="4"/>
+                          <point at="point-P" p="P" size="9.5" fill="white" thickness="4"/>
+                        </group>
+
+                        <group at="labels">
+                          <label anchor="(166,88)" alignment="c" scale="1.55"><m>O=0_x=0_y</m></label>
+                          <label anchor="(321,89)" alignment="c" scale="1.7"><m>1_x</m></label>
+                          <label anchor="(410,95)" alignment="c" scale="1.7"><m>a</m></label>
+                          <label anchor="(777,102)" alignment="c" scale="1.7"><m>\infty_x</m></label>
+                          <label anchor="(291,259)" alignment="c" scale="1.7"><m>1_y</m></label>
+                          <label anchor="(484,386)" alignment="c" scale="1.7"><m>b</m></label>
+                          <label anchor="(594,312)" alignment="c" scale="1.7"><m>P</m></label>
+                          <label anchor="(741,454)" alignment="c" scale="1.7"><m>\infty_y</m></label>
+                          <label anchor="(772,317)" alignment="c" scale="1.7"><m>l_\infty</m></label>
+                        </group>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Nonhomogeneous coordinates in a plane: the x-axis and the y-axis meet at the origin O, which is 0 sub x and 0 sub y. The line l infinity joins infinity sub y and infinity sub x; the line from a to infinity sub y and the line from b to infinity sub x meet in the point P.">
+                          <annotation ref="x-axis" text="The x-axis, the nearly horizontal line, carrying O, 1 sub x, a and infinity sub x from left to right."/>
+                          <annotation ref="y-axis" text="The y-axis, rising to the upper right from O, carrying O, 1 sub y, b and infinity sub y."/>
+                          <annotation ref="l-infinity" text="The line l infinity, joining infinity sub y and infinity sub x."/>
+                          <annotation ref="line-a" text="The line P infinity sub y, from a on the x-axis through P to infinity sub y."/>
+                          <annotation ref="line-b" text="The line P infinity sub x, from b on the y-axis through P to infinity sub x."/>
+                          <annotation ref="points" text="The points of the figure.">
+                            <annotation ref="point-O" text="The origin O, equal to 0 sub x and 0 sub y, a solid dot where the axes meet."/>
+                            <annotation ref="point-1x" text="The point 1 sub x on the x-axis, a solid dot."/>
+                            <annotation ref="point-inf-x" text="The point infinity sub x on the x-axis, a solid dot."/>
+                            <annotation ref="point-1y" text="The point 1 sub y on the y-axis, a solid dot."/>
+                            <annotation ref="point-inf-y" text="The point infinity sub y on the y-axis, a solid dot."/>
+                            <annotation ref="point-a" text="The point a on the x-axis, between 1 sub x and infinity sub x, an open circle."/>
+                            <annotation ref="point-b" text="The point b on the y-axis, between 1 sub y and infinity sub y, an open circle."/>
+                            <annotation ref="point-P" text="The point P, an open circle, where the line from a to infinity sub y meets the line from b to infinity sub x."/>
+                          </annotation>
+                          <annotation ref="labels" text="The labels O equals 0 sub x equals 0 sub y, 1 sub x, a, infinity sub x, 1 sub y, b, P, infinity sub y and l infinity."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -49,7 +113,8 @@
         <!-- Original: Fig. 79 (set on page 170, PDF 184, inside the paragraph above) -->
         <figure xml:id="ch7-figure-79">
             <caption/>
-            <image source="ch7-figure-79" width="100%">
+            <image width="100%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch7-figure-79.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A horizontal line, labelled infinity sub v, joins the solid point P sub infinity at the left to the solid point V at the right.
@@ -60,6 +125,62 @@
                         The printed label Fig. 79 is below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch7-figure-79-diagram">
+                    <diagram dimensions="(1308,527)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1308,527)">
+                        <definition>P=(247,109)</definition>
+                        <definition>U=(837,437)</definition>
+                        <definition>V=(1075,109)</definition>
+                        <definition>A=(616,109)</definition>
+                        <definition>B=(645,330)</definition>
+
+                        <line at="inf-v" endpoints="((143,109),(1134,109))" thickness="4"/>
+                        <line at="inf-u" endpoints="((170.5,67),(956,500))" thickness="4"/>
+                        <line at="origin" endpoints="((808,476.5),(1103.5,70))" thickness="4"/>
+                        <line at="m" endpoints="((583,60),(878,498))" thickness="4"/>
+                        <line at="one-u" endpoints="((737,68),(854,501))" thickness="4"/>
+                        <line at="n" endpoints="((560.5,374.5),(1125.5,82))" thickness="4"/>
+                        <line at="one-v" endpoints="((703,403.5),(1117.5,75.5))" thickness="4"/>
+                        <line at="l" endpoints="((609,52.5),(658,428))" thickness="4"/>
+
+                        <point at="P-inf" p="P" size="9" fill="black"/>
+                        <point at="U" p="U" size="9" fill="black"/>
+                        <point at="V" p="V" size="9" fill="black"/>
+                        <point at="l-m" p="A" size="9" fill="white"/>
+                        <point at="l-n" p="B" size="9" fill="white"/>
+
+                        <label at="label-P" anchor="(241,143)" alignment="c" scale="2.2"><m>P_\infty</m></label>
+                        <label at="label-U" anchor="(879,426)" alignment="c" scale="2.2"><m>U</m></label>
+                        <label at="label-V" anchor="(1094,145)" alignment="c" scale="2.2"><m>V</m></label>
+                        <label at="label-l" anchor="(632.5,393)" alignment="c" scale="2.2"><m>l</m></label>
+                        <label at="label-o" anchor="(1001,330)" alignment="c" scale="1.75"><m>o = 0_u = 0_v</m></label>
+                        <label at="label-1v" anchor="(915,270)" alignment="c" scale="2.2"><m>1_v</m></label>
+                        <label at="label-n" anchor="(876,241)" alignment="c" scale="2.2"><m>n</m></label>
+                        <label at="label-m" anchor="(722,218.5)" alignment="c" scale="2.2"><m>m</m></label>
+                        <label at="label-1u" anchor="(794,196)" alignment="c" scale="2.2"><m>1_u</m></label>
+                        <label at="label-inf-u" anchor="(469,267)" alignment="c" scale="2.2"><m>\infty_u</m></label>
+                        <label at="label-inf-v" anchor="(888,92)" alignment="c" scale="2.2"><m>\infty_v</m></label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="The two centers of coordinates U and V, joined by the origin line o, with the lines infinity sub u and infinity sub v meeting in P sub infinity, the lines m and one sub u on U, the lines n and one sub v on V, and a line l not on P sub infinity.">
+                          <annotation ref="inf-v" text="The horizontal line infinity sub v, through P sub infinity at the left and the v-center V at the right."/>
+                          <annotation ref="inf-u" text="The line infinity sub u, rising from P sub infinity at the lower left to the u-center U at the upper right."/>
+                          <annotation ref="origin" text="The line o, which is both zero sub u and zero sub v, joining U and V."/>
+                          <annotation ref="m" text="The line m on U, meeting infinity sub v in the lower open point."/>
+                          <annotation ref="one-u" text="The line one sub u on U, falling steeply across infinity sub v."/>
+                          <annotation ref="n" text="The line n on V, meeting infinity sub u in the upper open point."/>
+                          <annotation ref="one-v" text="The line one sub v on V."/>
+                          <annotation ref="l" text="The line l, nearly vertical, through the two open points where it meets m and n."/>
+                          <annotation ref="P-inf" text="The solid point P sub infinity, where infinity sub u and infinity sub v meet."/>
+                          <annotation ref="U" text="The solid point U, the u-center."/>
+                          <annotation ref="V" text="The solid point V, the v-center."/>
+                          <annotation ref="l-m" text="The open point where l meets m, on the line infinity sub v."/>
+                          <annotation ref="l-n" text="The open point where l meets n, on the line infinity sub u."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -113,7 +234,8 @@
         <!-- Original: Fig. 80 (set on page 171, PDF 185, inside the paragraph above) -->
         <figure xml:id="ch7-figure-80">
             <caption/>
-            <image source="ch7-figure-80" width="100%">
+            <image width="100%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch7-figure-80.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A triangle with solid vertices O = 0 sub x = 0 sub y near the middle, U = infinity sub y at the top and V = infinity sub x at the right.
@@ -125,6 +247,102 @@
                         The printed label Fig. 80 is below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch7-figure-80-diagram">
+                    <diagram dimensions="(1308,921)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1308,921)">
+                        <definition>U=(765,822.5)</definition>
+                        <definition>V=(1015,374.4)</definition>
+                        <definition>O=(590.1,404.6)</definition>
+                        <definition>Mx=(105,440.6)</definition>
+                        <definition>Ix=(733.1,396)</definition>
+                        <definition>Ax=(839.8,385.2)</definition>
+                        <definition>My=(546.3,291.9)</definition>
+                        <definition>Iy=(623.7,479)</definition>
+                        <definition>Ay=(654.4,554.4)</definition>
+                        <definition>P=(1176.5,81.6)</definition>
+
+                        <polygon at="x-axis" points="((40.6,445.6),Mx,O,(733.1,393.8),Ax,V,(1228.8,355))" stroke="black" thickness="3.5"/>
+                        <polygon at="y-axis" points="((492.5,165),My,O,Iy,Ay,U,(798,902))" stroke="black" thickness="3.5"/>
+                        <line at="line-1u" endpoints="((56.9,413),(847,868.5))" thickness="3.5"/>
+                        <line at="line-u-a" endpoints="(Ax,(752,899))" thickness="3.5"/>
+                        <polygon at="line-UV" points="((726.5,892),U,V,P,(1213,18.6))" stroke="black" thickness="3.5"/>
+                        <polygon at="line-1v" points="((424.4,270),My,V,(1195.6,403.1))" stroke="black" thickness="3.5"/>
+                        <polygon at="line-v-a" points="((610,573.5),(654.4,551.8),(1015,371.6),(1183,284))" stroke="black" thickness="3.5"/>
+
+                        <line at="dash-1" endpoints="(Mx,P)" thickness="4" dash="20 10"/>
+                        <polygon at="dash-2" points="(Iy,Ix,P)" stroke="black" thickness="4" dash="20 10"/>
+                        <line at="dash-3" endpoints="(Ay,(1237.8,26.2))" thickness="4" dash="20 10"/>
+
+                        <point at="pt-U" p="U" size="11" fill="black"/>
+                        <point at="pt-V" p="V" size="11" fill="black"/>
+                        <point at="pt-O" p="O" size="10" fill="black"/>
+                        <point at="pt-m1x" p="Mx" size="10" fill="black"/>
+                        <point at="pt-1x" p="Ix" size="10" fill="black"/>
+                        <point at="pt-m1y" p="My" size="10" fill="black"/>
+                        <point at="pt-1y" p="Iy" size="10" fill="black"/>
+                        <point at="pt-ax" p="Ax" size="9" fill="white" stroke="black" thickness="3"/>
+                        <point at="pt-ay" p="Ay" size="9" fill="white" stroke="black" thickness="3"/>
+                        <point at="pt-P" p="P" size="9" fill="white" stroke="black" thickness="3"/>
+
+                        <label at="lab-U" anchor="(846,802)" alignment="c" scale="2.2"><m>U{=}\infty_y</m></label>
+                        <label at="lab-V" anchor="(1059,407)" alignment="c" scale="2.2"><m>V{=}\infty_x</m></label>
+                        <label at="lab-m1x" anchor="(106,398)" alignment="c" scale="2.2"><m>-1_x</m></label>
+                        <label at="lab-O" anchor="(611,370)" alignment="c" scale="2.2"><m>O{=}0_x{=}0_y</m></label>
+                        <label at="lab-1x" anchor="(724,357)" alignment="c" scale="2.2"><m>1_x</m></label>
+                        <label at="lab-m1y" anchor="(523,328)" alignment="c" scale="2.2"><m>-1_y</m></label>
+                        <label at="lab-1y" anchor="(592,499)" alignment="c" scale="2.2"><m>1_y</m></label>
+                        <label at="lab-ay" anchor="(646,590)" alignment="c" scale="2.2"><m>a</m></label>
+                        <label at="lab-ax" anchor="(852,418)" alignment="c" scale="2.2"><m>a</m></label>
+                        <label at="lab-inf-u" anchor="(740,688)" alignment="c" scale="2.2"><m>\infty_u</m></label>
+                        <label at="lab-inf-v" anchor="(386,434)" alignment="c" scale="2.2"><m>\infty_v</m></label>
+                        <label at="lab-1u" anchor="(536,720)" alignment="c" scale="2.2"><m>1_u</m></label>
+                        <label at="lab-1v" anchor="(779,298)" alignment="c" scale="2.2"><m>1_v</m></label>
+                        <label at="lab-u-a" anchor="(802,619)" alignment="c" scale="2.2"><m>-\frac{1}{a}</m></label>
+                        <label at="lab-v-a" anchor="(740,537)" alignment="c" scale="2.2"><m>-\frac{1}{a}</m></label>
+                        <label at="lab-UV" anchor="(969,610)" alignment="c" scale="2.2"><m>o{=}0_u{=}0_v</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Point and line coordinates in the plane: the triangle O, U, V, with the x-axis O V and the y-axis O U, the scale points on the axes, the lines on the centers U and V, and three dashed lines meeting on the line U V produced.">
+                          <annotation ref="x-axis" text="The x-axis, through minus one sub x, O, one sub x and the open point a, to V. Its part from minus one sub x to O is labelled infinity sub v, the line V O."/>
+                          <annotation ref="y-axis" text="The y-axis, through minus one sub y, O, one sub y and the open point a, up to U. Its part from O to U is labelled infinity sub u, the line U O."/>
+                          <annotation ref="line-1u" text="The line one sub u, joining U to the point minus one sub x on the x-axis."/>
+                          <annotation ref="line-u-a" text="The line on U labelled minus one over a, joining U to the open point a on the x-axis."/>
+                          <annotation ref="line-UV" text="The line U V, labelled o equals zero sub u equals zero sub v, produced below V to the open point where the dashed lines meet."/>
+                          <annotation ref="line-1v" text="The line one sub v, joining V to the point minus one sub y on the y-axis."/>
+                          <annotation ref="line-v-a" text="The line on V labelled minus one over a, joining V to the open point a on the y-axis."/>
+                          <annotation ref="dash-1" text="A dashed line from minus one sub x, passing through minus one sub y, down to the open point on U V produced."/>
+                          <annotation ref="dash-2" text="A dashed line from one sub y, passing through one sub x, down to the open point on U V produced."/>
+                          <annotation ref="dash-3" text="A dashed line from the open point a on the y-axis, passing through the open point a on the x-axis, down to the open point on U V produced and a little beyond."/>
+                          <annotation ref="pt-U" text="The vertex U, equal to infinity sub y, the u-center."/>
+                          <annotation ref="pt-V" text="The vertex V, equal to infinity sub x, the v-center."/>
+                          <annotation ref="pt-O" text="The origin O, equal to zero sub x and zero sub y."/>
+                          <annotation ref="pt-m1x" text="The point minus one sub x on the x-axis."/>
+                          <annotation ref="pt-1x" text="The point one sub x on the x-axis."/>
+                          <annotation ref="pt-m1y" text="The point minus one sub y on the y-axis."/>
+                          <annotation ref="pt-1y" text="The point one sub y on the y-axis."/>
+                          <annotation ref="pt-ax" text="The open point a on the x-axis."/>
+                          <annotation ref="pt-ay" text="The open point a on the y-axis."/>
+                          <annotation ref="pt-P" text="The open point on the line U V produced, where the three dashed lines meet."/>
+                          <annotation ref="lab-U" text="Label U equals infinity sub y."/>
+                          <annotation ref="lab-V" text="Label V equals infinity sub x."/>
+                          <annotation ref="lab-m1x" text="Label minus one sub x."/>
+                          <annotation ref="lab-O" text="Label O equals zero sub x equals zero sub y."/>
+                          <annotation ref="lab-1x" text="Label one sub x."/>
+                          <annotation ref="lab-m1y" text="Label minus one sub y."/>
+                          <annotation ref="lab-1y" text="Label one sub y."/>
+                          <annotation ref="lab-ay" text="Label a, at the open point on the y-axis."/>
+                          <annotation ref="lab-ax" text="Label a, at the open point on the x-axis."/>
+                          <annotation ref="lab-inf-u" text="Label infinity sub u, on the line U O."/>
+                          <annotation ref="lab-inf-v" text="Label infinity sub v, on the line V O."/>
+                          <annotation ref="lab-1u" text="Label one sub u."/>
+                          <annotation ref="lab-1v" text="Label one sub v."/>
+                          <annotation ref="lab-u-a" text="Label minus one over a, on the line through U."/>
+                          <annotation ref="lab-v-a" text="Label minus one over a, on the line through V."/>
+                          <annotation ref="lab-UV" text="Label o equals zero sub u equals zero sub v, on the line U V."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -172,7 +390,8 @@
         <!-- Original: Fig. 81 (set on page 173, PDF 187) -->
         <figure xml:id="ch7-figure-81">
             <caption/>
-            <image source="ch7-figure-81" width="100%">
+            <image width="100%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch7-figure-81.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A triangle with solid vertices O = 0 sub x = 0 sub y on a horizontal line at the lower left, U (also labelled infinity sub y) at the top and V (also labelled infinity sub x) at the lower right.
@@ -183,6 +402,84 @@
                         The printed label Fig. 81 is below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch7-figure-81-diagram">
+                    <diagram dimensions="(1317,679)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1317,679)">
+                        <!-- points on the x-axis OV -->
+                        <definition>M=(151.3,146.1)</definition>
+                        <definition>O=(373.5,144.0)</definition>
+                        <definition>A=(578,142.1)</definition>
+                        <definition>V=(1116,137.1)</definition>
+                        <!-- vertex U -->
+                        <definition>U=(810,624.7)</definition>
+                        <!-- on the y-axis OU -->
+                        <definition>N=(512.6,297.6)</definition>
+                        <definition>B=(615.6,410.9)</definition>
+                        <!-- P = Ua . bV, on l -->
+                        <definition>P=(688.1,371.2)</definition>
+
+                        <line at="x-axis" endpoints="((96,146.6),(1176,136.5))" thickness="4"/>
+                        <group at="y-axis">
+                          <line endpoints="((347.5,117.5),(853,672))" thickness="4"/>
+                          <line endpoints="((313,77),(331,96.5))" thickness="4"/>
+                        </group>
+                        <line at="line-UV" endpoints="((784.6,664.6),(1146.5,87))" thickness="4"/>
+                        <line at="line-l" endpoints="((100,124),(990,496.3))" thickness="4"/>
+                        <line at="line-Ua" endpoints="((836,677),(539.8,60))" thickness="4"/>
+                        <line at="line-Vb" endpoints="((555,443.1),(1167,110.6))" thickness="4"/>
+
+                        <point at="point-O" p="O" size="12" fill="black"/>
+                        <point at="point-U" p="U" size="13" fill="black"/>
+                        <point at="point-V" p="V" size="12" fill="black"/>
+                        <point at="point-m" p="M" size="9.5" fill="white" thickness="3"/>
+                        <point at="point-a" p="A" size="9.5" fill="white" thickness="3"/>
+                        <point at="point-n" p="N" size="9.5" fill="white" thickness="3"/>
+                        <point at="point-b" p="B" size="9.5" fill="white" thickness="3"/>
+                        <point at="point-P" p="P" size="9.5" fill="white" thickness="3"/>
+
+                        <label at="label-U" anchor="(768,625)" alignment="c" scale="2.8"><m>U</m></label>
+                        <label at="label-infty-y" anchor="(860,612)" alignment="c" scale="2.1"><m>\infty_y</m></label>
+                        <label at="label-V" anchor="(1144,174)" alignment="c" scale="2.8"><m>V</m></label>
+                        <label at="label-infty-x" anchor="(1092,103)" alignment="c" scale="2.1"><m>\infty_x</m></label>
+                        <label at="label-l" anchor="(954,514)" alignment="c" scale="2.8"><m>l</m></label>
+                        <label at="label-b" anchor="(614,452)" alignment="c" scale="2.8"><m>b</m></label>
+                        <label at="label-P" anchor="(690,325)" alignment="c" scale="2.8"><m>P</m></label>
+                        <label at="label-a" anchor="(592,112)" alignment="c" scale="2.8"><m>a</m></label>
+                        <label at="label-n" anchor="(497,350)" alignment="c" scale="2.2"><m>{-}\frac{1}{n}</m></label>
+                        <label at="label-m" anchor="(134,97)" alignment="c" scale="2.2"><m>{-}\frac{1}{m}</m></label>
+                        <label at="label-O" anchor="(392,107)" alignment="c" scale="2.2"><m>O{=}0_x{=}0_y</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The triangle O U V of reference, with the line l meeting the x-axis O V at minus one over m and the y-axis O U at minus one over n, and the point P on l, joined to U and V.">
+                          <annotation ref="x-axis" text="The x-axis, a horizontal line through O, minus one over m, a, and V, which is infinity sub x."/>
+                          <annotation ref="y-axis" text="The y-axis, the line from O through minus one over n and b up to U, which is infinity sub y; it runs a little past O and past U."/>
+                          <annotation ref="line-UV" text="The line U V, the third side of the triangle, running a little past U and past V."/>
+                          <annotation ref="line-l" text="The line l, with coordinates m, n, through minus one over m on the x-axis, minus one over n on the y-axis, and P, rising to the upper right."/>
+                          <annotation ref="line-Ua" text="The line from U through P, meeting the x-axis in the point a."/>
+                          <annotation ref="line-Vb" text="The line from V through P, meeting the y-axis in the point b."/>
+                          <annotation ref="point-O" text="The origin O, equal to 0 sub x and 0 sub y, a solid dot at the lower left vertex."/>
+                          <annotation ref="point-U" text="The vertex U, infinity sub y, a solid dot at the top."/>
+                          <annotation ref="point-V" text="The vertex V, infinity sub x, a solid dot at the lower right."/>
+                          <annotation ref="point-m" text="The open point minus one over m, where l meets the x-axis, to the left of O."/>
+                          <annotation ref="point-a" text="The open point a on the x-axis, to the right of O."/>
+                          <annotation ref="point-n" text="The open point minus one over n, where l meets the y-axis."/>
+                          <annotation ref="point-b" text="The open point b on the y-axis, above minus one over n."/>
+                          <annotation ref="point-P" text="The open point P, with coordinates a, b, on the line l."/>
+                          <annotation ref="label-U" text="The label U."/>
+                          <annotation ref="label-infty-y" text="The label infinity sub y, for U."/>
+                          <annotation ref="label-V" text="The label V."/>
+                          <annotation ref="label-infty-x" text="The label infinity sub x, for V."/>
+                          <annotation ref="label-l" text="The label l."/>
+                          <annotation ref="label-b" text="The label b."/>
+                          <annotation ref="label-P" text="The label P."/>
+                          <annotation ref="label-a" text="The label a."/>
+                          <annotation ref="label-n" text="The label minus one over n."/>
+                          <annotation ref="label-m" text="The label minus one over m."/>
+                          <annotation ref="label-O" text="The label O equals 0 sub x equals 0 sub y."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -323,7 +620,8 @@
         <!-- Original: Fig. 82 (set on page 176, PDF 190) -->
         <figure xml:id="ch7-figure-82">
             <caption/>
-            <image source="ch7-figure-82" width="100%">
+            <image width="100%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch7-figure-82.pdf, which stays beside it. -->
                 <description>
                     <p>
                         The triangle of reference with open vertices O = (0 0 1), also labelled 0 sub x = 0 sub y, at the lower left; U = (0 1 0) = 0 sub z, also labelled infinity sub y, at the top; and V = (1 0 0) = infinity sub z, also labelled infinity sub x, at the lower right.
@@ -334,6 +632,106 @@
                         The printed label Fig. 82 is below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch7-figure-82-diagram">
+                    <diagram dimensions="(1317,696)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1317,696)">
+                        <definition>O=(118,110.2)</definition>
+                        <definition>U=(663.5,616.5)</definition>
+                        <definition>V=(1138,108.7)</definition>
+                        <definition>Ix=(368,110.5)</definition>
+                        <definition>X=(711.2,110.8)</definition>
+                        <definition>Iy=(266,248)</definition>
+                        <definition>C=(349,326.5)</definition>
+                        <definition>Y=(533,498.2)</definition>
+                        <definition>Z=(806.5,464)</definition>
+                        <definition>Iz=(883.7,382.8)</definition>
+                        <definition>T=(433.2,222.2)</definition>
+                        <definition>A=(472.5,293)</definition>
+                        <definition>B=(575.6,470.3)</definition>
+                        <definition>P=(682.7,401.9)</definition>
+
+                        <line at="side-OV" endpoints="((40,110.4),(1209,108.6))" thickness="3"/>
+                        <line at="side-OU" endpoints="((66.6,61),(734,682.5))" thickness="3"/>
+                        <line at="side-UV" endpoints="((594,692.5),(1191.5,51.5))" thickness="3"/>
+                        <line at="line-U1x" endpoints="(U,Ix)" thickness="3"/>
+                        <line at="line-Ux" endpoints="(U,X)" thickness="3"/>
+                        <line at="line-yV" endpoints="(Y,V)" thickness="3"/>
+                        <line at="line-CV" endpoints="(C,V)" thickness="3"/>
+                        <line at="line-1yV" endpoints="(Iy,V)" thickness="3"/>
+                        <line at="line-O1z" endpoints="(O,Iz)" thickness="3"/>
+                        <line at="line-Oz" endpoints="(O,Z)" thickness="3"/>
+
+                        <group at="points">
+                          <circle at="pt-O" center="O" radius="5.5" stroke="black" fill="white" thickness="3"/>
+                          <circle at="pt-U" center="U" radius="5.5" stroke="black" fill="white" thickness="3"/>
+                          <circle at="pt-V" center="V" radius="5.5" stroke="black" fill="white" thickness="3"/>
+                          <circle at="pt-1x" center="Ix" radius="5.5" stroke="black" fill="white" thickness="3"/>
+                          <circle at="pt-x" center="X" radius="5.5" stroke="black" fill="white" thickness="3"/>
+                          <circle at="pt-1y" center="Iy" radius="5.5" stroke="black" fill="white" thickness="3"/>
+                          <circle at="pt-C" center="C" radius="5.5" stroke="black" fill="white" thickness="3"/>
+                          <circle at="pt-y" center="Y" radius="5.5" stroke="black" fill="white" thickness="3"/>
+                          <circle at="pt-z" center="Z" radius="5.5" stroke="black" fill="white" thickness="3"/>
+                          <circle at="pt-1z" center="Iz" radius="5.5" stroke="black" fill="white" thickness="3"/>
+                          <circle at="pt-T" center="T" radius="5.5" stroke="black" fill="white" thickness="3"/>
+                          <circle at="pt-A" center="A" radius="5.5" stroke="black" fill="white" thickness="3"/>
+                          <circle at="pt-B" center="B" radius="5.5" stroke="black" fill="white" thickness="3"/>
+                          <circle at="pt-P" center="P" radius="5.5" stroke="black" fill="white" thickness="3"/>
+                        </group>
+
+                        <group at="labels">
+                          <label at="lab-O" anchor="(174,74)" alignment="c" scale="1.7"><m>O{=}(0\,0\,1)</m></label>
+                          <label at="lab-0x0y" anchor="(95,140)" alignment="c" scale="1.7"><m>0_x{=}0_y</m></label>
+                          <label at="lab-U" anchor="(790,614)" alignment="c" scale="1.7"><m>U{=}(0\,1\,0){=}\,0_z</m></label>
+                          <label at="lab-0z-top" anchor="(667,649)" alignment="c" scale="1.7"><m>0_z</m></label>
+                          <label at="lab-inf-y" anchor="(624,612)" alignment="c" scale="1.7"><m>\infty_y</m></label>
+                          <label at="lab-V" anchor="(1137,73)" alignment="c" scale="1.7"><m>V{=}(1\,0\,0){=}\,\infty_z</m></label>
+                          <label at="lab-inf-x" anchor="(1180,138)" alignment="c" scale="1.7"><m>\infty_x</m></label>
+                          <label at="lab-1x" anchor="(401,71)" alignment="c" scale="1.7"><m>1_x{=}(1\,0\,1)</m></label>
+                          <label at="lab-x" anchor="(712,75)" alignment="c" scale="1.7"><m>x</m></label>
+                          <label at="lab-1y" anchor="(198,252)" alignment="c" scale="1.7"><m>1_y{=}(0\,1\,1)</m></label>
+                          <label at="lab-C" anchor="(300,340)" alignment="c" scale="1.7"><m>C{=}{}^{1}\!/{}_{z}</m></label>
+                          <label at="lab-y" anchor="(500,517)" alignment="c" scale="1.7"><m>y</m></label>
+                          <label at="lab-B" anchor="(579,432)" alignment="c" scale="1.7"><m>B</m></label>
+                          <label at="lab-P" anchor="(704,445)" alignment="c" scale="1.7"><m>P</m></label>
+                          <label at="lab-z" anchor="(837,482)" alignment="c" scale="1.7"><m>z</m></label>
+                          <label at="lab-1z" anchor="(977,390)" alignment="c" scale="1.7"><m>1_z{=}(1\,1\,0)</m></label>
+                          <label at="lab-A" anchor="(459,330)" alignment="c" scale="1.7"><m>A</m></label>
+                          <label at="lab-T" anchor="(496,184)" alignment="c" scale="1.7"><m>T{=}(1\,1\,1)</m></label>
+                        </group>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The triangle of reference O U V, with O at the lower left, U at the top and V at the lower right, and the construction of the homogeneous coordinates of a point P from the scales on its sides.">
+                          <annotation ref="side-OV" text="The side O V, horizontal, extended a little beyond O and V. On it lie the points one sub x and x."/>
+                          <annotation ref="side-OU" text="The side O U, extended beyond O and U. On it lie one sub y, C and y."/>
+                          <annotation ref="side-UV" text="The side U V, extended beyond U and V. On it lie z and one sub z."/>
+                          <annotation ref="line-U1x" text="The line from U to one sub x, passing through B, A and T."/>
+                          <annotation ref="line-Ux" text="The line from U to x, passing through P."/>
+                          <annotation ref="line-yV" text="The line from y to V, passing through B and P."/>
+                          <annotation ref="line-CV" text="The line from C to V, passing through A."/>
+                          <annotation ref="line-1yV" text="The line from one sub y to V, passing through T."/>
+                          <annotation ref="line-O1z" text="The line from O to one sub z, passing through T."/>
+                          <annotation ref="line-Oz" text="The line from O to z on U V, passing through A and P."/>
+                          <annotation ref="points" text="Every named point is drawn as a small open circle.">
+                            <annotation ref="pt-O" text="The vertex O, equal to zero zero one, zero sub x and zero sub y."/>
+                            <annotation ref="pt-U" text="The vertex U, equal to zero one zero, infinity sub y and zero sub z."/>
+                            <annotation ref="pt-V" text="The vertex V, equal to one zero zero, infinity sub x and infinity sub z."/>
+                            <annotation ref="pt-1x" text="The point one sub x, equal to one zero one, on O V."/>
+                            <annotation ref="pt-x" text="The point x on O V, where the line U P meets it."/>
+                            <annotation ref="pt-1y" text="The point one sub y, equal to zero one one, on O U."/>
+                            <annotation ref="pt-C" text="The point C, with coordinate one over z, where V A meets O U."/>
+                            <annotation ref="pt-y" text="The point y on O U, where the line V P meets it."/>
+                            <annotation ref="pt-z" text="The point z on U V, where O P meets it."/>
+                            <annotation ref="pt-1z" text="The point one sub z, equal to one one zero, on U V."/>
+                            <annotation ref="pt-T" text="The point T, equal to one one one, where U one sub x, V one sub y and O one sub z meet."/>
+                            <annotation ref="pt-A" text="The point A, where O P meets U one sub x."/>
+                            <annotation ref="pt-B" text="The point B, where V y meets U one sub x."/>
+                            <annotation ref="pt-P" text="The point P, where U x and V y meet."/>
+                          </annotation>
+                          <annotation ref="labels" text="The labels of the points, as printed: O equals zero zero one and zero sub x equals zero sub y at O; U equals zero one zero equals zero sub z, zero sub z again above U, and infinity sub y at U; V equals one zero zero equals infinity sub z and infinity sub x at V; one sub x equals one zero one; x; one sub y equals zero one one; C equals one over z; y; B; P; z; one sub z equals one one zero; A; T equals one one one."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -402,7 +800,8 @@
         <!-- Original: Fig. 83 (set on page 178, PDF 192, inside the paragraph above) -->
         <figure xml:id="ch7-figure-83">
             <caption/>
-            <image source="ch7-figure-83" width="100%">
+            <image width="100%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch7-figure-83.pdf, which stays beside it. -->
                 <description>
                     <p>
                         The triangle of reference with open vertices O = (0 0 1), U = (0 1 0) and V = (1 0 0), and the point T = (1 1 1) inside it.
@@ -414,6 +813,107 @@
                         The printed label Fig. 83 is below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch7-figure-83-diagram">
+                    <diagram dimensions="(1317,1025)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1317,1025)">
+                        <definition>Mz=(125.6,943.1)</definition>
+                        <definition>Mx=(161.9,291.9)</definition>
+                        <definition>My=(173.1,108.1)</definition>
+                        <definition>O=(454.3,289.4)</definition>
+                        <definition>X1=(604.4,289.6)</definition>
+                        <definition>V=(1065.5,286.5)</definition>
+                        <definition>U=(762.6,497.2)</definition>
+                        <definition>Z1=(889.6,412.4)</definition>
+                        <definition>Y1=(553.4,361.4)</definition>
+                        <definition>T=(649,345.4)</definition>
+
+                        <group at="lines">
+                          <line at="line-010" endpoints="((94.4,292.3),(1129,286.1))" thickness="4.5"/>
+                          <polygon at="line-111" points="((121.9,1007.5),Mz,Mx,My,(175.5,45))" stroke="black" thickness="4.5"/>
+                          <polygon at="line-001" points="((72.5,979.4),Mz,U,Z1,V,(1122.5,251.9))" stroke="black" thickness="4.5"/>
+                          <group at="line-100">
+                            <polygon points="((108.1,60.6),My,O,Y1,U,(789.4,514.5))" stroke="black" thickness="4.5"/>
+                            <line endpoints="((823.7,536.4),(864.3,561.8))" thickness="4.5"/>
+                          </group>
+                          <polygon at="line-mz-y1-x1" points="((80,1006),Mz,Y1,X1)" stroke="black" thickness="4.5"/>
+                          <line at="line-mx-y1-z1" endpoints="((96.3,281.3),(928.5,418.8))" thickness="4.5"/>
+                          <group at="line-my-x1-z1">
+                            <polygon points="((120.6,85.6),My,X1,(698,328))" stroke="black" thickness="4.5"/>
+                            <polygon points="((776.3,363),Z1,(928.5,428))" stroke="black" thickness="4.5"/>
+                          </group>
+                          <group at="line-o-t-z1">
+                            <polygon points="(O,T,(678,354.8))" stroke="black" thickness="4.5"/>
+                            <polygon points="((720.3,363.9),Z1,(928.5,423.4))" stroke="black" thickness="4.5"/>
+                          </group>
+                          <polygon at="line-x1-t-u" points="(X1,T,U,(826.5,578.3))" stroke="black" thickness="4.5"/>
+                          <group at="line-y1-t-v">
+                            <polygon points="(Y1,T,(678,340.6))" stroke="black" thickness="4.5"/>
+                            <polygon points="((830.5,319.2),V,(1129,278.5))" stroke="black" thickness="4.5"/>
+                          </group>
+                        </group>
+
+                        <group at="points">
+                          <circle at="pt-mz" center="Mz" radius="7.5" stroke="black" fill="white" thickness="3.5"/>
+                          <circle at="pt-mx" center="Mx" radius="7.5" stroke="black" fill="white" thickness="3.5"/>
+                          <circle at="pt-my" center="My" radius="7.5" stroke="black" fill="white" thickness="3.5"/>
+                          <circle at="pt-o" center="O" radius="7.5" stroke="black" fill="white" thickness="3.5"/>
+                          <circle at="pt-x1" center="X1" radius="7.5" stroke="black" fill="white" thickness="3.5"/>
+                          <circle at="pt-v" center="V" radius="7.5" stroke="black" fill="white" thickness="3.5"/>
+                          <circle at="pt-u" center="U" radius="7.5" stroke="black" fill="white" thickness="3.5"/>
+                          <circle at="pt-z1" center="Z1" radius="7.5" stroke="black" fill="white" thickness="3.5"/>
+                          <circle at="pt-y1" center="Y1" radius="7.5" stroke="black" fill="white" thickness="3.5"/>
+                          <circle at="pt-t" center="T" radius="7.5" stroke="black" fill="white" thickness="3.5"/>
+                        </group>
+
+                        <group at="labels">
+                          <label anchor="(138,945)" alignment="e" scale="2.2"><m>-1_z=(-1\,1\,0)</m></label>
+                          <label anchor="(792,504)" alignment="e" scale="2.2"><m>U=(0\,1\,0)</m></label>
+                          <label anchor="(930,414)" alignment="e" scale="2.2"><m>1_z=(1\,1\,0)</m></label>
+                          <label anchor="(1074,327)" alignment="e" scale="2.2"><m>V=(1\,0\,0)</m></label>
+                          <label anchor="(683,345)" alignment="e" scale="2.2"><m>T=(1\,1\,1)</m></label>
+                          <label anchor="(203,258)" alignment="c" scale="2.2"><m>-1_x=(-1\,0\,1)</m></label>
+                          <label anchor="(474,251)" alignment="c" scale="2.2"><m>O=(0\,0\,1)</m></label>
+                          <label anchor="(673,247)" alignment="c" scale="2.2"><m>1_x=(1\,0\,1)</m></label>
+                          <label anchor="(214,63)" alignment="c" scale="2.2"><m>-1_y=(0\,{-1}\,1)</m></label>
+                          <label anchor="(618,440)" alignment="c" rotate="33" scale="2.2"><m>1_y=(0\,1\,1)</m></label>
+                          <label anchor="(472,745)" alignment="c" rotate="-35" scale="2.2"><m>[0\,0\,1]</m></label>
+                          <label anchor="(290,200)" alignment="c" rotate="33" scale="2.2"><m>[1\,0\,0]</m></label>
+                          <label anchor="(218,502)" alignment="c" scale="2.2"><m>[1\,1\,1]</m></label>
+                          <label anchor="(893,245)" alignment="c" scale="2.2"><m>[0\,1\,0]</m></label>
+                        </group>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="The triangle of reference O U V with the point T inside it, the unit points one sub x, one sub y, one sub z on its sides, the points minus one sub x, minus one sub y, minus one sub z, and the line one one one on which these three lie.">
+                          <annotation ref="lines" text="The lines of the figure.">
+                            <annotation ref="line-010" text="The line zero one zero, nearly horizontal, through minus one sub x, O, one sub x and V, produced a little beyond minus one sub x and V."/>
+                            <annotation ref="line-111" text="The line one one one, nearly vertical at the left, through minus one sub z, minus one sub x and minus one sub y, which are collinear."/>
+                            <annotation ref="line-001" text="The line zero zero one, from minus one sub z at the upper left down through U and one sub z to V, produced a little beyond minus one sub z and V."/>
+                            <annotation ref="line-100" text="The line one zero zero, from minus one sub y at the lower left up through O and one sub y to U, produced a little beyond U."/>
+                            <annotation ref="line-mz-y1-x1" text="The line from minus one sub z down through one sub y to one sub x."/>
+                            <annotation ref="line-mx-y1-z1" text="The line from minus one sub x through one sub y to one sub z."/>
+                            <annotation ref="line-my-x1-z1" text="The line from minus one sub y through one sub x to one sub z, broken where it passes the label of T."/>
+                            <annotation ref="line-o-t-z1" text="The line from O through T to one sub z, broken at the label of T."/>
+                            <annotation ref="line-x1-t-u" text="The line from one sub x through T to U, produced a little beyond U."/>
+                            <annotation ref="line-y1-t-v" text="The line from one sub y through T to V, broken at the label of T and produced a little beyond V."/>
+                          </annotation>
+                          <annotation ref="points" text="The ten points, each drawn as a small open circle.">
+                            <annotation ref="pt-mz" text="Minus one sub z, equal to minus one, one, zero, at the upper left, on the lines zero zero one and one one one."/>
+                            <annotation ref="pt-mx" text="Minus one sub x, equal to minus one, zero, one, on the lines zero one zero and one one one."/>
+                            <annotation ref="pt-my" text="Minus one sub y, equal to zero, minus one, one, at the bottom left, on the lines one zero zero and one one one."/>
+                            <annotation ref="pt-o" text="The vertex O, equal to zero, zero, one."/>
+                            <annotation ref="pt-x1" text="One sub x, equal to one, zero, one, on the line O V."/>
+                            <annotation ref="pt-v" text="The vertex V, equal to one, zero, zero, at the right."/>
+                            <annotation ref="pt-u" text="The vertex U, equal to zero, one, zero."/>
+                            <annotation ref="pt-z1" text="One sub z, equal to one, one, zero, on the line U V."/>
+                            <annotation ref="pt-y1" text="One sub y, equal to zero, one, one, on the line O U."/>
+                            <annotation ref="pt-t" text="The point T, equal to one, one, one, the center of perspectivity of the triangles O U V and one sub x one sub y one sub z."/>
+                          </annotation>
+                          <annotation ref="labels" text="The labels of the points, with their coordinates, and of the lines one one one, zero zero one, one zero zero and zero one zero."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1192,7 +1692,8 @@
         <!-- Original: Fig. 84 (set on page 191, PDF 205, to the right of the paragraph above) -->
         <figure xml:id="ch7-figure-84">
             <caption/>
-            <image source="ch7-figure-84" width="60%">
+            <image width="60%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch7-figure-84.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A tetrahedron of reference drawn in perspective, with solid vertices O at the lower left, V (also labelled infinity sub y) in the middle, U (also labelled infinity sub x) at the right and W (also labelled infinity sub z) at the top.
@@ -1201,6 +1702,102 @@
                         The printed label Fig. 84 is below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch7-figure-84-diagram">
+                    <diagram dimensions="(800,779)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,800,779)">
+                        <definition>O=(23.1,55.6)</definition>
+                        <definition>W=(346.5,733.7)</definition>
+                        <definition>V=(351.9,320.5)</definition>
+                        <definition>U=(718.1,326.3)</definition>
+                        <definition>Ix=(167.5,109.5)</definition>
+                        <definition>Iy=(139.2,147.6)</definition>
+                        <definition>Iz=(84.9,180)</definition>
+                        <definition>A=(562.9,265)</definition>
+                        <definition>B=(242.9,231.6)</definition>
+                        <definition>C=(287.2,601.5)</definition>
+                        <definition>P=(421.9,490)</definition>
+                        <definition>EC=(611,324.7)</definition>
+                        <definition>EA=(352.3,597)</definition>
+                        <definition>EB=(484.1,579.7)</definition>
+
+                        <line at="x-axis" endpoints="((36.3,57.9),U)" thickness="6"/>
+                        <line at="y-axis" endpoints="((33,60.6),V)" thickness="6"/>
+                        <line at="z-axis" endpoints="((30.2,66),(343.6,719))" thickness="6"/>
+                        <line at="edge-VW" endpoints="(V,(348.1,722))" thickness="6"/>
+                        <line at="edge-WU" endpoints="((352,722),U)" thickness="6"/>
+                        <line at="edge-VU" endpoints="(V,U)" thickness="6"/>
+
+                        <polygon at="line-c" points="(C,P,EC)" stroke="black" thickness="5.5" dash="17 12"/>
+                        <polygon at="line-a" points="(A,P,EA)" stroke="black" thickness="5.5" dash="17 12"/>
+                        <polygon at="line-b" points="(B,P,EB)" stroke="black" thickness="5.5" dash="17 12"/>
+
+                        <point at="point-O" p="O" size="12" fill="black"/>
+                        <point at="point-W" p="W" size="12" fill="black"/>
+                        <point at="point-V" p="V" size="12" fill="black"/>
+                        <point at="point-U" p="U" size="12" fill="black"/>
+                        <point at="point-1x" p="Ix" size="11" fill="black"/>
+                        <point at="point-1y" p="Iy" size="11" fill="black"/>
+                        <point at="point-1z" p="Iz" size="11" fill="black"/>
+                        <circle at="point-a" center="A" radius="11.5" stroke="black" thickness="5" fill="white"/>
+                        <circle at="point-b" center="B" radius="11.5" stroke="black" thickness="5" fill="white"/>
+                        <circle at="point-c" center="C" radius="11.5" stroke="black" thickness="5" fill="white"/>
+                        <circle at="point-P" center="P" radius="11.5" stroke="black" thickness="5" fill="white"/>
+
+                        <label at="label-W" anchor="(307.5,745)" alignment="c" scale="2.2"><m>W</m></label>
+                        <label at="label-inf-z" anchor="(395,726.5)" alignment="c" scale="2.2"><m>\infty_z</m></label>
+                        <label at="label-c" anchor="(252.5,611.5)" alignment="c" scale="2.2"><m>c</m></label>
+                        <label at="label-P" anchor="(459,495)" alignment="c" scale="2.2"><m>P</m></label>
+                        <label at="label-V" anchor="(327.5,359)" alignment="c" scale="2.2"><m>V</m></label>
+                        <label at="label-inf-y" anchor="(389,349)" alignment="c" scale="2.2"><m>\infty_y</m></label>
+                        <label at="label-U" anchor="(666.5,299)" alignment="c" scale="2.2"><m>U</m></label>
+                        <label at="label-inf-x" anchor="(730,291.5)" alignment="c" scale="2.2"><m>\infty_x</m></label>
+                        <label at="label-a" anchor="(571,229)" alignment="c" scale="2.2"><m>a</m></label>
+                        <label at="label-b" anchor="(257.5,204)" alignment="c" scale="2.2"><m>b</m></label>
+                        <label at="label-1z" anchor="(74,213)" alignment="c" scale="2.2"><m>1_z</m></label>
+                        <label at="label-1y" anchor="(142.5,184)" alignment="c" scale="2.2"><m>1_y</m></label>
+                        <label at="label-1x" anchor="(171.5,71.5)" alignment="c" scale="2.2"><m>1_x</m></label>
+                        <label at="label-O" anchor="(48.5,26.5)" alignment="c" scale="2.2"><m>O</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The tetrahedron of reference O, U, V, W drawn in perspective, with the scale points one sub x, one sub y, one sub z on the axes, the points a, b, c on the axes, and dashed lines from a, b and c through the point P.">
+                          <annotation ref="x-axis" text="The x-axis, the edge from O, zero sub x, to U, infinity sub x, at the right."/>
+                          <annotation ref="y-axis" text="The y-axis, the edge from O, zero sub y, to V, infinity sub y, in the middle."/>
+                          <annotation ref="z-axis" text="The z-axis, the edge from O, zero sub z, to W, infinity sub z, at the top."/>
+                          <annotation ref="edge-VW" text="The edge V W, drawn vertically from V up to W."/>
+                          <annotation ref="edge-WU" text="The edge W U, from the top vertex W down to U."/>
+                          <annotation ref="edge-VU" text="The edge V U, nearly horizontal, from V to U."/>
+                          <annotation ref="line-c" text="A dashed line from c on the z-axis through P, continued to the edge V U."/>
+                          <annotation ref="line-a" text="A dashed line from a on the x-axis through P, continued to the edge V W."/>
+                          <annotation ref="line-b" text="A dashed line from b on the y-axis through P, continued to the edge W U."/>
+                          <annotation ref="point-O" text="The origin O, a solid dot at the lower left."/>
+                          <annotation ref="point-W" text="The vertex W, infinity sub z, a solid dot at the top."/>
+                          <annotation ref="point-V" text="The vertex V, infinity sub y, a solid dot in the middle."/>
+                          <annotation ref="point-U" text="The vertex U, infinity sub x, a solid dot at the right."/>
+                          <annotation ref="point-1x" text="The point one sub x, a solid dot on the x-axis near O."/>
+                          <annotation ref="point-1y" text="The point one sub y, a solid dot on the y-axis near O."/>
+                          <annotation ref="point-1z" text="The point one sub z, a solid dot on the z-axis near O."/>
+                          <annotation ref="point-a" text="The point a, an open circle on the x-axis between one sub x and U."/>
+                          <annotation ref="point-b" text="The point b, an open circle on the y-axis between one sub y and V."/>
+                          <annotation ref="point-c" text="The point c, an open circle on the z-axis between one sub z and W."/>
+                          <annotation ref="point-P" text="The point P, an open circle inside the tetrahedron where the three dashed lines meet."/>
+                          <annotation ref="label-W" text="The label W."/>
+                          <annotation ref="label-inf-z" text="The label infinity sub z."/>
+                          <annotation ref="label-c" text="The label c."/>
+                          <annotation ref="label-P" text="The label P."/>
+                          <annotation ref="label-V" text="The label V."/>
+                          <annotation ref="label-inf-y" text="The label infinity sub y."/>
+                          <annotation ref="label-U" text="The label U."/>
+                          <annotation ref="label-inf-x" text="The label infinity sub x."/>
+                          <annotation ref="label-a" text="The label a."/>
+                          <annotation ref="label-b" text="The label b."/>
+                          <annotation ref="label-1z" text="The label one sub z."/>
+                          <annotation ref="label-1y" text="The label one sub y."/>
+                          <annotation ref="label-1x" text="The label one sub x."/>
+                          <annotation ref="label-O" text="The label O."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

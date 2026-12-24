@@ -1,0 +1,9 @@
+figure: ch4-figure-41
+findings:
+  - kind: style
+    severity: minor
+    where: "the lines A2 B2 R and A2' B2' R, inside the small circles A2 (474,257), B2 (510,266), A2' (652,418), B2' (681,412)"
+    scan_shows: "The short joins A2-B2 and A2'-B2' start at the rims of the circles, so the inside of A2 and A2' is crossed only by the line coming down from A."
+    redraw_shows: "A2-R and A2p-R start at the circle centres, so a second stroke runs across the inside of A2 and A2' (and through B2, B2') toward R."
+    confidence: low
+summary: "Faithful. Both planes, the broken and dashed far edges (including the small dash at the upper left, which lies on the lower plane's hidden edge), line l through B to the right-hand circle, every line from A and B, the dash patterns down to P1 and P1', the stub by A2', and every label (including the upper A2 printed without a prime) match the scan to within a line's width. The one difference is the minor point of where the strokes start inside the small circles."

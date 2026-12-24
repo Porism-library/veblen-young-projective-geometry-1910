@@ -1,0 +1,9 @@
+figure: ch4-figure-35
+findings:
+  - kind: place
+    severity: minor
+    where: "the short stubs of d and c above the black dot, near (300-320, 628-634)"
+    scan_shows: "The leftmost stub (d's continuation) ends near (301, 628) and c's stub near (316, 634), so they fan out a little wider."
+    redraw_shows: "d's stub ends at (305.5, 628) and c's at (320.5, 634), about 4-5 units to the right. The stubs are tightly bunched and blurred in the scan, so this may just be measurement noise."
+    confidence: low
+summary: "The redraw is faithful. All four sides, the four pencil lines, six open vertices, the center dot, the extensions past the vertices, the italic labels a, b, c, d and the caption match the scan in place and topology, and the annotations are correct. The only difference is a possible few-unit spread in the stubs above the dot."

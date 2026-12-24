@@ -1,0 +1,15 @@
+# Fig. 104 (ch10), notes
+
+- Figure is 575 x 321 units. It has a horizontal line, two closed ovals tangent to it at one point, one black dot there, and two labels below.
+- Line a: runs from (1, 46.6) to (532, 49.6). It rises by about 3 units from left to right in the scan, and I kept that rise. Thickness 4.
+- Dot A: centre about (277, 50), sitting a little above the line. The text says both conics touch the line there, so both splines start and end at the named point A = (277, 48.5) on the line.
+- Outer oval: leftmost about x 26.8 (y about 172), rightmost about x 520 (y 170), top about y 299.4 (x 270). It is not quite symmetric: the lower right sags more than the lower left. I traced it as a closed spline from column/row samples and zooms, not from a formula.
+- Inner oval: leftmost about x 88 (y 141), rightmost about x 466 (y 140), top about y 233.5 (x 280). Also a traced closed spline.
+- Near A, the two ovals and the line merge into one heavy run from about x 180 to 380, so the knots there (y about 50 to 60) are less certain than elsewhere.
+- Labels, read from zooms: "a = [0 0 1]" (italic lowercase a, square brackets) at lower left, and "A = (1 0 0)" below the dot. The "(" of the second label is worn and has a speck inside it. Both are centred where the originals are, but they are set smaller than the scan's large type.
+- Review round 1: the left ends of both ovals were lumpy. I put fewer knots there, spaced evenly (about 20 to 30 units apart), and read them again from row samples and 8x zooms. Outer, from top to bottom: (102,270), (78,257), (62,245), (42,220), (30.8,200), (26.8,172), (33,143), (46,121), (65,104). Inner: (109,185), (94.5,168), (88,141), (93.5,117.5), (102.5,101). The scan's own row samples here wobble by a unit or two (its stroke is speckled). The upper left of the outer oval is fuller than a true ellipse, and I kept that.
+- The reviewer put the outer curve at y about 77 at x = 440. The crop does not show that: in a zoom and in row samples (x 432.8 at y 70, x 446.2 at y 75) the stroke's centre is at y about 71 to 73 there. So I left the knot at (440,73).
+- Review round 2: the reviewer saw a corner on the outer oval's upper left near (62-78, 245-257). I swapped those knots for column samples taken every 20 units (`./fig sample 10`): (160,289), (140,284.2), (120,277.5), (100,269), (80,257.5), (60,242.2), (40,216.8), then (30.8,200). An 8x zoom of the steep part gives centres (48,227.5), (40,217.5), (34.4,207.5), (31.5,200), which agree. I did not take the reviewer's traced points: the samples put the curve 2-6 units lower than those points (for example y 269 at x = 100, against the reviewer's 275 at x = 106).
+- Inner oval, left side: its knots now come from the same column samples, (140,206.5), (120,193.8), (104,179), (90.8,160), then (88,141).
+- Dot A: made larger (size 6) and centred at y 52, a little above the line, as the scan shows. Its exact size in the scan is blurred.
+- The scan's strokes are blurred and wider than the redraw's thickness of 3, so the overlay shows a thin red fringe along the curves.

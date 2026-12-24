@@ -1,0 +1,9 @@
+figure: ch8-figure-85
+findings:
+  - kind: place
+    severity: minor
+    where: "the point A double prime, at (691.1, 269)"
+    scan_shows: "The line Q N passes through the centre of the circle at A double prime."
+    redraw_shows: "A double prime lies on S A and S prime A prime, but the line through Q and N (from (506,340.1) to (1138,85.5)) passes about 3.5 units below its centre (at x = 691.1 the line is at y = 265.5). It still passes inside the circle, so this shows only at close range."
+    confidence: low
+summary: "The redraw is faithful. Every line, point (black dots at M and N, open circles elsewhere), line end, crossing and label matches the scan, and the annotations are correct. The only difference is that the line Q N passes slightly off the centre of A double prime, which is minor. The caption 'Fig. 85' is left out, as it should be."

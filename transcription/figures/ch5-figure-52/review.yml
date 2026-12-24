@@ -1,0 +1,15 @@
+figure: ch5-figure-52
+findings:
+  - kind: place
+    severity: minor
+    where: "the tangent's left half, from x = 52 to about x = 400, with the open points T and A"
+    scan_shows: "The tangent is almost level: y = 185 at its left end (x = 52), about 184-186 near T and A, and 186.5 at its right end (x = 1102). The circles of T and A are centred at about y = 187."
+    redraw_shows: "The tangent runs from (52,179.4) to (1102,186.1), so it tilts and its left end sits about 5.5 units below the scan's. T and A are at y = 182, about 4-5 units low. The right half, B2, S and U match."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "the dashed conic at B1, about (207,472)"
+    scan_shows: "The oval curves smoothly through B1. It is at x ≈ 210 at y = 508 and at y = 426, so it is smooth and nearly vertical there."
+    redraw_shows: "B1 is a spline node at x = 207, and its two neighbours (213,510) and (212,420) are both to its right. This makes a slight point in the oval at B1, which shows in redraw.png as a small corner where the dashes meet the dot."
+    confidence: low
+summary: "The redraw is faithful. All points, lines, labels and dash styles match the scan, so do the incidences (C on A1B2 and B1A2, B on A1C2 and A2B2, T and A on the tangent, and the dashed line through B, A and C), and the annotations are correct. The only differences are small: the left part of the tangent, with T and A, sits about 5 units low, and the oval has a slight corner at B1."

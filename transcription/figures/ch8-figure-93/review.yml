@@ -1,0 +1,3 @@
+figure: ch8-figure-93
+findings: []
+summary: "The redraw matches the scan everywhere I checked. The conic, the axis l, the lines A A1' and A1 A', and the five small circles (A, A1, A', A1', and the unlabelled meeting point on l) all sit within a line's width of the scan's. The crossings are the same, the labels are the same and sit on the same sides, and the annotations are correct. The red in the overlay comes from scan blur and label type, not from any missing or misplaced part."

@@ -1,0 +1,3 @@
+figure: ch5-figure-66
+findings: []
+summary: "Every line, point (solid P0, Q, P, P'; open R, T, S, T', S'), and label of the scan is in the redraw, in place within a line's width. That includes the gaps in p and p' at their labels and the ends of the two lines past P0 at the lower left. The incidences (P on QS and on P0P, P' on QS' and P0P, R on P0Q at the meeting of p and p') hold, and the annotations match the text's terms."

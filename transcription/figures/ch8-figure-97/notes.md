@@ -1,0 +1,24 @@
+# Fig. 97 (ch8-figure-97): notes
+
+- **Measured:** I took the centres of the dots and small circles from zooms: N, M, O, A, 1_y, 1_x, -1 are dots; y, x, λ, λ², -λ are circles. All the straight lines run between these named points. The x-axis runs on past O (to x≈10) and past M (to x≈746). The tangent N M runs on past M (to about (804,300)). I took both of those ends from the sample runs.
+- **Conic:** one closed spline, traced from zooms of the upper-left arc (O to A) and the right side (M to -λ), and from row and column samples for the bottom and the top arc. It passes through O, A, λ, λ², M, -λ and -1.
+- **Conic, after the first review:** I measured these three stretches again on 8× zooms.
+  - **At O:** the scan's oval runs merged with the y-axis from O to about (154,318), then separates. Below O it reaches its leftmost point, x≈145, at about y=265. The knots (145.2,278), O, (150.2,302) make the spline leave O along the y-axis's slope (about 4.5).
+  - **At M:** the conic runs into the tangent N M from about x=590, merged with it through M, and leaves it below at about (670,395). It then turns down to its rightmost point, x≈707, at y≈290–305. I put the knots just under the tangent on either side of M.
+  - **Bottom right:** the arc from -1 to -λ is re-traced at about 30–55 unit spacing: (410,80.5), (448.7,84.6), (503.7,95.6), (558.7,112.1), (590,127.8), (628.7,156.2), (640,167.5). The arc steepens quickly just below -λ. The scan shows that too; it is not a kink of the spline.
+- **What the text fixed:**
+  - N, A, 1_x, -1 are collinear.
+  - N, λ, x, -λ are collinear.
+  - M, A, 1_y are collinear.
+  - M, λ, y are collinear.
+  - -1, x, λ² are collinear.
+  - y and 1_y lie on O N; 1_x and x lie on O M.
+  - The measured points fit these lines to within about 2 units, so I used the measured points as the line ends.
+- **Labels:**
+  - The superscript on λ² looks like an "e" in the scan. I read it as 2, as the text has it.
+  - "0" (the digit) above-left of O and "O" (the letter) below-right are two different labels. Both are kept.
+  - The labels are set smaller than the scan's bold italic type.
+- **Left out:** the caption "Fig. 97", which belongs to the book's figure element.
+- **Still to judge:**
+  - The overlay shows red in large pale patches all over. This is the grey show-through and blur in the scan, which the ink threshold (grey 210) counts as ink. It is not missing lines. Because of it, the scan-coverage figure (56%) understates the match.
+  - No blue (redraw ink with no scan ink near it) remains, apart from a little at the 1_y label.

@@ -1,0 +1,15 @@
+figure: ch5-figure-64
+findings:
+  - kind: place
+    severity: minor
+    where: "the tall conic: its upper right shoulder near (460, 427) and its right branch near (492, 290)"
+    scan_shows: "The tall oval is a smooth convex curve. Its top arc (highest point near (430, 440)) rounds smoothly into the stretch where it runs along the right side. Its right branch bends evenly from about x = 494 at y = 330 down to x = 472 at y = 200."
+    redraw_shows: "The spline goes through the right places, but you can see corners: one at the shoulder where (450,432.5) and (466,421) meet, and one at (492,290), where the right branch goes from nearly vertical to a slope of about 0.2 all at once. The branch looks slightly wavy, not evenly curved. You only see this side by side."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "where the wide conic touches the left side, near (165, 200)"
+    scan_shows: "The wide oval leaves the left side at about (165, 200). Its leftmost point is about (162, 175)."
+    redraw_shows: "The spline puts the oval on the left side at (176, 212), and (162, 188) is its leftmost point. So the touching point sits about 12 units higher along the side, and the left end is slightly higher and blunter than in the scan."
+    confidence: low
+summary: "The redraw is faithful. It has the triangle with its ends running past the vertices, the three open vertices, the solid point of contact, both conics touching all three sides and crossing at the same two points, and the dashed join with its short solid end above the top vertex and below the base, all in place. The scan has no labels besides the caption, and the redraw has none. The only differences are small corners in the tall conic's spline and a slight shift where the wide conic touches the left side."

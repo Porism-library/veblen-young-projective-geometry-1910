@@ -1,0 +1,15 @@
+figure: ch8-figure-95
+findings:
+  - kind: label
+    severity: minor
+    where: "labels 1 (near x = 505, y = 297) and 0 (near x = 448, y = 208)"
+    scan_shows: "The numerals 1 and 0 are set in italic (a sloped 1 with a foot; a slanted oval 0)."
+    redraw_shows: "Upright roman 1 and 0. The text writes these points as upright math numerals ($0\\infty$, $1a$), so this may be only a difference of typeface."
+    confidence: low
+  - kind: place
+    severity: minor
+    where: "the tangent from the left-hand point to x, where it meets the conic, x = 610 to 650, y = 430 to 445"
+    scan_shows: "The tangent line merges with the conic's upper-left arc at about x = 612 and runs along it to the circle at x."
+    redraw_shows: "The line touches the arc a little later, at about x = 630 to 645. At x = 612 the line and the arc are still about 5 units (one line width) apart. The line touches without crossing, as it should, but the stretch where the two run together is shorter than in the scan."
+    confidence: medium
+summary: "The redraw is faithful. All six points (filled and open), the three lines, the conic and the five labels match the scan in place, style and topology, and the line through the left-hand point is a true tangent at x. The only differences are italic versus upright numerals and a slightly shorter stretch where the tangent merges with the conic."

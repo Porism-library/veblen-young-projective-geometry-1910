@@ -1,0 +1,9 @@
+figure: ch5-figure-50
+findings:
+  - kind: style
+    severity: minor
+    where: "all sixteen open circles, e.g. the circle at (365, 250)"
+    scan_shows: "open circles about 13-14 units across on the outside, with a heavy ring"
+    redraw_shows: "open circles about 11 units across on the outside (radius 4, stroke 3), a little smaller than the scan's"
+    confidence: low
+summary: "Both base lines, all sixteen open circles and the eight joining lines (R1-H8 through R8-H1) are where the scan has them, with the same end points, the same crossings and the same envelope. The only difference is that the circles are a little smaller. The caption Fig. 50 is left to the PreTeXt caption, and the annotations are correct."

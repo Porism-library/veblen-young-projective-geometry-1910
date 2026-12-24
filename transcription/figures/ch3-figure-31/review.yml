@@ -1,0 +1,9 @@
+figure: ch3-figure-31
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation on the plane (ref=\"plane\")"
+    scan_shows: "The far edge of the parallelogram is broken between about x = 500 and x = 905, where the lines L B prime, B O and A O rise above the plane. The lines are in front of that edge and hide it; they do not go behind it."
+    redraw_shows: "The drawing matches the scan, but the annotation says the edge is broken 'where the lines above the plane pass behind it'. That reverses the depth: the lines pass in front of the far edge. Suggested wording: 'whose far edge is broken where the lines rising above the plane pass in front of it'."
+    confidence: medium
+summary: "The geometry, points, labels and topology match the scan within a line's width: the line in the plane with L and two unlabelled points, the lines AO and BO meeting it, L-B-A, L-A'-B', the broken far edge, and every end point. The only issue is one annotation that says the lines pass behind the plane's far edge when they pass in front of it."

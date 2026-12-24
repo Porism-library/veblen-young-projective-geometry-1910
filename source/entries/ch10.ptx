@@ -151,7 +151,8 @@
         <!-- Original: Fig. 99 -->
         <figure xml:id="ch10-figure-99">
             <caption/>
-            <image source="ch10-figure-99" width="95%">
+            <image width="95%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch10-figure-99.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A triangle with vertices A, B, C and the opposite sides a, b, c; the side c through A and B is labelled c = [Q], and the vertex C is labelled C = [q].
@@ -160,6 +161,74 @@
                         The printed label Fig. 99 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch10-figure-99-diagram">
+                    <diagram dimensions="(1367,758)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1367,758)">
+                        <definition>A=(346.9,370)</definition>
+                        <definition>B=(760,573.7)</definition>
+                        <definition>C=(1091.9,93.1)</definition>
+                        <definition>P=(563.1,619.4)</definition>
+                        <definition>Q0=(656.9,526.2)</definition>
+                        <definition>CP=(141.3,263.8)</definition>
+                        <definition>BP=(628.1,266.2)</definition>
+
+                        <line at="side-c" endpoints="((58,222),(867,628))" thickness="4"/>
+                        <line at="side-b" endpoints="((241.8,409.7),(1185.6,60.6))" thickness="4"/>
+                        <line at="side-a" endpoints="((705.7,648.7),(1141.9,21.3))" thickness="4"/>
+                        <line at="line-p" endpoints="((64,264.5),(1164,264.5))" thickness="4"/>
+                        <line at="line-PB" endpoints="((510.5,628.3),(1156.7,483.1))" thickness="4"/>
+                        <line at="line-PC" endpoints="((514.7,666.7),(1155,32))" thickness="4"/>
+
+                        <circle at="point-cp" center="CP" radius="5.8" stroke="black" thickness="2.5" fill="white"/>
+                        <circle at="point-A" center="A" radius="5.8" stroke="black" thickness="2.5" fill="white"/>
+                        <circle at="point-Q0" center="Q0" radius="5.8" stroke="black" thickness="2.5" fill="white"/>
+                        <circle at="point-B" center="B" radius="5.8" stroke="black" thickness="2.5" fill="white"/>
+                        <circle at="point-P" center="P" radius="5.8" stroke="black" thickness="2.5" fill="white"/>
+                        <circle at="point-bp" center="BP" radius="5.8" stroke="black" thickness="2.5" fill="white"/>
+                        <circle at="point-C" center="C" radius="5.8" stroke="black" thickness="2.5" fill="white"/>
+
+                        <label at="label-P" anchor="(595,647)" alignment="c" scale="2.3"><m>P</m></label>
+                        <label at="label-B" anchor="(768,617)" alignment="c" scale="2.3"><m>B</m></label>
+                        <label at="label-c" anchor="(913,685)" alignment="c" scale="2.3"><m>c=[Q]</m></label>
+                        <label at="label-Q0" anchor="(606,532)" alignment="c" scale="2.3"><m>Q_0</m></label>
+                        <label at="label-A" anchor="(365,412)" alignment="c" scale="2.3"><m>A</m></label>
+                        <label at="label-a" anchor="(862,421)" alignment="c" scale="2.3"><m>a</m></label>
+                        <label at="label-b" anchor="(482,321)" alignment="c" scale="2.3"><m>b</m></label>
+                        <label at="label-cp" anchor="(130,297)" alignment="c" scale="2.3"><m>(cp)</m></label>
+                        <label at="label-bp" anchor="(661,301)" alignment="c" scale="2.3"><m>(bp)</m></label>
+                        <label at="label-p" anchor="(1180,265)" alignment="c" scale="2.3"><m>p</m></label>
+                        <label at="label-C" anchor="(1172,116)" alignment="c" scale="2.3"><m>C=[q]</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The triangle A B C with opposite sides a, b, c, a point P not on any side, and a line p. The line through C and P meets c at Q sub 0; p meets c at c p and b at b p.">
+                          <annotation ref="side-c" text="The side c, through A and B, labelled c equals the range Q; it passes through c p, A, Q sub 0 and B."/>
+                          <annotation ref="side-b" text="The side b, through A and C; it passes through b p."/>
+                          <annotation ref="side-a" text="The side a, through B and C."/>
+                          <annotation ref="line-p" text="The line p, drawn horizontally, meeting c at c p and b at b p."/>
+                          <annotation ref="line-PB" text="The line through P and B."/>
+                          <annotation ref="line-PC" text="The line through P and C, meeting c at Q sub 0."/>
+                          <annotation ref="point-cp" text="The point c p, where p meets c, to the left of A."/>
+                          <annotation ref="point-A" text="The vertex A, where sides b and c meet."/>
+                          <annotation ref="point-Q0" text="The point Q sub 0, where C P meets c."/>
+                          <annotation ref="point-B" text="The vertex B, where sides a and c meet, on the line P B."/>
+                          <annotation ref="point-P" text="The point P, above the side c."/>
+                          <annotation ref="point-bp" text="The point b p, where p meets b."/>
+                          <annotation ref="point-C" text="The vertex C, where sides a and b meet, labelled C equals the pencil q."/>
+                          <annotation ref="label-P" text="Label P."/>
+                          <annotation ref="label-B" text="Label B."/>
+                          <annotation ref="label-c" text="Label c equals bracket Q."/>
+                          <annotation ref="label-Q0" text="Label Q sub 0."/>
+                          <annotation ref="label-A" text="Label A."/>
+                          <annotation ref="label-a" text="Label a, on side a."/>
+                          <annotation ref="label-b" text="Label b, on side b."/>
+                          <annotation ref="label-cp" text="Label c p in parentheses."/>
+                          <annotation ref="label-bp" text="Label b p in parentheses."/>
+                          <annotation ref="label-p" text="Label p, at the right end of the line p."/>
+                          <annotation ref="label-C" text="Label C equals bracket q."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1520,7 +1589,8 @@
         <!-- Original: Fig. 100 -->
         <figure xml:id="ch10-figure-100">
             <caption/>
-            <image source="ch10-figure-100" width="95%">
+            <image width="95%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch10-figure-100.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two conics, a long ellipse lying across the figure and a rounder oval standing upright, cross in four points drawn as black dots and labelled (1 1 1), (1 -1 1), (1 1 -1) and (-1 1 1).
@@ -1529,6 +1599,119 @@
                         Further short dashed lines touch the conics near the common points.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch10-figure-100-diagram">
+                    <diagram dimensions="(1367,917)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1367,917)">
+                        <definition>V010=(800.4,843.2)</definition>
+                        <definition>V100=(1246.6,311.2)</definition>
+                        <definition>V001=(681.2,343.8)</definition>
+                        <definition>P111=(403.1,235)</definition>
+                        <definition>P1m11=(535,438.8)</definition>
+                        <definition>P11m1=(796.6,392)</definition>
+                        <definition>Pm111=(796.9,271.2)</definition>
+
+                        <group at="conics">
+                          <spline at="ellipse" closed="yes" stroke="black" thickness="6"
+                            points="((172.5,333),(185,360),(211,380),(254,400),(327,419),(400,433),(470,440),P1m11,(600,435),(660,430),(720,421),(760,407),P11m1,(830,375),(852,355),(861,332),(855,310),(835,290),Pm111,(740,257),(680,242),(600,233),(520,229.5),(460,231),P111,(340,241),(295,250),(260,260),(214,280),(185,300),(175,318),(172.5,333))"/>
+                          <spline at="oval" closed="yes" stroke="black" thickness="6"
+                            points="(P1m11,(565,459),(600,472.5),(660,481),(710,472),(746,457),(766,440),(780,424),P11m1,(806,360),(808,330),(803,295),Pm111,(780,229),(760,191),(720,141.5),(680,108),(640,82),(600,63.5),(550,54),(500,61),(460,80),(430,108),(412,140),(401,175),P111,(416,300),(440,350),(469,390),(500,420),P1m11)"/>
+                        </group>
+
+                        <group at="solid-lines">
+                          <line at="line-010-111" endpoints="((836.2,898),(357,164.4))" thickness="6"/>
+                          <line at="line-010-vertical" endpoints="((799.6,892),(796.9,185))" thickness="6"/>
+                          <line at="line-100-upper" endpoints="((449,454.2),(1297.5,302))" thickness="6"/>
+                          <line at="line-100-lower" endpoints="(P111,(1289,315))" thickness="6"/>
+                          <line at="line-001-a" endpoints="((500,461.2),(820,257.5))" thickness="6"/>
+                          <line at="line-001-b" endpoints="(P111,(822.5,402.9))" thickness="6"/>
+                        </group>
+
+                        <group at="triangle-sides">
+                          <line at="side-010-100" endpoints="((770,879.5),(1289,260.7))" thickness="6" dash="14 8"/>
+                          <line at="side-010-001" endpoints="((814.4,902),(675.6,320))" thickness="6" dash="14 8"/>
+                          <line at="side-001-100" endpoints="((640,346.2),(1302,307.9))" thickness="6" dash="14 8"/>
+                        </group>
+
+                        <group at="tangents">
+                          <line at="tangent-top" endpoints="((60,373.4),(773,503.8))" thickness="6" dash="15 8"/>
+                          <line at="tangent-left" endpoints="((70,390),(558,0))" thickness="6" dash="15 8"/>
+                          <line at="tangent-upper-right" endpoints="((688,520),(905,301))" thickness="6" dash="15 8"/>
+                          <line at="tangent-lower-right" endpoints="((897,363),(660,67))" thickness="6" dash="15 8"/>
+                        </group>
+
+                        <group at="common-points">
+                          <circle at="dot-111" center="P111" radius="8" stroke="black" fill="black"/>
+                          <circle at="dot-1m11" center="P1m11" radius="8" stroke="black" fill="black"/>
+                          <circle at="dot-11m1" center="P11m1" radius="8" stroke="black" fill="black"/>
+                          <circle at="dot-m111" center="Pm111" radius="8" stroke="black" fill="black"/>
+                        </group>
+
+                        <group at="vertices">
+                          <circle at="vertex-010" center="V010" radius="8" thickness="4" stroke="black" fill="white"/>
+                          <circle at="vertex-100" center="V100" radius="8" thickness="4" stroke="black" fill="white"/>
+                          <circle at="vertex-001" center="V001" radius="8" thickness="4" stroke="black" fill="white"/>
+                        </group>
+
+                        <group at="labels">
+                          <label at="label-010" anchor="(867,853)" alignment="c" scale="1.9"><m>(0\ 1\ 0)</m></label>
+                          <label at="label-1m11" anchor="(500,490)" alignment="c" scale="1.9"><m>(1{-1}\ 1)</m></label>
+                          <label at="label-11m1" anchor="(885,419)" alignment="c" scale="1.9"><m>(1\ 1{-1})</m></label>
+                          <label at="label-001" anchor="(673,300)" alignment="c" scale="1.9"><m>(0\ 0\ 1)</m></label>
+                          <label at="label-m111" anchor="(857.5,242.5)" alignment="c" scale="1.9"><m>({-1}\ 1\ 1)</m></label>
+                          <label at="label-111" anchor="(328,210)" alignment="c" scale="1.9"><m>(1\ 1\ 1)</m></label>
+                          <label at="label-100" anchor="(1211,271)" alignment="c" scale="1.9"><m>(1\ 0\ 0)</m></label>
+                        </group>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Two conics crossing in four points, (1 1 1), (1 minus 1 1), (1 1 minus 1) and (minus 1 1 1), with their common self-polar triangle, whose vertices (0 0 1), (1 0 0) and (0 1 0) are drawn as small open circles and whose sides are dashed. Solid lines join the four common points in pairs and run on to the vertices of the triangle; four dashed lines touch the conics.">
+                          <annotation ref="conics" text="The two conics.">
+                            <annotation ref="ellipse" text="A long ellipse lying across the figure, from far left to just right of the vertical line, passing through the four common points."/>
+                            <annotation ref="oval" text="A rounder oval standing upright, passing through the four common points and reaching down to the bottom of the figure."/>
+                          </annotation>
+                          <annotation ref="solid-lines" text="Solid lines joining the common points in pairs; each pair of them meets at a vertex of the triangle.">
+                            <annotation ref="line-010-111" text="The line through (1 1 1) and (1 minus 1 1), running up to the vertex (0 1 0)."/>
+                            <annotation ref="line-010-vertical" text="The vertical line through (1 1 minus 1) and (minus 1 1 1), running up to the vertex (0 1 0)."/>
+                            <annotation ref="line-100-upper" text="The line through (1 minus 1 1) and (1 1 minus 1), running on to the vertex (1 0 0) at the right."/>
+                            <annotation ref="line-100-lower" text="The line through (1 1 1) and (minus 1 1 1), running on to the vertex (1 0 0) at the right."/>
+                            <annotation ref="line-001-a" text="The line through (1 minus 1 1) and (minus 1 1 1), passing through the vertex (0 0 1)."/>
+                            <annotation ref="line-001-b" text="The line through (1 1 1) and (1 1 minus 1), passing through the vertex (0 0 1)."/>
+                          </annotation>
+                          <annotation ref="triangle-sides" text="The dashed sides of the common self-polar triangle.">
+                            <annotation ref="side-010-100" text="The dashed side from (0 1 0) at the top down to (1 0 0) at the right."/>
+                            <annotation ref="side-010-001" text="The dashed side from (0 1 0) at the top down to (0 0 1) inside the conics."/>
+                            <annotation ref="side-001-100" text="The dashed side from (0 0 1) across to (1 0 0)."/>
+                          </annotation>
+                          <annotation ref="tangents" text="Four dashed lines touching the conics, the common tangents.">
+                            <annotation ref="tangent-top" text="A dashed line along the top of the ellipse and of the oval, from the far left to above the oval."/>
+                            <annotation ref="tangent-left" text="A dashed line from the far left, touching the ellipse at its lower left and the oval at its lower left, down to the bottom edge."/>
+                            <annotation ref="tangent-upper-right" text="A short dashed line touching the oval at its upper right and the ellipse at its right end."/>
+                            <annotation ref="tangent-lower-right" text="A short dashed line touching the ellipse at its right end and the oval at its lower right."/>
+                          </annotation>
+                          <annotation ref="common-points" text="The four common points of the conics, drawn as black dots.">
+                            <annotation ref="dot-111" text="The point (1 1 1), at the lower left."/>
+                            <annotation ref="dot-1m11" text="The point (1 minus 1 1), at the upper left."/>
+                            <annotation ref="dot-11m1" text="The point (1 1 minus 1), at the upper right, on the vertical line."/>
+                            <annotation ref="dot-m111" text="The point (minus 1 1 1), at the lower right, on the vertical line."/>
+                          </annotation>
+                          <annotation ref="vertices" text="The vertices of the common self-polar triangle, drawn as small open circles.">
+                            <annotation ref="vertex-010" text="The vertex (0 1 0), high above the conics."/>
+                            <annotation ref="vertex-100" text="The vertex (1 0 0), far to the right."/>
+                            <annotation ref="vertex-001" text="The vertex (0 0 1), inside both conics."/>
+                          </annotation>
+                          <annotation ref="labels" text="The coordinate labels of the seven points.">
+                            <annotation ref="label-010" text="Label (0 1 0)."/>
+                            <annotation ref="label-1m11" text="Label (1 minus 1 1)."/>
+                            <annotation ref="label-11m1" text="Label (1 1 minus 1)."/>
+                            <annotation ref="label-001" text="Label (0 0 1)."/>
+                            <annotation ref="label-m111" text="Label (minus 1 1 1)."/>
+                            <annotation ref="label-111" text="Label (1 1 1)."/>
+                            <annotation ref="label-100" text="Label (1 0 0)."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1567,7 +1750,8 @@
         <!-- Original: Fig. 101, set at the right of the paragraph that begins "Type II." -->
         <figure xml:id="ch10-figure-101">
             <caption/>
-            <image source="ch10-figure-101" width="60%">
+            <image width="60%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch10-figure-101.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two conics, a wide ellipse and a taller oval, touching each other at the point A = (1 0 0) on the right, where the line a = [0 0 1] is their common tangent.
@@ -1576,6 +1760,63 @@
                         Two dashed lines start from the left end of the line b: one runs right along the top of the ellipse towards the label of a, the other runs down to the lower left of the oval.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch10-figure-101-diagram">
+                    <diagram dimensions="(808,638)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,808,638)">
+                        <definition>A=(544.5,272)</definition>
+                        <definition>B=(576.5,563)</definition>
+                        <definition>C1=(223.8,240.6)</definition>
+                        <definition>C2=(393,395.3)</definition>
+                        <definition>Bend=(9,448)</definition>
+
+                        <spline at="ellipse" closed="yes" stroke="black" thickness="3.5"
+                          points="(A,(542.5,297.5),(530,315),(511,332.5),(480,355.6),(440,374.8),C2,(340,410.5),(280,419.5),(200,423.5),(140,420),(105,400),(84,377.5),(78,355),(82,337.5),(91,322.5),(103,307.5),(120,289),(140,279),(180,257.8),C1,(260,229),(300,220.2),(340,212.8),(400,206.8),(440,206.2),(480,210.5),(500,215.8),(520,226),(535,242),(542.5,262.5),A)"/>
+
+                        <spline at="oval" closed="yes" stroke="black" thickness="3.5"
+                          points="(A,(541,247.5),(536,225),(526,200),(504,160),(471,120),(420,80),(380,58.5),(340,46.8),(300,42.8),(260,53.2),(235,68),(220,89),(208,115),(204,140),(206,170),(212,200),(217,220),C1,(241,268),(262.8,300),(280,320),(327,360),(360,380),C2,(420,401),(450,401),(480,396.5),(517.5,375),(536,350),(545,330),(546.5,305),A)"/>
+
+                        <line at="line-a" endpoints="((522.2,65.5),(580.3,604))" thickness="3.5"/>
+                        <line at="line-b" endpoints="(A,Bend)" thickness="3.5" arrows="1"/>
+                        <line at="line-BC" endpoints="((77.8,109),(608.6,594.3))" thickness="3.5"/>
+
+                        <line at="dash-top" endpoints="((155,432),(543,391.4))" thickness="3.5" dash="12 9"/>
+                        <line at="dash-low" endpoints="((15,460),(270,0))" thickness="3.5" dash="12 9"/>
+
+                        <point at="point-A" p="A" size="8" fill="black"/>
+                        <point at="point-C1" p="C1" size="8" fill="black"/>
+                        <point at="point-C2" p="C2" size="7" fill="black"/>
+                        <circle at="point-B" center="B" radius="7.5" stroke="black" fill="white" thickness="4"/>
+
+                        <label at="label-A" anchor="(652,272)" alignment="c" scale="2"><m>A = (1\,0\,0)</m></label>
+                        <label at="label-B" anchor="(681,551)" alignment="c" scale="2"><m>B = (0\,1\,0)</m></label>
+                        <label at="label-a" anchor="(664,400)" alignment="c" scale="2"><m>a = [0\,0\,1]</m></label>
+                        <label at="label-b" anchor="(84,458)" alignment="c" scale="2"><m>b = [0\,1\,0]</m></label>
+                        <label at="label-C1" anchor="(194,288)" alignment="c" scale="2"><m>(0\,1\,1)</m></label>
+                        <label at="label-C2" anchor="(366,433)" alignment="c" scale="2"><m>(0\,1\,{-1})</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two conics touching at the point A, where the line a is their common tangent, and crossing at the points zero one one and zero one minus one. The point B lies on a; the line b runs from A to the left; a line through B passes through both crossing points; two dashed lines start near the left end of b.">
+                          <annotation ref="ellipse" text="The first conic, a wide ellipse, touching the line a at A and crossing the second conic at zero one one and zero one minus one."/>
+                          <annotation ref="oval" text="The second conic, a taller oval below and to the right, touching the line a at A and crossing the first conic at the same two points."/>
+                          <annotation ref="line-a" text="The line a, equal to bracket zero zero one, the common tangent of the two conics at A, passing through B."/>
+                          <annotation ref="line-b" text="The line b, equal to bracket zero one zero, from A to the upper left, ending in an arrowhead."/>
+                          <annotation ref="line-BC" text="A line through B and through both crossing points zero one one and zero one minus one."/>
+                          <annotation ref="dash-top" text="A dashed line running right along the top of the ellipse towards the label of a."/>
+                          <annotation ref="dash-low" text="A dashed line from the left end of b running down past the lower left of the oval."/>
+                          <annotation ref="point-A" text="The point A, equal to one zero zero, the point of contact of the two conics, a black dot."/>
+                          <annotation ref="point-B" text="The point B, equal to zero one zero, on the line a, an open circle."/>
+                          <annotation ref="point-C1" text="The crossing point zero one one, a black dot."/>
+                          <annotation ref="point-C2" text="The crossing point zero one minus one, a black dot."/>
+                          <annotation ref="label-A" text="Label A equals one zero zero."/>
+                          <annotation ref="label-B" text="Label B equals zero one zero."/>
+                          <annotation ref="label-a" text="Label a equals bracket zero zero one."/>
+                          <annotation ref="label-b" text="Label b equals bracket zero one zero."/>
+                          <annotation ref="label-C1" text="Label zero one one."/>
+                          <annotation ref="label-C2" text="Label zero one minus one."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1687,7 +1928,8 @@
         <!-- Original: Fig. 102, set at the right of the paragraph that begins "The conics (8) and (11)" -->
         <figure xml:id="ch10-figure-102">
             <caption/>
-            <image source="ch10-figure-102" width="50%">
+            <image width="50%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch10-figure-102.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two overlapping ovals, a rounder one reaching further to the left and a flatter one reaching further to the right, both touching the horizontal line a = [0 0 1] at the point A = (1 0 0), drawn as a black dot.
@@ -1696,6 +1938,47 @@
                         A dashed line, passing just above (0 0 1), is the other common tangent: it touches the rounder oval on its top to the left of (0 0 1) and the flatter oval to the right of (0 0 1).
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch10-figure-102-diagram">
+                    <diagram dimensions="(717,421)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,717,421)">
+                        <definition>A=(328,61)</definition>
+                        <definition>P=(459,259)</definition>
+
+                        <line at="tangent-a" endpoints="((5,61),(665,61))" thickness="6"/>
+
+                        <spline at="rounder-conic" closed="yes" thickness="5" stroke="black"
+                          points="(A,(300,63),(261,68.5),(220,79.5),(187,89.5),(166,102),(151.5,114),(141,126),(134,138),(130.5,150),(127.5,162),(126,174),(127,186),(130.8,198),(136.2,210),(144.2,222),(153.5,234),(167.5,246),(184,258),(203,270),(230,282),(260,290),(320,297.5),(380,290.5),(420,279),P,(473.5,246),(485.8,234),(495,222),(502,210),(507.5,198),(510.5,186),(511.8,174),(511,162),(508.8,150),(504.2,138),(498,126),(489.5,114),(477,102),(458.2,90),(432,78),(400,69.5),(365,63),A)"/>
+
+                        <spline at="flatter-conic" closed="yes" thickness="5" stroke="black"
+                          points="(A,(300,63),(261,68.5),(232,76.5),(212,86),(196.5,100),(191,116),(190,130),(195,144),(206,162),(222.8,180),(245.5,198),(279,216),(326,234),(400,252.5),P,(500,259.5),(550,254),(590,242),(615,226),(627,205),(626,185),(612,160),(594,140),(570,121),(530,99),(480,81.5),(430,69),(380,63),A)"/>
+
+                        <line at="line-AP" endpoints="(A,(550,396))" thickness="4"/>
+
+                        <line at="common-tangent" endpoints="((254,316),(669,231))" thickness="5" dash="14 8"/>
+
+                        <point at="point-A" p="A" size="8" fill="black"/>
+                        <point at="point-001" p="P" size="7" fill="black"/>
+
+                        <label at="label-001" anchor="(442,312)" alignment="c" scale="1.8"><m>(0\,0\,1)</m></label>
+                        <label at="label-A" anchor="(323,27)" alignment="c" scale="1.8"><m>A=(1\,0\,0)</m></label>
+                        <label at="label-a" anchor="(594,27)" alignment="c" scale="1.8"><m>a=[0\,0\,1]</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two conics of a pencil of Type III, both tangent to the line a, x three equals zero, at the point A, one zero zero, and meeting again at the point zero zero one; the line joining A to zero zero one, and the second common tangent, dashed.">
+                          <annotation ref="tangent-a" text="The horizontal line a, with line coordinates zero zero one, the common tangent of the two conics at A."/>
+                          <annotation ref="rounder-conic" text="The rounder conic, reaching further to the left and higher, touching a at A and passing through zero zero one."/>
+                          <annotation ref="flatter-conic" text="The flatter conic, reaching further to the right, touching a at A and passing through zero zero one."/>
+                          <annotation ref="line-AP" text="A straight line from A up through the point zero zero one and beyond."/>
+                          <annotation ref="common-tangent" text="A dashed line, the other common tangent of the two conics, touching the rounder conic on its top to the left of zero zero one and the flatter conic to the right of it."/>
+                          <annotation ref="point-A" text="The point A, one zero zero, a black dot where both conics touch the line a."/>
+                          <annotation ref="point-001" text="The point zero zero one, a black dot, the second common point of the two conics."/>
+                          <annotation ref="label-001" text="The label zero zero one, in parentheses, above the second common point."/>
+                          <annotation ref="label-A" text="The label A equals one zero zero, below the point A."/>
+                          <annotation ref="label-a" text="The label a equals zero zero one, in brackets, below the right end of the line a."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1755,7 +2038,8 @@
         <!-- Original: Fig. 103, set at the left of the end of the paragraph and of Theorem 15 -->
         <figure xml:id="ch10-figure-103">
             <caption/>
-            <image source="ch10-figure-103" width="50%">
+            <image width="50%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch10-figure-103.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two conics, a narrow upright ellipse and a wide oval, meet at two black dots, (1 1 0) above and (1 -1 0) below, and touch each other there.
@@ -1763,6 +2047,53 @@
                         The common tangents at the two points run to the left and meet at the open circle (0 0 1).
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch10-figure-103-diagram">
+                    <diagram dimensions="(717,400)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,717,400)">
+                        <definition>P=(455,314)</definition>
+                        <definition>Q=(406,64.5)</definition>
+                        <definition>O=(62,178.2)</definition>
+
+                        <line at="tangent-upper" endpoints="((18,162.3),(563,350.3))" thickness="5"/>
+                        <line at="tangent-lower" endpoints="((14,194.5),(563,11.5))" thickness="5"/>
+
+                        <spline at="wide-conic" stroke="black" thickness="4.5" closed="yes"
+                          points="(P,(500,322.5),(550,322),(600,311),(645,288),(680,249),(699,205),(698,155),(680,120),(650,90),(605,66),(550,51),(495,44.5),(450,51),Q,(372,84),(348,115),(335,150),(334,190),(343,222),(362,255),(395,286),(430,304),P)"/>
+
+                        <spline at="narrow-conic" stroke="black" thickness="4.5" closed="yes"
+                          points="(P,(480,314),(503,300),(515,272),(519,235),(516,200),(508,160),(494,125),(475,94),(450,69.5),(428,63.5),Q,(392,80),(380,105),(374,140),(374,175),(379,205),(387,232),(400,262),(422,290),P)"/>
+
+                        <line at="polar" endpoints="((465.8,368.4),Q)" thickness="4" dash="18 9"/>
+                        <line at="polar-below" endpoints="((400.6,58),(397.3,20))" thickness="4" dash="13 10"/>
+
+                        <point at="point-110" p="P" size="6" fill="black"/>
+                        <point at="point-1-10" p="Q" size="6" fill="black"/>
+                        <point at="point-001" p="O" size="5" fill="white" stroke="black" thickness="2.5"/>
+
+                        <label at="label-110" anchor="(410,336)" alignment="c" scale="1.6"><m>(1\;1\;0)</m></label>
+                        <label at="label-1-10" anchor="(346,50)" alignment="c" scale="1.6"><m>(1\,{-1}\;0)</m></label>
+                        <label at="label-001" anchor="(78,133)" alignment="c" scale="1.6"><m>(0\;0\;1)</m></label>
+                        <label at="label-line" anchor="(478,196)" alignment="c" scale="1.6"><m>[0\;0\;1]</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two conics of a pencil of Type IV, a narrow upright oval and a wide oval, meeting at the points (1, 1, 0) and (1, -1, 0) and touching there; the common tangents at these points meet at (0, 0, 1), and the dashed line [0, 0, 1] joins the two points.">
+                          <annotation ref="wide-conic" text="The wide oval, passing through (1, 1, 0) above and (1, -1, 0) below and reaching far to the right."/>
+                          <annotation ref="narrow-conic" text="The narrow upright oval, inside the wide one, passing through the same two points."/>
+                          <annotation ref="tangent-upper" text="The common tangent of the two conics at (1, 1, 0), running down to the left to (0, 0, 1)."/>
+                          <annotation ref="tangent-lower" text="The common tangent of the two conics at (1, -1, 0), running up to the left to (0, 0, 1)."/>
+                          <annotation ref="polar" text="The dashed line [0, 0, 1], x three equals 0, joining (1, 1, 0) and (1, -1, 0)."/>
+                          <annotation ref="polar-below" text="The dashed line [0, 0, 1] continued a little below (1, -1, 0)."/>
+                          <annotation ref="point-110" text="The point (1, 1, 0), a black dot, common to both conics."/>
+                          <annotation ref="point-1-10" text="The point (1, -1, 0), a black dot, common to both conics."/>
+                          <annotation ref="point-001" text="The point (0, 0, 1), an open circle where the two tangents cross; the pole of the line [0, 0, 1]."/>
+                          <annotation ref="label-110" text="Label (1 1 0)."/>
+                          <annotation ref="label-1-10" text="Label (1 minus 1 0)."/>
+                          <annotation ref="label-001" text="Label (0 0 1)."/>
+                          <annotation ref="label-line" text="Label [0 0 1] on the dashed line."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1812,12 +2143,38 @@
         <!-- Original: Fig. 104, set at the right of the paragraph that begins "From the form of equations" -->
         <figure xml:id="ch10-figure-104">
             <caption/>
-            <image source="ch10-figure-104" width="45%">
+            <image width="45%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch10-figure-104.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two ovals, one inside the other, both touching the horizontal line a = [0 0 1] at the same point A = (1 0 0), drawn as a black dot; they have no other point in common.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch10-figure-104-diagram">
+                    <diagram dimensions="(575,321)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,575,321)">
+                        <definition>A=(277,48.5)</definition>
+                        <line at="line-a" endpoints="((1,46.6),(532,49.6))" thickness="4"/>
+                        <spline at="outer" stroke="black" thickness="3" closed="yes"
+                          points="(A,(330,50.3),(370,54.8),(400,60.2),(440,73),(480,94.8),(500,113.2),(511,130),(517.8,150),(519.8,170),(517.2,190),(509.5,210),(495.5,230),(473.2,250),(434.5,270),(407,280),(364.2,290),(320,296.5),(270,299.4),(220,297.8),(180,293.2),(160,289),(140,284.2),(120,277.5),(100,269),(80,257.5),(60,242.2),(40,216.8),(30.8,200),(26.8,172),(33,143),(46,121),(65,104),(82.5,92),(107.5,77.5),(157.5,61),(220,51),A)"/>
+                        <spline at="inner" stroke="black" thickness="3" closed="yes"
+                          points="(A,(330,51.5),(370,59),(400,70),(420,79.8),(440,92.2),(456,110),(463.5,125),(466.2,140),(461.2,160),(447.2,180),(423.2,200),(403,210),(374.8,220),(326.5,230),(280,233.5),(240,231.8),(200,226.8),(160,215.2),(140,206.5),(120,193.8),(104,179),(90.8,160),(88,141),(93.5,117.5),(102.5,101),(120,85),(157.5,68),(220,53.2),A)"/>
+                        <point at="point-A" p="(277,52)" size="6" fill="black"/>
+                        <label at="label-a" anchor="(78,17)" alignment="c"><m>a = [0\ 0\ 1]</m></label>
+                        <label at="label-A" anchor="(336,17)" alignment="c"><m>A = (1\ 0\ 0)</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two ovals of a pencil of conics of Type V, one inside the other, both touching the horizontal line a equals bracket 0 0 1 at the same point A equals 1 0 0; they have no other point in common.">
+                          <annotation ref="line-a" text="The horizontal line a, with coordinates 0 0 1, the common tangent of the two conics."/>
+                          <annotation ref="outer" text="The outer conic, a wide oval touching line a at A."/>
+                          <annotation ref="inner" text="The inner conic, a smaller oval inside the outer one, touching line a at the same point A."/>
+                          <annotation ref="point-A" text="The point A, 1 0 0, drawn as a black dot, where both conics touch line a."/>
+                          <annotation ref="label-a" text="The label a equals bracket 0 0 1, below the left part of the line."/>
+                          <annotation ref="label-A" text="The label A equals 1 0 0, below the point A."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1974,7 +2331,8 @@
         <!-- Original: Fig. 105, set at the right of the solution on page 295 (PDF 309) -->
         <figure xml:id="ch10-figure-105">
             <caption/>
-            <image source="ch10-figure-105" width="45%">
+            <image width="45%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch10-figure-105.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two conics crossing at four points: open circles L, M, N and a black dot A prime.
@@ -1982,6 +2340,67 @@
                         A line through A and A prime and a line through A prime and A double prime are drawn, and the sides of the triangle L M N are drawn, the side M N extended as a long horizontal line.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch10-figure-105-diagram">
+                    <diagram dimensions="(583,479)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,583,479)">
+                        <definition>L=(191.2,334)</definition>
+                        <definition>M=(93.8,72.8)</definition>
+                        <definition>N=(311.2,72.2)</definition>
+                        <definition>A=(260,379.4)</definition>
+                        <definition>Ap=(396.9,328.9)</definition>
+                        <definition>App=(452.5,152.5)</definition>
+
+                        <spline at="conic-C" stroke="black" thickness="4" closed="yes"
+                          points="(L,(220,356.8),(240,369.2),A,(280,386.5),(300,390.2),(320,390.8),(340,386),(360,375),(380,357),Ap,(400.5,280),(398.5,250),(389.8,210),(375.2,170),(354,130),(334.5,100),N,(280,64.2),(250,59.2),(200,56.2),(160,57.5),(130,62.5),M,(87.8,110),(87.5,135),(93.2,170),(102.8,200),(115.8,230),(131.8,260),(144.8,280),(159.8,300),(167.8,310),L)"/>
+
+                        <spline at="conic-C1" stroke="black" thickness="4" closed="yes"
+                          points="(L,(220,341.5),(250,344.8),(280,346.2),(310,345),(340,343.2),(370,337),Ap,(430,307.2),(450,290.5),(470,261.8),(478,240),(476.5,200),App,(420,119.5),(380,95.8),N,(290,50.5),(270,34),(250,20.8),(220,7.8),(190,2),(160,5.8),(140,15.2),(120,31.2),(110,42.8),M,(70,84),(50,98.5),(30,118.5),(13.8,150),(8.5,185),(17.5,220),(46.5,260),(101.2,300),(143.5,320),(170,329.2),L)"/>
+
+                        <line at="line-ML" endpoints="((78.5,34),(204,373))" thickness="4"/>
+                        <line at="line-LN" endpoints="((167,385),(320,53))" thickness="4"/>
+                        <line at="line-MN" endpoints="((28,71),(526,74.5))" thickness="4"/>
+                        <line at="line-AAp" endpoints="((219,394),(524,283.5))" thickness="4"/>
+                        <line at="line-ApApp" endpoints="((374,394),(472,96))" thickness="4"/>
+
+                        <point at="point-L" p="L" size="4" fill="white" stroke="black" thickness="2"/>
+                        <point at="point-M" p="M" size="4" fill="white" stroke="black" thickness="2"/>
+                        <point at="point-N" p="N" size="4" fill="white" stroke="black" thickness="2"/>
+                        <point at="point-A" p="A" size="6" fill="black"/>
+                        <point at="point-Ap" p="Ap" size="6" fill="black"/>
+                        <point at="point-App" p="App" size="6" fill="black"/>
+
+                        <label at="label-A" anchor="(269,412)" alignment="c"><m>A</m></label>
+                        <label at="label-Ap" anchor="(438,350)" alignment="c"><m>A'</m></label>
+                        <label at="label-App" anchor="(498,158)" alignment="c"><m>A''</m></label>
+                        <label at="label-L" anchor="(232.5,318)" alignment="c"><m>L</m></label>
+                        <label at="label-M" anchor="(137,101)" alignment="c"><m>M</m></label>
+                        <label at="label-N" anchor="(329,40)" alignment="c"><m>N</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two conics C squared and C one squared meeting at A prime and at the three double points L, M, N, with the lines A A prime and A prime A double prime and the sides of the triangle L M N.">
+                          <annotation ref="conic-C" text="The conic C squared, the smaller oval, through A, A prime, N, M and L, tangent at A prime to the line A prime A double prime."/>
+                          <annotation ref="conic-C1" text="The conic C one squared, the larger oval, through A prime, A double prime, N, M and L, tangent at A prime to the line A A prime."/>
+                          <annotation ref="line-ML" text="The line M L, a side of the triangle L M N, extended a little beyond both points."/>
+                          <annotation ref="line-LN" text="The line L N, a side of the triangle L M N, extended a little beyond both points."/>
+                          <annotation ref="line-MN" text="The line M N, a side of the triangle L M N, drawn as a long horizontal line."/>
+                          <annotation ref="line-AAp" text="The line A A prime, tangent to the conic C one squared at A prime."/>
+                          <annotation ref="line-ApApp" text="The line A prime A double prime, tangent to the conic C squared at A prime."/>
+                          <annotation ref="point-L" text="The double point L, an open circle, where the two conics cross at the upper left."/>
+                          <annotation ref="point-M" text="The double point M, an open circle, where the two conics cross at the lower left on the line M N."/>
+                          <annotation ref="point-N" text="The double point N, an open circle, where the two conics cross at the lower right on the line M N."/>
+                          <annotation ref="point-A" text="The point A, a black dot on the conic C squared near the top."/>
+                          <annotation ref="point-Ap" text="The point A prime, the image of A, a black dot where the two conics meet at the upper right."/>
+                          <annotation ref="point-App" text="The point A double prime, the image of A prime, a black dot on the conic C one squared at the right."/>
+                          <annotation ref="label-A" text="Label A."/>
+                          <annotation ref="label-Ap" text="Label A prime."/>
+                          <annotation ref="label-App" text="Label A double prime."/>
+                          <annotation ref="label-L" text="Label L."/>
+                          <annotation ref="label-M" text="Label M."/>
+                          <annotation ref="label-N" text="Label N."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1989,25 +2408,101 @@
         <!-- Original: Fig. 106 -->
         <figure xml:id="ch10-figure-106">
             <caption/>
-            <image source="ch10-figure-106" width="45%">
+            <image width="45%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch10-figure-106.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two conics, a wide ellipse and a tall oval, both touching a horizontal line at the same point, labelled L = M.
                         They cross at two more points, A prime at the upper left and N at the right, both drawn as black dots; a straight line runs from L = M through N.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch10-figure-106-diagram">
+                    <diagram dimensions="(625,467)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,625,467)">
+                        <definition>L=(282.5,52.5)</definition>
+                        <definition>A=(245,294.5)</definition>
+                        <definition>N=(456.5,250.5)</definition>
+
+                        <line at="tangent" endpoints="((18,54),(593,51))" thickness="5"/>
+
+                        <spline at="wide-conic" closed="yes" stroke="black" thickness="4"
+                          points="(L,(340,58),(393,70),(439.5,90),(466.5,110),(482,130),(492,150),(495,178),(491,200),(481,222),N,(430,267),(400,280),(350,292),(300,297),A,(200,289.5),(150,276),(100,248),(80,227),(66.5,200),(62.5,175),(65,150),(72,130),(84.5,110),(107.5,90),(124.5,80),(151,70),(193,60),(240,55),L)"/>
+
+                        <spline at="tall-conic" closed="yes" stroke="black" thickness="4"
+                          points="(L,(236,70),(212,100),(203,130),(201.5,160),(205.5,190),(212,220),(223,250),A,(261.5,320),(284,350),(313.8,380),(342,400),(385,412),(425,402),(445.5,380),(456.5,360),(461.5,340),(464,310),(463,285),N,(441.8,200),(421,160),(394,120),(366.8,90),(336.8,70),(310,59),L)"/>
+
+                        <line at="line-MN" endpoints="((257.5,23.7),(530,333))" thickness="4"/>
+
+                        <point at="point-LM" p="L" size="7" fill="black"/>
+                        <point at="point-A-prime" p="A" size="7" fill="black"/>
+                        <point at="point-N" p="N" size="7" fill="black"/>
+
+                        <label at="label-A-prime" anchor="(234,318)" alignment="c"><m>A'</m></label>
+                        <label at="label-N" anchor="(495,257)" alignment="c"><m>N</m></label>
+                        <label at="label-LM" anchor="(321,21)" alignment="c"><m>L=M</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two conics tangent to each other at the point L equals M on a horizontal common tangent, and crossing at two more points, A prime and N; a line runs through M and N.">
+                          <annotation ref="tangent" text="The horizontal common tangent to both conics at L equals M."/>
+                          <annotation ref="wide-conic" text="A wide conic, an oval lying across the figure, passing through A prime and N and touching the horizontal line at L equals M."/>
+                          <annotation ref="tall-conic" text="A tall conic, an oval leaning to the right, passing through A prime and N and touching the horizontal line at L equals M."/>
+                          <annotation ref="line-MN" text="The line M N, through L equals M and N, extended a little beyond both."/>
+                          <annotation ref="point-LM" text="The point L equals M, where the two conics touch each other and the horizontal line, shown as a black dot."/>
+                          <annotation ref="point-A-prime" text="The point A prime, where the two conics cross at the upper left, shown as a black dot."/>
+                          <annotation ref="point-N" text="The point N, where the two conics cross at the right, shown as a black dot."/>
+                          <annotation ref="label-A-prime" text="Label A prime."/>
+                          <annotation ref="label-N" text="Label N."/>
+                          <annotation ref="label-LM" text="Label L equals M."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
         <!-- Original: Fig. 107 -->
         <figure xml:id="ch10-figure-107">
             <caption/>
-            <image source="ch10-figure-107" width="45%">
+            <image width="45%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch10-figure-107.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two conics, leaning left and right like two loops, both touching a horizontal line at the same point, labelled L = M = N, and crossing at one other point, A prime, drawn as a black dot above it.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch10-figure-107-diagram">
+                    <diagram dimensions="(625,467)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,625,467)">
+                        <definition>T=(284.4,53.1)</definition>
+                        <definition>Ap=(264.4,221.9)</definition>
+
+                        <line at="tangent" endpoints="((35,51.2),(600,54.5))" thickness="3"/>
+
+                        <spline at="conic-left" stroke="black" thickness="2.5"
+                          points="(T,(267,54.7),(243.8,60.2),(212.5,70.3),(181,84.4),(150,104.7),(120,127.5),(100,147.2),(80,169.2),(60,201.8),(48.5,232),(60,262),(80,278.8),(100,284.2),(120,285.5),(140,283.5),(160,279.2),(180,272.5),(200,264),(225,250),(250,233.8),Ap,(290,197.5),(308.8,177.5),(326,152.5),(336,133.8),(340.6,112.5),(339.4,93.8),(332.5,77.5),(318.8,63.8),(302.5,56.3),T)"/>
+
+                        <spline at="conic-right" stroke="black" thickness="2.5"
+                          points="(T,(268.8,55.5),(246.9,64),(231.2,78),(221.9,96.9),(219.5,120.3),(223.4,148.4),(234.4,175),(251.6,203),Ap,(287.5,245),(300,256),(325,273),(356,287.5),(390,295),(415,293),(442.5,283.8),(462.5,268.8),(475,246),(479.4,225),(476,202.5),(467.5,180),(455,155),(436,127.5),(417.5,108.8),(398.8,93.8),(377.5,80),(352.5,67.5),(327.5,58.8),T)"/>
+
+                        <point at="point-A-prime" p="Ap" size="7" fill="black"/>
+                        <point at="point-LMN" p="T" size="7" fill="black"/>
+
+                        <label at="label-A-prime" anchor="(267,256)" alignment="c"><m>A'</m></label>
+                        <label at="label-LMN" anchor="(320,22)" alignment="c"><m>L = M = N</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two conics, one leaning left and one leaning right like two loops, both tangent to a horizontal line at the same point L equals M equals N, where they have contact of the second order, and crossing at one other point, A prime, above it.">
+                          <annotation ref="tangent" text="The horizontal line tangent to both conics at L equals M equals N, the single double line of the collineation."/>
+                          <annotation ref="conic-left" text="The conic leaning to the left: from L equals M equals N it sweeps out to the upper left, comes back through A prime and returns down to L equals M equals N."/>
+                          <annotation ref="conic-right" text="The conic leaning to the right: from L equals M equals N it rises through A prime, sweeps out to the upper right and returns down to L equals M equals N."/>
+                          <annotation ref="point-A-prime" text="The point A prime, a black dot where the two conics cross."/>
+                          <annotation ref="point-LMN" text="The point L equals M equals N, a black dot on the line, where both conics touch it."/>
+                          <annotation ref="label-A-prime" text="The label A prime, above the crossing point."/>
+                          <annotation ref="label-LMN" text="The label L equals M equals N, below the point of contact."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

@@ -1,0 +1,3 @@
+figure: ch4-figure-46
+findings: []
+summary: "Faithful. All six points on the line, O1, O2, A1, B1 and the seven lines are where the scan has them, within a line's width. The incidences hold: O1 on O2M, A1 and B1 on n, n ending at N, O1A and O1B crossing at O1. The heavier ends of the base line are reproduced, and the labels (A', B, M, A, B', N, O_1, O_2, A_1, B_1, n) and annotations match the scan and the text. The printed 'Fig. 46' is left out, which is correct because it becomes the caption."

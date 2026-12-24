@@ -1,0 +1,8 @@
+# Fig. 45 (ch4-figure-45), notes
+
+- Measured: I placed the nine circle centres by zooming in (8 px/unit) on each one. Bottom row A1 (65.4,111.5), C2 (321.2,110.4), B1 (661.5,109.6). Middle row B2 (237.7,326.7), the unlabelled point (370.8,334.9), A2 (488.8,343.2). Top row: the unlabelled point (174.4,485.6), C1 (374.2,497.5), the unlabelled point (609,510).
+- Ends of the three near-horizontal lines: bottom (6.5,111) to (773,109.6); middle (140,320.3) to (592,350); top, c, (119,482.5) to (671,513.5). The circles have radius about 8 with a 3.5-unit rim. The lines are about 5 units thick at the bottom and about 4 elsewhere.
+- Six lines join the points, each stopping at a circle on the top line. Running them between the defined points matched the scan within a line's width, so each meets three circles exactly: A1–B2–C1, A1–middle point–top-right point (a), B1–A2–C1, B1–middle point–top-left point (b), C2–B2–top-left point, C2–A2–top-right point.
+- The text fixes the labels A1, B1, C1, A2, B2, C2 and the line names a, b, c. In the scan the subscripts 1 and 2 are worn and look much alike (both come out roughly "z"-shaped). I took them from the text and the transcription's description rather than from the scan.
+- I left out the printed caption "FIG. 45" under the drawing; the PreTeXt figure caption replaces it.
+- In the overlay, the red outside the lines comes from blur and paper smudges (the grey patches near C1, B2, A2, b and the bottom-left corner). Every line of the redraw falls on scan ink. One spot I could not settle: at x=550 the top line samples about 3 units below the straight line, which may be a slight bend in the engraving. I left the line straight.

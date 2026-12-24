@@ -1,0 +1,3 @@
+figure: ch7-figure-81
+findings: []
+summary: "The redraw matches the scan. It has all six lines, each running past its ends as in the scan (past U, past V, past -1/m, and below O with the short piece beyond the O label). It has the three solid and five open points, P on l, the same crossings, and the same labels on the same sides. The annotations describe the figure correctly in the text's terms."

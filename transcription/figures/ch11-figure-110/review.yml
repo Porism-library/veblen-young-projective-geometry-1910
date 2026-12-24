@@ -1,0 +1,9 @@
+figure: ch11-figure-110
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotations line-AP and line-A1P (A to the foot of l at (384,80); A' to the same point)"
+    scan_shows: "The line from A to the foot of l is the tangent at A: it touches the left conic at A. The line from A' to the foot of l continues the line A''A'. Together they show the text's claim that the tangent at A and the line A''A' meet l in the same point."
+    redraw_shows: "The geometry is right: AP is tangent to the left conic at A, and A1-P is collinear with A2-A1. But the annotations call them only 'a line from A to a point at the foot of l' and 'a line from A prime to the same point'. They don't name the tangent at A or say that the second line extends A''A', which is what the text depends on."
+    confidence: medium
+summary: "The redraw matches the scan in every line, conic, point, arrowhead and label, and in where and how they meet: the conics touch l near B, a crosses l just below B, and the lines from A and from A' meet l at its foot. The only issue is a minor one in the annotations, which don't name AP as the tangent at A or the lower line as the continuation of A''A'."

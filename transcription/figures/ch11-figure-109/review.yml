@@ -1,0 +1,21 @@
+figure: ch11-figure-109
+findings:
+  - kind: style
+    severity: minor
+    where: "left conic between the unlabelled point U (434,717) and B double bar (491,576), around y = 620-700"
+    scan_shows: "The dashed line from U to P' runs just inside the conic, with a clear gap of about 5 units between it and the conic (at y = 650 the conic is at x about 472 and the dashes at x about 461), so both read as separate strokes all the way down to B double bar."
+    redraw_shows: "The conic is pulled in to x about 466 here, so the dashes and the conic overlap and merge into one thick, uneven stroke from U to near B double bar. The dashed line can hardly be seen as a separate line along this part."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "left conic, lower-left arc between A double bar and the bottom of the oval, near (230,510)"
+    scan_shows: "A smooth, evenly curved arc from A double bar down to the bottom of the oval. It passes about x = 240 at y = 510."
+    redraw_shows: "The arc bulges out to about x = 229 and then turns with a visible kink near (229,510) before it flattens toward the bottom. The oval looks lumpy here instead of elliptical."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "right conic, left arc just below A, near (741,668)"
+    scan_shows: "The conic's left arc runs along the line from l to A near A and then curves smoothly away from it as it goes down."
+    redraw_shows: "The arc leaves the line with a visible corner near (741,668) instead of a smooth bend."
+    confidence: medium
+summary: "Every line, point, dashed line and label of the scan is in the redraw, in the right place and with the right topology, and the annotations are correct. The only problems are with the shape of the conics: the left conic merges with the dashed line U–P' between U and B double bar and has a kink on its lower-left arc, and the right conic has a small corner just below A."

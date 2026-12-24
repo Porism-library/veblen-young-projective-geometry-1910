@@ -1,0 +1,15 @@
+figure: ch4-figure-48
+findings:
+  - kind: place
+    severity: minor
+    where: "Diagram I, right end of the horizontal base (one-base), y = 595"
+    scan_shows: "The base stops at about x = 364, roughly 58 units past the lower right vertex (x = 306)."
+    redraw_shows: "The base runs to x = 383 (endpoints ((64,600),(383,594))), about 19 units (four line widths) too long, so it overshoots the right vertex by about 78 units. The overshoot is clearly longer than the scan's and than the overshoot on the left of the same base."
+    confidence: high
+  - kind: missing
+    severity: minor
+    where: "below the drawing, centre bottom, about x = 650, y = 30"
+    scan_shows: "The printed label 'Fig. 48' in small capitals, inside the crop below the diagrams."
+    redraw_shows: "No 'Fig. 48' text. This is probably intended, since the figure caption or number in PreTeXt does this job. It is flagged only so that someone confirms that choice."
+    confidence: low
+summary: "All five diagrams have the right lines, invariant points, crossings and italic numerals in the right places, and the annotations are correct. The one real slip is the base of Diagram I, which runs about 19 units too far past its right vertex. The missing 'Fig. 48' text is probably a deliberate choice."

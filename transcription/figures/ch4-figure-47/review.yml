@@ -1,0 +1,9 @@
+figure: ch4-figure-47
+findings:
+  - kind: missing
+    severity: minor
+    where: "below the drawing, centred near x = 650, y = 20"
+    scan_shows: "The printed caption 'FIG. 47' inside the crop, below l two."
+    redraw_shows: "No caption text. This is probably intended, since the PreTeXt figure caption should carry the number. It is flagged only because the job description says the label is inside the picture."
+    confidence: low
+summary: "Every line, open circle and label of the scan is in the redraw, in place and within a line's width. The three pairs of joining lines meet in the circles P, Q and R on l, and the lines end where the scan's end. The only difference is the in-picture 'FIG. 47' caption, which is very likely meant to be left to the PreTeXt caption."

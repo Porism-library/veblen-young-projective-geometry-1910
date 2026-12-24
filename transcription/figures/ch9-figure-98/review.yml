@@ -1,0 +1,15 @@
+figure: ch9-figure-98
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotations of line-CpA and line-ApC"
+    scan_shows: "Line C'A goes on past A to the right, to about x = 995, and line A'C goes on past C to the lower right, to about x = 908, beyond Q."
+    redraw_shows: "Both lines are drawn with these right-hand extensions, matching the scan, but the annotations say only 'extended to the left'. A screen-reader user is not told that the lines also go on to the right."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "left ends of the three lines meeting at the far-left small circle, near (185-200, 465-482)"
+    scan_shows: "The top stub, part of line A'C, ends near (200, 481)."
+    redraw_shows: "Line A'C ends at (200.5, 476), about 5 units lower. The three lines still meet at the small circle in the same order."
+    confidence: low
+summary: "The redraw is faithful. All points, open and solid dots, dashed lines, crossings and labels match the scan within a line's width. The only differences are that two annotations leave out the right-hand extensions of lines C'A and A'C, and one line end on the far left is slightly off."

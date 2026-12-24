@@ -1,0 +1,8 @@
+# ch10-figure-107 (Fig. 107): notes
+
+- What's in it: two closed conics, both tangent to one long horizontal line at the same point (a black dot, labelled `L = M = N` below it), crossing at one other point A′ (a heavy square-ish black dot, labelled `A'` above it). The left conic sweeps out to the upper left, comes back through A′, then bulges down to the right as the inner loop's right side. The right conic is the mirror: the inner loop's left side, then up through A′ and out to the upper right. Text: "contact of the second order at a point L = M = N … single double line which is tangent to the conics at this point" (Type III).
+- How I measured: `sample` columns for the left half (x < 300). Past about x = 300 the scan's paper is darker than the ink threshold, so `sample` and the overlay read the whole right part as ink: the overlay is solid red there and can't be used to judge it. I traced the right half from 8-units-per-pixel zooms (ur1, ur2, rr, inner) instead and checked it against the scan by eye in compare.png. An earlier, coarser zoom ("right") gave the right conic's lower part about 15 units too far right. I threw those points out.
+- Points: tangency T = (284.4, 53.1), A′ = (264.4, 221.9), both dot centres. The tangent line runs from (35, 51.2) to (600, 54.5); it rises slightly to the right, as printed.
+- The dots are about 14–15 units across. A′ looks squarer in the scan, and I drew both as round dots of size 7.
+- Labels: "A" with a prime (italic), and "L = M = N" (italic capitals), settled by zooming in.
+- Not settled: I couldn't check the right half against the overlay because of the dark paper, so it has only been compared by eye. Spline knots near T are close together, so check whether the two conics meet the line smoothly there.

@@ -1,0 +1,3 @@
+figure: ch6-figure-71
+findings: []
+summary: "Every line, circle, dashed line and label of the scan is in the redraw, in the same place within a line's width. The crossings match: both dashed lines meet at the circled point on l sub infinity, and the dashed line from X crosses l sub 0 as it does in the scan. The ends of l, l sub infinity, l prime sub infinity and l sub 0 match, and the annotations describe the figure correctly. The short break in l sub 0 near its upper end (x about 790) is an ink gap in the print, not a feature, so the redraw's unbroken line is right."

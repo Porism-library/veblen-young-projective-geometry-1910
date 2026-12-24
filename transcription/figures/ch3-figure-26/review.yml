@@ -1,0 +1,9 @@
+figure: ch3-figure-26
+findings:
+  - kind: style
+    severity: minor
+    where: "left end of the line l, near x = 10-15, y = 128"
+    scan_shows: "The line l ends in a clean rounded stub at about (12,127), straight all the way to its right end at (570,82); its stroke is no heavier than the other lines."
+    redraw_shows: "l is drawn as a spline (thickness 6, against 5 for the other lines). At its left end the rendered stroke shows a small kink or spur, and the spline can bow slightly between A and the right end. A plain straight line from (12,127.8) to (570,83), thickness 5 like the others, would match the scan exactly."
+    confidence: low
+summary: "Faithful. All five lines, the three circled intersection points, the line ends, the incidences (l1' through ll1 and l2l3, with l1 and l2 meeting at the right) and the labels l3, l1, l2, l, l1' match the scan within a line's width. The only point is a cosmetic one: l is drawn as a slightly heavier spline with a small artefact at its left end."

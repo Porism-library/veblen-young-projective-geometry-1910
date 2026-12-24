@@ -1,0 +1,9 @@
+figure: ch5-figure-54
+findings:
+  - kind: place
+    severity: minor
+    where: "label P1, near (545, 296), beside the left arc of the conic at x = 523"
+    scan_shows: "The label P1 stands clear to the right of the conic's dashes above P1. A plain gap separates the dashes (x about 522-526) from the stem of the P."
+    redraw_shows: "The left side of P1's label touches or overlaps the conic's dashes above P1, so the label crowds the curve. Moving the anchor a few units right (to about x = 550) would restore the gap."
+    confidence: medium
+summary: "Faithful redraw. All seven points, the nine lines (including the breaks at p1 and p4), the dashed conic and the dashed line ACB match the scan in place, ends, incidences and labels. The only difference is that label P1 sits slightly too close to the conic."

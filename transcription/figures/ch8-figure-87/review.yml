@@ -1,0 +1,15 @@
+figure: ch8-figure-87
+findings:
+  - kind: place
+    severity: minor
+    where: "top of the inner conic C squared, from about x = 450 to x = 520 (y about 300-312)"
+    scan_shows: "The top of C squared is a smooth elliptical arc that gradually steepens. It is at about y = 311 at x = 480 and curves evenly into the line x near (510, 296)."
+    redraw_shows: "The top is flatter (y about 307.5 at x = 480) and then turns sharply between x = 490 and 520, so the redraw shows a visible shoulder or corner where C squared meets x. Nearby, the spline's left side (around x = 158, y = 170-200) and its lower right (around x = 540-560, y = 150-220) also look slightly flattened or angular compared with the scan's true ellipse. The positions stay within a line's width, but the oval looks lumpy side by side."
+    confidence: medium
+  - kind: topology
+    severity: minor
+    where: "C sub 1 squared where x prime touches it, near T1 = (504, 330)"
+    scan_shows: "x prime touches C sub 1 squared at about (505, 328), and the conic stays on one side of the line."
+    redraw_shows: "The spline's direction at T1 (slope about -1.2) is steeper than x prime (slope about -0.83). Between x = 462 and x = 504 the curve can therefore poke slightly across x prime before returning to it at T1, so it crosses the line where it should only touch. The excursion is probably under a line's width and is not visible at print size. I worked this out from the source and could not zoom the redraw to confirm it."
+    confidence: low
+summary: "The redraw is faithful: every line, point and label is present and in place. The two conics touch a at A, cross on the line x, and are touched by x and x prime meeting at the point on a. The only differences are slight unevenness in the spline ovals, chiefly a shoulder at the top right of C squared, and a possible tiny overshoot of C sub 1 squared across x prime at the point where they touch."

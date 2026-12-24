@@ -38,7 +38,8 @@
         <!-- Original: Fig. 71 -->
         <figure xml:id="ch6-figure-71">
             <caption/>
-            <image source="ch6-figure-71" width="85%">
+            <image width="85%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-71.pdf, which stays beside it. -->
                 <description>
                     <p>
                         The construction of the sum of two points.
@@ -49,6 +50,82 @@
                         The printed label Fig. 71 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch6-figure-71-diagram">
+                    <diagram dimensions="(1312,750)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1312,750)">
+                        <definition>P0=(155,135)</definition>
+                        <definition>Px=(486,134.8)</definition>
+                        <definition>Py=(620.8,134.2)</definition>
+                        <definition>Pxy=(715.8,134)</definition>
+                        <definition>Pz=(780.6,133.8)</definition>
+                        <definition>Pxz=(825.4,133.7)</definition>
+                        <definition>Pinf=(1058.5,133.4)</definition>
+                        <definition>X=(496.7,582.5)</definition>
+                        <definition>Ap=(608,496.5)</definition>
+                        <definition>A=(495,404)</definition>
+                        <definition>Y=(611.8,349.9)</definition>
+                        <definition>Q=(697,308.2)</definition>
+
+                        <line at="l" endpoints="((83.4,135.3),(1181,133.4))" thickness="4"/>
+                        <polygon at="l-inf" points="((267,512.5),A,Y,Q,Pinf)" stroke="black" thickness="4"/>
+                        <polygon at="l-inf-prime" points="((377,678.5),X,Ap,Pinf)" stroke="black" thickness="4"/>
+                        <polygon at="l-0" points="(P0,A,Ap,(811,654))" stroke="black" thickness="4"/>
+                        <polygon at="line-PxX" points="(Px,A,X)" stroke="black" thickness="4"/>
+                        <line at="line-PyAp" endpoints="(Py,Ap)" thickness="4"/>
+                        <line at="line-XY" endpoints="(X,Pxy)" thickness="4"/>
+                        <line at="dash-Ap-Pz" endpoints="(Ap,Pz)" thickness="3.5" dash="20 9"/>
+                        <line at="dash-X-Pxz" endpoints="(X,Pxz)" thickness="3.5" dash="20 9"/>
+
+                        <group at="points">
+                          <circle center="P0" radius="7" stroke="black" thickness="3" fill="white"/>
+                          <circle center="Px" radius="7" stroke="black" thickness="3" fill="white"/>
+                          <circle center="Py" radius="7" stroke="black" thickness="3" fill="white"/>
+                          <circle center="Pxy" radius="7" stroke="black" thickness="3" fill="white"/>
+                          <circle center="Pz" radius="7" stroke="black" thickness="3" fill="white"/>
+                          <circle center="Pxz" radius="7" stroke="black" thickness="3" fill="white"/>
+                          <circle center="Pinf" radius="7" stroke="black" thickness="3" fill="white"/>
+                          <circle center="X" radius="7" stroke="black" thickness="3" fill="white"/>
+                          <circle center="Ap" radius="7" stroke="black" thickness="3" fill="white"/>
+                          <circle center="A" radius="7" stroke="black" thickness="3" fill="white"/>
+                          <circle center="Y" radius="7" stroke="black" thickness="3" fill="white"/>
+                          <circle center="Q" radius="7" stroke="black" thickness="3" fill="white"/>
+                        </group>
+
+                        <group at="labels">
+                          <label anchor="(155,99)" alignment="c" scale="2"><m>P_0</m></label>
+                          <label anchor="(489,97)" alignment="c" scale="2"><m>P_x</m></label>
+                          <label anchor="(623.8,95)" alignment="c" scale="2"><m>P_y</m></label>
+                          <label anchor="(727,94)" alignment="c" scale="2"><m>P_{x+y}</m></label>
+                          <label anchor="(784.8,95)" alignment="c" scale="2"><m>P_z</m></label>
+                          <label anchor="(853,94)" alignment="c" scale="2"><m>P_{x+z}</m></label>
+                          <label anchor="(1062,100)" alignment="c" scale="2"><m>P_\infty</m></label>
+                          <label anchor="(509,621)" alignment="c" scale="2"><m>X</m></label>
+                          <label anchor="(620,537)" alignment="c" scale="2"><m>A'</m></label>
+                          <label anchor="(468,356)" alignment="c" scale="2"><m>A</m></label>
+                          <label anchor="(586,325)" alignment="c" scale="2"><m>Y</m></label>
+                          <label anchor="(243.5,524.5)" alignment="c" scale="2"><m>l_\infty</m></label>
+                          <label anchor="(358,699)" alignment="c" scale="2"><m>l'_\infty</m></label>
+                          <label anchor="(838.7,666)" alignment="c" scale="2"><m>l_0</m></label>
+                        </group>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="The construction of the sum of two points P sub x and P sub y on a line l, with reference to P sub 0 and P sub infinity, using two lines l sub infinity and l prime sub infinity through P sub infinity and a line l sub 0 through P sub 0.">
+                          <annotation ref="l" text="The horizontal line l, carrying from left to right P sub 0, P sub x, P sub y, P sub x plus y, P sub z, P sub x plus z and P sub infinity."/>
+                          <annotation ref="l-inf" text="The line l sub infinity, running down from the upper left to P sub infinity, through A, Y and the crossing point of the two dashed lines."/>
+                          <annotation ref="l-inf-prime" text="The line l prime sub infinity, running down from the upper left to P sub infinity, through X and A prime."/>
+                          <annotation ref="l-0" text="The line l sub 0, rising from P sub 0 to the upper right, meeting l sub infinity in A and l prime sub infinity in A prime."/>
+                          <annotation ref="line-PxX" text="The line from P sub x through A, meeting l prime sub infinity in X."/>
+                          <annotation ref="line-PyAp" text="The line from P sub y through A prime, meeting l sub infinity in Y."/>
+                          <annotation ref="line-XY" text="The line X Y, meeting l in P sub x plus y."/>
+                          <annotation ref="dash-Ap-Pz" text="A dashed line from A prime, through a point of l sub infinity, down to P sub z."/>
+                          <annotation ref="dash-X-Pxz" text="A dashed line from X, through the same point of l sub infinity, down to P sub x plus z."/>
+                          <annotation ref="points" text="The points, drawn as small circles: P sub 0, P sub x, P sub y, P sub x plus y, P sub z, P sub x plus z and P sub infinity on l; X, A prime, A, Y, and the crossing of the dashed lines on l sub infinity."/>
+                          <annotation ref="labels" text="Labels: P sub 0, P sub x, P sub y, P sub x plus y, P sub z, P sub x plus z, P sub infinity, X, A prime, A, Y, l sub infinity, l prime sub infinity, l sub 0."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -97,7 +174,8 @@
         <!-- Original: Fig. 72, printed on page 142 (PDF 156) inside the footnote on "addition" in the definition above -->
         <figure xml:id="ch6-figure-72">
             <caption/>
-            <image source="ch6-figure-72" width="50%">
+            <image width="50%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-72.pdf, which stays beside it. -->
                 <description>
                     <p>
                         The Euclidean form of the construction of a sum, with l prime sub infinity taken as the line at infinity.
@@ -107,6 +185,88 @@
                         The printed label Fig. 72 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch6-figure-72-diagram">
+                    <diagram dimensions="(688,479)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,688,479)">
+                        <definition>P0=(97.2,115.3)</definition>
+                        <definition>Py=(249,114.4)</definition>
+                        <definition>Px=(329,114)</definition>
+                        <definition>Pxy=(491.5,113)</definition>
+                        <definition>A=(236.4,251.4)</definition>
+                        <definition>Y=(390.3,251.4)</definition>
+
+                        <line at="l" endpoints="((61,115.6),(564,112.6))" thickness="3.5"/>
+                        <line at="l-infinity" endpoints="((49.5,252),(568,250.7))" thickness="3.5"/>
+
+                        <line at="l-zero" endpoints="(P0,(421.5,434))" thickness="3.5"/>
+                        <line at="line-PyY" endpoints="(Py,(496.5,353.5))" thickness="3.5"/>
+                        <line at="line-APx" endpoints="((170,346),Px)" thickness="3.5"/>
+                        <line at="line-YPxy" endpoints="((269,417),Pxy)" thickness="3.5"/>
+
+                        <group at="brace-X">
+                          <spline points="((170,353),(176.5,367),(186,374.5),(199,383.5),(203.5,392.5),(203,397.5))" stroke="black" thickness="3"/>
+                          <spline points="((203,397.5),(213,396),(226,403.5),(245,417),(260,420.5))" stroke="black" thickness="3"/>
+                        </group>
+                        <group at="brace-A-prime">
+                          <spline points="((432.5,434.4),(445,429.5),(456,419),(463.5,410.5),(473.8,409.4))" stroke="black" thickness="3"/>
+                          <spline points="((473.8,409.4),(474,401),(482.5,390),(491,380.5),(495,365))" stroke="black" thickness="3"/>
+                        </group>
+                        <group at="brace-P-infinity">
+                          <spline points="((579.4,243.8),(586,228.8),(588,207.5),(591,190),(598.8,181.3))" stroke="black" thickness="3"/>
+                          <spline points="((598.8,181.3),(588.8,170),(585,153.8),(583,135),(574.4,120))" stroke="black" thickness="3"/>
+                        </group>
+
+                        <circle at="circle-P0" center="P0" radius="6" stroke="black" fill="white" thickness="3"/>
+                        <circle at="circle-Py" center="Py" radius="6" stroke="black" fill="white" thickness="3"/>
+                        <circle at="circle-Px" center="Px" radius="6" stroke="black" fill="white" thickness="3"/>
+                        <circle at="circle-Pxy" center="Pxy" radius="6" stroke="black" fill="white" thickness="3"/>
+                        <circle at="circle-A" center="A" radius="6" stroke="black" fill="white" thickness="3"/>
+                        <circle at="circle-Y" center="Y" radius="6" stroke="black" fill="white" thickness="3"/>
+
+                        <label at="label-X" anchor="(190,421.5)" alignment="c"><m>X</m></label>
+                        <label at="label-l0" anchor="(382.5,426.5)" alignment="c"><m>l_0</m></label>
+                        <label at="label-A-prime" anchor="(489,433)" alignment="c"><m>A'</m></label>
+                        <label at="label-l-infinity" anchor="(35,236.5)" alignment="c"><m>l_\infty</m></label>
+                        <label at="label-A" anchor="(227.5,209)" alignment="c"><m>A</m></label>
+                        <label at="label-Y" anchor="(387.5,211.5)" alignment="c"><m>Y</m></label>
+                        <label at="label-P-infinity" anchor="(620,179)" alignment="c"><m>P_\infty</m></label>
+                        <label at="label-P0" anchor="(97.5,79)" alignment="c"><m>P_0</m></label>
+                        <label at="label-Py" anchor="(245,77)" alignment="c"><m>P_y</m></label>
+                        <label at="label-Px" anchor="(332.5,79)" alignment="c"><m>P_x</m></label>
+                        <label at="label-Pxy" anchor="(504,77)" alignment="c"><m>P_{x+y}</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The Euclidean form of the construction of the sum of P sub x and P sub y, with l prime sub infinity taken as the line at infinity, so that lines meeting on it are drawn parallel.">
+                          <annotation ref="l" text="The horizontal line l, carrying from left to right the points P sub 0, P sub y, P sub x and P sub x plus y."/>
+                          <annotation ref="l-infinity" text="The line l sub infinity, horizontal and parallel to l above it, carrying the points A and Y."/>
+                          <annotation ref="l-zero" text="The line l sub 0, rising to the right from P sub 0 through A."/>
+                          <annotation ref="line-PyY" text="The line from P sub y through Y, rising to the right parallel to l sub 0; the two meet at the point A prime at infinity."/>
+                          <annotation ref="line-APx" text="The line from A falling to the right to P sub x."/>
+                          <annotation ref="line-YPxy" text="The line X Y, from Y falling to the right to P sub x plus y, parallel to the line A P sub x; the two meet at the point X at infinity."/>
+                          <annotation ref="brace-X" text="A brace joining the upper ends of the two lines falling to the right, labelled X: their common point at infinity."/>
+                          <annotation ref="brace-A-prime" text="A brace joining the upper ends of the two lines rising to the right, labelled A prime: their common point at infinity."/>
+                          <annotation ref="brace-P-infinity" text="A brace at the right joining the ends of l and l sub infinity, labelled P sub infinity: their common point at infinity."/>
+                          <annotation ref="circle-P0" text="The point P sub 0 on l, a small circle."/>
+                          <annotation ref="circle-Py" text="The point P sub y on l, a small circle."/>
+                          <annotation ref="circle-Px" text="The point P sub x on l, a small circle."/>
+                          <annotation ref="circle-Pxy" text="The point P sub x plus y on l, a small circle."/>
+                          <annotation ref="circle-A" text="The point A, where l sub 0 meets l sub infinity, a small circle."/>
+                          <annotation ref="circle-Y" text="The point Y on l sub infinity, a small circle."/>
+                          <annotation ref="label-X" text="The label X, at the brace on the upper left."/>
+                          <annotation ref="label-l0" text="The label l sub 0, beside the upper end of l sub 0."/>
+                          <annotation ref="label-A-prime" text="The label A prime, at the brace on the upper right."/>
+                          <annotation ref="label-l-infinity" text="The label l sub infinity, at the left end of l sub infinity."/>
+                          <annotation ref="label-A" text="The label A, below the point A."/>
+                          <annotation ref="label-Y" text="The label Y, below the point Y."/>
+                          <annotation ref="label-P-infinity" text="The label P sub infinity, at the brace on the right."/>
+                          <annotation ref="label-P0" text="The label P sub 0, below P sub 0."/>
+                          <annotation ref="label-Py" text="The label P sub y, below P sub y."/>
+                          <annotation ref="label-Px" text="The label P sub x, below P sub x."/>
+                          <annotation ref="label-Pxy" text="The label P sub x plus y, below P sub x plus y."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -137,7 +297,8 @@
         <!-- Original: Fig. 73 -->
         <figure xml:id="ch6-figure-73">
             <caption/>
-            <image source="ch6-figure-73" width="90%">
+            <image width="90%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-73.pdf, which stays beside it. -->
                 <description>
                     <p>
                         The associative law for addition.
@@ -148,6 +309,112 @@
                         The printed label Fig. 73 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch6-figure-73-diagram">
+                    <diagram dimensions="(1342,812)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1342,812)">
+                        <definition>P0=(72,157.5)</definition>
+                        <definition>Px=(392.2,155.5)</definition>
+                        <definition>Py=(544.6,155)</definition>
+                        <definition>Pxy=(663.3,155)</definition>
+                        <definition>Pz=(753.3,154.3)</definition>
+                        <definition>Pyz=(850.4,153)</definition>
+                        <definition>Pxyz=(888.5,153)</definition>
+                        <definition>Pinf=(1205.6,150.5)</definition>
+                        <definition>X=(478.5,558.3)</definition>
+                        <definition>Ap=(577.6,502.2)</definition>
+                        <definition>A=(445.2,411.3)</definition>
+                        <definition>Y=(564.6,370.6)</definition>
+                        <definition>W=(705.6,431.3)</definition>
+                        <definition>Z=(725.6,315)</definition>
+
+                        <group at="lines">
+                          <line at="l" endpoints="((48.4,157.5),(1243,152.5))" thickness="3"/>
+                          <line at="l-inf-prime" endpoints="((100.3,770.5),Pinf)" thickness="3"/>
+                          <line at="l-inf" endpoints="((90,532.6),Pinf)" thickness="3"/>
+                          <line at="l-0" endpoints="((79,159),(698,584))" thickness="3"/>
+                          <line at="l-0-prime" endpoints="((79,155),(848,494.8))" thickness="3"/>
+                          <line at="X-Px" endpoints="(X,Px)" thickness="3"/>
+                          <line at="X-Pxy" endpoints="(X,Pxy)" thickness="3"/>
+                          <line at="X-Pxyz" endpoints="(X,Pxyz)" thickness="3"/>
+                          <line at="Ap-Py" endpoints="(Ap,Py)" thickness="3"/>
+                          <line at="W-Pz" endpoints="(W,Pz)" thickness="3"/>
+                          <line at="Ap-Pyz" endpoints="(Ap,Pyz)" thickness="2.2" dash="18 12"/>
+                        </group>
+
+                        <group at="points">
+                          <point at="pt-P0" p="P0" size="7" thickness="2.5" fill="white"/>
+                          <point at="pt-Px" p="Px" size="7" thickness="2.5" fill="white"/>
+                          <point at="pt-Py" p="Py" size="7" thickness="2.5" fill="white"/>
+                          <point at="pt-Pxy" p="Pxy" size="7" thickness="2.5" fill="white"/>
+                          <point at="pt-Pz" p="Pz" size="7" thickness="2.5" fill="white"/>
+                          <point at="pt-Pyz" p="Pyz" size="7" thickness="2.5" fill="white"/>
+                          <point at="pt-Pxyz" p="Pxyz" size="7" thickness="2.5" fill="white"/>
+                          <point at="pt-Pinf" p="Pinf" size="7" thickness="2.5" fill="white"/>
+                          <point at="pt-X" p="X" size="7" thickness="2.5" fill="white"/>
+                          <point at="pt-Ap" p="Ap" size="7" thickness="2.5" fill="white"/>
+                          <point at="pt-A" p="A" size="7" thickness="2.5" fill="white"/>
+                          <point at="pt-Y" p="Y" size="7" thickness="2.5" fill="white"/>
+                          <point at="pt-W" p="W" size="7" thickness="2.5" fill="white"/>
+                          <point at="pt-Z" p="Z" size="7" thickness="2.5" fill="white"/>
+                        </group>
+
+                        <group at="labels">
+                          <label at="lab-l-inf-prime" anchor="(92.8,762)" alignment="c" scale="2"><m>l_\infty'</m></label>
+                          <label at="lab-l-inf" anchor="(86,524)" alignment="c" scale="2"><m>l_\infty</m></label>
+                          <label at="lab-l-0" anchor="(721,577)" alignment="c" scale="2"><m>l_0</m></label>
+                          <label at="lab-l-0-prime" anchor="(877,489)" alignment="c" scale="2"><m>l_0'</m></label>
+                          <label at="lab-X" anchor="(482,592)" alignment="c" scale="2"><m>X</m></label>
+                          <label at="lab-Ap" anchor="(579,535)" alignment="c" scale="2"><m>A'</m></label>
+                          <label at="lab-A" anchor="(430,445)" alignment="c" scale="2"><m>A</m></label>
+                          <label at="lab-Y" anchor="(534,328)" alignment="c" scale="2"><m>Y</m></label>
+                          <label at="lab-Z" anchor="(695,292)" alignment="c" scale="2"><m>Z</m></label>
+                          <label at="lab-P0" anchor="(71,120)" alignment="c" scale="2"><m>P_0</m></label>
+                          <label at="lab-Px" anchor="(386,120)" alignment="c" scale="2"><m>P_x</m></label>
+                          <label at="lab-Py" anchor="(539,120)" alignment="c" scale="2"><m>P_y</m></label>
+                          <label at="lab-Pxy" anchor="(671,120)" alignment="c" scale="2"><m>P_{x+y}</m></label>
+                          <label at="lab-Pz" anchor="(742,120)" alignment="c" scale="2"><m>P_z</m></label>
+                          <label at="lab-Pyz" anchor="(826,120)" alignment="c" scale="2"><m>P_{y+z}</m></label>
+                          <label at="lab-Pxyz" anchor="(927,120)" alignment="c" scale="2"><m>P_{x+y+z}</m></label>
+                          <label at="lab-Pinf" anchor="(1204,120)" alignment="c" scale="2"><m>P_\infty</m></label>
+                        </group>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="The associative law for addition. A horizontal line l carries the points P sub 0, P sub x, P sub y, P sub x plus y, P sub z, P sub y plus z, P sub x plus y plus z and P sub infinity, drawn as small circles. The lines l sub infinity and l prime sub infinity come down from the upper left to P sub infinity; l sub 0 and l prime sub 0 rise from P sub 0 to the upper right. The line X Z determines both (P sub x plus P sub y) plus P sub z and P sub x plus (P sub y plus P sub z).">
+                          <annotation ref="lines" text="The lines of the construction.">
+                            <annotation ref="l" text="The horizontal line l, carrying the points P sub 0 to P sub infinity."/>
+                            <annotation ref="l-inf-prime" text="The line l prime sub infinity, from the upper left through X and A prime down to P sub infinity."/>
+                            <annotation ref="l-inf" text="The line l sub infinity, from the upper left through A, Y and Z down to P sub infinity."/>
+                            <annotation ref="l-0" text="The line l sub 0, rising from P sub 0 through A and A prime."/>
+                            <annotation ref="l-0-prime" text="The line l prime sub 0, the line P sub 0 Y, rising from P sub 0 through Y to meet l prime sub infinity."/>
+                            <annotation ref="X-Px" text="The line from X through A to P sub x."/>
+                            <annotation ref="X-Pxy" text="The line X Y, from X through Y to P sub x plus y."/>
+                            <annotation ref="X-Pxyz" text="The line X Z, from X through Z to P sub x plus y plus z."/>
+                            <annotation ref="Ap-Py" text="The line from A prime to P sub y."/>
+                            <annotation ref="W-Pz" text="The line from P sub z through Z to the point where l prime sub 0 meets l prime sub infinity."/>
+                            <annotation ref="Ap-Pyz" text="A dashed line from A prime through Z to P sub y plus z."/>
+                          </annotation>
+                          <annotation ref="points" text="The points of the construction, drawn as small circles.">
+                            <annotation ref="pt-P0" text="The point P sub 0 on l."/>
+                            <annotation ref="pt-Px" text="The point P sub x on l."/>
+                            <annotation ref="pt-Py" text="The point P sub y on l."/>
+                            <annotation ref="pt-Pxy" text="The point P sub x plus y on l."/>
+                            <annotation ref="pt-Pz" text="The point P sub z on l."/>
+                            <annotation ref="pt-Pyz" text="The point P sub y plus z on l."/>
+                            <annotation ref="pt-Pxyz" text="The point P sub x plus y plus z on l."/>
+                            <annotation ref="pt-Pinf" text="The point P sub infinity on l, where l sub infinity and l prime sub infinity meet."/>
+                            <annotation ref="pt-X" text="The point X on l prime sub infinity."/>
+                            <annotation ref="pt-Ap" text="The point A prime, where l sub 0 meets l prime sub infinity."/>
+                            <annotation ref="pt-A" text="The point A, where l sub 0 meets l sub infinity."/>
+                            <annotation ref="pt-Y" text="The point Y, on l sub infinity and l prime sub 0."/>
+                            <annotation ref="pt-W" text="An unlabelled point where l prime sub 0 meets l prime sub infinity."/>
+                            <annotation ref="pt-Z" text="The point Z on l sub infinity, on the line X Z and on the line from P sub z."/>
+                          </annotation>
+                          <annotation ref="labels" text="The labels of the lines and points."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -223,7 +490,8 @@
         <!-- Original: Fig. 74, printed on page 144 (PDF 158) above the heading of § 49 -->
         <figure xml:id="ch6-figure-74">
             <caption/>
-            <image source="ch6-figure-74" width="85%">
+            <image width="85%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-74.pdf, which stays beside it. -->
                 <description>
                     <p>
                         The construction of the product of two points.
@@ -235,6 +503,74 @@
                         The printed label Fig. 74 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch6-figure-74-diagram">
+                    <diagram dimensions="(1312,708)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1312,708)">
+                        <definition>P0=(129.5,124)</definition>
+                        <definition>P1=(266.3,124)</definition>
+                        <definition>Px=(356.6,124)</definition>
+                        <definition>Py=(481.3,124)</definition>
+                        <definition>Pxy=(635,124)</definition>
+                        <definition>Pinf=(1189.4,124)</definition>
+                        <definition>A=(318.5,276.2)</definition>
+                        <definition>B=(387.2,476.4)</definition>
+                        <definition>X=(256,533.6)</definition>
+                        <definition>Y=(420.5,358.4)</definition>
+                        <definition>C=(503.4,425.2)</definition>
+
+                        <line at="l" endpoints="((38,124),(1252,124))" thickness="6"/>
+                        <line at="l-inf" endpoints="((89,607),Pinf)" thickness="6"/>
+                        <line at="l-0" endpoints="(P0,(677,565))" thickness="6"/>
+                        <line at="l-1" endpoints="(P1,(447,652))" thickness="6"/>
+                        <line at="line-PxX" endpoints="(Px,X)" thickness="6"/>
+                        <line at="line-PyB" endpoints="(Py,(354.5,607))" thickness="6"/>
+                        <line at="line-XY" endpoints="(Pxy,X)" thickness="6"/>
+
+                        <group at="circles">
+                          <circle at="c-P0" center="P0" radius="8" stroke="black" fill="white" thickness="4"/>
+                          <circle at="c-P1" center="P1" radius="8" stroke="black" fill="white" thickness="4"/>
+                          <circle at="c-Px" center="Px" radius="8" stroke="black" fill="white" thickness="4"/>
+                          <circle at="c-Py" center="Py" radius="8" stroke="black" fill="white" thickness="4"/>
+                          <circle at="c-Pxy" center="Pxy" radius="8" stroke="black" fill="white" thickness="4"/>
+                          <circle at="c-Pinf" center="Pinf" radius="8" stroke="black" fill="white" thickness="4"/>
+                          <circle at="c-A" center="A" radius="8" stroke="black" fill="white" thickness="4"/>
+                          <circle at="c-B" center="B" radius="8" stroke="black" fill="white" thickness="4"/>
+                          <circle at="c-X" center="X" radius="8" stroke="black" fill="white" thickness="4"/>
+                          <circle at="c-Y" center="Y" radius="8" stroke="black" fill="white" thickness="4"/>
+                          <circle at="c-C" center="C" radius="8" stroke="black" fill="white" thickness="4"/>
+                        </group>
+
+                        <group at="labels">
+                          <label anchor="(127,81)" alignment="c" scale="2.2"><m>P_0</m></label>
+                          <label anchor="(261,81)" alignment="c" scale="2.2"><m>P_1</m></label>
+                          <label anchor="(355,81)" alignment="c" scale="2.2"><m>P_x</m></label>
+                          <label anchor="(480,81)" alignment="c" scale="2.2"><m>P_y</m></label>
+                          <label anchor="(638,81)" alignment="c" scale="2.2"><m>P_{xy}</m></label>
+                          <label anchor="(1190,87)" alignment="c" scale="2.2"><m>P_\infty</m></label>
+                          <label anchor="(283,279)" alignment="c" scale="2.2"><m>A</m></label>
+                          <label anchor="(420,494)" alignment="c" scale="2.2"><m>B</m></label>
+                          <label anchor="(257,566)" alignment="c" scale="2.2"><m>X</m></label>
+                          <label anchor="(463,357)" alignment="c" scale="2.2"><m>Y</m></label>
+                          <label anchor="(85,593)" alignment="c" scale="2.2"><m>l_\infty</m></label>
+                          <label anchor="(466,644)" alignment="c" scale="2.2"><m>l_1</m></label>
+                          <label anchor="(697,557)" alignment="c" scale="2.2"><m>l_0</m></label>
+                        </group>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The construction of the product of two points P sub x and P sub y on a horizontal line l, using the lines l sub 0, l sub 1 and l sub infinity through P sub 0, P sub 1 and P sub infinity.">
+                          <annotation ref="l" text="The horizontal line l, carrying from left to right the points P sub 0, P sub 1, P sub x, P sub y, P sub x y and, far to the right, P sub infinity."/>
+                          <annotation ref="l-inf" text="The line l sub infinity, coming down from the upper left through X and B to P sub infinity."/>
+                          <annotation ref="l-0" text="The line l sub 0, rising from P sub 0 to the upper right through A and Y, and crossing l sub infinity."/>
+                          <annotation ref="l-1" text="The line l sub 1, rising steeply from P sub 1 through A and B."/>
+                          <annotation ref="line-PxX" text="The line from P sub x through A, meeting l sub infinity in X."/>
+                          <annotation ref="line-PyB" text="The line from P sub y through Y and B, continued a little beyond B."/>
+                          <annotation ref="line-XY" text="The line X Y, meeting l in P sub x y."/>
+                          <annotation ref="circles" text="Small circles mark the points P sub 0, P sub 1, P sub x, P sub y, P sub x y, P sub infinity, A, B, X, Y, and the crossing of l sub 0 with l sub infinity."/>
+                          <annotation ref="labels" text="Labels: P sub 0, P sub 1, P sub x, P sub y, P sub x y and P sub infinity below l; A, B, X, Y beside their points; l sub infinity, l sub 1 and l sub 0 at the upper ends of their lines."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -282,7 +618,8 @@
         <!-- Original: Fig. 75, printed on page 145 (PDF 159) inside the footnote on "multiplication" in the definition above -->
         <figure xml:id="ch6-figure-75">
             <caption/>
-            <image source="ch6-figure-75" width="80%">
+            <image width="80%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-75.pdf, which stays beside it. -->
                 <description>
                     <p>
                         The Euclidean form of the construction of a product, with l sub infinity taken as the line at infinity.
@@ -293,6 +630,92 @@
                         The printed label Fig. 75 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch6-figure-75-diagram">
+                    <diagram dimensions="(1312,725)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1312,725)">
+                        <definition>P0=(230.6,141)</definition>
+                        <definition>P1=(475,141)</definition>
+                        <definition>Px=(615.6,141)</definition>
+                        <definition>Py=(655,141)</definition>
+                        <definition>Pxy=(904.4,141)</definition>
+                        <definition>A=(452.3,272.8)</definition>
+                        <definition>Y=(616.9,368.1)</definition>
+
+                        <group at="line-l">
+                          <line at="l" endpoints="((98,141),(1092,141))" thickness="5"/>
+                          <line at="arrow" endpoints="((1103,141),(1137,141))" thickness="4" arrows="1"/>
+                        </group>
+
+                        <polygon at="l0" points="(P0,A,Y,(829,496))" stroke="black" thickness="4"/>
+                        <line at="l1" endpoints="((385,619),(478.1,141))" thickness="4"/>
+                        <line at="line-PyY" endpoints="((568.8,647.5),(656.2,141))" thickness="4"/>
+                        <polygon at="line-PxA" points="((227.5,461),A,Px)" stroke="black" thickness="4"/>
+                        <polygon at="line-PxyY" points="((337.5,595),Y,Pxy)" stroke="black" thickness="4"/>
+
+                        <spline at="brace-X" points="((222.5,480),(228.8,505),(250,535),(255,551),(267.5,556),(282.5,575),(300,592.5),(316,595))" stroke="black" thickness="3.5"/>
+                        <spline at="brace-B" points="((393.4,623.9),(411.3,638.4),(447,646),(468.3,657.6),(482.8,652),(507.5,657),(535,663),(551.5,654.9))" stroke="black" thickness="3.5"/>
+
+                        <group at="points">
+                          <point at="pt-P0" p="P0" size="8" fill="white" stroke="black" thickness="3"/>
+                          <point at="pt-P1" p="P1" size="8" fill="white" stroke="black" thickness="3"/>
+                          <point at="pt-Px" p="Px" size="8" fill="white" stroke="black" thickness="3"/>
+                          <point at="pt-Py" p="Py" size="8" fill="white" stroke="black" thickness="3"/>
+                          <point at="pt-Pxy" p="Pxy" size="8" fill="white" stroke="black" thickness="3"/>
+                          <point at="pt-A" p="A" size="7" fill="white" stroke="black" thickness="3"/>
+                          <point at="pt-Y" p="Y" size="7" fill="white" stroke="black" thickness="3"/>
+                        </group>
+
+                        <group at="labels">
+                          <label at="lab-P0" anchor="(230.6,102)" alignment="c"><m>P_0</m></label>
+                          <label at="lab-P1" anchor="(476,102)" alignment="c"><m>P_1</m></label>
+                          <label at="lab-Px" anchor="(612,100)" alignment="c"><m>P_x</m></label>
+                          <label at="lab-Py" anchor="(657,102)" alignment="c"><m>P_y</m></label>
+                          <label at="lab-Pxy" anchor="(912,99)" alignment="c"><m>P_{xy}</m></label>
+                          <label at="lab-Pinf" anchor="(1161,140)" alignment="c"><m>P_\infty</m></label>
+                          <label at="lab-A" anchor="(409.4,276.9)" alignment="c"><m>A</m></label>
+                          <label at="lab-Y" anchor="(635,408)" alignment="c"><m>Y</m></label>
+                          <label at="lab-X" anchor="(232.5,567.5)" alignment="c"><m>X</m></label>
+                          <label at="lab-B" anchor="(464.9,681.7)" alignment="c"><m>B</m></label>
+                        </group>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The Euclidean form of the construction of the product of P sub x and P sub y, with the line l sub infinity taken as the line at infinity, so that lines through B are parallel and lines through X are parallel.">
+                          <annotation ref="line-l" text="The horizontal line l, carrying the points P sub 0, P sub 1, P sub x, P sub y and P sub x y; an arrow at its right end points to P sub infinity, which lies at infinity.">
+                            <annotation ref="l" text="The line l."/>
+                            <annotation ref="arrow" text="A short arrow pointing right, toward the label P sub infinity."/>
+                          </annotation>
+                          <annotation ref="l0" text="The line l sub 0, rising to the upper right from P sub 0 through A and Y."/>
+                          <annotation ref="l1" text="The line l sub 1, rising steeply from P sub 1 through A toward the point B at infinity."/>
+                          <annotation ref="line-PyY" text="The line from P sub y through Y, parallel to l sub 1, since both pass through B at infinity."/>
+                          <annotation ref="line-PxA" text="The line from P sub x through A, falling to the right, toward the point X at infinity."/>
+                          <annotation ref="line-PxyY" text="The line X Y, from Y to P sub x y, parallel to the line P sub x A, since both pass through X at infinity."/>
+                          <annotation ref="brace-X" text="A brace joining the upper ends of the two parallel lines through X, labelled X."/>
+                          <annotation ref="brace-B" text="A brace joining the upper ends of the two parallel steep lines through B, labelled B."/>
+                          <annotation ref="points" text="The points of the construction, drawn as small circles.">
+                            <annotation ref="pt-P0" text="The point P sub 0 on l, where l sub 0 meets it."/>
+                            <annotation ref="pt-P1" text="The point P sub 1 on l, where l sub 1 meets it."/>
+                            <annotation ref="pt-Px" text="The point P sub x on l."/>
+                            <annotation ref="pt-Py" text="The point P sub y on l."/>
+                            <annotation ref="pt-Pxy" text="The point P sub x y on l, the product of P sub x and P sub y."/>
+                            <annotation ref="pt-A" text="The point A, where l sub 1 meets l sub 0, on the line from P sub x."/>
+                            <annotation ref="pt-Y" text="The point Y, where the line from P sub y parallel to l sub 1 meets l sub 0."/>
+                          </annotation>
+                          <annotation ref="labels" text="The labels.">
+                            <annotation ref="lab-P0" text="P sub 0."/>
+                            <annotation ref="lab-P1" text="P sub 1."/>
+                            <annotation ref="lab-Px" text="P sub x."/>
+                            <annotation ref="lab-Py" text="P sub y."/>
+                            <annotation ref="lab-Pxy" text="P sub x y."/>
+                            <annotation ref="lab-Pinf" text="P sub infinity."/>
+                            <annotation ref="lab-A" text="A."/>
+                            <annotation ref="lab-Y" text="Y."/>
+                            <annotation ref="lab-X" text="X."/>
+                            <annotation ref="lab-B" text="B."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -322,7 +745,8 @@
         <!-- Original: Fig. 76 -->
         <figure xml:id="ch6-figure-76">
             <caption/>
-            <image source="ch6-figure-76" width="90%">
+            <image width="90%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-76.pdf, which stays beside it. -->
                 <description>
                     <p>
                         The associative law for multiplication.
@@ -333,6 +757,95 @@
                         The printed label Fig. 76 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch6-figure-76-diagram">
+                    <diagram dimensions="(1312,833)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1312,833)">
+                        <definition>P0=(63,130.3)</definition>
+                        <definition>P1=(333,130.2)</definition>
+                        <definition>Px=(467.5,130)</definition>
+                        <definition>Pz=(516.5,130)</definition>
+                        <definition>Py=(575.5,130)</definition>
+                        <definition>Pxy=(743,129.6)</definition>
+                        <definition>Pyz=(791.5,129.5)</definition>
+                        <definition>Pxyz=(935,129.3)</definition>
+                        <definition>Pinf=(1221,129)</definition>
+                        <definition>X=(315.6,733.8)</definition>
+                        <definition>B=(579.5,555.6)</definition>
+                        <definition>C=(701.4,476)</definition>
+                        <definition>Z=(658.6,397.2)</definition>
+                        <definition>Y=(577.4,362.2)</definition>
+                        <definition>A=(424.4,293.4)</definition>
+
+                        <line at="l" endpoints="((40.6,131.3),(1250,129))" thickness="4.5"/>
+                        <polygon at="l-infinity" points="((240,791.5),X,Pinf)" stroke="black" thickness="4.5"/>
+                        <line at="l-zero" endpoints="(P0,(972,536))" thickness="4.5"/>
+                        <line at="l-one" endpoints="(P1,(676,728))" thickness="4.5"/>
+                        <line at="l-one-prime" endpoints="(P1,(877,640))" thickness="4.5"/>
+                        <line at="BPy" endpoints="(B,Py)" thickness="4.5"/>
+                        <line at="BPyz" endpoints="(B,Pyz)" thickness="4.5"/>
+                        <line at="CPz" endpoints="(C,Pz)" thickness="4.5"/>
+                        <line at="XPx" endpoints="(X,Px)" thickness="4.5"/>
+                        <line at="XPxy" endpoints="(X,Pxy)" thickness="4.5"/>
+                        <line at="XPxyz" endpoints="(X,Pxyz)" thickness="4.5"/>
+
+                        <group at="points">
+                          <circle center="P0" radius="7.8" stroke="black" fill="white" thickness="3"/>
+                          <circle center="P1" radius="7.8" stroke="black" fill="white" thickness="3"/>
+                          <circle center="Px" radius="7.8" stroke="black" fill="white" thickness="3"/>
+                          <circle center="Pz" radius="7.8" stroke="black" fill="white" thickness="3"/>
+                          <circle center="Py" radius="7.8" stroke="black" fill="white" thickness="3"/>
+                          <circle center="Pxy" radius="7.8" stroke="black" fill="white" thickness="3"/>
+                          <circle center="Pyz" radius="7.8" stroke="black" fill="white" thickness="3"/>
+                          <circle center="Pxyz" radius="7.8" stroke="black" fill="white" thickness="3"/>
+                          <circle center="Pinf" radius="7.8" stroke="black" fill="white" thickness="3"/>
+                          <circle center="X" radius="7.8" stroke="black" fill="white" thickness="3"/>
+                          <circle center="B" radius="7.8" stroke="black" fill="white" thickness="3"/>
+                          <circle center="C" radius="7.8" stroke="black" fill="white" thickness="3"/>
+                          <circle center="Z" radius="7.8" stroke="black" fill="white" thickness="3"/>
+                          <circle center="Y" radius="7.8" stroke="black" fill="white" thickness="3"/>
+                          <circle center="A" radius="7.8" stroke="black" fill="white" thickness="3"/>
+                        </group>
+
+                        <group at="labels">
+                          <label anchor="(232,774)" alignment="c" scale="2"><m>l_\infty</m></label>
+                          <label anchor="(330,767)" alignment="c" scale="2"><m>X</m></label>
+                          <label anchor="(697,722)" alignment="c" scale="2"><m>l_1</m></label>
+                          <label anchor="(910,657)" alignment="c" scale="2"><m>l_1'</m></label>
+                          <label anchor="(573,599)" alignment="c" scale="2"><m>B</m></label>
+                          <label anchor="(1000,538)" alignment="c" scale="2"><m>l_0</m></label>
+                          <label anchor="(699,390)" alignment="c" scale="2"><m>Z</m></label>
+                          <label anchor="(539,372)" alignment="c" scale="2"><m>Y</m></label>
+                          <label anchor="(392,308)" alignment="c" scale="2"><m>A</m></label>
+                          <label anchor="(63,91)" alignment="c" scale="2"><m>P_0</m></label>
+                          <label anchor="(330,91)" alignment="c" scale="2"><m>P_1</m></label>
+                          <label anchor="(465,91)" alignment="c" scale="2"><m>P_x</m></label>
+                          <label anchor="(518,91)" alignment="c" scale="2"><m>P_z</m></label>
+                          <label anchor="(578,91)" alignment="c" scale="2"><m>P_y</m></label>
+                          <label anchor="(736,91)" alignment="c" scale="2"><m>P_{xy}</m></label>
+                          <label anchor="(806,91)" alignment="c" scale="2"><m>P_{yz}</m></label>
+                          <label anchor="(949,91)" alignment="c" scale="1.75"><m>P_{(xy)z}=P_{x(yz)}</m></label>
+                          <label anchor="(1218,91)" alignment="c" scale="2"><m>P_\infty</m></label>
+                        </group>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Figure 76, the associative law for multiplication. A horizontal line l carries the points P zero, P one, P x, P z, P y, P x y, P y z, P sub x y z, and P infinity. Lines l infinity, l zero, l one and l one prime and lines from X and B construct the products, and the two constructions of the product of P x, P y and P z end at the same point of l.">
+                          <annotation ref="l" text="The line l, horizontal, carrying from left to right P zero, P one, P x, P z, P y, P x y, P y z, P sub x y z, and P infinity."/>
+                          <annotation ref="l-infinity" text="The line l infinity, falling from upper left through X, B, and the unlabelled point where it meets l one prime, to P infinity."/>
+                          <annotation ref="l-zero" text="The line l zero, rising from P zero to the upper right through A, Y and Z."/>
+                          <annotation ref="l-one" text="The line l one, rising steeply from P one through A to B and beyond."/>
+                          <annotation ref="l-one-prime" text="The line l one prime, the line P one Y, rising from P one through Y to its meeting point with l infinity and beyond."/>
+                          <annotation ref="BPy" text="The vertical line from B through Y to P y."/>
+                          <annotation ref="BPyz" text="The line from B through Z to P y z."/>
+                          <annotation ref="CPz" text="The line from P z through Z to the point where l one prime meets l infinity."/>
+                          <annotation ref="XPx" text="The line from X through A to P x."/>
+                          <annotation ref="XPxy" text="The line X Y, from X through Y to P x y."/>
+                          <annotation ref="XPxyz" text="The line from X through Z to P sub x y z, which equals P x times P y z."/>
+                          <annotation ref="points" text="The points, drawn as small circles: P zero, P one, P x, P z, P y, P x y, P y z, P sub x y z, P infinity on l, and X, B, Y, Z, A, and one unlabelled point where l one prime meets l infinity."/>
+                          <annotation ref="labels" text="The labels: l infinity, X, l one, l one prime, B, l zero, Z, Y, A, and the names of the points on l, with P sub open x y close z equals P sub x open y z close below the eighth point."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -697,7 +1210,8 @@
         <!-- Original: Fig. 77 -->
         <figure xml:id="ch6-figure-77">
             <caption/>
-            <image source="ch6-figure-77" width="85%">
+            <image width="85%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch6-figure-77.pdf, which stays beside it. -->
                 <description>
                     <p>
                         The construction of the reciprocal of a number.
@@ -708,6 +1222,84 @@
                         The printed label Fig. 77 is inside the picture, below the drawing.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch6-figure-77-diagram">
+                    <diagram dimensions="(1312,667)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1312,667)">
+                        <definition>P0=(166.3,118.8)</definition>
+                        <definition>Pxp=(399.7,119.2)</definition>
+                        <definition>P1=(517,119.2)</definition>
+                        <definition>Px=(644,118.6)</definition>
+                        <definition>Pinf=(1148.5,114.4)</definition>
+                        <definition>X=(279,516)</definition>
+                        <definition>B=(498.5,415.6)</definition>
+                        <definition>A=(507.8,270.6)</definition>
+                        <definition>Y=(441.3,243.7)</definition>
+
+                        <line at="l" endpoints="((48,120),(1235.6,113.5))" thickness="3"/>
+                        <line at="l-inf" endpoints="((133,583.5),Pinf)" thickness="3"/>
+                        <line at="l-0" endpoints="(P0,(795,397))" thickness="3"/>
+                        <line at="l-1" endpoints="(P1,(489.5,547))" thickness="3"/>
+                        <line at="line-xX" endpoints="(X,Px)" thickness="3"/>
+                        <line at="line-X1" endpoints="(X,P1)" thickness="3"/>
+                        <line at="line-Bxp" endpoints="(B,Pxp)" thickness="3"/>
+
+                        <circle at="pt-0" center="P0" radius="7.8" stroke="black" fill="white" thickness="4.5"/>
+                        <circle at="pt-xp" center="Pxp" radius="7.8" stroke="black" fill="white" thickness="4.5"/>
+                        <circle at="pt-1" center="P1" radius="7.8" stroke="black" fill="white" thickness="4.5"/>
+                        <circle at="pt-x" center="Px" radius="7.8" stroke="black" fill="white" thickness="4.5"/>
+                        <circle at="pt-inf" center="Pinf" radius="7.8" stroke="black" fill="white" thickness="4.5"/>
+                        <circle at="pt-X" center="X" radius="7.8" stroke="black" fill="white" thickness="4.5"/>
+                        <circle at="pt-B" center="B" radius="7.8" stroke="black" fill="white" thickness="4.5"/>
+                        <circle at="pt-A" center="A" radius="7.8" stroke="black" fill="white" thickness="4.5"/>
+                        <circle at="pt-Y" center="Y" radius="7.8" stroke="black" fill="white" thickness="4.5"/>
+
+                        <label at="lab-0" anchor="(162.8,81.8)" alignment="c" scale="2"><m>0</m></label>
+                        <label at="lab-xp" anchor="(383,80)" alignment="c" scale="2"><m>x'={}^{1}\!/_{x}</m></label>
+                        <label at="lab-1" anchor="(512.8,81.8)" alignment="c" scale="2"><m>1</m></label>
+                        <label at="lab-x" anchor="(645.8,81.8)" alignment="c" scale="2"><m>x</m></label>
+                        <label at="lab-inf" anchor="(1148.5,79.4)" alignment="c" scale="2"><m>\infty</m></label>
+                        <label at="lab-X" anchor="(285.3,549)" alignment="c" scale="2"><m>X</m></label>
+                        <label at="lab-B" anchor="(532.5,440)" alignment="c" scale="2"><m>B</m></label>
+                        <label at="lab-A" anchor="(550,264)" alignment="c" scale="2"><m>A</m></label>
+                        <label at="lab-Y" anchor="(396,255)" alignment="c" scale="2"><m>Y</m></label>
+                        <label at="lab-l-inf" anchor="(143.5,608)" alignment="c" scale="2"><m>l_\infty</m></label>
+                        <label at="lab-l-1" anchor="(511.5,551)" alignment="c" scale="2"><m>l_1</m></label>
+                        <label at="lab-l-0" anchor="(822,396)" alignment="c" scale="2"><m>l_0</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The construction of the reciprocal of a number. A horizontal line l carries, from left to right, the points 0, x prime equals 1 over x, 1, x and infinity. The lines l infinity, l zero and l one meet in B and A; the line from x through A meets l infinity in X, the line from X to 1 meets l zero in Y, and the line from B through Y meets l in x prime.">
+                          <annotation ref="l" text="The horizontal line l, carrying the points 0, x prime, 1, x and infinity."/>
+                          <annotation ref="l-inf" text="The line l infinity, coming down from the upper left through X and B to the point infinity on l."/>
+                          <annotation ref="l-0" text="The line l zero, rising from the point 0 on l to the upper right, through Y and A."/>
+                          <annotation ref="l-1" text="The line l one, rising steeply from the point 1 on l, through A and B."/>
+                          <annotation ref="line-xX" text="The line from x through A, meeting l infinity in X."/>
+                          <annotation ref="line-X1" text="The line from X to the point 1, meeting l zero in Y."/>
+                          <annotation ref="line-Bxp" text="The line from B through Y, meeting l in x prime."/>
+                          <annotation ref="pt-0" text="The point 0 on l, a small circle."/>
+                          <annotation ref="pt-xp" text="The point x prime equals 1 over x on l, a small circle."/>
+                          <annotation ref="pt-1" text="The point 1 on l, a small circle."/>
+                          <annotation ref="pt-x" text="The point x on l, a small circle."/>
+                          <annotation ref="pt-inf" text="The point infinity on l, far to the right, a small circle."/>
+                          <annotation ref="pt-X" text="The point X, where the line x A meets l infinity."/>
+                          <annotation ref="pt-B" text="The point B, where l one meets l infinity."/>
+                          <annotation ref="pt-A" text="The point A, where l one meets l zero."/>
+                          <annotation ref="pt-Y" text="The point Y, where the line from X to 1 meets l zero."/>
+                          <annotation ref="lab-0" text="Label 0."/>
+                          <annotation ref="lab-xp" text="Label x prime equals 1 over x."/>
+                          <annotation ref="lab-1" text="Label 1."/>
+                          <annotation ref="lab-x" text="Label x."/>
+                          <annotation ref="lab-inf" text="Label infinity."/>
+                          <annotation ref="lab-X" text="Label X."/>
+                          <annotation ref="lab-B" text="Label B."/>
+                          <annotation ref="lab-A" text="Label A."/>
+                          <annotation ref="lab-Y" text="Label Y."/>
+                          <annotation ref="lab-l-inf" text="Label l infinity."/>
+                          <annotation ref="lab-l-1" text="Label l one."/>
+                          <annotation ref="lab-l-0" text="Label l zero."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

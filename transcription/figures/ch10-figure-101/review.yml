@@ -1,0 +1,21 @@
+figure: ch10-figure-101
+findings:
+  - kind: place
+    severity: minor
+    where: "lower-left arc of the wide ellipse, from about (78, 345) to (140, 275)"
+    scan_shows: "A smooth, full arc passing about (91, 310), (110, 292) and (135, 274), the left end of the ellipse."
+    redraw_shows: "The arc runs about 7 to 10 units inside the scan's, through about (101, 310), (110, 300) and (135, 281), with a visible kink near (120, 289). The overlay is red along the scan's arc here. The dashed line still cuts across the ellipse's left end as it does in the scan."
+    confidence: medium
+  - kind: style
+    severity: minor
+    where: "both conics, especially the oval's arc from (0 1 1) up to (0 1 -1) near (265, 300), and both conics where they pinch in at A"
+    scan_shows: "Smooth, evenly curving conics."
+    redraw_shows: "The splines look partly polygonal: there are near-straight runs with slight corners (on the oval near (262, 300), and on the ellipse near (120, 289)), and a pinched look where the curves come into A. The positions stay within a few units of the scan's."
+    confidence: medium
+  - kind: label
+    severity: minor
+    where: "label b = [0 1 0] at the left end of the line b, near (15, 455)"
+    scan_shows: "The italic b sits above and to the right of the arrowhead, clear of the line."
+    redraw_shows: "The b is drawn right over the arrowhead and the line's end, so the line's stroke runs through the letter and makes it harder to read."
+    confidence: high
+summary: "All parts, crossings, points, dashes, the arrowhead and the labels match the scan. The differences are small: the lower-left arc of the ellipse sits a few units inside the scan's, the splines show slight kinks, and the label b runs into the arrowhead."

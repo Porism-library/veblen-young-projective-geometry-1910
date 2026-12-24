@@ -1,0 +1,9 @@
+figure: ch5-figure-67
+findings:
+  - kind: place
+    severity: minor
+    where: "the upper right branch of B squared, between L sub 1 and its top end, near x = 650 to 700"
+    scan_shows: "The branch leaves L sub 1 rising a little less steeply and runs about 4 to 6 units lower and to the right, e.g. through about (700, 342); the end at about (769, 438) matches."
+    redraw_shows: "The spline goes through (687.5, 335), so the middle of the branch sits about 5 units above and to the left of the scan's stroke (the blue sliver along B squared in the overlay)."
+    confidence: low
+summary: "Every line, point, label, the dashed line S R, and the crossings at P sub 0, K, M, N sub 1 and L sub 1 match the scan, and the annotations are correct. The only difference is a slight offset in the middle of B squared's upper right branch, which you would see only side by side."

@@ -17,7 +17,8 @@
         <!-- Original: Fig. 108 -->
         <figure xml:id="ch11-figure-108">
             <caption/>
-            <image source="ch11-figure-108" width="37%">
+            <image width="37%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch11-figure-108.pdf, which stays beside it. -->
                 <description>
                     <p>
                         A drawing of a string model: a surface shaped like a waisted cylinder (a hyperboloid of one sheet), wider at top and bottom than at the middle, its top rim drawn as an ellipse.
@@ -25,6 +26,173 @@
                         Four lines of one family are labelled <m>l_1, l_2, l_3, l_4</m> and four lines of the other family <m>m_1, m_2, m_3, m_4</m>; their sixteen crossings are marked with small circles.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch11-figure-108-diagram">
+                    <diagram dimensions="(467,875)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,467,875)">
+                        <!-- the crossings of l one to l four with m one to m four, as measured -->
+                        <definition>A11=(310.4,62.5)</definition>
+                        <definition>A12=(269.6,165.2)</definition>
+                        <definition>A13=(237.2,242.5)</definition>
+                        <definition>A14=(212.5,305.8)</definition>
+                        <definition>A21=(337.7,179.2)</definition>
+                        <definition>A22=(302.5,245.3)</definition>
+                        <definition>A23=(271,304.4)</definition>
+                        <definition>A24=(240.6,358.4)</definition>
+                        <definition>A31=(360.2,259.4)</definition>
+                        <definition>A32=(328.7,315.1)</definition>
+                        <definition>A33=(301.9,363.4)</definition>
+                        <definition>A34=(271.6,416.3)</definition>
+                        <definition>A41=(375.6,321.3)</definition>
+                        <definition>A42=(350.9,369.6)</definition>
+                        <definition>A43=(327.8,417.4)</definition>
+                        <definition>A44=(302.5,468.9)</definition>
+
+                        <!-- top rim -->
+                        <group at="rim-top">
+                          <spline at="rim-front" stroke="black" thickness="3" points="((17,770),(21,752),(27.5,742.5),(40,731),(65,721),(90,713.5),(127.5,706),(175,700),(220,694),(263,692),(312,693),(350,695.5),(384,699.5),(424,708),(455,719),(467,725))"/>
+                          <spline at="rim-back" stroke="black" thickness="3" points="((17,770),(20,785),(31,798.5),(52.5,812.5),(77.5,821),(115,831),(175,843),(220,846.5),(266,847.5),(330,845),(377,840),(426,830),(454,820),(467,815))"/>
+                        </group>
+
+                        <!-- hatching of the inside of the surface, seen within the rim -->
+                        <group at="hatching">
+                          <line endpoints="((23.8,780),(37,734))" thickness="1.4"/>
+                          <line endpoints="((27.5,785),(43.9,729.6))" thickness="1.4"/>
+                          <line endpoints="((30.6,790),(49.2,727.3))" thickness="1.4"/>
+                          <line endpoints="((33.8,794.4),(54.3,725.3))" thickness="1.4"/>
+                          <line endpoints="((38.1,798),(60.3,723))" thickness="1.4"/>
+                          <line endpoints="((41.9,801.9),(66,720.8))" thickness="1.4"/>
+                          <line endpoints="((46.9,805),(72.6,718.9))" thickness="1.4"/>
+                          <line endpoints="((51.9,807.5),(78.6,717.1))" thickness="1.4"/>
+                          <line endpoints="((57.5,810),(85.4,715.1))" thickness="1.4"/>
+                          <line endpoints="((63.1,812.5),(92.5,713.3))" thickness="1.4"/>
+                          <line endpoints="((68.8,814.4),(98.9,711.9))" thickness="1.4"/>
+                          <line endpoints="((74.4,816.9),(105.9,710.5))" thickness="1.4"/>
+                          <line endpoints="((80,818.8),(112.5,709.1))" thickness="1.4"/>
+                          <line endpoints="((85.6,819.4),(118.5,707.9))" thickness="1.4"/>
+                          <line endpoints="((94.4,820),(98.6,806))" thickness="1.4"/>
+                          <line endpoints="((101.8,795),(128.1,706))" thickness="1.4"/>
+                          <line endpoints="((100.6,820.6),(105.6,803.8))" thickness="1.4"/>
+                          <line endpoints="((111.6,783.8),(135.2,705))" thickness="1.4"/>
+                          <line endpoints="((108,821.9),(113.7,802.5))" thickness="1.4"/>
+                          <line endpoints="((118.4,786.4),(142.9,704))" thickness="1.4"/>
+                          <line endpoints="((115,821.9),(121.5,800))" thickness="1.4"/>
+                          <line endpoints="((131.3,767),(150.2,703))" thickness="1.4"/>
+                          <line endpoints="((140.6,751),(152,712.5))" thickness="1.4"/>
+                          <line endpoints="((150,741),(158.5,712.3))" thickness="1.4"/>
+                          <line endpoints="((158,730),(163,712.5))" thickness="1.4"/>
+                          <line endpoints="((454.4,743.1),(450,730))" thickness="1.4"/>
+                          <line endpoints="((463.8,747.5),(456.9,726.9))" thickness="1.4"/>
+                          <line endpoints="((467,739.5),(465.6,728.8))" thickness="1.4"/>
+                        </group>
+
+                        <!-- outline of the surface -->
+                        <group at="outline">
+                          <spline at="contour-left" stroke="black" thickness="4" points="((33,738),(45,710),(60,675),(75,640),(90,600),(103,560),(112,520),(118,480),(121,440),(121,410),(119,370),(116,340),(110,293),(95,246),(76,190),(57.5,143),(38.8,96),(27,72),(27.5,55),(33,40),(41,30),(54,20),(70,10),(80,5),(92,0))"/>
+                          <spline at="contour-right" stroke="black" thickness="4" points="((467,655),(457,628),(440,560),(428,510),(422,470),(420.5,440),(422,400),(425.6,366),(433,320),(442.5,281),(453.7,225),(467,165))"/>
+                          <line at="rim-bottom-right" endpoints="((441,0),(467,11))" thickness="3"/>
+                        </group>
+
+                        <!-- the labelled lines l one to l four, broken where their labels stand -->
+                        <group at="l-one">
+                          <line endpoints="((37.2,742),(328.5,25.5))" thickness="2.4"/>
+                          <line endpoints="((335.5,10.5),(340.5,0))" thickness="2.4"/>
+                        </group>
+                        <group at="l-two">
+                          <line endpoints="((35.6,735),(354.6,149.7))" thickness="2.4"/>
+                          <line endpoints="((368,125),(435.6,0))" thickness="2.4"/>
+                        </group>
+                        <group at="l-three">
+                          <line endpoints="((106.5,705),(377.6,230))" thickness="2.4"/>
+                          <line endpoints="((392.6,203.7),(467,71.8))" thickness="2.4"/>
+                        </group>
+                        <group at="l-four">
+                          <line endpoints="((184.5,696),(394.5,283))" thickness="2.4"/>
+                          <line endpoints="((401.5,269),(467,142.2))" thickness="2.4"/>
+                        </group>
+                        <!-- the labelled lines m one to m four -->
+                        <group at="m-one">
+                          <line endpoints="((467,684.5),(295.5,12))" thickness="2.4"/>
+                        </group>
+                        <group at="m-two">
+                          <line endpoints="((467,661),(253.3,124))" thickness="2.4"/>
+                          <line endpoints="((243.6,100),(203.9,0))" thickness="2.4"/>
+                        </group>
+                        <group at="m-three">
+                          <line endpoints="((467,686),(219.1,207.5))" thickness="2.4"/>
+                          <line endpoints="((209.7,184),(111.6,0))" thickness="2.4"/>
+                        </group>
+                        <group at="m-four">
+                          <line endpoints="((437,710),(197.5,276))" thickness="2.4"/>
+                          <line endpoints="((184,251.5),(55,19))" thickness="2.4"/>
+                        </group>
+
+                        <!-- the other lines of the two families -->
+                        <group at="other-lines">
+                          <line endpoints="((257.3,692.5),(467,184.2))" thickness="2.4"/>
+                          <line endpoints="((331.7,693.7),(467,172.7))" thickness="2.4"/>
+                          <line endpoints="((384.4,699),(467,68))" thickness="2.4"/>
+                          <line endpoints="((86,710),(179.4,0))" thickness="2.4"/>
+                          <line endpoints="((57,722),(246.7,0))" thickness="2.4"/>
+                          <line endpoints="((122.5,705),(123,0))" thickness="2.4"/>
+                          <line endpoints="((424.2,708),(424.4,0))" thickness="2.4"/>
+                          <line endpoints="((363,696.5),(38.5,106))" thickness="2.4"/>
+                          <line endpoints="((286.3,693),(27.5,72))" thickness="2.4"/>
+                          <line endpoints="((215.6,694),(38.6,32))" thickness="2.4"/>
+                          <line endpoints="((162,699),(76.5,7))" thickness="2.4"/>
+                          <line endpoints="((455,719),(363.8,0))" thickness="2.4"/>
+                        </group>
+
+                        <!-- the sixteen marked crossings -->
+                        <group at="crossings">
+                          <circle center="A11" radius="5" stroke="black" thickness="1.5"/>
+                          <circle center="A12" radius="5" stroke="black" thickness="1.5"/>
+                          <circle center="A13" radius="5" stroke="black" thickness="1.5"/>
+                          <circle center="A14" radius="5" stroke="black" thickness="1.5"/>
+                          <circle center="A21" radius="5" stroke="black" thickness="1.5"/>
+                          <circle center="A22" radius="5" stroke="black" thickness="1.5"/>
+                          <circle center="A23" radius="5" stroke="black" thickness="1.5"/>
+                          <circle center="A24" radius="5" stroke="black" thickness="1.5"/>
+                          <circle center="A31" radius="5" stroke="black" thickness="1.5"/>
+                          <circle center="A32" radius="5" stroke="black" thickness="1.5"/>
+                          <circle center="A33" radius="5" stroke="black" thickness="1.5"/>
+                          <circle center="A34" radius="5" stroke="black" thickness="1.5"/>
+                          <circle center="A41" radius="5" stroke="black" thickness="1.5"/>
+                          <circle center="A42" radius="5" stroke="black" thickness="1.5"/>
+                          <circle center="A43" radius="5" stroke="black" thickness="1.5"/>
+                          <circle center="A44" radius="5" stroke="black" thickness="1.5"/>
+                        </group>
+
+                        <group at="labels">
+                          <label anchor="(340,23)" alignment="c"><m>l_1</m></label>
+                          <label anchor="(366,142)" alignment="c"><m>l_2</m></label>
+                          <label anchor="(391,216)" alignment="c"><m>l_3</m></label>
+                          <label anchor="(400,283)" alignment="c"><m>l_4</m></label>
+                          <label anchor="(298,0)" alignment="c"><m>m_1</m></label>
+                          <label anchor="(254,111)" alignment="c"><m>m_2</m></label>
+                          <label anchor="(222,194)" alignment="c"><m>m_3</m></label>
+                          <label anchor="(198,263)" alignment="c"><m>m_4</m></label>
+                        </group>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="A string model of a hyperboloid of one sheet, a waisted surface wider at top and bottom than at the middle, cut off at the bottom of the picture. Its top rim is an ellipse, and the surface is covered by straight lines of two families slanting in opposite directions. Four lines of one family are labelled l one to l four, four of the other m one to m four, and their sixteen crossings are marked with small circles.">
+                          <annotation ref="rim-top" text="The top rim of the model, an ellipse seen obliquely, running off the right edge of the picture."/>
+                          <annotation ref="hatching" text="Parallel hatching on the inside of the surface, seen through the top rim at its left end, with a few strokes at its right end."/>
+                          <annotation ref="outline" text="The outline of the surface: two curves narrowing to a waist about halfway down and widening again toward the bottom, with part of the bottom rim at the lower left and lower right corners."/>
+                          <annotation ref="l-one" text="The line l one, the lowest of the labelled lines of the first family, falling from the left end of the top rim to the bottom right; its label stands near the bottom of the picture."/>
+                          <annotation ref="l-two" text="The line l two, next above l one and parallel to it in the drawing; it meets m one, m two, m three and m four."/>
+                          <annotation ref="l-three" text="The line l three, next above l two; it meets m one, m two, m three and m four."/>
+                          <annotation ref="l-four" text="The line l four, the highest of the four; it meets each of m one, m two, m three and m four."/>
+                          <annotation ref="m-one" text="The line m one, the lowest of the labelled lines of the second family, falling from the right edge to the bottom of the picture; its label is cut off at the bottom."/>
+                          <annotation ref="m-two" text="The line m two, next above m one; it meets l one, l two, l three and l four."/>
+                          <annotation ref="m-three" text="The line m three, next above m two; it meets l one, l two, l three and l four."/>
+                          <annotation ref="m-four" text="The line m four, the highest of the four; it meets each of l one, l two, l three and l four."/>
+                          <annotation ref="other-lines" text="Further unlabelled lines of the two families, ruling the rest of the surface; two of them stand nearly upright where they touch the outline at the waist."/>
+                          <annotation ref="crossings" text="Sixteen small circles marking the points where each of l one to l four meets each of m one to m four, forming a diamond-shaped lattice in the middle of the front of the surface."/>
+                          <annotation ref="labels" text="The labels l one to l four, at the lower right ends of the l lines, and m one to m four, at the lower left ends of the m lines."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -594,7 +762,8 @@
         <!-- Original: Fig. 109 (page 305, PDF 319) -->
         <figure xml:id="ch11-figure-109">
             <caption/>
-            <image source="ch11-figure-109" width="92%">
+            <image width="92%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch11-figure-109.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two planes, drawn as rectangles hinged like an open book along a vertical line <m>l</m>.
@@ -605,6 +774,115 @@
                         Dashed lines join <m>P</m> and <m>P'</m> to points of both conics: <m>P</m> to <m>A</m>, to a point of the right conic and to points of the left conic; <m>P'</m> to <m>B</m> and to points of the left conic.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch11-figure-109-diagram">
+                    <diagram dimensions="(1175,1025)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1175,1025)">
+                        <definition>T=(618,994)</definition>
+                        <definition>Bt=(618,208)</definition>
+                        <definition>P=(615.3,826.3)</definition>
+                        <definition>Pp=(612.5,283.8)</definition>
+                        <definition>M=(614,465.5)</definition>
+                        <definition>A=(767.5,711)</definition>
+                        <definition>B=(787,415.5)</definition>
+                        <definition>L=(777,585.2)</definition>
+                        <definition>R=(972.3,553.7)</definition>
+                        <definition>Ab=(488.6,501)</definition>
+                        <definition>Abb=(201.5,566)</definition>
+                        <definition>Bb=(207.5,826.4)</definition>
+                        <definition>Bbb=(491,575.6)</definition>
+                        <definition>U=(434,717)</definition>
+
+                        <group at="planes">
+                          <polygon at="left-plane" points="(T,(22,861),(29,45),Bt)" stroke="black" thickness="6"/>
+                          <polygon at="right-plane" points="(T,(1145,871),(1149,57),Bt)" stroke="black" thickness="6"/>
+                          <line at="line-l-upper" endpoints="(T,(618,674))" thickness="5"/>
+                          <line at="line-l-lower" endpoints="((618,627),Bt)" thickness="5"/>
+                        </group>
+
+                        <spline at="left-conic" closed="yes" stroke="black" thickness="5"
+                          points="(Bb,(269,845),(325,830.5),(375,793.5),(410,755),U,(466,650),Bbb,Ab,(476,461),(440,427),(389,414),(325,433),(275,466),(230,506),Abb,(172,640),(162,710),(178,775),Bb)"/>
+                        <spline at="right-conic" closed="yes" stroke="black" thickness="5"
+                          points="(A,(825,779.5),(900,816.5),(975,786),(1005.5,695),(992,600),R,(943,500),(898,450),(850,419),B,(742.8,450),(718.5,540),(733.8,650),A)"/>
+
+                        <polygon at="line-AB" points="((752.5,963),A,L,B)" stroke="black" thickness="4.5"/>
+                        <line at="line-Bb-Bbb" endpoints="(Bb,M)" thickness="4.5"/>
+                        <polygon at="line-Abb-Ab" points="(Abb,(488.6,502),(614,467),(618,470.5),B)" stroke="black" thickness="4.5"/>
+                        <line at="line-M-A" endpoints="(M,A)" thickness="4.5"/>
+
+                        <group at="dashed">
+                          <polygon at="dash-P-Abb" points="(P,U,Abb)" stroke="black" thickness="4.5" dash="17 14"/>
+                          <polygon at="dash-P-A" points="(P,A,R)" stroke="black" thickness="4.5" dash="17 14"/>
+                          <polygon at="dash-Pp-B" points="(Pp,B,R)" stroke="black" thickness="4.5" dash="17 14"/>
+                          <line at="dash-Pp-U" endpoints="(Pp,U)" thickness="4.5" dash="17 14"/>
+                        </group>
+
+                        <group at="points">
+                          <point at="point-P" p="P" size="7" fill="white" stroke="black" thickness="3"/>
+                          <point at="point-Pp" p="Pp" size="7" fill="white" stroke="black" thickness="3"/>
+                          <point at="point-M" p="M" size="7" fill="white" stroke="black" thickness="3"/>
+                          <point at="point-A" p="A" size="8" fill="white" stroke="black" thickness="3"/>
+                          <point at="point-B" p="B" size="8" fill="white" stroke="black" thickness="3"/>
+                          <point at="point-L" p="L" size="8" fill="white" stroke="black" thickness="3"/>
+                          <point at="point-R" p="R" size="8" fill="white" stroke="black" thickness="3"/>
+                          <point at="point-Ab" p="Ab" size="8" fill="white" stroke="black" thickness="3"/>
+                          <point at="point-Abb" p="Abb" size="8" fill="white" stroke="black" thickness="3"/>
+                          <point at="point-Bb" p="Bb" size="8" fill="white" stroke="black" thickness="3"/>
+                          <point at="point-Bbb" p="Bbb" size="8" fill="white" stroke="black" thickness="3"/>
+                          <point at="point-U" p="U" size="8" fill="white" stroke="black" thickness="3"/>
+                        </group>
+
+                        <group at="labels">
+                          <label anchor="(165,835.5)" alignment="c" scale="2.3"><m>\bar{B}</m></label>
+                          <label anchor="(174,544)" alignment="c" scale="2.3"><m>\bar{\bar{A}}</m></label>
+                          <label anchor="(525,592)" alignment="c" scale="2.3"><m>\bar{\bar{B}}</m></label>
+                          <label anchor="(501.6,459.5)" alignment="c" scale="2.3"><m>\bar{A}</m></label>
+                          <label anchor="(652,843)" alignment="c" scale="2.3"><m>P</m></label>
+                          <label anchor="(664,277)" alignment="c" scale="2.3"><m>P'</m></label>
+                          <label anchor="(620.4,651)" alignment="c" scale="2.3"><m>l</m></label>
+                          <label anchor="(808,713)" alignment="c" scale="2.3"><m>A</m></label>
+                          <label anchor="(811.5,575.6)" alignment="c" scale="2.3"><m>L</m></label>
+                          <label anchor="(811.5,380)" alignment="c" scale="2.3"><m>B</m></label>
+                        </group>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Two planes drawn as quadrilaterals hinged like an open book along the vertical line l. The left plane holds a conic through B bar, A double bar, B double bar and A bar; the right plane holds a conic through A and B. Dashed lines join the points P and P prime of l to points of both conics.">
+                          <annotation ref="planes" text="The two planes, meeting in the line l.">
+                            <annotation ref="left-plane" text="The left plane, drawn as a quadrilateral whose right edge is l."/>
+                            <annotation ref="right-plane" text="The right plane, drawn as a quadrilateral whose left edge is l."/>
+                            <annotation ref="line-l-upper" text="The line l, the common line of the two planes, upper part, broken for its label."/>
+                            <annotation ref="line-l-lower" text="The line l, lower part, passing through P prime."/>
+                          </annotation>
+                          <annotation ref="left-conic" text="The second conic, an oval in the left plane, through B bar at upper left, A double bar at left, B double bar and A bar at the lower right, and a further point on its upper right side."/>
+                          <annotation ref="right-conic" text="The first conic, an oval in the right plane, through A and B and a point on its right side."/>
+                          <annotation ref="line-AB" text="The line A B, through the point L inside the first conic, running up to the top edge of the right plane."/>
+                          <annotation ref="line-Bb-Bbb" text="The line B bar B double bar, extended to meet l."/>
+                          <annotation ref="line-Abb-Ab" text="The line A double bar A bar, extended to meet l at the same point as B bar B double bar, and the line from that point to B."/>
+                          <annotation ref="line-M-A" text="The line from the point on l to A."/>
+                          <annotation ref="dashed" text="Dashed lines from P and P prime.">
+                            <annotation ref="dash-P-Abb" text="Dashed line from P to a point on the upper right of the second conic and on to A double bar."/>
+                            <annotation ref="dash-P-A" text="Dashed line from P through A to a point on the right side of the first conic."/>
+                            <annotation ref="dash-Pp-B" text="Dashed line from P prime through B to the same point on the right side of the first conic."/>
+                            <annotation ref="dash-Pp-U" text="Dashed line from P prime through B double bar to the point on the upper right of the second conic."/>
+                          </annotation>
+                          <annotation ref="points" text="The marked points, drawn as small open circles.">
+                            <annotation ref="point-P" text="P, on l, above."/>
+                            <annotation ref="point-Pp" text="P prime, on l, below."/>
+                            <annotation ref="point-M" text="The point of l between P and P prime where the lines from A bar and B bar meet l."/>
+                            <annotation ref="point-A" text="A, on the first conic."/>
+                            <annotation ref="point-B" text="B, on the first conic."/>
+                            <annotation ref="point-L" text="L, on the line A B, inside the first conic."/>
+                            <annotation ref="point-R" text="A point on the right side of the first conic, where the dashed lines through A and B meet."/>
+                            <annotation ref="point-Ab" text="A bar, on the second conic."/>
+                            <annotation ref="point-Abb" text="A double bar, on the second conic."/>
+                            <annotation ref="point-Bb" text="B bar, on the second conic."/>
+                            <annotation ref="point-Bbb" text="B double bar, on the second conic."/>
+                            <annotation ref="point-U" text="A point on the upper right of the second conic, where the dashed lines from P and P prime meet."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -639,7 +917,8 @@
         <!-- Original: Fig. 110 (page 307, PDF 321) -->
         <figure xml:id="ch11-figure-110">
             <caption/>
-            <image source="ch11-figure-110" width="59%">
+            <image width="59%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch11-figure-110.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two planes, drawn as rectangles hinged along a vertical line <m>l</m>.
@@ -649,6 +928,88 @@
                         A short line <m>b</m> through <m>B</m> is drawn with arrowheads at both ends.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch11-figure-110-diagram">
+                    <diagram dimensions="(750,725)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,750,725)">
+                        <definition>L1=(17,94)</definition>
+                        <definition>L2=(17,670)</definition>
+                        <definition>T=(388.5,611.5)</definition>
+                        <definition>R1=(728.5,708)</definition>
+                        <definition>R2=(728.5,136)</definition>
+                        <definition>F=(388.5,11)</definition>
+                        <definition>B=(381,335)</definition>
+                        <definition>A=(220,123)</definition>
+                        <definition>A1=(430.5,175.5)</definition>
+                        <definition>A2=(539.5,422)</definition>
+                        <definition>P=(384,80)</definition>
+
+                        <polygon at="planes" points="(L1,L2,T,R1,R2,F)" closed="yes" stroke="black" thickness="6"/>
+
+                        <group at="line-l">
+                          <line endpoints="(T,(388.5,589))" thickness="5"/>
+                          <line endpoints="((388.5,549),F)" thickness="5"/>
+                        </group>
+
+                        <spline at="conic-left" stroke="black" thickness="5"
+                          points="((388,335),(387.5,365),(383,400),(370,449),(360,475.5),(340,513.5),(300,552),(240,570),(200,561.5),(150,521),(120,458.5),(105,400),(99.5,340),(106,280),(120,233),(150,180),(180,144),(200,131),A,(260,116.5),(300,133),(320,147.5),(340,170.5),(360,206.5),(375,245),(385,290),(388,335))"/>
+
+                        <spline at="conic-right" stroke="black" thickness="5"
+                          points="((388,335),(391,370),(400,400),(410,428),(420,447.5),(440,470),(460,480.5),(480,483),(500,476),(520,458),(530,444),A2,(552.5,380),(558,350),(560.5,310),(558,270),(550,231),(540,206),(520,175.8),(500,157.8),(480,151.5),(453,157),A1,(420,189),(410,208),(400,243),(392,285),(388,335))"/>
+
+                        <group at="line-a">
+                          <line endpoints="(A,(292.5,191))" thickness="4"/>
+                          <line endpoints="((315,212.5),A2)" thickness="4"/>
+                        </group>
+                        <line at="line-A1A2" endpoints="(A1,A2)" thickness="4"/>
+                        <line at="line-AP" endpoints="(A,P)" thickness="4"/>
+                        <line at="line-A1P" endpoints="(A1,P)" thickness="4"/>
+
+                        <group at="line-b">
+                          <line endpoints="((318,359),(278,374))" thickness="4" arrows="1"/>
+                          <line endpoints="((336,352.5),(474,300.5))" thickness="4" arrows="1"/>
+                        </group>
+
+                        <circle at="point-A" center="A" radius="9" stroke="black" fill="white" thickness="3"/>
+                        <circle at="point-B" center="B" radius="7" stroke="black" fill="white" thickness="3"/>
+                        <circle at="point-A1" center="A1" radius="9.5" stroke="black" fill="white" thickness="3"/>
+                        <circle at="point-A2" center="A2" radius="10" stroke="black" fill="white" thickness="3"/>
+                        <circle at="point-P" center="P" radius="7" stroke="black" fill="white" thickness="3"/>
+
+                        <label at="label-l" anchor="(389,568)" alignment="c" scale="2.2"><m>l</m></label>
+                        <label at="label-b" anchor="(326,360)" alignment="c" scale="2.2"><m>b</m></label>
+                        <label at="label-a" anchor="(306,201)" alignment="c" scale="2.2"><m>a</m></label>
+                        <label at="label-B" anchor="(354,301)" alignment="c" scale="2.2"><m>B</m></label>
+                        <label at="label-A" anchor="(204,85)" alignment="c" scale="2.2"><m>A</m></label>
+                        <label at="label-A1" anchor="(439,140)" alignment="c" scale="2.2"><m>A'</m></label>
+                        <label at="label-A2" anchor="(597,431)" alignment="c" scale="2.2"><m>A''</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two planes drawn as rectangles in perspective, hinged along a vertical line l. Each plane holds an oval conic; the two conics touch l at the same point B. The left conic passes through A, the right conic through A prime and A double prime. The line a joins A to A double prime, and a line b through B carries arrowheads at both ends.">
+                          <annotation ref="planes" text="The outline of the two planes: two rectangles seen in perspective, sharing the vertical edge l."/>
+                          <annotation ref="line-l" text="The line l, the common line of the two planes, a common tangent of the two conics at B."/>
+                          <annotation ref="conic-left" text="The first conic, a large oval in the left plane, through A, touching l at B."/>
+                          <annotation ref="conic-right" text="The second conic, a smaller oval in the right plane, through A double prime at upper right and A prime at lower left, touching l at B."/>
+                          <annotation ref="line-a" text="The line a, joining A to A double prime and crossing l just below B."/>
+                          <annotation ref="line-A1A2" text="The line joining A double prime to A prime, which meets l in the same point as the tangent at A."/>
+                          <annotation ref="line-AP" text="A line in the left plane from A to a point at the foot of l."/>
+                          <annotation ref="line-A1P" text="A line in the right plane from A prime to the same point at the foot of l."/>
+                          <annotation ref="line-b" text="The line b through B, the axis of a pencil of planes, drawn with arrowheads at both ends."/>
+                          <annotation ref="point-A" text="The point A on the first conic, a small open circle."/>
+                          <annotation ref="point-B" text="The point B, the common point of the two conics on l, a small open circle."/>
+                          <annotation ref="point-A1" text="The point A prime on the second conic, the correspondent of A, a small open circle."/>
+                          <annotation ref="point-A2" text="The point A double prime on the second conic, a small open circle."/>
+                          <annotation ref="point-P" text="A point at the foot of l, a small open circle, where the lines from A and A prime meet l."/>
+                          <annotation ref="label-l" text="Label l."/>
+                          <annotation ref="label-b" text="Label b."/>
+                          <annotation ref="label-a" text="Label a."/>
+                          <annotation ref="label-B" text="Label B."/>
+                          <annotation ref="label-A" text="Label A."/>
+                          <annotation ref="label-A1" text="Label A prime."/>
+                          <annotation ref="label-A2" text="Label A double prime."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -718,7 +1079,8 @@
         <!-- Original: Fig. 111 (page 309, PDF 323) -->
         <figure xml:id="ch11-figure-111">
             <caption/>
-            <image source="ch11-figure-111" width="88%">
+            <image width="88%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch11-figure-111.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Three planes drawn as parallelograms: a horizontal plane, an upright plane behind it, and a slanting plane crossing both.
@@ -728,6 +1090,161 @@
                         <m>R</m> and <m>R'</m> lie on <m>c</m>, <m>P</m> and <m>P'</m> on <m>a</m>, and <m>Q</m> and <m>Q'</m> on <m>b</m>; the parts of the conics and lines hidden behind the planes are dashed.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch11-figure-111-diagram">
+                    <diagram dimensions="(1117,950)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1117,950)">
+                        <!-- upright plane (alpha) -->
+                        <definition>UTL=(213.5,860.7)</definition>
+                        <definition>UTR=(992,874.7)</definition>
+                        <definition>UBR=(1062.8,363.7)</definition>
+                        <definition>UBL=(287.5,351)</definition>
+                        <definition>UL1=(255,589)</definition>
+                        <definition>UB1=(938,362)</definition>
+                        <!-- horizontal plane (beta) -->
+                        <definition>HBL=(7,182.7)</definition>
+                        <definition>HBR=(823,185)</definition>
+                        <definition>HTR=(1095,603.5)</definition>
+                        <definition>HTL=(322,594)</definition>
+                        <definition>HL1=(228,471)</definition>
+                        <definition>HT1=(1029.6,603)</definition>
+                        <!-- slanting plane -->
+                        <definition>ST=(539,936.7)</definition>
+                        <definition>SV=(217,542.2)</definition>
+                        <definition>SB=(299,9.5)</definition>
+                        <definition>SC=(615.8,436.2)</definition>
+                        <definition>SB1=(428.6,184)</definition>
+                        <definition>SR1=(550,866)</definition>
+                        <!-- the three lines and points -->
+                        <definition>O=(529,519.3)</definition>
+                        <definition>Ab=(273,183.5)</definition>
+                        <definition>Bt=(481,865.4)</definition>
+                        <definition>Cl=(263.5,517)</definition>
+                        <definition>Cr=(1040,523.7)</definition>
+                        <definition>Aend=(588.5,598.5)</definition>
+                        <definition>Bend=(551,375)</definition>
+                        <definition>Q=(513,634.6)</definition>
+                        <definition>Qp=(545.5,408)</definition>
+                        <definition>P=(386.8,331.5)</definition>
+                        <definition>Pp=(549,545.5)</definition>
+                        <definition>R=(462.6,518.7)</definition>
+                        <definition>Rp=(926,522.7)</definition>
+                        <definition>N1=(624.6,687.5)</definition>
+                        <definition>N2=(760,691)</definition>
+                        <definition>N3=(865,653.2)</definition>
+                        <definition>N4=(906,411)</definition>
+                        <definition>N5=(836,372.8)</definition>
+                        <definition>N6=(616.5,322.75)</definition>
+                        <definition>N7=(460.3,684)</definition>
+                        <definition>N8=(357,647.25)</definition>
+                        <definition>N9=(345.8,405)</definition>
+
+                        <group at="upright-plane">
+                          <polygon points="(UL1,UTL,UTR,UBR,UB1)" stroke="black" thickness="4"/>
+                          <polygon points="(UL1,UBL,UB1)" stroke="black" thickness="4" dash="15 10"/>
+                        </group>
+                        <group at="horizontal-plane">
+                          <polygon points="(HL1,HBL,HBR,HTR,HT1)" stroke="black" thickness="4"/>
+                          <polygon points="(HL1,HTL,(916,601.6))" stroke="black" thickness="4" dash="15 10"/>
+                          <line endpoints="((955,602.1),HT1)" thickness="4" dash="15 10"/>
+                        </group>
+                        <group at="slanting-plane">
+                          <polygon points="(SR1,ST,SV,SB,SB1)" stroke="black" thickness="4"/>
+                          <polygon points="(SB1,SC,SR1)" stroke="black" thickness="4" dash="15 10"/>
+                        </group>
+
+                        <group at="line-a">
+                          <line endpoints="(Ab,(298.9,217.5))" thickness="4"/>
+                          <line endpoints="((320.3,245.6),O)" thickness="4"/>
+                          <line endpoints="(O,Aend)" thickness="4" dash="12 9"/>
+                        </group>
+                        <group at="line-b">
+                          <line endpoints="(Bt,(490.9,794))" thickness="4"/>
+                          <line endpoints="((495.6,760),O)" thickness="4"/>
+                          <line endpoints="(O,Bend)" thickness="4" dash="12 9"/>
+                        </group>
+                        <group at="line-c">
+                          <line endpoints="(O,(989.4,523.3))" thickness="4"/>
+                          <line endpoints="((1011.3,523.5),Cr)" thickness="4"/>
+                          <line endpoints="(Cl,O)" thickness="4" dash="15 10"/>
+                        </group>
+
+                        <group at="conic-A">
+                          <spline points="(Q,(557,661),N1,(704,698.7),N2,(809,675),N3,(898.8,620),(917.2,590),(923.5,570),(926.5,548),Rp)" stroke="black" thickness="4"/>
+                          <spline points="(Rp,(918,500),(908.5,480),(895,460),(864,430),(830.8,410),(787,390),(697,380.5),(599,391),Qp,(517,426),(489.8,455.2),(472.6,486),R,(469,553),(484.75,596.5),Q)" stroke="black" thickness="4" dash="12 9"/>
+                        </group>
+                        <group at="conic-B">
+                          <spline points="(Rp,(951,500),(961,475),(954,450),(936,430),N4,N5,(714.5,336.75),N6,(455,321),P)" stroke="black" thickness="4"/>
+                          <spline points="(P,(355,339),(321,354),(300,372),(290,390),(289.5,408),(296,428),(319,457),(345,472),(405,501),R,(520.6,535.8),Pp,(617.5,553.75),(694.6,559.4),(802,552.7),(907,533.5),Rp)" stroke="black" thickness="4" dash="12 9"/>
+                        </group>
+                        <group at="conic-C">
+                          <spline points="(Q,(490,663),N7,(427,691),(385,678.75),N8,(336,600),(324.4,518),(327,463.75),N9,(367.5,359.5),P)" stroke="black" thickness="4"/>
+                          <spline points="(P,(420,303.5),(465.5,298.25),(507.5,314),(535.5,335),(545.6,386),Qp,(557,439),(557.8,478.7),(555,518.6),Pp,(540.6,584),(524,618),Q)" stroke="black" thickness="4" dash="12 9"/>
+                        </group>
+
+                        <group at="given-points">
+                          <point p="N1" size="9" fill="white" stroke="black" thickness="2"/>
+                          <point p="N2" size="9" fill="white" stroke="black" thickness="2"/>
+                          <point p="N3" size="9" fill="white" stroke="black" thickness="2"/>
+                          <point p="N4" size="9" fill="white" stroke="black" thickness="2"/>
+                          <point p="N5" size="9" fill="white" stroke="black" thickness="2"/>
+                          <point p="N6" size="9" fill="white" stroke="black" thickness="2"/>
+                          <point p="N7" size="9" fill="white" stroke="black" thickness="2"/>
+                          <point p="N8" size="9" fill="white" stroke="black" thickness="2"/>
+                          <point p="N9" size="9" fill="white" stroke="black" thickness="2"/>
+                        </group>
+                        <group at="meeting-points">
+                          <point p="O" size="6" fill="white" stroke="black" thickness="2"/>
+                          <point p="Q" size="6" fill="white" stroke="black" thickness="2"/>
+                          <point p="P" size="6" fill="white" stroke="black" thickness="2"/>
+                          <point p="Rp" size="6" fill="white" stroke="black" thickness="2"/>
+                          <point p="R" size="4" fill="white" stroke="black" thickness="2"/>
+                          <point p="Pp" size="4" fill="white" stroke="black" thickness="2"/>
+                          <point p="Qp" size="4" fill="white" stroke="black" thickness="2"/>
+                        </group>
+
+                        <group at="labels">
+                          <label anchor="(490,775)" alignment="c" scale="1.7"><m>b</m></label>
+                          <label anchor="(308,230)" alignment="c" scale="1.7"><m>a</m></label>
+                          <label anchor="(1000,521)" alignment="c" scale="1.7"><m>c</m></label>
+                          <label anchor="(528.5,677)" alignment="c" scale="1.7"><m>Q</m></label>
+                          <label anchor="(533,488)" alignment="c" scale="1.7"><m>O</m></label>
+                          <label anchor="(437.5,544)" alignment="c" scale="1.7"><m>R</m></label>
+                          <label anchor="(951,546)" alignment="c" scale="1.7"><m>R'</m></label>
+                          <label anchor="(392,295)" alignment="c" scale="1.7"><m>P</m></label>
+                          <label anchor="(580,558)" alignment="c" scale="1.7"><m>P'</m></label>
+                          <label anchor="(581,410)" alignment="c" scale="1.7"><m>Q'</m></label>
+                          <label anchor="(305,557)" alignment="c" scale="1.7"><m>C^2</m></label>
+                          <label anchor="(946,608)" alignment="c" scale="1.7"><m>A^2</m></label>
+                          <label anchor="(738,316)" alignment="c" scale="1.7"><m>B^2</m></label>
+                          <label anchor="(636,719)" alignment="c" scale="1.7"><m>1</m></label>
+                          <label anchor="(777.5,722.5)" alignment="c" scale="1.7"><m>2</m></label>
+                          <label anchor="(889.5,677)" alignment="c" scale="1.7"><m>3</m></label>
+                          <label anchor="(905,373.5)" alignment="c" scale="1.7"><m>4</m></label>
+                          <label anchor="(833.5,340.25)" alignment="c" scale="1.7"><m>5</m></label>
+                          <label anchor="(616.5,286)" alignment="c" scale="1.7"><m>6</m></label>
+                          <label anchor="(465.5,715.5)" alignment="c" scale="1.7"><m>7</m></label>
+                          <label anchor="(327,642)" alignment="c" scale="1.7"><m>8</m></label>
+                          <label anchor="(318.5,398)" alignment="c" scale="1.7"><m>9</m></label>
+                        </group>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Three planes drawn as parallelograms: an upright plane behind, a horizontal plane, and a slanting plane crossing both. Their lines of intersection a, b, c meet at the point O. A conic lies in each plane: A squared in the upright plane, B squared in the horizontal plane, C squared in the slanting plane. Hidden parts are dashed.">
+                          <annotation ref="upright-plane" text="The upright plane, a parallelogram standing behind; its lower edge and the part of its left edge behind the slanting plane are dashed."/>
+                          <annotation ref="horizontal-plane" text="The horizontal plane, a parallelogram lying flat; its back edge and the back part of its left edge are dashed where hidden."/>
+                          <annotation ref="slanting-plane" text="The slanting plane, a parallelogram crossing the other two; its edges hidden behind the other planes are dashed."/>
+                          <annotation ref="line-a" text="The line a, where the slanting plane meets the horizontal plane, running from the front edge through P to O, and dashed beyond O through P prime."/>
+                          <annotation ref="line-b" text="The line b, where the slanting plane meets the upright plane, running down from the top edge through Q to O, and dashed below O to Q prime."/>
+                          <annotation ref="line-c" text="The line c, where the upright plane meets the horizontal plane, through R, O and R prime; dashed to the left of O."/>
+                          <annotation ref="conic-A" text="The conic A squared in the upright plane, through Q, 1, 2, 3 and R prime above c, and dashed below c through Q prime and R."/>
+                          <annotation ref="conic-B" text="The conic B squared in the horizontal plane, through P, 6, 5, 4 and R prime in front, and dashed behind through P prime and R and around to P."/>
+                          <annotation ref="conic-C" text="The conic C squared in the slanting plane, through Q, 7, 8, 9 and P, and dashed through Q prime and P prime back to Q."/>
+                          <annotation ref="given-points" text="The nine given points 1 to 9, drawn as small open circles: 1, 2, 3 on A squared, 4, 5, 6 on B squared, 7, 8, 9 on C squared."/>
+                          <annotation ref="meeting-points" text="The points O, P, Q, R prime and the points R, P prime, Q prime, marked by small circles where the conics meet the lines a, b, c."/>
+                          <annotation ref="labels" text="Labels of the lines a, b, c, the points O, P, P prime, Q, Q prime, R, R prime, the conics A squared, B squared, C squared, and the numbers 1 to 9."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -947,7 +1464,8 @@
         <!-- Original: Fig. 112 (page 314, PDF 328) -->
         <figure xml:id="ch11-figure-112">
             <caption/>
-            <image source="ch11-figure-112" width="82%">
+            <image width="82%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch11-figure-112.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two planes: an upright rectangle and a slanting parallelogram that passes through it along a horizontal line.
@@ -957,6 +1475,130 @@
                         From <m>A</m> a pencil of lines spreads in the slanting plane, and from <m>B</m> a pencil of lines spreads in the upright plane, passing through <m>C</m>; lines hidden behind a plane are dashed.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch11-figure-112-diagram">
+                    <diagram dimensions="(1029,633)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1029,633)">
+                        <definition>A=(305,310)</definition>
+                        <definition>B=(644,315.5)</definition>
+                        <definition>C=(619,522.4)</definition>
+                        <definition>D=(437,211)</definition>
+                        <definition>R1=(177,566.5)</definition>
+                        <definition>R2=(850,563.5)</definition>
+                        <definition>R3=(849.5,16)</definition>
+                        <definition>R4=(178,16)</definition>
+                        <definition>P1=(18.6,450.3)</definition>
+                        <definition>P2=(341,175.5)</definition>
+                        <definition>P3=(1005,172)</definition>
+                        <definition>P4=(684,440)</definition>
+                        <definition>Q1=(177,448)</definition>
+                        <definition>Q2=(849.5,307)</definition>
+                        <definition>L1=(177,313.5)</definition>
+
+                        <group at="upright-plane">
+                          <polygon at="upright-rectangle" points="(R1,R2,R3,R4)" closed="yes" stroke="black" thickness="4"/>
+                        </group>
+
+                        <group at="slanting-plane">
+                          <polygon at="slanting-visible" points="(Q1,P1,P2,P3,Q2)" stroke="black" thickness="3.5"/>
+                          <polygon at="slanting-hidden" points="(Q1,P4,Q2)" stroke="black" thickness="3" dash="14 9"/>
+                        </group>
+
+                        <line at="common-line" endpoints="(L1,Q2)" thickness="3.5"/>
+
+                        <group at="pencil-A">
+                          <line endpoints="((140,448),(177,417))" thickness="3"/>
+                          <line endpoints="((177,417),A)" thickness="3" dash="14 9"/>
+                          <line endpoints="((131,352),(177,341))" thickness="3"/>
+                          <line endpoints="((177,341),A)" thickness="3" dash="14 9"/>
+                          <line endpoints="(A,(313,446))" thickness="3" dash="14 9"/>
+                          <line endpoints="(A,(412,442))" thickness="3" dash="14 9"/>
+                          <line endpoints="(A,(250.5,249))" thickness="3"/>
+                          <line endpoints="(A,(295,214))" thickness="3"/>
+                          <line endpoints="(A,D)" thickness="3"/>
+                          <line endpoints="(D,(475,176.5))" thickness="3"/>
+                          <line endpoints="(A,(907.5,173))" thickness="3"/>
+                        </group>
+
+                        <group at="line-AC">
+                          <line endpoints="(A,(680,563.5))" thickness="3" dash="14 9"/>
+                        </group>
+
+                        <group at="line-A-low">
+                          <line endpoints="(A,(236,262))" thickness="3" dash="14 9"/>
+                          <line endpoints="((236,262),(178,224))" thickness="3"/>
+                        </group>
+
+                        <group at="pencil-B">
+                          <line endpoints="(B,(614,563.5))" thickness="3"/>
+                          <line endpoints="(B,(434,565))" thickness="3"/>
+                          <line endpoints="(B,(721,562))" thickness="3"/>
+                          <line endpoints="((848,522.4),(693,360))" thickness="3"/>
+                          <line endpoints="((674,340),(655,320))" thickness="3"/>
+                          <line endpoints="(B,(772,369))" thickness="3" dash="12 10"/>
+                          <line endpoints="(B,(517,174))" thickness="3" dash="12 10"/>
+                          <line endpoints="((517,174),(368.4,16))" thickness="3"/>
+                          <line endpoints="(B,(605.5,174))" thickness="3" dash="12 10"/>
+                          <line endpoints="((605.5,174),(556,16))" thickness="3"/>
+                          <line endpoints="(B,(663.8,172))" thickness="3" dash="12 10"/>
+                          <line endpoints="((663.8,172),(683,16))" thickness="3"/>
+                          <line endpoints="(B,(758.6,172))" thickness="3" dash="12 10"/>
+                          <line endpoints="((758.6,172),(845,63.6))" thickness="3"/>
+                        </group>
+
+                        <group at="line-BD">
+                          <line endpoints="(B,D)" thickness="3" dash="12 10"/>
+                          <line endpoints="(D,(370,177))" thickness="3"/>
+                        </group>
+
+                        <group at="line-a">
+                          <line endpoints="((672.5,614),(644.4,565.5))" thickness="3.5"/>
+                          <line endpoints="((644.4,565.5),C)" thickness="3" dash="10 8"/>
+                          <line endpoints="(C,(535,378.7))" thickness="3.5"/>
+                          <line endpoints="((518,349.6),D)" thickness="3.5"/>
+                          <line endpoints="(D,(417.5,175.5))" thickness="3" dash="10 8"/>
+                          <line endpoints="((417.5,175.5),(369,86.5))" thickness="3.5"/>
+                        </group>
+
+                        <ellipse at="point-A" center="A" axes="(13,4.5)" stroke="black" fill="white" thickness="3"/>
+                        <circle at="point-B" center="B" radius="9" stroke="black" fill="white" thickness="3"/>
+                        <circle at="point-C" center="C" radius="11" stroke="black" fill="white" thickness="3"/>
+                        <ellipse at="point-D" center="D" axes="(14,8.5)" stroke="black" fill="white" thickness="3"/>
+
+                        <label at="label-A" anchor="(294,353)" alignment="c" scale="2.4"><m>A</m></label>
+                        <label at="label-B" anchor="(686,338)" alignment="c" scale="2.4"><m>B</m></label>
+                        <label at="label-C" anchor="(657,517)" alignment="c" scale="2.4"><m>C</m></label>
+                        <label at="label-D" anchor="(485,215)" alignment="c" scale="2.4"><m>D</m></label>
+                        <label at="label-a" anchor="(526,364)" alignment="c" scale="2.4"><m>a</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two planes meeting in a horizontal common line: an upright rectangle and a slanting parallelogram through it. A and B lie on the common line; C lies in the upright plane above, D in the slanting plane below; the line a joins C and D. A pencil of lines spreads from A in the slanting plane and a pencil from B in the upright plane; parts hidden behind a plane are dashed.">
+                          <annotation ref="upright-plane" text="The upright plane, drawn as a rectangle.">
+                            <annotation ref="upright-rectangle" text="The edges of the upright rectangle."/>
+                          </annotation>
+                          <annotation ref="slanting-plane" text="The slanting plane, drawn as a parallelogram passing through the upright plane.">
+                            <annotation ref="slanting-visible" text="The visible edges of the parallelogram: its left part in front of the upright plane, its lower edge and its right part."/>
+                            <annotation ref="slanting-hidden" text="The edges of the parallelogram hidden behind the upright plane, dashed."/>
+                          </annotation>
+                          <annotation ref="common-line" text="The common line A B of the two planes."/>
+                          <annotation ref="pencil-A" text="The flat pencil of lines with center A in the slanting plane, including the line A D; parts behind the upright plane are dashed."/>
+                          <annotation ref="line-AC" text="The dashed line A C, continued past C to the top edge of the upright plane."/>
+                          <annotation ref="line-A-low" text="A line from A down to the left edge of the upright plane, dashed where the slanting plane covers it."/>
+                          <annotation ref="pencil-B" text="The flat pencil of lines with center B, including the line B C; parts covered by the slanting plane are dashed."/>
+                          <annotation ref="line-BD" text="The line B D, dashed from B to D and continued solid past D to the lower edge of the slanting plane."/>
+                          <annotation ref="line-a" text="The line a, joining C and D and continued beyond both; dashed where it passes behind a plane."/>
+                          <annotation ref="point-A" text="The point A, center of the first pencil, on the common line, drawn as a small open oval."/>
+                          <annotation ref="point-B" text="The point B, center of the second pencil, on the common line, drawn as a small open circle."/>
+                          <annotation ref="point-C" text="The point C, where a meets the upright plane, drawn as a small open circle."/>
+                          <annotation ref="point-D" text="The point D, where a meets the slanting plane, drawn as a small open oval."/>
+                          <annotation ref="label-A" text="Label A."/>
+                          <annotation ref="label-B" text="Label B."/>
+                          <annotation ref="label-C" text="Label C."/>
+                          <annotation ref="label-D" text="Label D."/>
+                          <annotation ref="label-a" text="Label a, on the line a."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1028,7 +1670,8 @@
         <!-- Original: Fig. 113 (page 316, PDF 330) -->
         <figure xml:id="ch11-figure-113">
             <caption/>
-            <image source="ch11-figure-113" width="83%">
+            <image width="83%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch11-figure-113.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two slanting planes, <m>\pi_1</m> and <m>\pi_2</m>, drawn as parallelograms that cross along the line <m>a</m> at the back left.
@@ -1036,6 +1679,114 @@
                         The triangle <m>B_2C_2D_2</m> is drawn in <m>\pi_2</m>, and the triangle <m>B_1C_1D_1</m>, partly hidden and dashed, in <m>\pi_1</m>; the sides of each triangle are extended a short way beyond its vertices.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch11-figure-113-diagram">
+                    <diagram dimensions="(1050,717)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1050,717)">
+                        <definition>K=(80,133)</definition>
+                        <definition>P2b=(649.4,205.6)</definition>
+                        <definition>P2c=(952,663)</definition>
+                        <definition>P2d=(404,581)</definition>
+                        <definition>P1b=(731.2,109.5)</definition>
+                        <definition>P1c=(1006,567.5)</definition>
+                        <definition>P1x=(892.7,573)</definition>
+                        <definition>B2=(347,271.3)</definition>
+                        <definition>C2=(710.2,408)</definition>
+                        <definition>D2=(488.5,468.3)</definition>
+                        <definition>B1=(393.5,210)</definition>
+                        <definition>C1=(789,332.6)</definition>
+                        <definition>D1=(488.5,389)</definition>
+
+                        <!-- the line a, common edge of both planes -->
+                        <line at="line-a" endpoints="((23,56),(416.3,599.7))" thickness="4"/>
+                        <!-- plane pi2 -->
+                        <polygon at="plane-pi2" points="(K,P2b,P2c,(828,647.5),(700,625.5),P2d)" stroke="black" thickness="4"/>
+                        <!-- plane pi1 -->
+                        <group at="plane-pi1">
+                          <polygon points="(K,P1b,P1c,P1x)" stroke="black" thickness="4"/>
+                          <line endpoints="(P1x,P2d)" thickness="4" dash="18 12"/>
+                        </group>
+
+                        <!-- line d, vertical -->
+                        <group at="line-d">
+                          <line endpoints="((488.5,667.4),D2)" thickness="3.5"/>
+                          <line endpoints="(D2,(488.5,117))" thickness="3.5" dash="17 9"/>
+                          <line endpoints="((488.5,117),(488.5,17.5))" thickness="3.5"/>
+                        </group>
+                        <!-- line c -->
+                        <group at="line-c">
+                          <line endpoints="((445.3,657.7),C2)" thickness="3.5"/>
+                          <line endpoints="(C2,(756,364))" thickness="3.5" dash="14 9"/>
+                          <line endpoints="((756,364),C1)" thickness="3.5"/>
+                          <line endpoints="(C1,(837.2,286.9))" thickness="3.5" dash="14 9"/>
+                          <line endpoints="((837.2,286.9),(869,257))" thickness="3.5"/>
+                        </group>
+                        <!-- line b -->
+                        <group at="line-b">
+                          <line endpoints="((191.3,488.1),(211.3,460.6))" thickness="3.5"/>
+                          <line endpoints="((233.8,430.6),B2)" thickness="3.5"/>
+                          <line endpoints="(B2,(460,116.3))" thickness="3.5" dash="16 9"/>
+                          <line endpoints="((460,116.3),(522.5,30))" thickness="3.5"/>
+                        </group>
+
+                        <!-- triangle B2 C2 D2 in pi2, sides extended -->
+                        <group at="triangle-2">
+                          <line endpoints="((304.8,212.5),(520.3,512.6))" thickness="3.5"/>
+                          <line endpoints="((285,247.9),(771.1,431.6))" thickness="3.5"/>
+                          <line endpoints="((415.1,488),(755,396.5))" thickness="3.5"/>
+                        </group>
+
+                        <!-- triangle B1 C1 D1 in pi1, dashed where hidden -->
+                        <group at="triangle-1">
+                          <line endpoints="((350,133.8),(367.5,170.7))" thickness="3.2"/>
+                          <line endpoints="((367.5,170.7),(546.2,493.3))" thickness="3.2" dash="16 9"/>
+                          <line endpoints="((287.5,177.1),(721,314))" thickness="3.2" dash="16 9"/>
+                          <line endpoints="((721,314),(852.5,352.3))" thickness="3.2"/>
+                          <line endpoints="((350,415.4),(741.5,343.5))" thickness="3.2" dash="14 9"/>
+                          <line endpoints="((741.5,343.5),(842.2,322.6))" thickness="3.2"/>
+                        </group>
+
+                        <!-- the six points, small open rings -->
+                        <ellipse at="point-B2" center="B2" axes="(10,8)" stroke="black" thickness="3"/>
+                        <ellipse at="point-C2" center="C2" axes="(10,8)" stroke="black" thickness="3"/>
+                        <ellipse at="point-D2" center="D2" axes="(10,8)" stroke="black" thickness="3"/>
+                        <ellipse at="point-C1" center="C1" axes="(10,8)" stroke="black" thickness="3"/>
+                        <ellipse at="point-B1" center="B1" axes="(10,8)" stroke="black" thickness="2.5" dash="3 3"/>
+                        <ellipse at="point-D1" center="D1" axes="(10,8)" stroke="black" thickness="2.5" dash="3 3"/>
+
+                        <!-- labels -->
+                        <label at="label-a" anchor="(420,614)" alignment="c" scale="2.2"><m>a</m></label>
+                        <label at="label-b" anchor="(221.3,448.8)" alignment="c" scale="2.2"><m>b</m></label>
+                        <label at="label-c" anchor="(436,671)" alignment="c" scale="2.2"><m>c</m></label>
+                        <label at="label-d" anchor="(492.5,690)" alignment="c" scale="2.2"><m>d</m></label>
+                        <label at="label-pi2" anchor="(945,683)" alignment="c" scale="2.2"><m>\pi_2</m></label>
+                        <label at="label-pi1" anchor="(1003,591)" alignment="c" scale="2.2"><m>\pi_1</m></label>
+                        <label at="label-B2" anchor="(305,282.5)" alignment="c" scale="2.2"><m>B_2</m></label>
+                        <label at="label-C2" anchor="(728.7,453.2)" alignment="c" scale="2.2"><m>C_2</m></label>
+                        <label at="label-D2" anchor="(457,502)" alignment="c" scale="2.2"><m>D_2</m></label>
+                        <label at="label-B1" anchor="(340,202.5)" alignment="c" scale="2.2"><m>B_1</m></label>
+                        <label at="label-C1" anchor="(807.8,373)" alignment="c" scale="2.2"><m>C_1</m></label>
+                        <label at="label-D1" anchor="(452.6,363.8)" alignment="c" scale="2.2"><m>D_1</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two slanting planes, pi one and pi two, drawn as parallelograms meeting along the line a, and three lines b, c, d passing through both planes. The triangle B two C two D two lies in pi two and the triangle B one C one D one, partly hidden and dashed, lies in pi one; the sides of each triangle run a short way past its vertices.">
+                          <annotation ref="line-a" text="The line a, the common left edge of the two planes, running from lower left to upper left and a little beyond each plane's corner."/>
+                          <annotation ref="plane-pi2" text="The plane pi two, a parallelogram whose top edge rises to the right towards the label pi two."/>
+                          <annotation ref="plane-pi1" text="The plane pi one, a parallelogram lower and to the right; its top edge is dashed where it lies behind pi two."/>
+                          <annotation ref="line-d" text="The line d, drawn vertical, meeting pi two in D two and pi one in D one; dashed between D two and the bottom edge of pi one."/>
+                          <annotation ref="line-c" text="The line c, slanting down to the right, meeting pi two in C two and pi one in C one; dashed where hidden."/>
+                          <annotation ref="line-b" text="The line b, slanting down to the right, meeting pi two in B two and pi one in B one; dashed between B two and the bottom edge of pi one."/>
+                          <annotation ref="triangle-2" text="The triangle B two C two D two in the plane pi two, its sides drawn solid and extended a short way beyond each vertex."/>
+                          <annotation ref="triangle-1" text="The triangle B one C one D one in the plane pi one, its sides dashed where pi two hides them and solid near C one, extended a short way beyond each vertex."/>
+                          <annotation ref="point-B2" text="The point B two, where b meets pi two."/>
+                          <annotation ref="point-C2" text="The point C two, where c meets pi two."/>
+                          <annotation ref="point-D2" text="The point D two, where d meets pi two."/>
+                          <annotation ref="point-C1" text="The point C one, where c meets pi one."/>
+                          <annotation ref="point-B1" text="The point B one, where b meets pi one, drawn as a dotted ring."/>
+                          <annotation ref="point-D1" text="The point D one, where d meets pi one, drawn as a dotted ring."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1272,7 +2023,8 @@
         <!-- Original: Fig. 114 (page 321, PDF 335) -->
         <figure xml:id="ch11-figure-114">
             <caption/>
-            <image source="ch11-figure-114" width="86%">
+            <image width="86%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch11-figure-114.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two planes drawn as parallelograms, <m>\pi</m> (lower left) and <m>\rho</m> (upper right), meeting in the line <m>q</m>, which passes through the point <m>R</m>.
@@ -1280,6 +2032,113 @@
                         Dashed lines show the directrices: <m>a</m> joins <m>R</m> to <m>P_{23}</m>, <m>a'</m> joins <m>P_{12}</m> to <m>P_{34}</m>, <m>b</m> joins <m>R</m> to <m>P_{45}</m>, and <m>b'</m> joins <m>P_{51}</m> to <m>P_{34}</m>.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch11-figure-114-diagram">
+                    <diagram dimensions="(1083,692)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1083,692)">
+                        <definition>R=(455.3,211.5)</definition>
+                        <definition>P12=(402.5,551)</definition>
+                        <definition>P51=(415.3,471.3)</definition>
+                        <definition>P34=(675,523.5)</definition>
+                        <definition>P23=(812.5,347.5)</definition>
+                        <definition>P45=(731.2,205)</definition>
+                        <definition>QTOP=(783,678)</definition>
+                        <definition>QC=(420,160)</definition>
+                        <definition>TC=(735.7,609.5)</definition>
+
+                        <polygon at="plane-pi" points="(TC,(359,606),(19.5,158),QC)" stroke="black" thickness="4.5"/>
+                        <polygon at="plane-rho" points="(TC,(1059,468.6),(761.5,27.5),QC)" stroke="black" thickness="4.5"/>
+                        <group at="line-q">
+                          <line endpoints="(QTOP,(387.5,114))" thickness="4"/>
+                          <line endpoints="((361.5,76.5),(318.5,15))" thickness="4"/>
+                        </group>
+
+                        <group at="edge-p1">
+                          <line endpoints="((396.1,592),(432.8,356.2))" thickness="4"/>
+                          <line endpoints="((438.3,320.5),R)" thickness="4"/>
+                        </group>
+                        <group at="edge-p2">
+                          <line endpoints="(P12,(571.2,467.3))" thickness="4"/>
+                          <line endpoints="((595.3,455.3),P23)" thickness="4"/>
+                        </group>
+                        <group at="edge-p3">
+                          <line endpoints="(P34,(741,436.3))" thickness="4"/>
+                          <line endpoints="((754,420),(862,282))" thickness="4"/>
+                        </group>
+                        <group at="edge-p4">
+                          <line endpoints="(P34,(702.8,366.2))" thickness="4"/>
+                          <line endpoints="((709.4,328.8),(745.6,124))" thickness="4"/>
+                        </group>
+                        <group at="edge-p5">
+                          <line endpoints="(P51,(581.5,331.2))" thickness="4"/>
+                          <line endpoints="((605,311.4),P45)" thickness="4"/>
+                        </group>
+
+                        <group at="line-a">
+                          <line endpoints="(R,(902,381.6))" thickness="4" dash="36 14"/>
+                          <line endpoints="((953,401),(987,413.9))" thickness="4"/>
+                        </group>
+                        <line at="line-a-prime" endpoints="((367.5,554.5),P34)" thickness="4" dash="36 14"/>
+                        <line at="line-b" endpoints="((493.7,210.6),(812,203.1))" thickness="4" dash="36 14"/>
+                        <line at="line-b-prime" endpoints="((323,452.7),P34)" thickness="4" dash="36 14"/>
+
+                        <group at="vertices">
+                          <circle at="vertex-P12" center="P12" radius="11.5" stroke="black" thickness="3"/>
+                          <circle at="vertex-P51" center="P51" radius="11.5" stroke="black" thickness="3"/>
+                          <circle at="vertex-P34" center="P34" radius="10" stroke="black" thickness="3"/>
+                          <circle at="vertex-P23" center="P23" radius="11.5" stroke="black" thickness="3"/>
+                          <circle at="vertex-P45" center="P45" radius="11.5" stroke="black" thickness="3"/>
+                          <circle at="point-R" center="R" radius="11" stroke="black" thickness="3"/>
+                        </group>
+
+                        <group at="labels">
+                          <label anchor="(85,184)" alignment="c" scale="2"><m>\pi</m></label>
+                          <label anchor="(1009,452)" alignment="c" scale="2"><m>\rho</m></label>
+                          <label anchor="(372,95)" alignment="c" scale="2"><m>q</m></label>
+                          <label anchor="(416,215)" alignment="c" scale="2"><m>R</m></label>
+                          <label anchor="(447,563)" alignment="c" scale="2"><m>P_{12}</m></label>
+                          <label anchor="(721,512)" alignment="c" scale="2"><m>P_{34}</m></label>
+                          <label anchor="(396,421)" alignment="c" scale="2"><m>P_{51}</m></label>
+                          <label anchor="(829,384)" alignment="c" scale="2"><m>P_{23}</m></label>
+                          <label anchor="(772,238)" alignment="c" scale="2"><m>P_{45}</m></label>
+                          <label anchor="(443,336)" alignment="c" scale="2"><m>p_1</m></label>
+                          <label anchor="(582,455)" alignment="c" scale="2"><m>p_2</m></label>
+                          <label anchor="(759,433)" alignment="c" scale="2"><m>p_3</m></label>
+                          <label anchor="(714,346)" alignment="c" scale="2"><m>p_4</m></label>
+                          <label anchor="(591,315)" alignment="c" scale="2"><m>p_5</m></label>
+                          <label anchor="(921,391)" alignment="c" scale="2"><m>a</m></label>
+                          <label anchor="(352,553)" alignment="c" scale="2"><m>a'</m></label>
+                          <label anchor="(823,205)" alignment="c" scale="2"><m>b</m></label>
+                          <label anchor="(316,452)" alignment="c" scale="2"><m>b'</m></label>
+                        </group>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="Two planes, pi at lower left and rho at upper right, drawn as quadrilaterals that meet along the line q, which passes through the point R. A skew pentagon with vertices P one two, P two three, P three four, P four five, P five one, drawn as small circles, has edges p one to p five drawn as lines through them. Dashed lines show the directrices a, a prime, b and b prime.">
+                          <annotation ref="plane-pi" text="The plane pi, at lower left, bounded on the right by the line q."/>
+                          <annotation ref="plane-rho" text="The plane rho, at upper right, bounded on the left by the line q."/>
+                          <annotation ref="line-q" text="The line q, in which the two planes meet; it passes through R and through P three four, and runs out of the figure at bottom left past its label."/>
+                          <annotation ref="edge-p1" text="The edge p one, through P one two, P five one and R."/>
+                          <annotation ref="edge-p2" text="The edge p two, from P one two to P two three."/>
+                          <annotation ref="edge-p3" text="The edge p three, from P three four through P two three and a little beyond."/>
+                          <annotation ref="edge-p4" text="The edge p four, from P three four through P four five and a little beyond."/>
+                          <annotation ref="edge-p5" text="The edge p five, from P five one to P four five."/>
+                          <annotation ref="line-a" text="The dashed directrix a, joining R to P two three and continuing beyond it."/>
+                          <annotation ref="line-a-prime" text="The dashed directrix a prime, joining P one two to P three four."/>
+                          <annotation ref="line-b" text="The dashed directrix b, joining R to P four five and continuing beyond it."/>
+                          <annotation ref="line-b-prime" text="The dashed directrix b prime, joining P five one to P three four."/>
+                          <annotation ref="vertices" text="The vertices of the pentagon and the point R, each drawn as a small circle.">
+                            <annotation ref="vertex-P12" text="The vertex P one two, where p one meets p two."/>
+                            <annotation ref="vertex-P51" text="The vertex P five one, where p five meets p one."/>
+                            <annotation ref="vertex-P34" text="The vertex P three four, where p three meets p four, on the line q."/>
+                            <annotation ref="vertex-P23" text="The vertex P two three, where p two meets p three."/>
+                            <annotation ref="vertex-P45" text="The vertex P four five, where p four meets p five."/>
+                            <annotation ref="point-R" text="The point R, where q meets p one."/>
+                          </annotation>
+                          <annotation ref="labels" text="Labels for the planes, lines and points."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -1318,7 +2177,8 @@
         <!-- Original: Fig. 115 (page 322, PDF 336) -->
         <figure xml:id="ch11-figure-115">
             <caption/>
-            <image source="ch11-figure-115" width="83%">
+            <image width="83%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/ch11-figure-115.pdf, which stays beside it. -->
                 <description>
                     <p>
                         The two planes <m>\pi</m> (lower left) and <m>\rho</m> (upper right) of <xref ref="ch11-figure-114"/>, drawn as parallelograms meeting in the line <m>q</m> through <m>R</m>, with the point <m>P_{34}</m>.
@@ -1326,6 +2186,114 @@
                         From a black point <m>P</m> above the planes two lines are drawn: <m>l</m>, which meets <m>a'</m> and <m>a</m>, and <m>m</m>, which meets <m>b'</m> and <m>b</m>; the points where they meet these four lines are marked with small circles.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="ch11-figure-115-diagram">
+                    <diagram dimensions="(1050,683)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,1050,683)">
+                        <definition>P=(377.2,607)</definition>
+                        <definition>P34=(611.2,455)</definition>
+                        <definition>R=(457,227)</definition>
+                        <definition>Ap=(458,496.8)</definition>
+                        <definition>Bp=(451.7,383.6)</definition>
+                        <definition>A=(637,252.6)</definition>
+                        <definition>B=(508,214.7)</definition>
+                        <definition>V=(432.6,192.5)</definition>
+                        <definition>Q1=(680.5,559)</definition>
+                        <definition>Q2=(410.9,158.5)</definition>
+
+                        <polygon at="pi" points="(Q2,(20,157.5),(321,559),Q1)" stroke="black" thickness="4.5"/>
+                        <polygon at="rho" points="(Q1,(1031,427),(778,30),Q2)" stroke="black" thickness="4.5"/>
+                        <group at="q">
+                          <line endpoints="((311,10),(355,77.5))" thickness="4.5"/>
+                          <line endpoints="((376.3,109.4),(722,620))" thickness="4.5"/>
+                        </group>
+
+                        <line at="a-prime" endpoints="((361,523.2),P34)" thickness="4" dash="24 10"/>
+                        <line at="b-prime" endpoints="((263,298.9),P34)" thickness="4" dash="24 10"/>
+                        <polygon at="a" points="(R,A,(821,274.5))" stroke="black" thickness="4" dash="24 10"/>
+                        <polygon at="b" points="(R,B,(772,130))" stroke="black" thickness="4" dash="24 10"/>
+
+                        <group at="m">
+                          <line endpoints="((331,670),(412.4,559))" thickness="4.5"/>
+                          <line endpoints="((412.4,559),Ap)" thickness="4" dash="20 10"/>
+                          <line endpoints="(Ap,(567.7,346))" thickness="4.5"/>
+                          <line endpoints="((591.4,314.6),A)" thickness="4.5"/>
+                          <line endpoints="(A,(743,108))" thickness="4" dash="20 10"/>
+                        </group>
+                        <group at="l">
+                          <line endpoints="((357.7,665.5),(393.2,559))" thickness="4.5"/>
+                          <line endpoints="((393.2,559),Bp)" thickness="4" dash="20 10"/>
+                          <line endpoints="(Bp,(465.5,342.2))" thickness="4.5"/>
+                          <line endpoints="((472.3,321.6),B)" thickness="4.5"/>
+                          <line endpoints="(B,(541.9,112.8))" thickness="4" dash="20 10"/>
+                          <line endpoints="((541.9,112.8),(560.7,56.4))" thickness="4.5"/>
+                        </group>
+
+                        <group at="trace-pi">
+                          <polygon points="((439.8,287.6),Bp,Ap,(461.5,537))" stroke="black" thickness="4.5"/>
+                          <line endpoints="(V,(435.7,244.3))" thickness="4.5"/>
+                        </group>
+                        <polygon at="trace-rho" points="(V,B,A,(905,331))" stroke="black" thickness="4.5"/>
+
+                        <point at="P" p="P" size="13" fill="black"/>
+                        <circle at="circle-a-prime" center="Ap" radius="11" stroke="black" thickness="3.5"/>
+                        <circle at="circle-b-prime" center="Bp" radius="11" stroke="black" thickness="3.5"/>
+                        <circle at="circle-P34" center="P34" radius="11" stroke="black" thickness="3.5"/>
+                        <circle at="circle-a" center="A" radius="11" stroke="black" thickness="3.5"/>
+                        <circle at="circle-b" center="B" radius="11" stroke="black" thickness="3.5"/>
+                        <group at="circle-R">
+                          <arc center="R" radius="10.5" range="(-127,53)" degrees="yes" stroke="black" thickness="3.5"/>
+                          <arc center="R" radius="10.5" range="(95,215)" degrees="yes" stroke="black" thickness="3" dash="3 4"/>
+                        </group>
+
+                        <label at="label-P" anchor="(422,618)" alignment="c" scale="2.4"><m>P</m></label>
+                        <label at="label-a-prime" anchor="(336,523)" alignment="c" scale="2.4"><m>a'</m></label>
+                        <label at="label-P34" anchor="(661,439)" alignment="c" scale="2.4"><m>P_{34}</m></label>
+                        <label at="label-b-prime" anchor="(226,290)" alignment="c" scale="2.4"><m>b'</m></label>
+                        <label at="label-l" anchor="(476,344)" alignment="c" scale="2.4"><m>l</m></label>
+                        <label at="label-m" anchor="(586,334)" alignment="c" scale="2.4"><m>m</m></label>
+                        <label at="label-R" anchor="(445,268)" alignment="c" scale="2.4"><m>R</m></label>
+                        <label at="label-a" anchor="(844,269)" alignment="c" scale="2.4"><m>a</m></label>
+                        <label at="label-b" anchor="(784,135)" alignment="c" scale="2.4"><m>b</m></label>
+                        <label at="label-pi" anchor="(85,181)" alignment="c" scale="2.4"><m>\pi</m></label>
+                        <label at="label-rho" anchor="(982,401)" alignment="c" scale="2.4"><m>\rho</m></label>
+                        <label at="label-q" anchor="(368,89)" alignment="c" scale="2.4"><m>q</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two planes pi and rho, drawn as quadrilaterals, meeting in the line q. In pi the dashed lines a prime and b prime meet at P sub 3 4 on q; in rho the dashed lines a and b meet at R on q. From a black point P above the planes two lines l and m are drawn; small circles mark where they meet a prime, b prime, a and b.">
+                          <annotation ref="pi" text="The plane pi, the quadrilateral at the lower left, bounded on the right by the line q."/>
+                          <annotation ref="rho" text="The plane rho, the quadrilateral at the right, meeting pi along the line q."/>
+                          <annotation ref="q" text="The line q, in which the planes pi and rho meet, passing through R and P sub 3 4."/>
+                          <annotation ref="a-prime" text="The dashed line a prime in the plane pi, through P sub 3 4."/>
+                          <annotation ref="b-prime" text="The dashed line b prime in the plane pi, through P sub 3 4."/>
+                          <annotation ref="a" text="The dashed line a in the plane rho, through R."/>
+                          <annotation ref="b" text="The dashed line b in the plane rho, through R."/>
+                          <annotation ref="m" text="The line labelled m, from beyond P through P, meeting a prime and then a; dashed where it lies behind a plane."/>
+                          <annotation ref="l" text="The line labelled l, from beyond P through P, meeting b prime and then b; dashed where it lies behind a plane."/>
+                          <annotation ref="trace-pi" text="The line in which the plane of l and m meets pi, through the points of l and m on b prime and a prime, down to a point of q."/>
+                          <annotation ref="trace-rho" text="The line in which the plane of l and m meets rho, from the same point of q through the points of l and m on b and a."/>
+                          <annotation ref="P" text="The point P, a black dot, not on either plane."/>
+                          <annotation ref="circle-a-prime" text="Small circle where m meets a prime."/>
+                          <annotation ref="circle-b-prime" text="Small circle where l meets b prime."/>
+                          <annotation ref="circle-a" text="Small circle where m meets a."/>
+                          <annotation ref="circle-b" text="Small circle where l meets b."/>
+                          <annotation ref="circle-P34" text="Small circle at P sub 3 4, where a prime and b prime meet on q."/>
+                          <annotation ref="circle-R" text="Small circle at R, where a and b meet on q, partly dotted."/>
+                          <annotation ref="label-P" text="Label P."/>
+                          <annotation ref="label-a-prime" text="Label a prime."/>
+                          <annotation ref="label-P34" text="Label P sub 3 4."/>
+                          <annotation ref="label-b-prime" text="Label b prime."/>
+                          <annotation ref="label-l" text="Label l."/>
+                          <annotation ref="label-m" text="Label m."/>
+                          <annotation ref="label-R" text="Label R."/>
+                          <annotation ref="label-a" text="Label a."/>
+                          <annotation ref="label-b" text="Label b."/>
+                          <annotation ref="label-pi" text="Label pi."/>
+                          <annotation ref="label-rho" text="Label rho."/>
+                          <annotation ref="label-q" text="Label q."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 

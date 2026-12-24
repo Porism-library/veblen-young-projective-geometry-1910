@@ -1,0 +1,9 @@
+figure: ch11-figure-112
+findings:
+  - kind: place
+    severity: minor
+    where: "lower-left corner of the slanting parallelogram, near (334, 176)"
+    scan_shows: "The left edge of the parallelogram turns into the lower edge at about x = 334, y = 176. Below the point where the pencil line from A meets it at (295, 214), the edge runs a little steeper."
+    redraw_shows: "P2 sits at (341, 175.5), about 7 units (some 1.5 line widths) to the right. The left edge is one straight line from P1, so the corner is a little further right and less steep than in the scan."
+    confidence: medium
+summary: "The redraw is faithful. Every line, dashed hidden segment, the point markers, the labels A, B, C, D, a and the annotations match the scan and the text. The only difference is the lower-left corner of the parallelogram, which sits a few units to the right."

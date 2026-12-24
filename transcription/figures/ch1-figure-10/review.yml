@@ -1,0 +1,15 @@
+figure: ch1-figure-10
+findings:
+  - kind: style
+    severity: minor
+    where: "inside the small circles at M' (195,120), B' (385,200) and A (474,239)"
+    scan_shows: "The lines that end at these points run on into the circle, so a short stroke of line shows inside each ring (most clearly the M M' line inside M', the B B' line inside B', and the A B line inside A). It looks like the line was drawn to the centre and the ring printed over it, not a separate mark."
+    redraw_shows: "White-filled rings with empty insides; every line stops at the ring."
+    confidence: low
+  - kind: annotation
+    severity: minor
+    where: "annotation for the plane"
+    scan_shows: "The back edge of the parallelogram has a gap from about x = 229 to x = 477, where the lines P M' and P B' cross in front of it (the edge is hidden behind them)."
+    redraw_shows: "The annotation says the edge is broken 'where the drawing passes behind'. That reads as if the lines go behind the plane, which is the wrong way round. Something like 'broken where the lines through P pass in front of it' would be clearer."
+    confidence: medium
+summary: "Every line, point, gap and label of the scan is in the redraw, in place within a line's width, and A, B, M and M', B', A are collinear as printed. The only differences are the line stubs printed inside three rings and a loosely worded plane annotation."
