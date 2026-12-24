@@ -431,7 +431,7 @@
             </statement>
             <proof>
                 <p>
-                    By Theorem 2, Chap. III<!-- XREF: ch3, Theorem 2 -->, there exists a projectivity
+                    By <xref ref="ch3-theorem-2" text="custom">Theorem 2</xref>, Chap. III, there exists a projectivity
                     <md>
                         1234 \barwedge 3412.
                     </md>
@@ -455,7 +455,7 @@
             </statement>
             <proof>
                 <p>
-                    Any projectivity <m>123 \barwedge 1'2'3'</m> (Theorem 1, Chap. III<!-- XREF: ch3, Theorem 1 -->) must transform 4 into <m>4'</m> by virtue of <xref ref="ch4-corollary-3" text="custom">Theorem 3, Cor.</xref>, and the fact that the harmonic conjugate of 3 with respect to 1 and 2 is unique (<xref ref="ch4-theorem-2"/>).
+                    Any projectivity <m>123 \barwedge 1'2'3'</m> (<xref ref="ch3-theorem-1" text="custom">Theorem 1</xref>, Chap. III) must transform 4 into <m>4'</m> by virtue of <xref ref="ch4-corollary-3" text="custom">Theorem 3, Cor.</xref>, and the fact that the harmonic conjugate of 3 with respect to 1 and 2 is unique (<xref ref="ch4-theorem-2"/>).
                     This is the converse of <xref ref="ch4-corollary-3" text="custom">Theorem 3, Cor.</xref>
                 </p>
             </proof>
@@ -489,7 +489,7 @@
         </p>
 
         <p>
-            We see as a result of the last corollary and Theorem 2, Chap. III<!-- XREF: ch3, Theorem 2 -->, that if we have <m>\mathsf{H}(12,\, 34)</m>, there exist projectivities which will transform 1234 into any one of the eight permutations
+            We see as a result of the last corollary and <xref ref="ch3-theorem-2" text="custom">Theorem 2</xref>, Chap. III, that if we have <m>\mathsf{H}(12,\, 34)</m>, there exist projectivities which will transform 1234 into any one of the eight permutations
             <md>
                 1234, \quad 1243, \quad 2134, \quad 2143, \quad 3412, \quad 3421, \quad 4312, \quad 4321.
             </md>
@@ -602,7 +602,7 @@
             <exercise xml:id="ch4-exercise-31-1">
                 <statement>
                     <p>
-                        Prove <xref ref="ch4-theorem-4"/> directly from a figure without using Theorem 2, Chap. III<!-- XREF: ch3, Theorem 2 -->.
+                        Prove <xref ref="ch4-theorem-4"/> directly from a figure without using <xref ref="ch3-theorem-2" text="custom">Theorem 2</xref>, Chap. III.
                     </p>
                 </statement>
             </exercise>
@@ -1799,7 +1799,7 @@
         </p>
 
         <p>
-            This corollary establishes at once all the theorems of alignment in a net of rationality in space, which are proved in Chap. I<!-- XREF: ch1 -->, as also the principle of duality.
+            This corollary establishes at once all the theorems of alignment in a net of rationality in space, which are proved in <xref ref="ch1" text="custom">Chap. I</xref>, as also the principle of duality.
             We conclude then, for example, that two planes of a spatial net meet in a line of the net, and that three planes of a spatial net meet in a point of the net (if they do not meet in a line), etc.
             Moreover, we have at once the following corollary:
         </p>
@@ -1944,7 +1944,7 @@
 
         <!-- The parentheses round two passages of this section on page 93 (PDF 107) are a reader's pencil marks, not part of the text. -->
         <p>
-            It has been shown (Chap. III<!-- XREF: ch3 -->) that any three distinct elements of a one-dimensional form may be made to correspond to any three distinct points of a line by a projective transformation.
+            It has been shown (<xref ref="ch3" text="custom">Chap. III</xref>) that any three distinct elements of a one-dimensional form may be made to correspond to any three distinct points of a line by a projective transformation.
             Likewise any four elements of a two-dimensional form, no three of which belong to the same one-dimensional form, may be made to correspond to the vertices of a complete planar quadrangle by a projective transformation; and any five elements of a three-dimensional form, no four of which belong to the same two-dimensional form, may be made to correspond to the five vertices of a complete spatial five-point by a projective transformation.
         </p>
 
@@ -1991,7 +1991,7 @@
 
         <p>
             This theorem gives the answer to the question proposed in its relation to the transformation of the points of a linear net.
-            The corresponding proposition for all the points of a line, i.e. the proposition obtained from the last theorem by replacing <q>linear net</q> by <q>line,</q> cannot be proved without the use of one or more additional assumptions (cf. § 50, Chap. VI<!-- XREF: ch6, § 50 -->).
+            The corresponding proposition for all the points of a line, i.e. the proposition obtained from the last theorem by replacing <q>linear net</q> by <q>line,</q> cannot be proved without the use of one or more additional assumptions (cf. <xref ref="ch6-sec-50" text="custom">§ 50</xref>, Chap. VI).
             We have seen that it is equivalent to the proposition: If a projectivity leaves three points of a line invariant, it leaves every point of the line invariant.
             Later, by means of a discussion of order and continuity (terms as yet undefined), we shall prove this proposition.
             This discussion of order and continuity is, however, somewhat tedious and more difficult than the rest of our subject; and, besides, the theorem in question is true in spaces,<!-- Original: footnote * --><fn>Different, of course, from ordinary space; <q>rational spaces</q> (cf. <xref ref="ch4-p-rational-space" text="custom">p. 98</xref> and the next footnote) are examples in which continuity does not exist; <q>finite spaces,</q> of which examples are given in the introduction (<xref ref="introduction-sec-2" text="custom">§ 2</xref>), are spaces in which neither order nor continuity exists.</fn> where order and continuity do not exist.
@@ -2032,7 +2032,7 @@
             <title>The fundamental theorem of projective geometry</title>
             <statement>
                 <p>
-                    If<!-- Original: footnote † on the title THE FUNDAMENTAL THEOREM OF PROJECTIVE GEOMETRY --><fn>On this theorem and related questions there is an extensive literature to which references can be found in the <pubtitle>Encyklopädie</pubtitle> articles on Projective Geometry and Foundations of Geometry. It is associated with the names of von Staudt, Klein, Zeuthen, Lüroth, Darboux, F. Schur, Pieri, Wiener, Hilbert. Cf. also § 50, Chap. VI<!-- XREF: ch6, § 50 -->.</fn> 1, 2, 3, 4 are any four elements of a one-dimensional primitive form, and <m>1'</m>, <m>2'</m>, <m>3'</m> are any three elements of another or the same one-dimensional primitive form, then for any projectivities giving <m>1234 \barwedge 1'2'3'4'</m> and <m>1234 \barwedge 1'2'3'4_1'</m>, we have <m>4' = 4_1'</m>. (A, E, P)
+                    If<!-- Original: footnote † on the title THE FUNDAMENTAL THEOREM OF PROJECTIVE GEOMETRY --><fn>On this theorem and related questions there is an extensive literature to which references can be found in the <pubtitle>Encyklopädie</pubtitle> articles on Projective Geometry and Foundations of Geometry. It is associated with the names of von Staudt, Klein, Zeuthen, Lüroth, Darboux, F. Schur, Pieri, Wiener, Hilbert. Cf. also <xref ref="ch6-sec-50" text="custom">§ 50</xref>, Chap. VI.</fn> 1, 2, 3, 4 are any four elements of a one-dimensional primitive form, and <m>1'</m>, <m>2'</m>, <m>3'</m> are any three elements of another or the same one-dimensional primitive form, then for any projectivities giving <m>1234 \barwedge 1'2'3'4'</m> and <m>1234 \barwedge 1'2'3'4_1'</m>, we have <m>4' = 4_1'</m>. (A, E, P)
                 </p>
             </statement>
             <proof>
@@ -2138,7 +2138,7 @@
         <p>
             We have already said that ordinary real (or complex) space is a space in which Assumption P is valid.
             Any such space we call a <em>properly projective space</em>.
-            It will appear in Chap. VI<!-- XREF: ch6 --> that there exist spaces in which this assumption is not valid.
+            It will appear in <xref ref="ch6" text="custom">Chap. VI</xref> that there exist spaces in which this assumption is not valid.
             Such a space, i.e. a space satisfying Assumptions A and E but not P, we will call an <em>improperly projective space</em>.
         </p>
 
@@ -2318,7 +2318,7 @@
         <corollary xml:id="ch4-corollary-21">
             <statement>
                 <p>
-                    If a simple hexagon be inscribed in two intersecting lines, the three pairs of opposite sides will intersect in collinear points.<!-- Original: footnote † --><fn>In this form it is a special case of Pascal's theorem on conic sections (cf. Theorem 3, Chap. V<!-- XREF: ch5, Theorem 3 -->).</fn>
+                    If a simple hexagon be inscribed in two intersecting lines, the three pairs of opposite sides will intersect in collinear points.<!-- Original: footnote † --><fn>In this form it is a special case of Pascal's theorem on conic sections (cf. <xref ref="ch5-theorem-3" text="custom">Theorem 3</xref>, Chap. V).</fn>
                 </p>
             </statement>
         </corollary>
@@ -2745,7 +2745,7 @@
                     <md>
                         AA'PP' \barwedge A'AP'P
                     </md>
-                    (Theorem 2, Chap. III<!-- XREF: ch3, Theorem 2 -->).
+                    (<xref ref="ch3-theorem-2" text="custom">Theorem 2</xref>, Chap. III).
                     By <xref ref="ch4-theorem-17"/> this projectivity is <m>\pi</m>, since it has the three pairs of homologous points <m>A</m>, <m>A'</m>; <m>A'</m>, <m>A</m>; <m>P</m>, <m>P'</m>.
                     But in this projectivity <m>P'</m> is transformed into <m>P</m>.
                     Thus every pair of homologous points corresponds doubly.
@@ -2776,7 +2776,7 @@
                     <md>
                         AA'BC \barwedge A'AB'C'.
                     </md>
-                    By Theorem 2, Chap. III<!-- XREF: ch3, Theorem 2 -->, we also have
+                    By <xref ref="ch3-theorem-2" text="custom">Theorem 2</xref>, Chap. III, we also have
                     <md>
                         A'AB'C' \barwedge AA'C'B',
                     </md>
@@ -3111,7 +3111,7 @@
                 <task xml:id="ch4-exercise-39-10-a">
                     <statement>
                         <p>
-                            If <m>\pi</m> is a projectivity in a pencil of points <m>[A]</m> on a line <m>a</m> with invariant points <m>A_1</m>, <m>A_2</m>, and if <m>[L]</m>, <m>[M]</m> are the pencils of points on two lines <m>l</m>, <m>m</m> through <m>A_1</m>, <m>A_2</m> respectively, show by the methods of Chap. III<!-- XREF: ch3 --> that there exist three points <m>S_1</m>, <m>S_2</m>, <m>S_3</m> such that we have
+                            If <m>\pi</m> is a projectivity in a pencil of points <m>[A]</m> on a line <m>a</m> with invariant points <m>A_1</m>, <m>A_2</m>, and if <m>[L]</m>, <m>[M]</m> are the pencils of points on two lines <m>l</m>, <m>m</m> through <m>A_1</m>, <m>A_2</m> respectively, show by the methods of <xref ref="ch3" text="custom">Chap. III</xref> that there exist three points <m>S_1</m>, <m>S_2</m>, <m>S_3</m> such that we have
                             <md>
                                 [A] \overset{S_1}{\doublebarwedge} [L] \overset{S_2}{\doublebarwedge} [M] \overset{S_3}{\doublebarwedge} [A'],
                             </md>
@@ -3177,7 +3177,7 @@
         <title>Types of collineations in the plane</title>
 
         <p>
-            We have seen in the proof of Theorem 10, Chap. III<!-- XREF: ch3, Theorem 10 -->, that if <m>O_1O_2O_3</m> is any triangle, there exists a collineation <m>\Pi</m> leaving <m>O_1</m>, <m>O_2</m>, and <m>O_3</m> invariant, and transforming any point not on a side of the triangle into any other such
+            We have seen in the proof of <xref ref="ch3-theorem-10" text="custom">Theorem 10</xref>, Chap. III, that if <m>O_1O_2O_3</m> is any triangle, there exists a collineation <m>\Pi</m> leaving <m>O_1</m>, <m>O_2</m>, and <m>O_3</m> invariant, and transforming any point not on a side of the triangle into any other such
             <!-- Fig. 48 is printed here, in the middle of the sentence. -->
             point.
             By <xref ref="ch4-theorem-18"/> there is only one such collineation <m>\Pi</m>.

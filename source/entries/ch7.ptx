@@ -1486,7 +1486,7 @@
                 a_{11}x_1^2 + a_{22}x_2^2 + a_{33}x_3^2 + 2\, a_{12}x_1x_2 + 2\, a_{13}x_1x_3 + 2\, a_{23}x_2x_3 = 0. \tag{1}
             </md>
             We have seen that the equation of every conic is of this form.
-            We have not shown that every equation of this form represents a conic (see § 85, Chap. IX<!-- XREF: ch9-sec-85 -->).
+            We have not shown that every equation of this form represents a conic (see <xref ref="ch9-sec-85" text="custom">§ 85</xref>, Chap. IX).
         </p>
 
         <exercises xml:id="ch7-exercises-66">

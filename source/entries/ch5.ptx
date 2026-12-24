@@ -3268,7 +3268,7 @@
                     <!-- page 134 (PDF 148) -->
                     Then, since <m>N</m>, <m>K</m>, <m>N_1</m>, <m>K_1</m> are on the conic to which <m>p_0</m> is tangent at <m>P_0</m>, we have, by <xref ref="ch5-theorem-6" text="custom">Theorem 6</xref>, applied to the degenerate hexagon <m>P_0P_0K_1KN_1N</m>, that <m>S</m>, <m>L_1</m>, and <m>R</m> are collinear.
                     Hence the complete quadrilateral <m>SR</m>, <m>KN_1</m>, <m>KK_1</m>, <m>l</m> has pairs of opposite vertices on <m>P_0M</m> and <m>P_0M_1</m>, <m>P_0N</m> and <m>P_0N_1</m>, <m>P_0L</m> and <m>P_0L_1</m>.
-                    Hence <m>Q(MNL, M_1N_1L_1)</m>.<!-- As printed: an italic serif Q here, where the quadrangular set is elsewhere a sans-serif Q (PDF 148). --><!-- Original: footnote * --><fn>This argument has implicitly proved that three pairs of points of a conic, as <m>KK_1</m>, <m>NN_1</m>, <m>P_0Q</m>, such that the lines joining them meet in a point <m>M</m>, are projected from any point of the conic by a quadrangular set of lines (Theorem 16, Chap. VIII<!-- XREF: ch8, Theorem 16 -->).</fn>
+                    Hence <m>Q(MNL, M_1N_1L_1)</m>.<!-- As printed: an italic serif Q here, where the quadrangular set is elsewhere a sans-serif Q (PDF 148). --><!-- Original: footnote * --><fn>This argument has implicitly proved that three pairs of points of a conic, as <m>KK_1</m>, <m>NN_1</m>, <m>P_0Q</m>, such that the lines joining them meet in a point <m>M</m>, are projected from any point of the conic by a quadrangular set of lines (<xref ref="ch8-theorem-16" text="custom">Theorem 16</xref>, Chap. VIII).</fn>
                 </p>
             </proof>
         </corollary>

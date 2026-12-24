@@ -196,7 +196,7 @@
 
         <p>
             The projectivity of one-dimensional primitive forms will be discussed with reference to the projectivity of pencils of points.
-            The corresponding properties for the other one-dimensional primitive forms will then follow immediately by the theorems of duality (Theorems 11<ndash/>13, Chap. I<!-- XREF: ch1, Theorems 11-13 -->).
+            The corresponding properties for the other one-dimensional primitive forms will then follow immediately by the theorems of duality (<xref ref="ch1-theorem-11" text="custom">Theorems 11</xref><ndash/><xref ref="ch1-theorem-13" text="custom">13</xref>, Chap. I).
         </p>
 
         <!-- Original: Theorem 1 -->
@@ -327,7 +327,7 @@
         <p>
             For, when the two forms are of the same kind, the result is obtained from the theorem and the first corollary directly from the
             <!-- page 60 (PDF 74) -->
-            theorems of duality (Theorems 11<ndash/>13, Chap. I<!-- XREF: ch1, Theorems 11-13 -->).
+            theorems of duality (<xref ref="ch1-theorem-11" text="custom">Theorems 11</xref><ndash/><xref ref="ch1-theorem-13" text="custom">13</xref>, Chap. I).
             If they are of different kinds, a projection or section is sufficient to reduce them to the same kind.
         </p>
 

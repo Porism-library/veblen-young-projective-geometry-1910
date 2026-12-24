@@ -306,7 +306,7 @@
             <proof>
                 <p>
                     We may confine ourselves to the proof of the theorem on the left.
-                    By Theorem 6, Chap. III<!-- XREF: ch3, Theorem 6 -->, the two pencils of points are perspective through a pencil of planes.
+                    By <xref ref="ch3-theorem-6" text="custom">Theorem 6</xref>, Chap. III, the two pencils of points are perspective through a pencil of planes.
                     Every line joining a pair of homologous points of these two pencils, therefore, meets the axis of the pencil of planes.
                     Hence all these lines meet three (necessarily skew) lines, namely the axes of the two pencils of points and of the pencil of planes, and therefore satisfy the definition of a regulus.
                     Moreover, every line which meets these three lines joins a pair of homologous points of the two pencils of points.
@@ -491,7 +491,7 @@
                     Consider a plane, <m>\alpha</m>, through <m>PP'</m> and containing two lines <m>a, b</m> of the cone of tangent lines through <m>P</m>.
                     This plane meets the surface in a conic <m>C^2</m>, to which the lines <m>a, b</m> are tangent.
                     As the polar plane of <m>P</m> contains the points of contact of <m>a</m> and <m>b</m>, its section by <m>\alpha</m> is the polar of <m>P</m> with respect to <m>C^2</m>.
-                    Hence the theorem follows as a consequence of Theorem 13, Chap. V<!-- XREF: ch5, Theorem 13 -->.
+                    Hence the theorem follows as a consequence of <xref ref="ch5-theorem-13" text="custom">Theorem 13</xref>, Chap. V.
                 </p>
             </proof>
         </theorem>
@@ -505,7 +505,7 @@
             </statement>
             <proof>
                 <p>
-                    By <xref ref="ch11-theorem-8"/> the line in which the polar plane meets <m>\pi</m> has the characteristic property of the polar line with respect to a conic (Theorem 13, Chap. V<!-- XREF: ch5, Theorem 13 -->).
+                    By <xref ref="ch11-theorem-8"/> the line in which the polar plane meets <m>\pi</m> has the characteristic property of the polar line with respect to a conic (<xref ref="ch5-theorem-13" text="custom">Theorem 13</xref>, Chap. V).
                     This argument applies equally well if the conic is degenerate.
                     In this case the theorem reduces to the following
                 </p>
@@ -700,7 +700,7 @@
             <exercise xml:id="ch11-exercise-104-16">
                 <statement>
                     <p>
-                        The section of the figure of <xref ref="ch11-exercise-104-14"/> by a plane leads to the Pascal and Brianchon theorems; and, in like manner, <xref ref="ch11-exercise-104-15"/> leads to the theorem that the 60 Pascal lines corresponding to the 60 simple hexagons formed from 6 points of a conic meet by threes in 20 points which constitute 10 pairs of points conjugate with regard to the conic (cf. Ex. 19, p. 138<!-- XREF: page 138 (PDF 152), Ex. 19, in ch5 -->).
+                        The section of the figure of <xref ref="ch11-exercise-104-14"/> by a plane leads to the Pascal and Brianchon theorems; and, in like manner, <xref ref="ch11-exercise-104-15"/> leads to the theorem that the 60 Pascal lines corresponding to the 60 simple hexagons formed from 6 points of a conic meet by threes in 20 points which constitute 10 pairs of points conjugate with regard to the conic (cf. <xref ref="ch5-exercise-misc-19" text="custom">Ex. 19</xref>, p. 138).
                     </p>
                 </statement>
             </exercise>
@@ -713,7 +713,7 @@
 
         <p>
             Consider two sections of a regulus by planes which are not tangent to it.
-            These two conics are both perspective with any axial pencil of a pair of axial pencils which generate the regulus (cf. § 76, Chap. VIII<!-- XREF: ch8, § 76 -->).
+            These two conics are both perspective with any axial pencil of a pair of axial pencils which generate the regulus (cf. <xref ref="ch8-sec-76" text="custom">§ 76</xref>, Chap. VIII).
             The correspondence established between the conics by letting correspond pairs of points which lie on the same ruler is therefore projective.
             On the line of intersection, <m>l</m>, of the two planes, if it is not a tangent line, the two conics determine the same involution <m>\mathrm{I}</m> of conjugate points.
             Hence, if one of them intersects this line in two points, they have these two points in common.
@@ -752,7 +752,7 @@
                 </p>
                 <p>
                     The projectivity between the planes of the two conics established by this regulus transforms the line <m>l</m> into itself by a projectivity to which the involution <m>\mathrm{I}</m> belongs and makes the point <m>A</m> correspond to <m>\bar{A}</m>.
-                    The projectivity between two conics is fully determined by these conditions (cf. Theorem 12, Cor. 1, Chap. VIII<!-- XREF: ch8, Theorem 12, Corollary 1 -->).
+                    The projectivity between two conics is fully determined by these conditions (cf. <xref ref="ch8-theorem-12" text="custom">Theorem 12</xref>, Cor. 1, Chap. VIII).
                     Hence the lines of the regulus constructed above join homologous points in the given projectivity.
                     Q.E.D.
                 </p>
@@ -1438,7 +1438,7 @@
             By <xref ref="ch11-theorem-6"/> this family of lines can be described as the set of all lines on homologous pairs in a certain projectivity <m>\Pi</m> between the points and planes of <m>p</m>.
             Any two lines in this set, if they intersect, determine a flat pencil of lines in the set.
             Any regulus determined by three skew lines <m>l, m, n</m> of the set determines a projectivity between the points and planes on <m>p</m>, but this projectivity sets up the same correspondence as <m>\Pi</m> for the three points and planes determined by <m>l</m>, <m>m</m>, and <m>n</m>.
-            Hence by the fundamental theorem (Theorem 17, Chap. IV<!-- XREF: ch4, Theorem 17 -->) the projectivity determined by the regulus <m>lmn</m> is the same as <m>\Pi</m>, and all lines of the regulus are in the set.
+            Hence by the fundamental theorem (<xref ref="ch4-theorem-17" text="custom">Theorem 17</xref>, Chap. IV) the projectivity determined by the regulus <m>lmn</m> is the same as <m>\Pi</m>, and all lines of the regulus are in the set.
             Hence, <em>when one of four skew lines is tangent to the regulus of the other three, the family of dependent lines consists of a regulus and all lines tangent to it at points of a directrix.</em>
             The directrix is itself in the family.
         </p>
@@ -1663,7 +1663,7 @@
             But all such reguli meet <m>\pi_1</m> and <m>\pi_2</m> in lines (e.g. <m>B_1D_1</m>, <m>B_2D_2</m>) because they have <m>a</m> in common with <m>\pi_1</m> and <m>\pi_2</m>.
             Furthermore, the lines of the fundamental reguli join points
             <!-- page 316 (PDF 330) -->
-            which correspond in <m>\Pi</m> (<xref ref="ch11-theorem-5"/> of this chapter and Theorem 18, Chap. IV<!-- XREF: ch4, Theorem 18 -->).
+            which correspond in <m>\Pi</m> (<xref ref="ch11-theorem-5"/> of this chapter and <xref ref="ch4-theorem-18" text="custom">Theorem 18</xref>, Chap. IV).
             Hence the reguli which contain <m>a</m> and lines shown by means of such reguli to be dependent on <m>a, b, c, d</m> are those generated by the projectivities determined by <m>\Pi</m> between lines of <m>\pi_1</m> and <m>\pi_2</m>.
         </p>
 
@@ -1875,7 +1875,7 @@
             Hence no line of the congruence meets a regulus of the congruence without being itself a generator.
             Hence through each point of space, without exception, there is one and only one line of the congruence.
             The involution of conjugate points of the regulus <m>bcd</m> on the line <m>a</m> is transformed into itself by <m>\Pi</m>, and the same must be true of any other regulus of the congruence, if it does not contain <m>a</m>.
-            Since there is but one involution transformed into itself by a noninvolutoric projectivity on a line (Theorem 20, Chap. VIII<!-- XREF: ch8, Theorem 20 -->), we have that the same involution of conjugate points is determined on any line of the congruence by all reguli of the congruence which do not contain the given line.
+            Since there is but one involution transformed into itself by a noninvolutoric projectivity on a line (<xref ref="ch8-theorem-20" text="custom">Theorem 20</xref>, Chap. VIII), we have that the same involution of conjugate points is determined on any line of the congruence by all reguli of the congruence which do not contain the given line.
             This is entirely analogous to the hyperbolic case, and can be used to gain a representation in terms of proper elements of the improper directrices of an elliptic congruence.
         </p>
 
@@ -2000,7 +2000,7 @@
                 </p>
                 <p xml:id="ch11-p-theorem-20-coplanar">
                     Hence, <em>if and only if four of the five vertices are coplanar, there exists a line meeting the five lines.</em>
-                    Since any two skew pentagons are projectively equivalent, if no four vertices are coplanar (Theorem 12, Chap. III<!-- XREF: ch3, Theorem 12 -->), any two complexes determined by such pentagons are projectively equivalent.
+                    Since any two skew pentagons are projectively equivalent, if no four vertices are coplanar (<xref ref="ch3-theorem-12" text="custom">Theorem 12</xref>, Chap. III), any two complexes determined by such pentagons are projectively equivalent.
                     Two simple pentagons are also equivalent if four vertices, but not five, of each are coplanar, because any simple planar four-point can be transformed by a collineation of space into any other, and then there exists a collineation holding the plane of the second four-point pointwise invariant and transforming any point not on the plane into any other point not on the plane.
                     Therefore all complexes determined by pentagons of this kind are projectively equivalent.
                     But these are the only two kinds of skew pentagons.
@@ -2934,7 +2934,7 @@
         <title>Interpretation of line coördinates as point coördinates in <m>\mathsf{S}_5</m></title>
 
         <p>
-            It may be shown without difficulty that the method of introducing homogeneous coördinates in Chap. VII<!-- XREF: ch7 --> is extensible to space of any number of dimensions (cf. Chap. I, § 12<!-- XREF: ch1, § 12 -->).
+            It may be shown without difficulty that the method of introducing homogeneous coördinates in <xref ref="ch7" text="custom">Chap. VII</xref> is extensible to space of any number of dimensions (cf. Chap. I, § 12<!-- XREF: ch1, § 12 -->).
             Therefore the set of all sets of six numbers
             <md>
                 (p_{12}, p_{13}, p_{14}, p_{34}, p_{42}, p_{23})
