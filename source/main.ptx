@@ -18,13 +18,14 @@
         <title>Projective Geometry, Volume I</title>
 
         <frontmatter>
-            <bibinfo>
-                <author><personname>Oswald Veblen</personname></author>
-                <author><personname>John Wesley Young</personname></author>
-            </bibinfo>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
             <titlepage>
                 <titlepage-items/>
             </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
             <!-- Original: Preface, printed pages iii-vi -->
             <xi:include href="entries/preface.ptx"/>
         </frontmatter>
