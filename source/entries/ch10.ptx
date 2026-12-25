@@ -60,7 +60,7 @@
 
         <p>
             That correlations in a plane exist follows from the existence of the polar system of a conic.
-            The latter is in fact a projective transformation in which to every point in the plane of the conic corresponds a unique line of the plane, to every line corresponds a unique point, and to every pencil of points (lines) corresponds a projective pencil of lines (points) (Theorem 18, Cor., Chap. V<!-- XREF: ch5, Theorem 18, Corollary -->).
+            The latter is in fact a projective transformation in which to every point in the plane of the conic corresponds a unique line of the plane, to every line corresponds a unique point, and to every pencil of points (lines) corresponds a projective pencil of lines (points) (<xref ref="ch5-theorem-18" text="custom">Theorem 18</xref>, Cor., Chap. V).
             This example is, however, of a special type having the peculiarity that, if a point <m>P</m> corresponds to a line <m>p</m>, then in the induced correlation the line <m>p</m> will correspond to the point <m>P</m>; i.e. in a polar system the points and lines correspond doubly.
             This is by no means the case in every correlation.
         </p>
@@ -113,12 +113,12 @@
                     Let the two forms be a plane of points <m>\alpha</m> and a plane of lines <m>\alpha'</m>.
                     Let <m>C^2</m> be any conic in <m>\alpha'</m>, and let the four pairs of homologous elements be <m>A, B, C, D</m> in <m>\alpha</m> and <m>a', b', c', d'</m> in <m>\alpha'</m>.
                     Let <m>A'</m>, <m>B'</m>, <m>C'</m>, <m>D'</m> be the poles of <m>a'</m>, <m>b'</m>, <m>c'</m>, <m>d'</m> respectively with respect to <m>C^2</m>.
-                    If the four points <m>A, B, C, D</m> are the vertices of a quadrangle and the four points <m>A'</m>, <m>B'</m>, <m>C'</m>, <m>D'</m> are likewise the vertices of a quadrangle (and this implies that no three of the lines <m>a'</m>, <m>b'</m>, <m>c'</m>, <m>d'</m> are concurrent), there exists one and only one collineation transforming <m>A</m> into <m>A'</m>, <m>B</m> into <m>B'</m>, <m>C</m> into <m>C'</m>, and <m>D</m> into <m>D'</m> (Theorem 18, Chap. IV<!-- XREF: ch4, Theorem 18 -->).
+                    If the four points <m>A, B, C, D</m> are the vertices of a quadrangle and the four points <m>A'</m>, <m>B'</m>, <m>C'</m>, <m>D'</m> are likewise the vertices of a quadrangle (and this implies that no three of the lines <m>a'</m>, <m>b'</m>, <m>c'</m>, <m>d'</m> are concurrent), there exists one and only one collineation transforming <m>A</m> into <m>A'</m>, <m>B</m> into <m>B'</m>, <m>C</m> into <m>C'</m>, and <m>D</m> into <m>D'</m> (<xref ref="ch4-theorem-18" text="custom">Theorem 18</xref>, Chap. IV).
                     Let this collineation be denoted by <m>\mathrm{T}</m>, and let the polarity defined by the conic <m>C^2</m> be denoted by <m>\mathrm{P}</m>.
                     Then the projective transformation <m>\Gamma</m> which is the resultant of these two transforms <m>A</m> into <m>a'</m>, <m>B</m> into <m>b'</m>, etc.
                     Moreover, there cannot be more than one correspondence effecting this transformation.
                     For, suppose there were two, <m>\Gamma</m> and <m>\Gamma_1</m>.
-                    Then the projective correspondence <m>\Gamma_1^{-1} \cdot \Gamma</m> would leave each of the four points <m>A, B, C, D</m> fixed; i.e. would be the identity (Theorem 18, Chap. IV<!-- XREF: ch4, Theorem 18 -->).
+                    Then the projective correspondence <m>\Gamma_1^{-1} \cdot \Gamma</m> would leave each of the four points <m>A, B, C, D</m> fixed; i.e. would be the identity (<xref ref="ch4-theorem-18" text="custom">Theorem 18</xref>, Chap. IV).
                     But this would imply <m>\Gamma_1 = \Gamma</m>.
                 </p>
             </proof>
@@ -287,7 +287,7 @@
         </theorem>
 
         <p>
-            The proof of this theorem is completely analogous to the proof of Theorem 8, Chapter VII<!-- XREF: ch7, Theorem 8 -->, and need not be repeated here.
+            The proof of this theorem is completely analogous to the proof of <xref ref="ch7-theorem-8" text="custom">Theorem 8</xref>, Chapter VII, and need not be repeated here.
         </p>
 
         <p>
@@ -593,7 +593,7 @@
         <p>
             Four points of the plane, no three of which are collinear, cannot be invariant unless the collineation reduces to the identity.
             If three noncollinear points are invariant, two cases present themselves.
-            If the collineation reduces to the identity on no side of the invariant triangle, the collineation is of Type <em>I</em> (cf. § 40, Chap. IV<!-- XREF: ch4-sec-40 -->).
+            If the collineation reduces to the identity on no side of the invariant triangle, the collineation is of Type <em>I</em> (cf. <xref ref="ch4-sec-40" text="custom">§ 40</xref>, Chap. IV).
             If the collineation is the identity on one and only one side of the invariant triangle, the collineation is of Type <em>IV</em>.<!-- Original: footnote † --><fn>If it is the identity on more than one side, it is the identical collineation.</fn>
             If two distinct points are
             <!-- page 273 (PDF 287) -->
@@ -1250,7 +1250,7 @@
         </p>
 
         <p>
-            If now we recall that the polar system of a conic constitutes a polarity (Theorem 18, Cor., Chap. V<!-- XREF: ch5, Theorem 18, Corollary -->) in which all the points and lines of the conic, and only these, are self-conjugate, it follows from the above that every polarity is given by the polar system of its fundamental conic.
+            If now we recall that the polar system of a conic constitutes a polarity (<xref ref="ch5-theorem-18" text="custom">Theorem 18</xref>, Cor., Chap. V) in which all the points and lines of the conic, and only these, are self-conjugate, it follows from the above that every polarity is given by the polar system of its fundamental conic.
             This and other results following immediately from it are contained in the following theorem:
         </p>
 
@@ -1340,7 +1340,7 @@
             <md>
                 x_1' \frac{\partial}{\partial x_1} + x_2' \frac{\partial}{\partial x_2} + x_3' \frac{\partial}{\partial x_3}
             </md>
-            (§ 89<!-- XREF: ch9-sec-89 -->) and dividing the resulting equation by 2.
+            (<xref ref="ch9-sec-89" text="custom">§ 89</xref>) and dividing the resulting equation by 2.
             Furthermore, if we define the symbols <m>\dfrac{\partial f}{\partial x_1'}, \dfrac{\partial f}{\partial x_2'}, \dfrac{\partial f}{\partial x_3'}</m> to be the result of substituting <m>(x_1', x_2', x_3')</m> for <m>(x_1, x_2, x_3)</m> in the expressions <m>\dfrac{\partial f}{\partial x_1}, \dfrac{\partial f}{\partial x_2}, \dfrac{\partial f}{\partial x_3}</m> (<m>f</m> being any polynomial in <m>x_1</m>, <m>x_2</m>, <m>x_3</m>), it is readily seen that Equation <xref ref="ch10-eq-99-3" text="custom">(3)</xref> is equivalent to
             <md>
                 x_1 \frac{\partial f}{\partial x_1'} + x_2 \frac{\partial f}{\partial x_2'} + x_3 \frac{\partial f}{\partial x_3'} = 0,
@@ -1412,7 +1412,7 @@
             <exercise xml:id="ch10-exercise-100-2">
                 <statement>
                     <p>
-                        Verify analytically the fundamental properties of poles and polars with respect to a conic (Theorems 13<ndash/>18, Chap. V<!-- XREF: ch5, Theorems 13-18 -->).
+                        Verify analytically the fundamental properties of poles and polars with respect to a conic (<xref ref="ch5-theorem-13" text="custom">Theorems 13</xref><ndash/><xref ref="ch5-theorem-18" text="custom">18</xref>, Chap. V).
                     </p>
                 </statement>
             </exercise>
@@ -1549,7 +1549,7 @@
 
         <p>
             <em>Type I.</em> If the common self-polar figure of the two conics is of Type <em>I</em>, it is a self-polar triangle for both conics.
-            Since any two conics are projectively equivalent (Theorem 9, Chap. VIII<!-- XREF: ch8, Theorem 9 -->), the coördinate system may be so chosen that the equation of one of the conics, <m>A^2</m>, is
+            Since any two conics are projectively equivalent (<xref ref="ch8-theorem-9" text="custom">Theorem 9</xref>, Chap. VIII), the coördinate system may be so chosen that the equation of one of the conics, <m>A^2</m>, is
             <!-- Original: (1) -->
             <md xml:id="ch10-eq-101-1">
                 x_1^2 - x_2^2 + x_3^2 = 0. \tag{1}
@@ -1737,7 +1737,7 @@
         <corollary xml:id="ch10-corollary-12">
             <statement>
                 <p>
-                    Any pencil of conics of Type I can be represented by<!-- Original: footnote * --><fn xml:id="ch10-fn-pencil-type-1">Equation <xref ref="ch10-eq-101-5" text="custom">(5)</xref> is typical for a pencil of conics of Type <em>I</em>, and <xref ref="ch10-theorem-12"/> is a sort of converse to the developments of § 47, Chap. V<!-- XREF: ch5-sec-47 -->. The reader will note that if the problem of finding the points of intersection of two conics is set up directly, it is of the fourth degree, but that it is here reduced to a problem of the third degree (the determination of a common self-polar triangle) followed by two quadratic constructions. This corresponds to the well-known solution of the general biquadratic equation (cf. Fine, <pubtitle>College Algebra</pubtitle>, p. 486). For a further discussion of the analytic geometry of pencils of conics, cf. Clebsch-Lindemann, <pubtitle>Vorlesungen über Geometrie</pubtitle>, 2d ed., Vol. I, Part I (1906), pp. 212 ff.</fn>
+                    Any pencil of conics of Type I can be represented by<!-- Original: footnote * --><fn xml:id="ch10-fn-pencil-type-1">Equation <xref ref="ch10-eq-101-5" text="custom">(5)</xref> is typical for a pencil of conics of Type <em>I</em>, and <xref ref="ch10-theorem-12"/> is a sort of converse to the developments of <xref ref="ch5-sec-47" text="custom">§ 47</xref>, Chap. V. The reader will note that if the problem of finding the points of intersection of two conics is set up directly, it is of the fourth degree, but that it is here reduced to a problem of the third degree (the determination of a common self-polar triangle) followed by two quadratic constructions. This corresponds to the well-known solution of the general biquadratic equation (cf. Fine, <pubtitle>College Algebra</pubtitle>, p. 486). For a further discussion of the analytic geometry of pencils of conics, cf. Clebsch-Lindemann, <pubtitle>Vorlesungen über Geometrie</pubtitle>, 2d ed., Vol. I, Part I (1906), pp. 212 ff.</fn>
                     <!-- Original: (5) -->
                     <md xml:id="ch10-eq-101-5">
                         (x_1^2 - x_2^2) + \lambda\,(x_2^2 - x_3^2) = 0, \tag{5}
@@ -2234,7 +2234,7 @@
                         The correspondence obtained by letting every point <m>P</m> correspond to the associated point <m>Q</m> is a <q>quadratic birational transformation.</q>
                         Determine the equations representing this transformation.
                         The point <m>Q</m>, which is conjugate to <m>P</m> with regard to all the conics of the pencil, is called the <em>conjugate</em> of <m>P</m> with respect to the pencil.
-                        The locus of the conjugates of the points of a line with regard to a pencil of conics is a conic (cf. Ex. 31, p. 140<!-- XREF: page 140 (PDF 154), Exercise 31 in ch5 -->).
+                        The locus of the conjugates of the points of a line with regard to a pencil of conics is a conic (cf. <xref ref="ch5-exercise-misc-31" text="custom">Ex. 31</xref>, p. 140).
                     </p>
                 </statement>
             </exercise>
@@ -2278,7 +2278,7 @@
         <title>Problems of the third and fourth degrees</title>
 
         <p>
-            The<!-- Original: footnote * on the heading --><fn>In this section we have made use of Amodeo, <pubtitle>Lezioni di Geometria Projettiva</pubtitle>, pp. 436, 437. Some of the exercises are taken from the same book, pp. 448<ndash/>451.</fn> problem of constructing the points of intersection of two conics in the same plane is, in general, of the fourth degree according to the classification of geometric problems described in § 83<!-- XREF: ch9-sec-83 -->.
+            The<!-- Original: footnote * on the heading --><fn>In this section we have made use of Amodeo, <pubtitle>Lezioni di Geometria Projettiva</pubtitle>, pp. 436, 437. Some of the exercises are taken from the same book, pp. 448<ndash/>451.</fn> problem of constructing the points of intersection of two conics in the same plane is, in general, of the fourth degree according to the classification of geometric problems described in <xref ref="ch9-sec-83" text="custom">§ 83</xref>.
             Indeed, if one of the coördinates be eliminated between the equations of two conics, the resulting equation is, in general, an irreducible equation of the fourth degree.
             Moreover, a little consideration will show that any equation of the fourth degree may be obtained in this way.
             It results that every problem of the fourth degree in a plane may be reduced to the problem of constructing the common points (or by duality the common tangents) of two conics.

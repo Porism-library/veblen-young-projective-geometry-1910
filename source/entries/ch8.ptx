@@ -975,7 +975,7 @@
                     For the tangents of the conics are then perspective with the same pencil of points (cf. <xref ref="ch8-corollary-10prime" text="custom">Theorem 10<prime/>, Cor.</xref>).
                     Every pair of homologous tangents of the two conics determines a plane.
                     If we consider the point <m>O</m> of intersection of three of these planes, say, those determined by the pairs of tangents <m>bb'</m>, <m>cc'</m>, <m>dd'</m>, and project the conic <m>C_1^2</m> on the plane of <m>C^2</m> from <m>O</m>, there results a conic in the plane of <m>C^2</m>.
-                    This conic has the lines <m>b</m>, <m>c</m>, <m>d</m> for tangents and is tangent to <m>a</m> at <m>A</m>; it therefore coincides with <m>C^2</m> (Theorem 6<prime/>, Chap. V<!-- XREF: Theorem 6' of Chap. V, the dual of ch5-theorem-6; ch5 has no block of its own for it -->).
+                    This conic has the lines <m>b</m>, <m>c</m>, <m>d</m> for tangents and is tangent to <m>a</m> at <m>A</m>; it therefore coincides with <m>C^2</m> (Theorem 6<prime/>, <xref ref="ch5" text="custom">Chap. V</xref><!-- XREF: Theorem 6' of Chap. V, the dual of ch5-theorem-6 -->).
                     The two conics <m>C^2</m>, <m>C_1^2</m> then have the same projection from <m>O</m>, which proves the theorem.<!-- Original: footnote * --><fn>It will be seen later that this theorem leads to the proposition that any conic may be obtained as the projection of a circle tangent to it in a different plane.</fn>
                 </p>
             </proof>

@@ -1541,7 +1541,7 @@
         <note xml:id="ch2-note-1">
             <p>
                 It should be noted that the theorem is still valid if the line <m>l</m> contains one or more of the diagonal points of the quadrangles.
-                The case in which <m>l</m> contains two diagonal points is of particular importance and will be discussed in Chap. IV, § 31<!-- XREF: ch4-sec-31 -->.
+                The case in which <m>l</m> contains two diagonal points is of particular importance and will be discussed in Chap. IV, <xref ref="ch4-sec-31" text="custom">§ 31</xref>.
             </p>
         </note>
 
@@ -1589,7 +1589,7 @@
 
         <p>
             The notion of a quadrangular set is of great importance in much that follows.
-            It should be noted again in this connection that one or two<!-- Original: footnote * --><fn>All three may consist of coincident points in a space in which the diagonal points of a complete quadrangle are collinear.</fn> of the pairs <m>A</m>, <m>D</m> or <m>B</m>, <m>E</m> or <m>C</m>, <m>F</m> may consist of coincident points; this occurs when the line of the set passes through one or two of the diagonal points.<!-- Original: footnote † --><fn>It should be kept in mind that similar remarks and a similar definition may be made to the effect that the lines joining the vertices of a quadrilateral to a point <m>P</m> form a quadrangular set of lines, etc. (cf. § 30, Chap. IV<!-- XREF: ch4-sec-30 -->).</fn>
+            It should be noted again in this connection that one or two<!-- Original: footnote * --><fn>All three may consist of coincident points in a space in which the diagonal points of a complete quadrangle are collinear.</fn> of the pairs <m>A</m>, <m>D</m> or <m>B</m>, <m>E</m> or <m>C</m>, <m>F</m> may consist of coincident points; this occurs when the line of the set passes through one or two of the diagonal points.<!-- Original: footnote † --><fn>It should be kept in mind that similar remarks and a similar definition may be made to the effect that the lines joining the vertices of a quadrilateral to a point <m>P</m> form a quadrangular set of lines, etc. (cf. <xref ref="ch4-sec-30" text="custom">§ 30</xref>, Chap. IV).</fn>
         </p>
 
         <p>
@@ -1609,7 +1609,7 @@
         </definition>
 
         <p>
-            It will be shown later (Chap. IV<!-- XREF: ch4 -->) that quadrangles oppositely placed with respect to a quadrangular set are indeed possible.
+            It will be shown later (<xref ref="ch4" text="custom">Chap. IV</xref>) that quadrangles oppositely placed with respect to a quadrangular set are indeed possible.
         </p>
 
         <!-- Original: Fig. 20 -->
