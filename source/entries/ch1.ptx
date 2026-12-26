@@ -292,24 +292,29 @@
                         <label at="label-l" anchor="(510,300)" alignment="c"><m>l</m></label>
                       </coordinates>
                       <annotations>
-                        <annotation ref="figure" text="Figure 4, case 2 of Theorem 4. Lines from P to C and from P to B, the line A B at the bottom, and the line l through A, T and B prime.">
-                          <annotation ref="line-AB" text="The line A B, horizontal at the bottom, through A at the left, C, and B at the right."/>
-                          <annotation ref="line-PC" text="The line joining C to P, running up from below C through T to P, and a little beyond P."/>
-                          <annotation ref="line-PB" text="The line B B prime, running up from below B through B prime to P, and a little beyond P."/>
-                          <annotation ref="line-l" text="The line l, which is A B prime, rising from A through T to B prime and beyond, where it is labelled l."/>
-                          <annotation ref="point-A" text="The point A, on l and on the line A B."/>
-                          <annotation ref="point-C" text="The point C, any point on A B, joined to P."/>
-                          <annotation ref="point-B" text="The point B, on A B, not on l."/>
-                          <annotation ref="point-P" text="The point P, where the lines from C and from B meet at the top."/>
-                          <annotation ref="point-Bp" text="The point B prime on l, collinear with B and P."/>
-                          <annotation ref="point-T" text="The point T, common to the line C P and the line l."/>
-                          <annotation ref="label-A" text="Label A."/>
-                          <annotation ref="label-C" text="Label C."/>
-                          <annotation ref="label-B" text="Label B."/>
-                          <annotation ref="label-P" text="Label P."/>
-                          <annotation ref="label-Bp" text="Label B prime."/>
-                          <annotation ref="label-T" text="Label T."/>
-                          <annotation ref="label-l" text="Label l, naming the line l."/>
+                        <annotation ref="figure" text="Figure 4, case 2 of Theorem 4: a triangle P C B with P at the top, cut by a line l. A, where l meets the base line, is outside the triangle. Five parts: the point P and four lines.">
+                          <annotation ref="point-P" text="P, the given point, at the top, not on l. The lines from B and from C meet here."><annotation ref="label-P"/></annotation>
+                          <annotation ref="line-l" text="The given line l, which is also the line A B prime, rising to the right through A, T and B prime.">
+                            <annotation ref="label-l"/>
+                            <annotation ref="point-A" text="A, first on l, where l meets the line A B."><annotation ref="label-A"/></annotation>
+                            <annotation ref="point-T" text="T, between A and B prime as drawn, where l meets the line C P."><annotation ref="label-T"/></annotation>
+                            <annotation ref="point-Bp" text="B prime, the point of l collinear with B and P."><annotation ref="label-Bp"/></annotation>
+                          </annotation>
+                          <annotation ref="line-AB" text="The line A B, horizontal at the bottom, through A, C and B. It does not contain P.">
+                            <annotation ref="point-A" text="A, at the left, also on l."/>
+                            <annotation ref="point-C" text="C, any point on A B; between A and B as drawn."><annotation ref="label-C"/></annotation>
+                            <annotation ref="point-B" text="B, at the right, not on l."><annotation ref="label-B"/></annotation>
+                          </annotation>
+                          <annotation ref="line-PB" text="The line B P, rising to the left through B, B prime and P.">
+                            <annotation ref="point-B" text="B, at the bottom, also on the line A B."/>
+                            <annotation ref="point-Bp" text="B prime, between B and P as drawn, where this line meets l."/>
+                            <annotation ref="point-P" text="P, at the top."/>
+                          </annotation>
+                          <annotation ref="line-PC" text="The line C P, rising to the right through C, T and P.">
+                            <annotation ref="point-C" text="C, at the bottom, also on the line A B."/>
+                            <annotation ref="point-T" text="T, between C and P as drawn, where this line meets l."/>
+                            <annotation ref="point-P" text="P, at the top."/>
+                          </annotation>
                         </annotation>
                       </annotations>
                     </diagram>

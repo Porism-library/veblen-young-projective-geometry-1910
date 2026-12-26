@@ -1511,44 +1511,57 @@
                         <label at="label-s" anchor="(687,406)" alignment="c"><m>s</m></label>
                       </coordinates>
                       <annotations>
-                        <annotation ref="figure" text="Figure 89, the proof that the center of a projectivity of tangents on a conic and the axis of the corresponding projectivity of points are pole and polar. A conic carries the homologous pairs A and A prime, B and B prime, C and C prime. The lines A prime B and A B prime meet in R, the lines A prime C and A C prime meet in S, and R S is the axis. Tangents at the six points meet in four marked points, which the dashed polars r and s join; r and s meet in the pole of the axis.">
-                          <annotation ref="conic" text="The conic, an oval through A at the top, A prime at the right, and C, B, C prime and B prime along its lower left side."/>
-                          <annotation ref="point-A" text="The point A on the conic, at its top, drawn as a small circle."/>
-                          <annotation ref="point-Ap" text="The point A prime on the conic, at its right, drawn as a small circle."/>
-                          <annotation ref="point-B" text="The point B on the conic, drawn as a small circle."/>
-                          <annotation ref="point-Bp" text="The point B prime on the conic, at its left, drawn as a small circle."/>
-                          <annotation ref="point-C" text="The point C on the conic, near its bottom, drawn as a small circle."/>
-                          <annotation ref="point-Cp" text="The point C prime on the conic, between B prime and B, drawn as a small circle."/>
-                          <annotation ref="tangent-A" text="The tangent at A, a horizontal line across the top of the figure."/>
-                          <annotation ref="tangent-Bp" text="The tangent at B prime, a nearly vertical line meeting the tangent at A."/>
-                          <annotation ref="tangent-Cp" text="The tangent at C prime, descending from the tangent at A to the lower right."/>
-                          <annotation ref="tangent-B" text="The tangent at B, running from the left down to the tangent at A prime."/>
-                          <annotation ref="tangent-C" text="The tangent at C, running from the left, gently down, to the tangent at A prime."/>
-                          <annotation ref="tangent-Ap" text="The tangent at A prime, a steep line at the right."/>
-                          <annotation ref="meet-A-Bp" text="The intersection of the tangents at A and B prime, a small circle on the tangent at A."/>
-                          <annotation ref="meet-A-Cp" text="The intersection of the tangents at A and C prime, a small circle at the left of the tangent at A."/>
-                          <annotation ref="meet-Ap-B" text="The intersection of the tangents at A prime and B, a small circle on the tangent at A prime."/>
-                          <annotation ref="meet-Ap-C" text="The intersection of the tangents at A prime and C, a small circle on the tangent at A prime."/>
-                          <annotation ref="line-ABp" text="The line A B prime, from A through B prime to R."/>
-                          <annotation ref="line-ApB" text="The line A prime B, from A prime through B to R."/>
-                          <annotation ref="line-ACp" text="The line A C prime, from A through C prime to S."/>
-                          <annotation ref="line-ApC" text="The line A prime C, from A prime through C to S."/>
-                          <annotation ref="point-R" text="The point R, where A prime B and A B prime meet, at the lower left, drawn as a small circle."/>
-                          <annotation ref="point-S" text="The point S, where A prime C and A C prime meet, below R, drawn as a small circle."/>
-                          <annotation ref="axis" text="The axis R S of the projectivity of points, a line through R and S at the lower left."/>
-                          <annotation ref="polar-r" text="The dashed line r, the polar of R, joining the intersection of the tangents at A and B prime to the intersection of the tangents at A prime and B."/>
-                          <annotation ref="polar-s" text="The dashed line s, the polar of S, joining the intersection of the tangents at A and C prime to the intersection of the tangents at A prime and C."/>
-                          <annotation ref="pole" text="A black dot where r and s meet, inside the conic: the pole of the axis R S."/>
-                          <annotation ref="label-A" text="The label A."/>
-                          <annotation ref="label-Ap" text="The label A prime."/>
-                          <annotation ref="label-B" text="The label B."/>
-                          <annotation ref="label-Bp" text="The label B prime."/>
-                          <annotation ref="label-C" text="The label C."/>
-                          <annotation ref="label-Cp" text="The label C prime."/>
-                          <annotation ref="label-R" text="The label R."/>
-                          <annotation ref="label-S" text="The label S."/>
-                          <annotation ref="label-r" text="The label r, beside the dashed polar r."/>
-                          <annotation ref="label-s" text="The label s, beside the dashed polar s."/>
+                        <annotation ref="figure" text="A conic with three pairs of homologous points, A and A prime, B and B prime, C and C prime; the axis R S of the projectivity of points, below left of the conic; and two dashed polars meeting at its pole inside the conic. Four parts.">
+                          <annotation ref="conic" text="The conic, an oval. Counterclockwise from the top, as drawn, it carries A, B prime, C prime, B, C and A prime.">
+                            <annotation ref="point-A" text="A, at the top, homologous to A prime."><annotation ref="label-A"/></annotation>
+                            <annotation ref="point-Bp" text="B prime, at the left, homologous to B."><annotation ref="label-Bp"/></annotation>
+                            <annotation ref="point-Cp" text="C prime, at the lower left, homologous to C."><annotation ref="label-Cp"/></annotation>
+                            <annotation ref="point-B" text="B, at the lower left, just past C prime."><annotation ref="label-B"/></annotation>
+                            <annotation ref="point-C" text="C, near the bottom."><annotation ref="label-C"/></annotation>
+                            <annotation ref="point-Ap" text="A prime, at the right."><annotation ref="label-Ap"/></annotation>
+                          </annotation>
+                          <annotation ref="axis-construction" text="The axis and the lines that determine it: two lines meeting in R, two lines meeting in S, and the axis R S.">
+                            <annotation ref="lines-to-R" text="The lines A prime B and A B prime, meeting in R.">
+                              <annotation ref="line-ApB" text="The line A prime B, from A prime through B to R."/>
+                              <annotation ref="line-ABp" text="The line A B prime, from A through B prime to R."/>
+                              <annotation ref="point-R" text="R, where A prime B and A B prime meet. It is on the axis, and its polar is r."><annotation ref="label-R"/></annotation>
+                            </annotation>
+                            <annotation ref="lines-to-S" text="The lines A prime C and A C prime, meeting in S.">
+                              <annotation ref="line-ApC" text="The line A prime C, from A prime through C to S."/>
+                              <annotation ref="line-ACp" text="The line A C prime, from A through C prime to S."/>
+                              <annotation ref="point-S" text="S, where A prime C and A C prime meet, below and right of R. It is on the axis, and its polar is s."><annotation ref="label-S"/></annotation>
+                            </annotation>
+                            <annotation ref="axis" text="The axis of the projectivity of points, the line through R and S. As drawn, it does not reach the conic."/>
+                          </annotation>
+                          <annotation ref="tangents" text="The tangents at the six points. Those at B prime and C prime are followed to the tangent at A, those at B and C to the tangent at A prime; the four meeting points have circles but no letters.">
+                            <annotation ref="tangent-A" text="The tangent at A, horizontal across the top. From left to right it carries its meetings with the tangents at C prime and B prime, then A.">
+                              <annotation ref="meet-A-Cp" text="The meeting of the tangents at A and C prime, an end of the polar s."/>
+                              <annotation ref="meet-A-Bp" text="The meeting of the tangents at A and B prime, an end of the polar r."/>
+                              <annotation ref="point-A" text="A, the point of contact."/>
+                            </annotation>
+                            <annotation ref="tangent-Ap" text="The tangent at A prime, steep, at the right. Going down it carries A prime, then its meetings with the tangents at C and B.">
+                              <annotation ref="point-Ap" text="A prime, the point of contact."/>
+                              <annotation ref="meet-Ap-C" text="The meeting of the tangents at A prime and C, an end of the polar s."/>
+                              <annotation ref="meet-Ap-B" text="The meeting of the tangents at A prime and B, an end of the polar r."/>
+                            </annotation>
+                            <annotation ref="tangent-B" text="The tangent at B, falling to the right until it meets the tangent at A prime."/>
+                            <annotation ref="tangent-Bp" text="The tangent at B prime, nearly vertical, going down from the tangent at A."/>
+                            <annotation ref="tangent-C" text="The tangent at C, falling gently to the right until it meets the tangent at A prime."/>
+                            <annotation ref="tangent-Cp" text="The tangent at C prime, falling to the right from the tangent at A."/>
+                          </annotation>
+                          <annotation ref="polars" text="The polars of R and S, dashed, and the point where they meet.">
+                            <annotation ref="polar-r" text="The line r, the polar of R. It joins the meeting of the tangents at A and B prime to the meeting of the tangents at A prime and B.">
+                              <annotation ref="label-r"/>
+                              <annotation ref="meet-A-Bp" text="The meeting of the tangents at A and B prime, on r."/>
+                              <annotation ref="meet-Ap-B" text="The meeting of the tangents at A prime and B, on r."/>
+                            </annotation>
+                            <annotation ref="polar-s" text="The line s, the polar of S. It joins the meeting of the tangents at A and C prime to the meeting of the tangents at A prime and C.">
+                              <annotation ref="label-s"/>
+                              <annotation ref="meet-A-Cp" text="The meeting of the tangents at A and C prime, on s."/>
+                              <annotation ref="meet-Ap-C" text="The meeting of the tangents at A prime and C, on s."/>
+                            </annotation>
+                            <annotation ref="pole" text="The pole of the axis R S, where r and s meet: a black dot inside the conic, without a letter. The text calls it the center of the projectivity of tangents."/>
+                          </annotation>
                         </annotation>
                       </annotations>
                     </diagram>
