@@ -1673,7 +1673,7 @@
             <statement>
                 <p>
                     The point thus associated with any line <m>p</m> in the plane of a conic, but not tangent to the conic, is called the <em>pole</em> of <m>p</m> with respect to the conic.
-                    If <m>p</m> is a tangent to the conic, the <em>pole</em> is defined as the point of contact of <m>P</m>.<!-- As printed: capital P (italic), where the sense calls for the line p; confirmed on a zoom of PDF 135. -->
+                    If <m>p</m> is a tangent to the conic, the <em>pole</em> is defined as the point of contact of <m>p</m><fn xml:id="ch5-corrected-1">The original prints <m>P</m>, an apparent misprint. The tangent is the line <m>p</m>.</fn>.
                 </p>
             </statement>
         </definition>
@@ -3285,7 +3285,7 @@
         <definition xml:id="ch5-definition-range-type-3">
             <statement>
                 <p>
-                    The set of all conics tangent to a line <m>q</m> and tangent to a line <m>p_0</m> at a point <m>P_0</m>, and such that no line on <m>P</m><!-- As printed: P with no subscript, where the sense calls for P_0; confirmed on a zoom of PDF 148. --> except <m>p_0</m> has the same pole with regard to two conics of the set, is called a <em>range of conics of Type III</em> (<xref ref="ch5-figure-69"/>).
+                    The set of all conics tangent to a line <m>q</m> and tangent to a line <m>p_0</m> at a point <m>P_0</m>, and such that no line on <m>P_0</m><fn xml:id="ch5-corrected-2">The original prints <m>P</m>, an apparent misprint. It is the point at which the conics touch <m>p_0</m>.</fn> except <m>p_0</m> has the same pole with regard to two conics of the set, is called a <em>range of conics of Type III</em> (<xref ref="ch5-figure-69"/>).
                 </p>
             </statement>
         </definition>

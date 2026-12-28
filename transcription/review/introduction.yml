@@ -43,4 +43,14 @@ decisions:
     severity: meaning
     verdict: fixed
     note: "The page has two ∞ braces. The top one joins m to the dashed line through P parallel to m. The right one joins m′ to the dashed horizontal line through P. They mark where parallels meet, not 'parts that run off to infinity'. The description was rewritten to say this."
+  - pdf_page: 20
+    where: 'p. 6'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'geomtry'
+    corrected: 'geometry'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Of codex's 12 findings, 3 were fixed: the paragraph continuing after Table (2) was merged, the references to the placeholder Chaps. VI, VII became printed words with an XREF comment, and the Fig. 2 description was corrected. The rest were rejected: the book title, six unnumbered section references, a paragraph split PreTeXt requires around sidebyside, and a comma that was already there. Claude reported nothing. The new book-wide rules are in conventions.md."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

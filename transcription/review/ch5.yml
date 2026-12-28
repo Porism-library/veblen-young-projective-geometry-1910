@@ -141,4 +141,23 @@ decisions:
     severity: minor
     verdict: rejected
     note: "A doubled footnote mark is settled by the standing rule: the one footnote is on Ex. 22, and a comment at Ex. 24 records the second mark."
+  - pdf_page: 135
+    where: 'p. 121'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'the point of contact of <m>P</m>'
+    corrected: 'the point of contact of <m>p</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 148
+    where: 'p. 134'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'no line on <m>P</m>'
+    corrected: 'no line on <m>P_0</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Fixed eleven references into the now-transcribed Chapters III, IV and XI (turned into xrefs), the Theorem 3/3′ references in Pascal's footnote, a paragraph break on p. 129, and the Fig. 49 and Fig. 63 descriptions. The rest were rejected: two-column theorem pairs and mid-section EXERCISES headings that PreTeXt cannot express, doubled footnote marks, footnotes on titles, and a stray speck on p. 131. The Chap. VIII reference keeps its XREF comment because that chapter is still a placeholder."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

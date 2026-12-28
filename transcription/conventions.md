@@ -26,3 +26,13 @@ reference page.
   two `xref`s joined by `<ndash/>`. (pp. 2-3, PDF 16-17)
 - **Tables of symbols.** A numbered table of symbols, like Tables (1), (1') and (2), is an
   `md` holding an `array`. (p. 3, PDF 17)
+
+## Corrected misprints
+
+- An apparent misprint is corrected in the text, with a footnote at the spot (`xml:id="…-corrected-k"`,
+  shown as "corrected") that gives what the original prints (the library's transcription policy). This is
+  done only where the page is clear, only one correction works, the surrounding text or mathematics forces
+  it and nothing else has to change, and only when a second reviewer who is not shown the correction
+  arrives at it too.
+- Everything else stays as printed, with a comment: unusual or inconsistent notation, old spelling, slips
+  of punctuation, and anything that may be an error of the author's mathematics rather than of the printing.

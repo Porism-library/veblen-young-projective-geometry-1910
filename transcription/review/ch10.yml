@@ -84,4 +84,23 @@ decisions:
     severity: minor
     verdict: rejected
     note: "Heading footnote moved to the first word with a comment, as the skill requires (no fn in a title)."
+  - pdf_page: 290
+    where: 'p. 276, Ex. 2'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'matrice verify'
+    corrected: 'matrices verify'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 306
+    where: 'p. 292'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Hence <m>B</m> may be written'
+    corrected: 'Hence <m>B^2</m> may be written'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Seven findings fixed: a paragraph split after a display, the italic 'polar operator', the Fig. 102 description, and XREF comments on four references to Propositions K₂/K₃ in placeholder Chapter IX. Six rejected under PreTeXt limits or the skill's rules. One question: α or Latin a in Ex. 21 (Type III)."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

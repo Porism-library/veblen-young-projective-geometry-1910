@@ -36,4 +36,14 @@ decisions:
     severity: minor
     verdict: rejected
     note: "The reviewer says the equation is run in on the prose line, set off by wide spacing. That is a display placed beside its lead-in, and keeping it as an md inside the same p preserves the text and the sense. PreTeXt cannot set a display on the same line as prose. The other choice, inline m, would lose the display. Layout only; no change."
+  - pdf_page: 275
+    where: 'p. 261'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'mutiplication'
+    corrected: 'multiplication'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Four references into Chapter VIII (pp. 256, 257 ×2, 268), left as XREF comments while ch8 was a placeholder, now link to the existing ch8 targets. Two findings were rejected: on p. 262 the reviewer quoted text that is not in the file, and on p. 275 the finding concerns layout only. Bash was unavailable, so the scan could not be zoomed. None of the decisions depended on reading a glyph."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

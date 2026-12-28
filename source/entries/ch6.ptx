@@ -591,8 +591,8 @@
         <corollary xml:id="ch6-corollary-3-1">
             <statement>
                 <p>
-                    For any point <m>P_x\, (\neq P_\infty)</m> on <m>l</m> we have the relations <m>P_1 \cdot P_x = P_x \cdot P_1 = P_x;\ P_0 \cdot P_x = P_x \cdot P_0 = P_0;\ P_\infty P_x = P_x \cdot P_\infty = P_x\, (P_x \neq P_0)</m>.
-                    <!-- In "(≠ P_∞)" the subscript is worn to a blob; read as ∞, the reading the sense requires. In the last relation "P_∞ P_x" is printed with no dot, and the right-hand member is printed P_x (the subscript matches the x of the following "(P_x"), where the sense wants P_∞. Both kept as printed; see the notes. -->
+                    For any point <m>P_x\, (\neq P_\infty)</m> on <m>l</m> we have the relations <m>P_1 \cdot P_x = P_x \cdot P_1 = P_x;\ P_0 \cdot P_x = P_x \cdot P_0 = P_0;\ P_\infty P_x = P_x \cdot P_\infty = P_\infty\, (P_x \neq P_0)</m>.
+                    <!-- In "(≠ P_∞)" the subscript is worn to a blob; read as ∞, the reading the sense requires. In the last relation "P_∞ P_x" is printed with no dot; kept as printed. -->
                 </p>
             </statement>
         </corollary>

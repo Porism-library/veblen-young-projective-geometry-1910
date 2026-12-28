@@ -109,4 +109,23 @@ decisions:
     severity: minor
     verdict: fixed
     note: "The page shows a glyph close to italic a in small type. Kept as alpha, which goes with beta, gamma, delta and does not change the mathematics; added a comment saying what the page shows."
+  - pdf_page: 241
+    where: 'p. 227'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'from the equation <m>\Pi \cdot \mathrm{I} \cdot \Pi^{-1}</m>'
+    corrected: 'from the equation <m>\Pi \cdot \mathrm{I} \cdot \Pi^{-1} = \mathrm{I}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 228
+    where: 'p. 214'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'is on the conic <m>C</m>'
+    corrected: 'is on the conic <m>C^2</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Three changes: the text after the Theorem 1 display now continues its paragraph (PDF 219), the Fig. 87 description is corrected (PDF 230), and a comment on the alpha/a glyph was added (PDF 249). The other findings were rejected: two-column theorem pairs (PreTeXt cannot express them), lettered assumption references (no rule makes them xrefs), a period already present, and a macro rendering."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
