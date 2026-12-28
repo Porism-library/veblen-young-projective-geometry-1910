@@ -1958,8 +1958,7 @@
                 <p>
                     By definition (<xref ref="ch11-sec-106"/>) the complex consists of all lines linearly dependent on five independent lines.
                     Let <m>a</m> be one of these which does not meet the other four, <m>b', c', d', e'</m>.
-                    <!-- "b'e'd'e'": the second letter is printed as e (checked at 600 dpi), where c' is expected. Kept as printed. -->
-                    The complex consists of all lines dependent on <m>a</m> and the congruence <m>b'e'd'e'</m>.
+                    The complex consists of all lines dependent on <m>a</m> and the congruence <m>b'c'd'e'</m>.
                     If this congruence is degenerate, it consists of all lines dependent on three sides of a triangle <m>cde</m> and a line <m>b</m> not in the plane of the triangle (Theorems <xref ref="ch11-theorem-14" text="global"/>, <xref ref="ch11-theorem-15" text="global"/>).
                     As <m>b</m> may be any line of a bundle, it may be chosen so as to meet <m>a</m>; <m>c</m> may be chosen so as to meet <m>b</m>, and <m>e</m> may be so chosen as to meet <m>a</m>.
                     Thus in this case the complex depends on five lines <m>a, b, c, d, e</m> not all coplanar, forming the edges of a simple pentagon.

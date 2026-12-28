@@ -44,4 +44,14 @@ decisions:
     severity: minor
     verdict: rejected
     note: "PreTeXt exercises have no printed label to carry the asterisk; the note hangs on the first word and the comment records that the * belongs to the exercise number."
+  - pdf_page: 45
+    where: 'p. 31, proof of Theorem S_n1, d'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'is on both <m>\mathsf{S}_r</m> and <m>\mathsf{S}_n</m>'
+    corrected: 'is on both <m>\mathsf{S}_r</m> and <m>\mathsf{R}_{n-1}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two real findings fixed: the printed period in Theorem 12 is now kept as printed with a comment, and the in-chapter references to Theorem S_n1 are xrefs. The other five findings ask for things PreTeXt cannot express or that the file already records in comments."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

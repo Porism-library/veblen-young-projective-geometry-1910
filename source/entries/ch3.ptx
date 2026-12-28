@@ -1618,8 +1618,8 @@
             <exercise xml:id="ch3-exercise-27-5">
                 <statement>
                     <p>
-                        <m>ABCD</m> is a tetrahedron and <m>a</m>,<!-- As printed (zoomed at 600 dpi): the first face is an italic a, not the alpha that beta, gamma, delta lead one to expect; likewise in "la" below. --> <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> the faces not containing <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> respectively, and <m>l</m> is any line not meeting an edge.
-                        The planes <m>(lA, lB, lC, lD)</m> are projective with the points <m>(la, l\beta, l\gamma, l\delta)</m>.
+                        <m>ABCD</m> is a tetrahedron and <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> the faces not containing <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> respectively, and <m>l</m> is any line not meeting an edge.
+                        The planes <m>(lA, lB, lC, lD)</m> are projective with the points <m>(l\alpha, l\beta, l\gamma, l\delta)</m>.
                     </p>
                 </statement>
             </exercise>

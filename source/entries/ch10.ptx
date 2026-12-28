@@ -769,7 +769,7 @@
                         The resulting collineation must, from this definition, be a homology.
                         Why?
                         Determine its center and its axis.
-                        By actual multiplication of the <!-- As printed: "matrice" (no final s) at the line end. -->matrice verify that its square is the identical collineation.
+                        By actual multiplication of the matrices verify<fn xml:id="ch10-corrected-1">The original prints <q>matrice</q>, an apparent typo.</fn> that its square is the identical collineation.
                     </p>
                 </statement>
             </exercise>
@@ -1823,7 +1823,7 @@
         <p>
             <em>Type II.</em> When the common self-polar figure is of Type <em>II</em>, one of the points lies on its polar, and therefore this polar is a tangent to each of the conics <m>A^2</m>, <m>B^2</m>.
             Since two tangents cannot intersect in a point of contact, the two lines of the self-polar figure are not both tangents.
-            Hence the point <m>B</m> of the self-polar figure which is on only one of the lines is the pole <!-- As printed: "ot" (for "of"); the zoom shows an o and a t. -->ot the line <m>b</m> of the figure which is on only one of the points (<xref ref="ch10-figure-101"/>), and the line <m>a</m> on the two points is tangent to both conics at the point <m>A</m> which is on the two lines.
+            Hence the point <m>B</m> of the self-polar figure which is on only one of the lines is the pole of the line <m>b</m> of the figure which is on only one of the points (<xref ref="ch10-figure-101"/>), and the line <m>a</m> on the two points is tangent to both conics at the point <m>A</m> which is on the two lines.
         </p>
 
         <p>
@@ -2027,7 +2027,7 @@
                 a_1x_1^2 + a_2x_2^2 + a_3x_3^2 = 0.
             </md>
             The condition that every point on <m>x_3 = 0</m> shall have the same polar with regard to this conic as with regard to <m>A^2</m> is <m>a_1 = -a_2</m>.
-            Hence <m>B</m> may be written
+            Hence <m>B^2</m> may be written<fn xml:id="ch10-corrected-2">The original prints <m>B</m>, an apparent misprint. It is the second conic.</fn>
             <md>
                 x_1^2 - x_2^2 + \lambda x_3^2 = 0.
             </md>
