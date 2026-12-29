@@ -10,7 +10,7 @@
         <chunking level="2"/>
     </common>
     <numbering>
-        <divisions level="2"/>
+        <divisions level="2" chapter-start="0"/>
         <blocks level="1"/>
         <equations level="1"/>
         <figures level="1" distinct="yes"/>
