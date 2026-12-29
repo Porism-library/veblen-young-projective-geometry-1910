@@ -10,7 +10,7 @@
 
         <p>
             In the following treatment of projective geometry we have chosen the point and the line as undefined elements.
-            We consider a <em>class</em> (cf. <xref ref="introduction-sec-2" text="custom">§ 2</xref>, <xref ref="introduction-sec-2" text="custom">p. 2</xref>) the elements of which we call <em>points</em>, and certain <em>undefined classes of points</em> which we call <em>lines</em>.
+            We consider a <em>class</em> (cf. <xref ref="introduction-sec-2" text="custom">§ 2</xref>, <xref ref="introduction-sec-2" text="custom">p. 2</xref>) the elements of which we call <term>points</term>, and certain <em>undefined classes of points</em> which we call <term>lines</term>.
             Here the words <em>point</em> and <em>line</em> are to be regarded as mere symbols devoid of all content except as implied in the assumptions (presently to be made) concerning them, and which <em>may represent any elements for which the latter may be valid propositions</em>.
             In other words, these elements are not to be considered as having properties in common with the points and lines of ordinary Euclidean geometry, except in so far as such properties are formal logical consequences of explicitly stated assumptions.
         </p>
@@ -18,22 +18,22 @@
         <p>
             We shall in the future generally use the capital letters of the alphabet, as <m>A</m>, <m>B</m>, <m>C</m>, <m>P</m>, etc., as names for points, and the small letters, as <m>a</m>, <m>b</m>, <m>c</m>, <m>l</m>, etc., as names for lines.
             If <m>A</m> and <m>B</m> denote the same point, this will be expressed by the relation <m>A = B</m>; if they represent distinct points, by the relation <m>A \neq B</m>.
-            If <m>A = B</m>, it is sometimes said that <em><m>A</m> coincides with <m>B</m></em>, or that <em><m>A</m> is coincident with <m>B</m></em>.
+            If <m>A = B</m>, it is sometimes said that <term><m>A</m> coincides with <m>B</m></term>, or that <term><m>A</m> is coincident with <m>B</m></term>.
             The same remarks apply to two lines, or indeed to any two elements of the same kind.
         </p>
 
         <p>
             All the relations used are defined in general logical terms, mainly by means of the relation of <em>belonging to a class</em> and the notion of <em>one-to-one correspondence</em>.
-            In case a point is an element of one of the classes of points which we call lines, we shall express this relation by any one of the phrases: the point <em>is on</em> or <em>lies on</em> or <em>is a point of</em> the line, or <em>is united with</em> the line; the line <em>passes through</em> or <em>contains</em> or <em>is united with</em> the point.
-            We shall often find it convenient to use also the phrase <em>the line is on the point</em> to express this relation.
+            In case a point is an element of one of the classes of points which we call lines, we shall express this relation by any one of the phrases: the point <term>is on</term> or <term>lies on</term> or <term>is a point of</term> the line, or <term>is united with</term> the line; the line <term>passes through</term> or <term>contains</term> or <term>is united with</term> the point.
+            We shall often find it convenient to use also the phrase <term>the line is on the point</term> to express this relation.
             Indeed, all the assumptions and theorems in this chapter will be stated consistently in this way.
             The reader will quickly become accustomed to this <q>on</q> language, which is introduced with the purpose
             <!-- page 16 (PDF 30) -->
             of exhibiting in its most elegant form one of the most far-reaching theorems of projective geometry (<xref ref="ch1-theorem-11"/>).
-            Two lines which have a point in common are said to <em>intersect in</em> or to <em>meet in</em> that point, or to <em>be on a common point</em>.
-            Also, if two distinct points lie on the same line, the line is said to <em>join</em> the points.
-            Points which are on the same line are said to be <em>collinear</em>; points which are not on the same line are said to be <em>noncollinear</em>.
-            Lines which are on the same point (i.e. contain the same point) are said to be <em>copunctal</em>, or <em>concurrent</em>.<!-- Original: footnote * --><fn>The object of this paragraph is simply to define the terms in common use in terms of the general logical notion of belonging to a class. In later portions of this book we may omit the explicit definition of such common terms when such definition is obvious.</fn>
+            Two lines which have a point in common are said to <term>intersect in</term> or to <term>meet in</term> that point, or to <term>be on a common point</term>.
+            Also, if two distinct points lie on the same line, the line is said to <term>join</term> the points.
+            Points which are on the same line are said to be <term>collinear</term>; points which are not on the same line are said to be <term>noncollinear</term>.
+            Lines which are on the same point (i.e. contain the same point) are said to be <term>copunctal</term>, or <term>concurrent</term>.<!-- Original: footnote * --><fn>The object of this paragraph is simply to define the terms in common use in terms of the general logical notion of belonging to a class. In later portions of this book we may omit the explicit definition of such common terms when such definition is obvious.</fn>
         </p>
 
         <p>
@@ -203,7 +203,7 @@
         <definition xml:id="ch1-definition-plane">
             <statement>
                 <p>
-                    If <m>P</m>, <m>Q</m>, <m>R</m> are three points not on the same line, and <m>l</m> is a line joining <m>Q</m> and <m>R</m>, the class <m>\mathsf{S}_2</m> of all points on the lines joining <m>P</m> to the points of <m>l</m> is called the <em>plane</em> determined by <m>P</m> and <m>l</m>.
+                    If <m>P</m>, <m>Q</m>, <m>R</m> are three points not on the same line, and <m>l</m> is a line joining <m>Q</m> and <m>R</m>, the class <m>\mathsf{S}_2</m> of all points on the lines joining <m>P</m> to the points of <m>l</m> is called the <term>plane</term> determined by <m>P</m> and <m>l</m>.
                 </p>
             </statement>
         </definition>
@@ -396,8 +396,8 @@
         </figure>
 
         <p>
-            If all the points of a line are points of a plane, the line is said to be a <em>line of the plane</em>, or to <em>lie in</em> or to <em>be in</em> or to <em>be on</em> the plane; the plane is said to <em>pass through</em>, or to <em>contain</em> the line, or we may also say <em>the plane is on the line</em>.
-            Further, a point of a plane is said to <em>be in</em> or to <em>lie in</em> the plane, and <em>the plane is on the point</em>.
+            If all the points of a line are points of a plane, the line is said to be a <term>line of the plane</term>, or to <term>lie in</term> or to <term>be in</term> or to <term>be on</term> the plane; the plane is said to <term>pass through</term>, or to <term>contain</term> the line, or we may also say <term>the plane is on the line</term>.
+            Further, a point of a plane is said to <term>be in</term> or to <term>lie in</term> the plane, and <term>the plane is on the point</term>.
         </p>
     </section>
 
@@ -408,7 +408,7 @@
 
         <p>
             The theorems of the preceding section were stated and proved on the assumption (explicitly stated in each case) that the necessary points and lines exist.
-            The <em>assumptions of extension</em>, <em>E</em>, insuring the existence of all the points which we consider, will be given presently.
+            The <term>assumptions of extension</term>, <em>E</em>, insuring the existence of all the points which we consider, will be given presently.
             The first of these, however, it is desirable to introduce at this point.
         </p>
 
@@ -825,17 +825,17 @@
         <definition xml:id="ch1-definition-three-space">
             <statement>
                 <p>
-                    If <m>P</m>, <m>Q</m>, <m>R</m>, <m>T</m> are four points not in the same plane, and if <m>\pi</m> is a plane containing <m>Q</m>, <m>R</m>, and <m>T</m>, the class <m>\mathsf{S}_3</m> of all points on the lines joining <m>P</m> to the points of <m>\pi</m> is called the <em>space of three dimensions</em>, or the <em>three-space</em> determined by <m>P</m> and <m>\pi</m>.
+                    If <m>P</m>, <m>Q</m>, <m>R</m>, <m>T</m> are four points not in the same plane, and if <m>\pi</m> is a plane containing <m>Q</m>, <m>R</m>, and <m>T</m>, the class <m>\mathsf{S}_3</m> of all points on the lines joining <m>P</m> to the points of <m>\pi</m> is called the <term>space of three dimensions</term>, or the <term>three-space</term> determined by <m>P</m> and <m>\pi</m>.
                 </p>
             </statement>
         </definition>
 
         <p>
-            If a point belongs to a three-space or is a point of a three-space, it is said to <em>be in</em> or to <em>lie in</em> or to <em>be on</em> the three-space.
+            If a point belongs to a three-space or is a point of a three-space, it is said to <term>be in</term> or to <term>lie in</term> or to <term>be on</term> the three-space.
             If all the points of a line or plane are points of a three-space <m>\mathsf{S}_3</m>, the line or plane is said
             <!-- page 21 (PDF 35) -->
-            to <em>lie in</em> or to <em>be in</em> or to <em>be on</em> the <m>\mathsf{S}_3</m>.
-            Also the three-space is said to <em>be on</em> the point, line, or plane.
+            to <term>lie in</term> or to <term>be in</term> or to <term>be on</term> the <m>\mathsf{S}_3</m>.
+            Also the three-space is said to <term>be on</term> the point, line, or plane.
             It is clear from the definition that <m>P</m> and every point of <m>\pi</m> are points of the three-space determined by <m>P</m> and <m>\pi</m>.
         </p>
 
@@ -1224,8 +1224,8 @@
         </corollary>
 
         <p>
-            Two planes are said to <em>determine</em> the line which they have in common, and to <em>intersect</em> or <em>meet</em> in that line.
-            Likewise if three planes have a point in common, they are said to <em>intersect</em> or <em>meet</em> in the point.
+            Two planes are said to <term>determine</term> the line which they have in common, and to <term>intersect</term> or <term>meet</term> in that line.
+            Likewise if three planes have a point in common, they are said to <term>intersect</term> or <term>meet</term> in the point.
         </p>
 
         <!-- Original: Corollary 4 (of Theorem 9) -->
@@ -1398,9 +1398,9 @@
 
         <!-- page 24 (PDF 38) -->
         <p>
-            It is convenient to use the term <em>coplanar</em> to describe points in the same plane.
-            And we shall use the term <em>skew</em> lines for lines that have no point in common.
-            Four noncoplanar points or two skew lines are said to <em>determine</em> the three-space in which they lie.
+            It is convenient to use the term <term>coplanar</term> to describe points in the same plane.
+            And we shall use the term <term>skew</term> lines for lines that have no point in common.
+            Four noncoplanar points or two skew lines are said to <term>determine</term> the three-space in which they lie.
         </p>
     </section>
 
@@ -1446,7 +1446,7 @@
         </p>
 
         <p>
-            The last may be called an assumption of <em>closure</em>.<!-- Original: footnote * --><fn>The terms <em>extension</em> and <em>closure</em> in this connection were suggested by N. J. Lennes. It will be observed that the notation has been so chosen that Ei insures the existence of a space of <m>i</m> dimensions, the line and the plane being regarded as spaces of one and two dimensions respectively.</fn>
+            The last may be called an assumption of <term>closure</term>.<!-- Original: footnote * --><fn>The terms <em>extension</em> and <em>closure</em> in this connection were suggested by N. J. Lennes. It will be observed that the notation has been so chosen that Ei insures the existence of a space of <m>i</m> dimensions, the line and the plane being regarded as spaces of one and two dimensions respectively.</fn>
         </p>
 
         <p>
@@ -1569,7 +1569,7 @@
                     </p>
                     <!-- "Definition." is printed in small capitals. -->
                     <p>
-                        Definition. If <m>P</m>, <m>Q</m>, <m>R</m>, <m>S</m>, <m>T</m> are five points not on the same three-space, and <m>\mathsf{S}_3</m> is a three-space on <m>Q</m>, <m>R</m>, <m>S</m>, <m>T</m>, the class <m>\mathsf{S}_4</m> of all points on the lines joining <m>P</m> to the points of <m>\mathsf{S}_3</m> is called the <em>four-space</em> determined by <m>P</m> and <m>\mathsf{S}_3</m>.
+                        Definition. If <m>P</m>, <m>Q</m>, <m>R</m>, <m>S</m>, <m>T</m> are five points not on the same three-space, and <m>\mathsf{S}_3</m> is a three-space on <m>Q</m>, <m>R</m>, <m>S</m>, <m>T</m>, the class <m>\mathsf{S}_4</m> of all points on the lines joining <m>P</m> to the points of <m>\mathsf{S}_3</m> is called the <term>four-space</term> determined by <m>P</m> and <m>\mathsf{S}_3</m>.
                     </p>
                     <p>
                         <ol marker="i.">
@@ -1753,16 +1753,16 @@
         <p>
             In all these propositions it is to be noted that a line is a class of points whose properties are determined by the assumptions, while a plane is a class of points specified by a definition.
             This definition in the <q>on</q> language is given below on the left, together with a definition obtained from it by the interchange of <em>point</em> and <em>plane</em>.
-            Two statements in this relation to one another are referred to as (space) <em>duals</em> of one another.
+            Two statements in this relation to one another are referred to as (space) <term>duals</term> of one another.
         </p>
 
         <!-- Original: two definitions set in two columns -->
         <sidebyside widths="45% 45%" margins="5%">
             <p>
-                If <m>P</m>, <m>Q</m>, <m>R</m> are points not on the same line, and <m>l</m> is a line on <m>Q</m> and <m>R</m>, the class <m>\mathsf{S}_2</m> of all points such that every point of <m>\mathsf{S}_2</m> is on a line with <m>P</m> and some point on <m>l</m> is called the <em>plane</em> determined by <m>P</m> and <m>l</m>.
+                If <m>P</m>, <m>Q</m>, <m>R</m> are points not on the same line, and <m>l</m> is a line on <m>Q</m> and <m>R</m>, the class <m>\mathsf{S}_2</m> of all points such that every point of <m>\mathsf{S}_2</m> is on a line with <m>P</m> and some point on <m>l</m> is called the <term>plane</term> determined by <m>P</m> and <m>l</m>.
             </p>
             <p>
-                If <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> are planes not on the same line, and <m>l</m> is a line on <m>\mu</m> and <m>\nu</m>, the class <m>\mathsf{B}_2</m> of all planes such that every plane of <m>\mathsf{B}_2</m> is on a line with <m>\lambda</m> and some plane on <m>l</m> is called the <em>bundle</em> determined by <m>\lambda</m> and <m>l</m>.
+                If <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> are planes not on the same line, and <m>l</m> is a line on <m>\mu</m> and <m>\nu</m>, the class <m>\mathsf{B}_2</m> of all planes such that every plane of <m>\mathsf{B}_2</m> is on a line with <m>\lambda</m> and some plane on <m>l</m> is called the <term>bundle</term> determined by <m>\lambda</m> and <m>l</m>.
             </p>
         </sidebyside>
 
@@ -1774,7 +1774,7 @@
 
         <!-- page 28 (PDF 42) -->
         <p>
-            With the aid of these observations we are now ready to establish the so-called principle of duality:
+            With the aid of these observations we are now ready to establish the so-called <term>principle of duality</term>:
         </p>
 
         <!-- Original: Theorem 11. The Theorem of Duality for a Space of Three Dimensions. (title in small capitals; in this copy the label is circled and the title underlined in a reader's pencil) -->
@@ -1798,8 +1798,8 @@
         </theorem>
 
         <p>
-            Any proposition obtained in accordance with the principle of duality just proved is called the <em>space dual</em> of the original proposition.
-            The point and plane are said to be <em>dual</em> elements; the line is <em>self-dual</em>.
+            Any proposition obtained in accordance with the principle of duality just proved is called the <term>space dual</term> of the original proposition.
+            The point and plane are said to be <term>dual</term> elements; the line is <term>self-dual</term>.
             We may derive from the above similar theorems on duality in a plane and at a point.
             For, consider a plane <m>\pi</m> and a point <m>P</m> not on <m>\pi</m>, together with all the lines joining <m>P</m> with every point of <m>\pi</m>.
             Then to every point of <m>\pi</m> will correspond a line through <m>P</m>, and to every line of <m>\pi</m> will correspond a plane through <m>P</m>.
@@ -1881,7 +1881,7 @@
         <definition xml:id="ch1-definition-n-space">
             <statement>
                 <p>
-                    If <m>P_0, P_1, P_2, \cdots, P_n</m> are <m>n + 1</m> points not on the same <m>(n - 1)</m>-space, and <m>\mathsf{S}_{n-1}</m> is an <m>(n - 1)</m>-space on <m>P_1, P_2, \cdots, P_n</m>, the class <m>\mathsf{S}_n</m> of all points on the lines joining <m>P_0</m> to the points of <m>\mathsf{S}_{n-1}</m> is called the <em><m>n</m>-space</em> determined by <m>P_0</m> and <m>\mathsf{S}_{n-1}</m>.
+                    If <m>P_0, P_1, P_2, \cdots, P_n</m> are <m>n + 1</m> points not on the same <m>(n - 1)</m>-space, and <m>\mathsf{S}_{n-1}</m> is an <m>(n - 1)</m>-space on <m>P_1, P_2, \cdots, P_n</m>, the class <m>\mathsf{S}_n</m> of all points on the lines joining <m>P_0</m> to the points of <m>\mathsf{S}_{n-1}</m> is called the <term><m>n</m>-space</term> determined by <m>P_0</m> and <m>\mathsf{S}_{n-1}</m>.
                 </p>
             </statement>
         </definition>
@@ -1896,7 +1896,7 @@
         <definition xml:id="ch1-definition-on">
             <statement>
                 <p>
-                    An <m>\mathsf{S}_r</m> is <em>on</em> an <m>\mathsf{S}_t</m> and an <m>\mathsf{S}_t</m> is <em>on</em> an <m>\mathsf{S}_r</m> <m>(r \lt t)</m>, provided that every point of <m>\mathsf{S}_r</m> is a point of <m>\mathsf{S}_t</m>.
+                    An <m>\mathsf{S}_r</m> is <term>on</term> an <m>\mathsf{S}_t</m> and an <m>\mathsf{S}_t</m> is <term>on</term> an <m>\mathsf{S}_r</m> <m>(r \lt t)</m>, provided that every point of <m>\mathsf{S}_r</m> is a point of <m>\mathsf{S}_t</m>.
                 </p>
             </statement>
         </definition>
@@ -1905,7 +1905,7 @@
         <definition xml:id="ch1-definition-independent">
             <statement>
                 <p>
-                    <m>k</m> points are said to be <em>independent</em>, if there is no <m>\mathsf{S}_{k-2}</m> which contains them all.
+                    <m>k</m> points are said to be <term>independent</term>, if there is no <m>\mathsf{S}_{k-2}</m> which contains them all.
                 </p>
             </statement>
         </definition>

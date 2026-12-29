@@ -13,8 +13,8 @@
         <definition xml:id="ch10-definition-correlation">
             <statement>
                 <p>
-                    A<!-- Original: footnote * on the chapter heading --><fn>All developments of this chapter are on the basis of Assumptions A, E, P, and <m>\mathrm{H}_0</m>. Cf. the exercise at the end of the last chapter.<!-- XREF: ch9, the exercise at the end of the chapter --></fn> projective correspondence between the elements of a plane of points and the elements of a plane of lines (whether they be on the same or on different bases) is called a <em>correlation</em>.
-                    Likewise, a projective correspondence between the elements of a bundle of planes and the elements of a bundle of lines is called a <em>correlation</em>.<!-- Original: footnote † --><fn>The terms <em>reciprocity</em> and <em>duality</em> are sometimes used in place of <em>correlation</em>.</fn>
+                    A<!-- Original: footnote * on the chapter heading --><fn>All developments of this chapter are on the basis of Assumptions A, E, P, and <m>\mathrm{H}_0</m>. Cf. the exercise at the end of the last chapter.<!-- XREF: ch9, the exercise at the end of the chapter --></fn> projective correspondence between the elements of a plane of points and the elements of a plane of lines (whether they be on the same or on different bases) is called a <term>correlation</term>.
+                    Likewise, a projective correspondence between the elements of a bundle of planes and the elements of a bundle of lines is called a <term>correlation</term>.<!-- Original: footnote † --><fn>The terms <term>reciprocity</term> and <term>duality</term> are sometimes used in place of <em>correlation</em>.</fn>
                 </p>
             </statement>
         </definition>
@@ -42,7 +42,7 @@
                 \Gamma'(l) = L.
             </md>
             That <m>\Gamma'</m> is also a correlation is evident (the formal proof may be supplied by the reader).
-            The transformation <m>\Gamma'</m> is called the correlation <em>induced</em> by <m>\Gamma</m>.
+            The transformation <m>\Gamma'</m> is called the correlation <term>induced</term> by <m>\Gamma</m>.
             If a correlation <m>\Gamma</m> transforms the lines <m>[l]</m> of a
             <!-- page 263 (PDF 277) -->
             plane into the points <m>[L]</m> of the plane, the correlation which transforms the points <m>[ll']</m> into the lines <m>[LL']</m> is the correlation induced by <m>\Gamma</m>.
@@ -69,7 +69,7 @@
         <definition xml:id="ch10-definition-polarity">
             <statement>
                 <p>
-                    A correlation in a plane in which the points and lines correspond doubly is called a <em>polarity</em>.
+                    A correlation in a plane in which the points and lines correspond doubly is called a <term>polarity</term>.
                 </p>
             </statement>
         </definition>
@@ -375,7 +375,7 @@
                 <mrow xml:id="ch10-eq-94-5">(a_{11}x_1 + a_{12}x_2 + a_{13}x_3)\, x_1' + (a_{21}x_1 + a_{22}x_2 + a_{23}x_3)\, x_2' \amp \tag{5}</mrow>
                 <mrow>{} + (a_{31}x_1 + a_{32}x_2 + a_{33}x_3)\, x_3' = 0. \amp</mrow>
             </md>
-            The left-hand member of <xref ref="ch10-eq-94-5" text="custom">(5)</xref> is a general <em>ternary bilinear form</em>.
+            The left-hand member of <xref ref="ch10-eq-94-5" text="custom">(5)</xref> is a general <term>ternary bilinear form</term>.
             We have then
         </p>
 
@@ -395,7 +395,7 @@
         <title>General projective group. Representation by matrices</title>
 
         <p>
-            The <em>general projective group</em> of transformations in a plane (which, under duality, we take as representative of the two-dimensional primitive forms) consists of all projective collineations (including the identity) and all correlations in the plane.
+            The <term>general projective group</term> of transformations in a plane (which, under duality, we take as representative of the two-dimensional primitive forms) consists of all projective collineations (including the identity) and all correlations in the plane.
             Since the product of two collineations is a collineation, the set of all projective collineations forms a subgroup of the general group.
             Since, however, the product of two correlations is a collineation, there exists no subgroup consisting entirely of correlations.<!-- Original: footnote * --><fn>A polarity and the identity form a group; but this forms no exception to the statement just made, since the identity must be regarded as a collineation.</fn>
         </p>
@@ -430,12 +430,12 @@
             <md>
                 \begin{pmatrix} a_{11} \amp a_{12} \amp a_{13} \\ a_{21} \amp a_{22} \amp a_{23} \\ a_{31} \amp a_{32} \amp a_{33} \end{pmatrix} \quad\text{and}\quad \begin{pmatrix} a_{11} \amp a_{21} \amp a_{31} \\ a_{12} \amp a_{22} \amp a_{32} \\ a_{13} \amp a_{23} \amp a_{33} \end{pmatrix},
             </md>
-            either of which is obtained from the other by interchanging rows and columns, one is called the <em>conjugate</em> or <em>transposed</em> matrix of the other.
+            either of which is obtained from the other by interchanging rows and columns, one is called the <term>conjugate</term> or <term>transposed</term> matrix of the other.
             The matrix
             <md>
                 \begin{pmatrix} A_{11} \amp A_{21} \amp A_{31} \\ A_{12} \amp A_{22} \amp A_{32} \\ A_{13} \amp A_{23} \amp A_{33} \end{pmatrix}
             </md>
-            is called the adjoint matrix of the matrix <m>\mathbf{A}</m>.
+            is called the <term>adjoint matrix</term> of the matrix <m>\mathbf{A}</m>.
             The <em>adjoint</em> matrix is clearly obtained by replacing each element of the transposed matrix by its cofactor.
             Equations (2) of § 67<!-- XREF: ch7-sec-67, Equations (2) --> show that <em>the adjoint of a given matrix represents the inverse of the collineation represented by the given matrix.</em>
             Indeed, by direct multiplication,
@@ -443,7 +443,7 @@
                 \begin{pmatrix} a_{11} \amp a_{12} \amp a_{13} \\ a_{21} \amp a_{22} \amp a_{23} \\ a_{31} \amp a_{32} \amp a_{33} \end{pmatrix} \begin{pmatrix} A_{11} \amp A_{21} \amp A_{31} \\ A_{12} \amp A_{22} \amp A_{32} \\ A_{13} \amp A_{23} \amp A_{33} \end{pmatrix} = \begin{pmatrix} A \amp 0 \amp 0 \\ 0 \amp A \amp 0 \\ 0 \amp 0 \amp A \end{pmatrix};
             </md>
             and the matrix just obtained clearly represents the identical collineation.
-            Since, when a matrix is thought of as representing a collineation, we may evidently remove any common factor from all the elements of the matrix, the latter matrix is equivalent to the so-called identical matrix,<!-- Original: footnote * --><fn>In the general theory of matrices these two matrices are not, however, regarded as the same. It is only the interpretation of them as collineations which renders them equivalent.</fn>
+            Since, when a matrix is thought of as representing a collineation, we may evidently remove any common factor from all the elements of the matrix, the latter matrix is equivalent to the so-called <term>identical matrix</term>,<!-- Original: footnote * --><fn>In the general theory of matrices these two matrices are not, however, regarded as the same. It is only the interpretation of them as collineations which renders them equivalent.</fn>
             <md>
                 \begin{pmatrix} 1 \amp 0 \amp 0 \\ 0 \amp 1 \amp 0 \\ 0 \amp 0 \amp 1 \end{pmatrix}.
             </md>
@@ -526,7 +526,7 @@
                 <statement>
                     <p>
                         Show that if <m>[\Pi]</m> is the set of all collineations in a plane and <m>\Gamma_1</m> is any correlation, the set of all correlations in the plane is <m>[\Pi\Gamma_1]</m>, so that the two sets of transformations <m>[\Pi]</m> and <m>[\Pi\Gamma_1]</m> comprise the general projective group in the plane.
-                        By virtue of this fact the subgroup of all projective collineations is said to be of <em>index 2</em> in the general projective group.<!-- Original: footnote * --><fn>A subgroup <m>[\Pi]</m> of a group is said to be of index <m>n</m>, if there exist <m>n - 1</m> transformations <m>\Gamma_i\ (i = 1, 2, \cdots n - 1)</m>, such that the <m>n - 1</m> sets <m>[\Pi\Gamma_i]</m> of transformations together with the set <m>[\Pi]</m> contain all the transformations of the group, while no two transformations within the same set or from any two sets are identical.</fn>
+                        By virtue of this fact the subgroup of all projective collineations is said to be of <term>index 2</term> in the general projective group.<!-- Original: footnote * --><fn>A subgroup <m>[\Pi]</m> of a group is said to be of <term>index <m>n</m></term>, if there exist <m>n - 1</m> transformations <m>\Gamma_i\ (i = 1, 2, \cdots n - 1)</m>, such that the <m>n - 1</m> sets <m>[\Pi\Gamma_i]</m> of transformations together with the set <m>[\Pi]</m> contain all the transformations of the group, while no two transformations within the same set or from any two sets are identical.</fn>
                     </p>
                 </statement>
             </exercise>
@@ -567,7 +567,7 @@
             </md>
             <!-- page 272 (PDF 286) -->
             which represent a unique point, unless it should happen that all the determinants on the right of this equation vanish.
-            Leaving aside this possibility for the moment, we see that every root of Equation <xref ref="ch10-eq-96-2" text="custom">(2)</xref>, which is called the <em>characteristic equation</em> of the collineation (or of the representative matrix), gives rise to a unique double point.
+            Leaving aside this possibility for the moment, we see that every root of Equation <xref ref="ch10-eq-96-2" text="custom">(2)</xref>, which is called the <term>characteristic equation</term> of the collineation (or of the representative matrix), gives rise to a unique double point.
             Moreover, every double point is obtainable in this way.
             This is the analytic form of the fact already noted, that <em>a collineation which is not a homology or an elation cannot have more than three double points</em>, unless it is the identical collineation.
         </p>
@@ -646,10 +646,10 @@
             In case the collineation is of Type <em>I</em>, it is completely determined if the projectivities on two sides of the invariant triangle are given.
             There must therefore be a relation between the projectivities on the three sides of the invariant triangle (cf. <xref ref="ch10-exercise-96-5" text="custom">Ex. 5, p. 276</xref>).
             In a collineation of Type <em>II</em> the projectivity is parabolic on one of the invariant lines but not on the other.
-            The point in which the two invariant lines meet may therefore be called <em>singly parabolic</em>.
+            The point in which the two invariant lines meet may therefore be called <term>singly parabolic</term>.
             The collineation is completely determined if the projectivities on the two invariant lines are given.
             In a collineation of Type <em>III</em> the projectivity on the invariant line is parabolic, as likewise the projectivity on the invariant point.
-            The fixed point may then be called <em>doubly parabolic</em>.
+            The fixed point may then be called <term>doubly parabolic</term>.
             The projectivities on the invariant lines of a collineation of Type <em>V</em> are parabolic except the one on the axis which is the identity.
             The center is thus a singly parabolic point.
             In the table of <xref ref="ch10-theorem-6"/> the symbols 3, 2, and 1 may be taken to indicate doubly and singly and nonparabolic points respectively.<!-- Original: footnote * --><fn>For a more detailed discussion of collineations, reference may be made to Newson, <articletitle>A New Theory of Collineations, etc.</articletitle>, <pubtitle>American Journal of Mathematics</pubtitle>, Vol. XXIV, p. 109.</fn>
@@ -820,7 +820,7 @@
                         The set of all collineations obtained by giving the parameters <m>a, b</m> all possible values forms a group.
                         Show that the collineations <m>x' = ax</m>, <m>y' = a^ry</m>, where <m>r</m> is constant for all collineations of the set, form a subgroup.
                         Show that every collineation of this subgroup leaves invariant every curve whose equation is <m>y = cx^r</m>, where <m>c</m> is any constant.
-                        Such curves are called <em>path curves</em> of the collineations.
+                        Such curves are called <term>path curves</term> of the collineations.
                     </p>
                 </statement>
             </exercise>
@@ -980,7 +980,7 @@
 
         <p>
             We inquire now regarding the existence of double pairs of a correlation in a plane.
-            By a <em>double pair</em> is meant a point <m>X</m> and a line <m>u</m> such that the correlation transforms <m>X</m> into <m>u</m> and also transforms <m>u</m> into <m>X</m>; in symbols, if <m>\Gamma</m> is the correlation, such that <m>\Gamma(X) = u</m> and <m>\Gamma(u) = X</m>.
+            By a <term>double pair</term> is meant a point <m>X</m> and a line <m>u</m> such that the correlation transforms <m>X</m> into <m>u</m> and also transforms <m>u</m> into <m>X</m>; in symbols, if <m>\Gamma</m> is the correlation, such that <m>\Gamma(X) = u</m> and <m>\Gamma(u) = X</m>.
             We have already seen (<xref ref="ch10-theorem-3"/>) that if the vertices and opposite sides of a triangle are double pairs of a correlation, the correlation is a polarity.
         </p>
 
@@ -1038,7 +1038,7 @@
             <md>
                 a_{ij} = a_{ji}, \qquad (i, j = 1, 2, 3).
             </md>
-            The matrix in question must then be <em>symmetrical</em>.
+            The matrix in question must then be <term>symmetrical</term>.
             If, on the other hand, we have <m>a_{11} = a_{22} = a_{33} = 0</m>, there must be some coefficient <m>a_{ij}</m> different from 0.
             Suppose, for example, <m>a_{12} \neq 0</m>.
             Then the relation <m>a_{12} - ka_{21} = 0</m> shows that neither <m>k</m> nor <m>a_{21}</m> can be 0.
@@ -1186,8 +1186,8 @@
         <definition xml:id="ch10-definition-pole-polar">
             <statement>
                 <p>
-                    Two homologous elements of a polarity in a plane are called <em>pole</em> and <em>polar</em>, the point being the <em>pole</em> of the line and the line being the <em>polar</em> of the point.
-                    If two points are so situated that one is on the polar of the other, they are said to be <em>conjugate</em>.
+                    Two homologous elements of a polarity in a plane are called <term>pole</term> and <term>polar</term>, the point being the <em>pole</em> of the line and the line being the <em>polar</em> of the point.
+                    If two points are so situated that one is on the polar of the other, they are said to be <term>conjugate</term>.
                 </p>
             </statement>
         </definition>
@@ -1204,7 +1204,7 @@
             As was to be expected, this condition is symmetrical in the coördinates of the two points <m>P</m> and <m>P'</m>.
             By placing <m>x_i' = x_i</m> we obtain the
             <!-- page 283 (PDF 297) -->
-            condition that the point <m>P</m> be <em>self-conjugate</em>, i.e. that it be on its polar.
+            condition that the point <m>P</m> be <term>self-conjugate</term>, i.e. that it be on its polar.
             We thus obtain the result:
         </p>
 
@@ -1223,7 +1223,7 @@
         </theorem>
 
         <p>
-            This conic is called the <em>fundamental conic</em> of the polarity.
+            This conic is called the <term>fundamental conic</term> of the polarity.
             All of its points may be improper, but it can never degenerate, for, if so, the determinant <m>|a_{ij}|</m> would have to vanish (cf. Ex., p. 187<!-- XREF: page 187 (PDF 201), the exercise in ch7 -->).
             By duality we obtain
         </p>
@@ -1335,7 +1335,7 @@
         </p>
 
         <p>
-            Now it is readily verified that the latter of these equations may be derived from the equation <xref ref="ch10-eq-99-1" text="custom">(1)</xref> of the conic by applying to the left-hand member of this equation the <em>polar operator</em>
+            Now it is readily verified that the latter of these equations may be derived from the equation <xref ref="ch10-eq-99-1" text="custom">(1)</xref> of the conic by applying to the left-hand member of this equation the <term>polar operator</term>
             <!-- page 285 (PDF 299) -->
             <md>
                 x_1' \frac{\partial}{\partial x_1} + x_2' \frac{\partial}{\partial x_2} + x_3' \frac{\partial}{\partial x_3}
@@ -2233,7 +2233,7 @@
                         Give a linear construction for <m>Q</m> (cf. Ex. 3, p. 136<!-- XREF: page 136 (PDF 150), Exercise 3 in ch5 -->).
                         The correspondence obtained by letting every point <m>P</m> correspond to the associated point <m>Q</m> is a <q>quadratic birational transformation.</q>
                         Determine the equations representing this transformation.
-                        The point <m>Q</m>, which is conjugate to <m>P</m> with regard to all the conics of the pencil, is called the <em>conjugate</em> of <m>P</m> with respect to the pencil.
+                        The point <m>Q</m>, which is conjugate to <m>P</m> with regard to all the conics of the pencil, is called the <term>conjugate</term> of <m>P</m> with respect to the pencil.
                         The locus of the conjugates of the points of a line with regard to a pencil of conics is a conic (cf. <xref ref="ch5-exercise-misc-31" text="custom">Ex. 31</xref>, p. 140).
                     </p>
                 </statement>
@@ -2593,7 +2593,7 @@
                             \lambda f + \mu g + \nu h = 0,
                         </md>
                         <!-- page 297 (PDF 311) -->
-                        <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> being variable parameters, is called a <em>bundle</em> of conics.
+                        <m>\lambda</m>, <m>\mu</m>, <m>\nu</m> being variable parameters, is called a <term>bundle</term> of conics.
                         Through every point of the plane passes a pencil of conics belonging to this bundle; through any two distinct points passes in general one and only one conic of the bundle.
                         If the conics <m>f</m>, <m>g</m>, <m>h</m> have a point in common, this point is common to all the conics of the bundle.
                         Give a nonalgebraic definition of a bundle of conics.

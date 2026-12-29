@@ -17,8 +17,8 @@
         </p>
 
         <p>
-            Given a line <m>l</m>, and on <m>l</m> three distinct (arbitrary) fixed points which for convenience and suggestiveness we denote by <m>P_0</m>, <m>P_1</m>, <m>P_\infty</m>, we define two <em>one-valued operations</em><!-- Original: footnote ‡ --><fn>By a <em>one-valued operation</em> <m>\circ</m> on a pair of points <m>A</m>, <m>B</m> is meant any process whereby with every pair <m>A</m>, <m>B</m> is associated a point <m>C</m>, which is unique provided the order of <m>A</m>, <m>B</m> is given; in symbols <m>A \circ B = C</m>. Here <q>order</q> has no geometrical significance, but implies merely the formal difference of <m>A \circ B</m> and <m>B \circ A</m>. If <m>A \circ B = B \circ A</m>, the operation is <em>commutative;</em> if <m>(A \circ B) \circ C = A \circ (B \circ C)</m>, the operation is <em>associative.</em></fn> on pairs of points of <m>l</m> with reference to the <em>fundamental points</em> <m>P_0</m>, <m>P_1</m>, <m>P_\infty</m>.
-            The fundamental points are said to determine a <em>scale</em> on <m>l</m>.
+            Given a line <m>l</m>, and on <m>l</m> three distinct (arbitrary) fixed points which for convenience and suggestiveness we denote by <m>P_0</m>, <m>P_1</m>, <m>P_\infty</m>, we define two <em>one-valued operations</em><!-- Original: footnote ‡ --><fn>By a <term>one-valued operation</term> <m>\circ</m> on a pair of points <m>A</m>, <m>B</m> is meant any process whereby with every pair <m>A</m>, <m>B</m> is associated a point <m>C</m>, which is unique provided the order of <m>A</m>, <m>B</m> is given; in symbols <m>A \circ B = C</m>. Here <q>order</q> has no geometrical significance, but implies merely the formal difference of <m>A \circ B</m> and <m>B \circ A</m>. If <m>A \circ B = B \circ A</m>, the operation is <term>commutative;</term> if <m>(A \circ B) \circ C = A \circ (B \circ C)</m>, the operation is <term>associative.</term></fn> on pairs of points of <m>l</m> with reference to the <term>fundamental points</term> <m>P_0</m>, <m>P_1</m>, <m>P_\infty</m>.
+            The fundamental points are said to determine a <term>scale</term> on <m>l</m>.
         </p>
 
         <!-- Original: unnumbered Definition (of addition), page 141 (PDF 155) -->
@@ -27,10 +27,10 @@
                 <p>
                     In any plane through <m>l</m> let <m>l_\infty</m> and <m>l_\infty'</m> be any two lines through <m>P_\infty</m>, and let <m>l_0</m> be any line through <m>P_0</m> meeting <m>l_\infty</m> and <m>l_\infty'</m> in points <m>A</m> and <m>A'</m> respectively (<xref ref="ch6-figure-71" text="custom">fig. 71</xref>).
                     Let <m>P_x</m> and <m>P_y</m> be any two points of <m>l</m>, and let the lines <m>P_xA</m> and <m>P_yA'</m> meet <m>l_\infty'</m> and <m>l_\infty</m> in the points <m>X</m> and <m>Y</m> respectively.
-                    The point <m>P_{x+y}</m>, in which the line <m>XY</m> meets <m>l</m>, is called the <em>sum</em> of the points <m>P_x</m> and <m>P_y</m> (in symbols <m>P_x + P_y = P_{x+y}</m>) in
+                    The point <m>P_{x+y}</m>, in which the line <m>XY</m> meets <m>l</m>, is called the <term>sum</term> of the points <m>P_x</m> and <m>P_y</m> (in symbols <m>P_x + P_y = P_{x+y}</m>) in
                     <!-- page 142 (PDF 156) -->
                     the scale <m>P_0</m>, <m>P_1</m>, <m>P_\infty</m>.
-                    The operation of obtaining the sum of two points is called <em>addition.</em><!-- Original: footnote * (its text holds Fig. 72, which is set below, after Corollary 2 of Theorem 1) --><fn xml:id="ch6-fn-addition-origin">The historical origin of this construction will be evident on inspection of the attached figure.<!-- The attached figure is Fig. 72 (ch6-figure-72), set below after Corollary 2 of Theorem 1. --> This is the figure which results, if we choose for <m>l_\infty'</m> the <q>line at infinity</q> in the plane in the sense of ordinary Euclidean geometry (cf. <xref ref="introduction-sec-3" text="custom">p. 8</xref>). The construction is clearly equivalent to a translation of the vector <m>P_0P_y</m> along the line <m>l</m>, which brings its initial point into coincidence with the terminal point of the vector <m>P_0P_x</m>, which is the ordinary construction for the sum of two vectors on a line.</fn>
+                    The operation of obtaining the sum of two points is called <term>addition.</term><!-- Original: footnote * (its text holds Fig. 72, which is set below, after Corollary 2 of Theorem 1) --><fn xml:id="ch6-fn-addition-origin">The historical origin of this construction will be evident on inspection of the attached figure.<!-- The attached figure is Fig. 72 (ch6-figure-72), set below after Corollary 2 of Theorem 1. --> This is the figure which results, if we choose for <m>l_\infty'</m> the <q>line at infinity</q> in the plane in the sense of ordinary Euclidean geometry (cf. <xref ref="introduction-sec-3" text="custom">p. 8</xref>). The construction is clearly equivalent to a translation of the vector <m>P_0P_y</m> along the line <m>l</m>, which brings its initial point into coincidence with the terminal point of the vector <m>P_0P_x</m>, which is the ordinary construction for the sum of two vectors on a line.</fn>
                 </p>
             </statement>
         </definition>
@@ -480,9 +480,9 @@
                     Let <m>P_x</m>, <m>P_y</m> be any two points of <m>l</m>, and let the lines <m>P_xA</m> and <m>P_yB</m> meet <m>l_\infty</m> and <m>l_0</m> in the points <m>X</m> and <m>Y</m> respectively.
                     The point <m>P_{xy}</m> in which the line <m>XY</m> meets <m>l</m> is
                     <!-- page 145 (PDF 159) -->
-                    called the <em>product of <m>P_x</m> by <m>P_y</m></em> (in symbols <m>P_x \cdot P_y = P_{xy}</m>) in the scale <m>P_0</m>, <m>P_1</m>, <m>P_\infty</m> on <m>l</m>.
-                    The operation of obtaining the product of two points is called <em>multiplication.</em><!-- Original: footnote * (its text holds Fig. 75, which is set below, after Corollary 2 of Theorem 3) --><fn xml:id="ch6-fn-multiplication-origin">The origin of this construction may also be seen in a simple construction of metric Euclidean geometry, which results from the construction of the definition by letting the line <m>l_\infty</m> be the <q>line at infinity</q> (cf. <xref ref="introduction-sec-3" text="custom">p. 8</xref>). In the attached figure<!-- Fig. 75 (ch6-figure-75), set below after Corollary 2 of Theorem 3. --> which gives this metric construction we have readily, from similar triangles, the proportions: <m>\dfrac{P_0P_1}{P_0P_y} = \dfrac{P_0A}{P_0Y} = \dfrac{P_0P_x}{P_0P_{xy}}</m>,<!-- The proportions are printed as a display; PreTeXt allows no display in a footnote. --> which, on taking the segment <m>P_0P_1 = 1</m>, gives the desired result <m>P_0P_{xy} = P_0P_x \cdot P_0P_y</m>.</fn>
-                    Each of the points <m>P_x</m>, <m>P_y</m> is called a <em>factor</em> of the product <m>P_x \cdot P_y</m>.
+                    called the <term>product of <m>P_x</m> by <m>P_y</m></term> (in symbols <m>P_x \cdot P_y = P_{xy}</m>) in the scale <m>P_0</m>, <m>P_1</m>, <m>P_\infty</m> on <m>l</m>.
+                    The operation of obtaining the product of two points is called <term>multiplication.</term><!-- Original: footnote * (its text holds Fig. 75, which is set below, after Corollary 2 of Theorem 3) --><fn xml:id="ch6-fn-multiplication-origin">The origin of this construction may also be seen in a simple construction of metric Euclidean geometry, which results from the construction of the definition by letting the line <m>l_\infty</m> be the <q>line at infinity</q> (cf. <xref ref="introduction-sec-3" text="custom">p. 8</xref>). In the attached figure<!-- Fig. 75 (ch6-figure-75), set below after Corollary 2 of Theorem 3. --> which gives this metric construction we have readily, from similar triangles, the proportions: <m>\dfrac{P_0P_1}{P_0P_y} = \dfrac{P_0A}{P_0Y} = \dfrac{P_0P_x}{P_0P_{xy}}</m>,<!-- The proportions are printed as a display; PreTeXt allows no display in a footnote. --> which, on taking the segment <m>P_0P_1 = 1</m>, gives the desired result <m>P_0P_{xy} = P_0P_x \cdot P_0P_y</m>.</fn>
+                    Each of the points <m>P_x</m>, <m>P_y</m> is called a <term>factor</term> of the product <m>P_x \cdot P_y</m>.
                 </p>
             </statement>
         </definition>
@@ -981,9 +981,9 @@
         <definition xml:id="ch6-definition-subtraction">
             <statement>
                 <p>
-                    Given two points <m>P_a</m>, <m>P_b</m> on <m>l</m>, the operation determining a point <m>P_x</m> satisfying the relation <m>P_a + P_x = P_b</m> is called <em>subtraction;</em> in symbols <m>P_b - P_a = P_x</m>.
-                    The point <m>P_x</m> is called the <em>difference</em> of <m>P_b</m> from <m>P_a</m>.
-                    Subtraction is the <em>inverse</em> of addition.
+                    Given two points <m>P_a</m>, <m>P_b</m> on <m>l</m>, the operation determining a point <m>P_x</m> satisfying the relation <m>P_a + P_x = P_b</m> is called <term>subtraction;</term> in symbols <m>P_b - P_a = P_x</m>.
+                    The point <m>P_x</m> is called the <term>difference</term> of <m>P_b</m> from <m>P_a</m>.
+                    Subtraction is the <term>inverse</term> of addition.
                 </p>
             </statement>
         </definition>
@@ -1016,8 +1016,8 @@
         <definition xml:id="ch6-definition-division">
             <statement>
                 <p>
-                    Given two points <m>P_a</m>, <m>P_b</m> on <m>l</m>; the point <m>P_x</m> determined by the relation <m>P_a \cdot P_x = P_b</m> is called the <em>quotient</em> of <m>P_b</m> by <m>P_a</m> (also the <em>ratio</em> of <m>P_b</m> to <m>P_a</m>); in symbols <m>P_b / P_a = P_x</m>, or <m>P_b : P_a = P_x</m>.
-                    The operation determining <m>P_b / P_a</m> is called <em>division;</em> it is the inverse of multiplication.<!-- Original: footnote * --><fn>What we have defined is more precisely <em>right-handed division.</em> The left-handed quotient is defined similarly as the point <m>P_x</m> determined by the relation <m>P_x \cdot P_a = P_b</m>. In a commutative algebra they are of course equivalent.</fn>
+                    Given two points <m>P_a</m>, <m>P_b</m> on <m>l</m>; the point <m>P_x</m> determined by the relation <m>P_a \cdot P_x = P_b</m> is called the <term>quotient</term> of <m>P_b</m> by <m>P_a</m> (also the <term>ratio</term> of <m>P_b</m> to <m>P_a</m>); in symbols <m>P_b / P_a = P_x</m>, or <m>P_b : P_a = P_x</m>.
+                    The operation determining <m>P_b / P_a</m> is called <term>division;</term> it is the inverse of multiplication.<!-- Original: footnote * --><fn>What we have defined is more precisely <term>right-handed division.</term> The left-handed quotient is defined similarly as the point <m>P_x</m> determined by the relation <m>P_x \cdot P_a = P_b</m>. In a commutative algebra they are of course equivalent.</fn>
                 </p>
             </statement>
         </definition>
@@ -1046,7 +1046,7 @@
         </corollary>
 
         <p>
-            Addition, subtraction, multiplication, and division are known as the four <em>rational</em> operations.
+            Addition, subtraction, multiplication, and division are known as the four <term>rational</term> operations.
         </p>
     </section>
 
@@ -1063,7 +1063,7 @@
         <definition xml:id="ch6-definition-number-system">
             <statement>
                 <p>
-                    A set <m>\mathsf{N}</m> of elements is said to form a <em>number system,</em> provided two distinct operations, which we will denote by <m>\oplus</m> and <m>\odot</m> respectively, exist and operate on pairs of elements of <m>\mathsf{N}</m> under the following conditions:
+                    A set <m>\mathsf{N}</m> of elements is said to form a <term>number system,</term> provided two distinct operations, which we will denote by <m>\oplus</m> and <m>\odot</m> respectively, exist and operate on pairs of elements of <m>\mathsf{N}</m> under the following conditions:
                     <ol marker="1.">
                         <li>
                             <p>
@@ -1084,8 +1084,8 @@
                     </ol>
                 </p>
                 <p>
-                    The elements of a number system are called <em>numbers;</em> the two operations <m>\oplus</m> and <m>\odot</m> are called <em>addition</em> and <em>multiplication</em> respectively.
-                    If a number system forms commutative groups with respect to both addition and multiplication, the numbers are said to form a <em>field.</em><!-- Original: footnote ‡ --><fn>The class of all ordinary rational numbers forms a field; also the class of real numbers; and the class of all integers reduced modulo <m>p</m> (<m>p</m> a prime), etc.</fn>
+                    The elements of a number system are called <term>numbers;</term> the two operations <m>\oplus</m> and <m>\odot</m> are called <term>addition</term> and <term>multiplication</term> respectively.
+                    If a number system forms commutative groups with respect to both addition and multiplication, the numbers are said to form a <term>field.</term><!-- Original: footnote ‡ --><fn>The class of all ordinary rational numbers forms a field; also the class of real numbers; and the class of all integers reduced modulo <m>p</m> (<m>p</m> a prime), etc.</fn>
                 </p>
             </statement>
         </definition>
@@ -1098,7 +1098,7 @@
             <em>The whole terminology of this algebra, in so far as it is definable in terms of the four rational operations, will in the future be assumed as defined.</em>
             We shall not, therefore, stop to define such terms as <em>reciprocal of a number</em>, <em>exponent</em>, <em>equation</em>, <em>satisfy</em>, <em>solution</em>, <em>root</em>, etc.
             The element of a number system represented by a letter as <m>a</m> will be spoken of as the <em>value</em> of <m>a</m>.
-            A letter which represents any one of a set of numbers is called a <em>variable;</em> variables will usually be denoted by the last letters of the alphabet.
+            A letter which represents any one of a set of numbers is called a <term>variable;</term> variables will usually be denoted by the last letters of the alphabet.
         </p>
 
         <p>
@@ -1109,7 +1109,7 @@
         <definition xml:id="ch6-definition-isomorphic">
             <statement>
                 <p>
-                    If two number systems are such that a one-to-one reciprocal correspondence exists between the numbers of the two systems, such that to the sum of any two numbers of one system there corresponds the sum of the two corresponding numbers of the other system; and that to the product of any two numbers of one there corresponds the product of the corresponding numbers of the other, the two systems are said to be <em>abstractly equivalent</em> or (simply) <em>isomorphic.</em><!-- Original: footnote * --><fn>For the general idea of the isomorphism between groups, see Burnside's <pubtitle>Theory of Groups</pubtitle>, p. 22.</fn>
+                    If two number systems are such that a one-to-one reciprocal correspondence exists between the numbers of the two systems, such that to the sum of any two numbers of one system there corresponds the sum of the two corresponding numbers of the other system; and that to the product of any two numbers of one there corresponds the product of the corresponding numbers of the other, the two systems are said to be <term>abstractly equivalent</term> or (simply) <term>isomorphic.</term><!-- Original: footnote * --><fn>For the general idea of the isomorphism between groups, see Burnside's <pubtitle>Theory of Groups</pubtitle>, p. 22.</fn>
                 </p>
             </statement>
         </definition>
@@ -1153,13 +1153,13 @@
         </p>
 
         <p>
-            In any number system the identity element with respect to addition is called <em>zero</em> and denoted by 0, and the identity element with respect to multiplication is called <em>one</em> or <em>unity,</em> and is denoted by 1.
+            In any number system the identity element with respect to addition is called <term>zero</term> and denoted by 0, and the identity element with respect to multiplication is called <term>one</term> or <term>unity,</term> and is denoted by 1.
             We shall, moreover, denote the numbers <m>1 + 1</m>, <m>1 + 1 + 1</m>, <m>\cdots</m>, <m>0 - a</m>, <m>\cdots</m> by the usual symbols 2, 3, <m>\cdots</m>, <m>-a</m>, <m>\cdots</m>.<!-- Original: footnote † --><fn>Cf., however, in this connection <xref ref="ch6-sec-57" text="custom">§ 57</xref> below.</fn>
             In the isomorphism of our system of numbers with the set of points on a line, the point <m>P_0</m> must correspond to 0, the point <m>P_1</m> to the number 1; and, in general, to every
             <!-- page 152 (PDF 166) -->
             point will correspond a number (except to <m>P_\infty</m>), and to every number of the field will correspond a point.
             In this way every point of the line (except <m>P_\infty</m>) is <em>labeled</em> by a number.
-            This number is called the (nonhomogeneous) <em>coördinate</em> of the point, to which it corresponds.
+            This number is called the (nonhomogeneous) <term>coördinate</term> of the point, to which it corresponds.
             This enables us to express relations between points by means of equations between their coördinates.
             The coördinates of points, or the points themselves when we think of them as numbers of a number system, we will denote by the small letters of the alphabet (or by numerals), and we shall frequently use the phrase <q>the point <m>x</m></q> in place of the longer phrase <q>the point whose coördinate is <m>x</m>.</q>
             It should be noted that this representation of the points of a line by numbers of a number system is not in any way dependent on the commutativity of multiplication; i.e. it holds in the general geometries for which Assumption P is not assumed.
@@ -1430,8 +1430,8 @@
         <definition xml:id="ch6-definition-matrix">
             <statement>
                 <p>
-                    A system of <m>mn</m> numbers arranged in a rectangular array of <m>m</m> rows and <m>n</m> columns is called a <em>matrix.</em>
-                    If <m>m = n</m>, it is called a <em>square matrix of order <m>n</m>.</em><!-- Original: footnote * --><fn>For a development of the principal properties of matrices, cf. Bôcher, <pubtitle>Introduction to Higher Algebra</pubtitle>, pp. 20 ff.</fn>
+                    A system of <m>mn</m> numbers arranged in a rectangular array of <m>m</m> rows and <m>n</m> columns is called a <term>matrix.</term>
+                    If <m>m = n</m>, it is called a <term>square matrix of order <m>n</m>.</term><!-- Original: footnote * --><fn>For a development of the principal properties of matrices, cf. Bôcher, <pubtitle>Introduction to Higher Algebra</pubtitle>, pp. 20 ff.</fn>
                 </p>
             </statement>
         </definition>
@@ -1457,7 +1457,7 @@
         <definition xml:id="ch6-definition-product-of-matrices">
             <statement>
                 <p>
-                    The <em>product</em> of two matrices is defined by the equation
+                    The <term>product</term> of two matrices is defined by the equation
                     <md>
                         \begin{pmatrix} a' \amp b' \\ c' \amp d' \end{pmatrix} \begin{pmatrix} a \amp b \\ c \amp d \end{pmatrix} = \begin{pmatrix} aa' + cb' \amp ba' + db' \\ ac' + cd' \amp bc' + dd' \end{pmatrix}.
                     </md>
@@ -1508,7 +1508,7 @@
         <p>
             This follows at once from <xref ref="ch6-corollary-11-3" text="custom">Corollary 3</xref> of the last theorem by interchanging <m>x</m>, <m>x'</m>.
             We may also verify the relation by forming the product <m>\pi^{-1}\pi = \begin{pmatrix} ad - bc \amp 0 \\ 0 \amp ad - bc \end{pmatrix}</m>, which transformation is equivalent to <m>\begin{pmatrix} 1 \amp 0 \\ 0 \amp 1 \end{pmatrix}</m>.
-            The latter is called the <em>identical matrix.</em>
+            The latter is called the <term>identical matrix.</term>
         </p>
 
         <!-- Original: Corollary 3 (of Theorem 12) -->
@@ -1528,7 +1528,7 @@
         <p>
             We will now consider the number system of points on a line from a slightly different point of view.
             On <xref ref="ch3-definition-throw" text="custom">p. 60</xref> we defined a throw as consisting of two ordered pairs of points on a line; and defined two throws as equal when they are projective.
-            The class of all throws which are projective (i.e. equal) to a given throw constitutes a class which we shall call a <em>mark.</em>
+            The class of all throws which are projective (i.e. equal) to a given throw constitutes a class which we shall call a <term>mark.</term>
             Every throw determines one and only one mark, but each mark determines a whole class of throws.
         </p>
 
@@ -1554,8 +1554,8 @@
         <definition xml:id="ch6-definition-sum-product-of-marks">
             <statement>
                 <p>
-                    Let <m>\mathsf{T}(AB,\, CD_1)</m> be a throw of the mark <m>a</m>, and let <m>\mathsf{T}(AB,\, CD_2)</m> be a throw of the mark <m>b</m>; then, if <m>D_3</m> is determined by <m>\mathsf{Q}(AD_1B,\, AD_2D_3)</m>, the mark <m>c</m> of the throw <m>\mathsf{T}(AB,\, CD_3)</m> is called the <em>sum</em> of the marks <m>a</m> and <m>b</m>, and is denoted by <m>a + b</m>; in symbols, <m>a + b = c</m>.
-                    Also, the point <m>D_3'</m> determined by <m>\mathsf{Q}(AD_1C,\, BD_2D_3')</m> determines a mark with the symbol <m>\mathsf{T}(AB,\, CD_3') = c'</m> (say), which is called the <em>product</em> of the marks <m>a</m> and <m>b</m>; in symbols, <m>ab = c'</m>.
+                    Let <m>\mathsf{T}(AB,\, CD_1)</m> be a throw of the mark <m>a</m>, and let <m>\mathsf{T}(AB,\, CD_2)</m> be a throw of the mark <m>b</m>; then, if <m>D_3</m> is determined by <m>\mathsf{Q}(AD_1B,\, AD_2D_3)</m>, the mark <m>c</m> of the throw <m>\mathsf{T}(AB,\, CD_3)</m> is called the <term>sum</term> of the marks <m>a</m> and <m>b</m>, and is denoted by <m>a + b</m>; in symbols, <m>a + b = c</m>.
+                    Also, the point <m>D_3'</m> determined by <m>\mathsf{Q}(AD_1C,\, BD_2D_3')</m> determines a mark with the symbol <m>\mathsf{T}(AB,\, CD_3') = c'</m> (say), which is called the <term>product</term> of the marks <m>a</m> and <m>b</m>; in symbols, <m>ab = c'</m>.
                     As to the marks 0 and 1, to which these two definitions do not apply, we define further: <m>a + 0 = 0 + a = a</m>, <m>a \cdot 0 = 0 \cdot a = 0</m>, and <m>a \cdot 1 = 1 \cdot a = a</m>.
                 </p>
             </statement>
@@ -1583,8 +1583,8 @@
             We have seen in the preceding section that it is possible to associate a number with every throw of four points on a line.
             By duality all the developments of this section apply also to the other one-dimensional primitive forms, i.e. the pencil of lines and the pencil of planes.
             With every throw of four elements of any one-dimensional primitive form there may be associated a definite number, which must be the same for every throw projective with the first, and is therefore an invariant under any projective transformation, i.e. a property of the throw that is not changed when the throw is replaced by any projective throw.
-            This number is called the <em>cross ratio</em> of the throw.
-            It is also called the <em>double ratio</em> or the <em>anharmonic ratio.</em>
+            This number is called the <term>cross ratio</term> of the throw.
+            It is also called the <term>double ratio</term> or the <term>anharmonic ratio.</term>
             The reason for these names will appear presently.
         </p>
 
@@ -1622,7 +1622,7 @@
         <definition xml:id="ch6-definition-cross-ratio">
             <statement>
                 <p>
-                    The <em>cross ratio</em> <m>\crossratio(x_1x_2,\, x_3x_4)</m> of elements <m>x_1</m>, <m>x_2</m>, <m>x_3</m>, <m>x_4</m> of any one-dimensional form is, if <m>x_1</m>, <m>x_2</m>, <m>x_3</m> are distinct, the coördinate <m>\lambda</m> of the element of the form into which <m>x_4</m> is transformed by the projectivity which transforms <m>x_1</m>, <m>x_2</m>, <m>x_3</m> into <m>\infty</m>, 0, 1 respectively; i.e. the number, <m>\lambda</m>, defined by the projectivity <m>x_1x_2x_3x_4 \barwedge \infty 0 1 \lambda</m>.
+                    The <term>cross ratio</term> <m>\crossratio(x_1x_2,\, x_3x_4)</m> of elements <m>x_1</m>, <m>x_2</m>, <m>x_3</m>, <m>x_4</m> of any one-dimensional form is, if <m>x_1</m>, <m>x_2</m>, <m>x_3</m> are distinct, the coördinate <m>\lambda</m> of the element of the form into which <m>x_4</m> is transformed by the projectivity which transforms <m>x_1</m>, <m>x_2</m>, <m>x_3</m> into <m>\infty</m>, 0, 1 respectively; i.e. the number, <m>\lambda</m>, defined by the projectivity <m>x_1x_2x_3x_4 \barwedge \infty 0 1 \lambda</m>.
                     If two of the elements <m>x_1</m>, <m>x_2</m>, <m>x_3</m> coincide and <m>x_4</m> is distinct from all of them, we define <m>\crossratio(x_1x_2,\, x_3x_4)</m> as that one of <m>\crossratio(x_2x_1,\, x_4x_3)</m>, <m>\crossratio(x_3x_4,\, x_1x_2)</m>, <m>\crossratio(x_4x_3,\, x_2x_1)</m>, for which the first three elements are distinct.
                 </p>
             </statement>
@@ -1823,7 +1823,7 @@
             <em>To every point of the line corresponds a pair of numbers, and to every pair of numbers in the field, except the pair
             <!-- page 164 (PDF 178) -->
             <m>(0,\, 0)</m>, corresponds a unique point of the line.</em>
-            These two numbers are called <em>homogeneous coördinates</em> of the point with which they are associated, and the pair of numbers is said to represent the point.
+            These two numbers are called <term>homogeneous coördinates</term> of the point with which they are associated, and the pair of numbers is said to represent the point.
             This representation of points on a line by pairs of numbers is not unique, since only the ratio of the two coördinates is determined; i.e. the pairs <m>(x_1,\, x_2)</m> and <m>(mx_1,\, mx_2)</m> represent the same point for all values of <m>m</m> different from 0.
             The point <m>P_0</m> is characterized by the fact that <m>x_1 = 0</m>; the point <m>P_\infty</m> by the fact that <m>x_2 = 0</m>; and the point <m>P_1</m> by the fact that <m>x_1 = x_2</m>.
         </p>
@@ -1871,7 +1871,7 @@
             </md>
             <!-- page 165 (PDF 179) -->
             for the determination of the factor of proportionality <m>\rho</m>.
-            This equation is called the <em>characteristic equation</em> of the matrix representing the projectivity.
+            This equation is called the <term>characteristic equation</term> of the matrix representing the projectivity.
             Every value of <m>\rho</m> satisfying this equation then leads to a double point when substituted in one of the equations <xref ref="ch6-eq-58-3" text="custom">(3)</xref>; viz., if <m>\rho_1</m> be a solution of the characteristic equation, the point
             <md>
                 (x_1,\, x_2) = (-b,\, a - \rho_1) = (d - \rho_1,\, -c)

@@ -10,9 +10,9 @@
         <title>Nonhomogeneous coördinates in a plane</title>
 
         <p>
-            In order<!-- Original: footnote * on the chapter heading --><fn>All the developments of this chapter are on the basis of Assumptions A, E, P.</fn> to represent the points and lines of a plane analytically we proceed as follows: Choose any two distinct lines of the plane, which we will call the <em>axes of coördinates</em>, and determine on each a scale (<xref ref="ch6-sec-48" text="custom">§ 48</xref>) arbitrarily, except that the point of intersection <m>O</m> of the lines shall be the 0-point on each scale (<xref ref="ch7-figure-78" text="custom">fig. 78</xref>).
-            This point we call the <em>origin</em>.
-            Denote the fundamental points on one of the lines, which we call the <em><m>x</m>-axis</em>, by <m>0_x</m>, <m>1_x</m>, <m>\infty_x</m>; and on the other line, which we will call the <em><m>y</m>-axis</em>, by <m>0_y</m>, <m>1_y</m>, <m>\infty_y</m>.
+            In order<!-- Original: footnote * on the chapter heading --><fn>All the developments of this chapter are on the basis of Assumptions A, E, P.</fn> to represent the points and lines of a plane analytically we proceed as follows: Choose any two distinct lines of the plane, which we will call the <term>axes of coördinates</term>, and determine on each a scale (<xref ref="ch6-sec-48" text="custom">§ 48</xref>) arbitrarily, except that the point of intersection <m>O</m> of the lines shall be the 0-point on each scale (<xref ref="ch7-figure-78" text="custom">fig. 78</xref>).
+            This point we call the <term>origin</term>.
+            Denote the fundamental points on one of the lines, which we call the <term><m>x</m>-axis</term>, by <m>0_x</m>, <m>1_x</m>, <m>\infty_x</m>; and on the other line, which we will call the <term><m>y</m>-axis</term>, by <m>0_y</m>, <m>1_y</m>, <m>\infty_y</m>.
             Let the line <m>\infty_x\infty_y</m> be denoted by <m>l_\infty</m>.
         </p>
 
@@ -105,9 +105,9 @@
             The exceptional character of the points on <m>l_\infty</m> will be removed presently (<xref ref="ch7-sec-63" text="custom">§ 63</xref>) by considerations similar to those used to remove the exceptional character of
             <!-- page 170 (PDF 184) -->
             the point <m>\infty</m> in the case of the analytic treatment of the points of a line (<xref ref="ch6-sec-58" text="custom">§ 58</xref>).
-            The two numbers just described, determining the point <m>P</m>, are called the <em>nonhomogeneous coördinates</em> of <m>P</m> with reference to the two scales on the <m>x</m>- and the <m>y</m>-axes.
+            The two numbers just described, determining the point <m>P</m>, are called the <term>nonhomogeneous coördinates</term> of <m>P</m> with reference to the two scales on the <m>x</m>- and the <m>y</m>-axes.
             The point <m>P</m> is then represented analytically by the symbol <m>(a, b)</m>.
-            The number <m>a</m> is called the <em><m>x</m>-coördinate</em> or the <em>abscissa</em> of the point, and is always written first in the symbol representing the point; the number <m>b</m> is called the <em><m>y</m>-coördinate</em> or the <em>ordinate</em> of the point, and is always written last in this symbol.
+            The number <m>a</m> is called the <term><m>x</m>-coördinate</term> or the <term>abscissa</term> of the point, and is always written first in the symbol representing the point; the number <m>b</m> is called the <term><m>y</m>-coördinate</term> or the <term>ordinate</term> of the point, and is always written last in this symbol.
         </p>
 
         <!-- Original: Fig. 79 (set on page 170, PDF 184, inside the paragraph above) -->
@@ -186,9 +186,9 @@
 
         <p>
             The plane dual of the process just described leads to the corresponding analytic representation of a line in the plane.
-            For this purpose, choose any two distinct points in the plane, which we will call the <em>centers of coördinates</em>; and in each of the pencils of lines with these centers determine a scale arbitrarily, except that the line <m>o</m> joining the two points shall be the 0-line in each scale.
-            This line we call the <em>origin</em>.
-            Denote the fundamental lines on one of the points, which we will call the <em><m>u</m>-center</em>, by <m>0_u</m>, <m>1_u</m>, <m>\infty_u</m>; and on the other point, which we will call the <em><m>v</m>-center</em>, by <m>0_v</m>, <m>1_v</m>, <m>\infty_v</m>.
+            For this purpose, choose any two distinct points in the plane, which we will call the <term>centers of coördinates</term>; and in each of the pencils of lines with these centers determine a scale arbitrarily, except that the line <m>o</m> joining the two points shall be the 0-line in each scale.
+            This line we call the <term>origin</term>.
+            Denote the fundamental lines on one of the points, which we will call the <term><m>u</m>-center</term>, by <m>0_u</m>, <m>1_u</m>, <m>\infty_u</m>; and on the other point, which we will call the <term><m>v</m>-center</term>, by <m>0_v</m>, <m>1_v</m>, <m>\infty_v</m>.
             Let the point of intersection of the lines <m>\infty_u</m>, <m>\infty_v</m> be denoted by <m>P_\infty</m> (<xref ref="ch7-figure-79" text="custom">fig. 79</xref>).
         </p>
 
@@ -200,12 +200,12 @@
             The exceptional character
             <!-- page 171 (PDF 185) -->
             of the lines on <m>P_\infty</m> will also be removed presently.
-            The two numbers just described, determining the line <m>l</m>, are called the <em>nonhomogeneous coördinates</em> of <m>l</m> with reference to the two scales on the <m>u</m>- and <m>v</m>-centers.
+            The two numbers just described, determining the line <m>l</m>, are called the <term>nonhomogeneous coördinates</term> of <m>l</m> with reference to the two scales on the <m>u</m>- and <m>v</m>-centers.
             The line <m>l</m> is then represented analytically by the symbol <m>[m, n]</m>.
-            The number <m>m</m> is called the <em><m>u</m>-coördinate</em> of the line, and is always written first in the symbol just given; the number <m>n</m> is called the <em><m>v</m>-coördinate</em> of the line, and is always written second in this symbol.
+            The number <m>m</m> is called the <term><m>u</m>-coördinate</term> of the line, and is always written first in the symbol just given; the number <m>n</m> is called the <term><m>v</m>-coördinate</term> of the line, and is always written second in this symbol.
             A variable point of the plane will frequently be represented by the symbol <m>(x, y)</m>; a variable line by the symbol <m>[u, v]</m>.
-            The coördinates of a point referred to two axes are called <em>point coördinates</em>; the coördinates of a line referred to two centers are called <em>line coördinates</em>.
-            The line <m>l_\infty</m> and the point <m>P_\infty</m> are called the <em>singular line</em> and the <em>singular point</em> respectively.
+            The coördinates of a point referred to two axes are called <term>point coördinates</term>; the coördinates of a line referred to two centers are called <term>line coördinates</term>.
+            The line <m>l_\infty</m> and the point <m>P_\infty</m> are called the <term>singular line</term> and the <term>singular point</term> respectively.
         </p>
     </section>
 
@@ -505,7 +505,7 @@
         <definition xml:id="ch7-definition-point-equation-line">
             <statement>
                 <p>
-                    The equation which is satisfied by the coördinates of all the points on a given line and no others is called the <em>point equation of the line</em>.
+                    The equation which is satisfied by the coördinates of all the points on a given line and no others is called the <term>point equation of the line</term>.
                 </p>
             </statement>
         </definition>
@@ -513,7 +513,7 @@
         <definition xml:id="ch7-definition-line-equation-point">
             <statement>
                 <p>
-                    The equation which is satisfied by the coördinates of all the lines on a given point and no others is called the <em>line equation of the point</em>.
+                    The equation which is satisfied by the coördinates of all the lines on a given point and no others is called the <term>line equation of the point</term>.
                 </p>
             </statement>
         </definition>
@@ -567,8 +567,8 @@
 
         <p>
             A similar system of <em>homogeneous coördinates</em> can be established for the plane.
-            Denote the vertices <m>O</m>, <m>U</m>, <m>V</m> of any triangle, which we will call the <em>triangle of reference</em>, by the <q>coördinates</q> <m>(0, 0, 1)</m>, <m>(0, 1, 0)</m>, <m>(1, 0, 0)</m> respectively, and an arbitrary point <m>T</m>, not on a side of the triangle of reference, by <m>(1, 1, 1)</m>.
-            The complete quadrangle <m>OUVT</m> is called the <em>frame of reference</em><!-- Original: footnote * --><fn><em>Frame of reference</em> is a general term that may be applied to the fundamental elements of any coördinate system.</fn> of the system of coördinates to be established.
+            Denote the vertices <m>O</m>, <m>U</m>, <m>V</m> of any triangle, which we will call the <term>triangle of reference</term>, by the <q>coördinates</q> <m>(0, 0, 1)</m>, <m>(0, 1, 0)</m>, <m>(1, 0, 0)</m> respectively, and an arbitrary point <m>T</m>, not on a side of the triangle of reference, by <m>(1, 1, 1)</m>.
+            The complete quadrangle <m>OUVT</m> is called the <term>frame of reference</term><!-- Original: footnote * --><fn><em>Frame of reference</em> is a general term that may be applied to the fundamental elements of any coördinate system.</fn> of the system of coördinates to be established.
             The three lines <m>UT</m>, <m>VT</m>, <m>OT</m> meet the other sides of the triangle of reference in points which we denote by <m>1_x = (1, 0, 1)</m>, <m>1_y = (0, 1, 1)</m>, <m>1_z = (1, 1, 0)</m> respectively (<xref ref="ch7-figure-82" text="custom">fig. 82</xref>).
         </p>
 
@@ -741,7 +741,7 @@
             <statement>
                 <p>
                     If <m>P</m> is any point not on a side of the triangle of reference <m>OUV</m>, there exist three numbers <m>x_1</m>, <m>x_2</m>, <m>x_3</m> (all different from 0) such that the projections of <m>P</m> from the vertices <m>O</m>, <m>U</m>, <m>V</m> on the opposite sides have coördinates <m>(x_1, x_2, 0)</m>, <m>(x_1, 0, x_3)</m>, <m>(0, x_2, x_3)</m> respectively.
-                    These three numbers are called the <em>homogeneous coördinates</em> of <m>P</m>, and <m>P</m> is denoted by <m>(x_1, x_2, x_3)</m>.
+                    These three numbers are called the <term>homogeneous coördinates</term> of <m>P</m>, and <m>P</m> is denoted by <m>(x_1, x_2, x_3)</m>.
                     Any set of three numbers (not all equal to 0) determine uniquely a point whose (homogeneous) coördinates they are.
                 </p>
             </statement>
@@ -777,7 +777,7 @@
             <statement>
                 <p>
                     If <m>l</m> is any line not on a vertex of the triangle of reference, there exist three numbers <m>u_1</m>, <m>u_2</m>, <m>u_3</m> all different from zero, such that the traces of <m>l</m> on the three sides of the triangle of reference are projected from the respective opposite vertices by the lines <m>[u_1, u_2, 0]</m>, <m>[u_1, 0, u_3]</m>, <m>[0, u_2, u_3]</m>.
-                    These three numbers are called the <em>homogeneous coördinates</em> of <m>l</m>, and <m>l</m> is denoted by <m>[u_1, u_2, u_3]</m>.
+                    These three numbers are called the <term>homogeneous coördinates</term> of <m>l</m>, and <m>l</m> is denoted by <m>[u_1, u_2, u_3]</m>.
                     Any set of three numbers (not all zero) determine uniquely a line whose coördinates they are.
                 </p>
             </statement>
@@ -1225,9 +1225,9 @@
         </proof>
 
         <p>
-            The points <m>A</m> and <m>B</m> in the above representation are called the <em>base points</em> of this so-called <em>parametric representation</em> of the elements of a pencil of points.
+            The points <m>A</m> and <m>B</m> in the above representation are called the <term>base points</term> of this so-called <term>parametric representation</term> of the elements of a pencil of points.
             Evidently any two distinct points may be chosen as base points in such a representation.
-            The ratio <m>\lambda_1/\lambda_2</m> is called the <em>parameter</em> of the point it determines.
+            The ratio <m>\lambda_1/\lambda_2</m> is called the <term>parameter</term> of the point it determines.
             It is here written in <em>homogeneous form</em>, which gives the point <m>A</m> for the value <m>\lambda_1 = 0</m> and the point <m>B</m> for the value <m>\lambda_2 = 0</m>.
             In many cases, however, it is more convenient to write this parameter in nonhomogeneous form,
             <md>
@@ -1524,7 +1524,7 @@
                 <mrow>\rho x_3' \amp = a_{31}x_1 + a_{32}x_2 + a_{33}x_3.</mrow>
             </md>
             Such a transformation transforms any point <m>(x_1, x_2, x_3)</m> of the plane into a unique point <m>(x_1', x_2', x_3')</m> of the plane.
-            Reciprocally, to every point <m>x'</m> will correspond a unique point <m>x</m>, provided the <em>determinant of the transformation</em>
+            Reciprocally, to every point <m>x'</m> will correspond a unique point <m>x</m>, provided the <term>determinant of the transformation</term>
             <md>
                 A = \begin{vmatrix} a_{11} \amp a_{12} \amp a_{13} \\ a_{21} \amp a_{22} \amp a_{23} \\ a_{31} \amp a_{32} \amp a_{33} \end{vmatrix}
             </md>
@@ -1676,14 +1676,14 @@
 
         <p>
             Point coördinates in space are introduced in a way entirely analogous to that used for the introduction of point coördinates in the plane.
-            Choose a <em>tetrahedron of reference</em> <m>OUVW</m> and label the vertices <m>O = 0_x = 0_y = 0_z</m>, <m>U = \infty_x</m>,
+            Choose a <term>tetrahedron of reference</term> <m>OUVW</m> and label the vertices <m>O = 0_x = 0_y = 0_z</m>, <m>U = \infty_x</m>,
             <!-- page 191 (PDF 205) -->
-            <m>V = \infty_y</m>, <m>W = \infty_z</m><!-- A speck before the infinity sign of W = ∞_z; not part of the text. --> (<xref ref="ch7-figure-84" text="custom">fig. 84</xref>); and on the lines <m>0_x\infty_x</m>, <m>0_y\infty_y</m>, <m>0_z\infty_z</m>, called respectively the <em><m>x</m>-axis</em>, the <em><m>y</m>-axis</em>, the <em><m>z</m>-axis</em>, establish three scales by choosing the points <m>1_x</m>, <m>1_y</m>, <m>1_z</m>.
-            The planes <m>O\infty_x\infty_y</m>, <m>O\infty_x\infty_z</m>, <m>O\infty_y\infty_z</m> are called the <em><m>xy</m>-plane, <m>xz</m>-plane, <m>yz</m>-plane</em> respectively.
-            The point <m>O</m> is called the <em>origin</em>.
-            If <m>P</m> is any point not on the plane <m>\infty_x\infty_y\infty_z</m>, which is called the <em>singular plane</em> of the coördinate system, the plane <m>P\infty_y\infty_z</m> meets the <m>x</m>-axis in a point whose nonhomogeneous coördinate in the scale <m>(0_x, 1_x, \infty_x)</m> we call <m>a</m>.
+            <m>V = \infty_y</m>, <m>W = \infty_z</m><!-- A speck before the infinity sign of W = ∞_z; not part of the text. --> (<xref ref="ch7-figure-84" text="custom">fig. 84</xref>); and on the lines <m>0_x\infty_x</m>, <m>0_y\infty_y</m>, <m>0_z\infty_z</m>, called respectively the <term><m>x</m>-axis</term>, the <term><m>y</m>-axis</term>, the <term><m>z</m>-axis</term>, establish three scales by choosing the points <m>1_x</m>, <m>1_y</m>, <m>1_z</m>.
+            The planes <m>O\infty_x\infty_y</m>, <m>O\infty_x\infty_z</m>, <m>O\infty_y\infty_z</m> are called the <term><m>xy</m>-plane, <m>xz</m>-plane, <m>yz</m>-plane</term> respectively.
+            The point <m>O</m> is called the <term>origin</term>.
+            If <m>P</m> is any point not on the plane <m>\infty_x\infty_y\infty_z</m>, which is called the <term>singular plane</term> of the coördinate system, the plane <m>P\infty_y\infty_z</m> meets the <m>x</m>-axis in a point whose nonhomogeneous coördinate in the scale <m>(0_x, 1_x, \infty_x)</m> we call <m>a</m>.
             Similarly, let the plane <m>P\infty_x\infty_z</m> meet the <m>y</m>-axis in a point whose nonhomogeneous coördinate in the scale <m>(0_y, 1_y, \infty_y)</m> is <m>b</m>; and let the plane <m>P\infty_x\infty_y</m> meet the <m>z</m>-axis in a point whose nonhomogeneous coördinate in the scale <m>(0_z, 1_z, \infty_z)</m> is <m>c</m>.
-            The numbers <m>a</m>, <m>b</m>, <m>c</m> are then the <em>nonhomogeneous <m>x</m>-, <m>y</m>-, and <m>z</m>-coördinates</em> of the point <m>P</m>.
+            The numbers <m>a</m>, <m>b</m>, <m>c</m> are then the <term>nonhomogeneous <m>x</m>-, <m>y</m>-, and <m>z</m>-coördinates</term> of the point <m>P</m>.
             Conversely, any three numbers <m>a</m>, <m>b</m>, <m>c</m> determine three points <m>A</m>, <m>B</m>, <m>C</m> on the <m>x</m>-, <m>y</m>-, and <m>z</m>-axes respectively, and the three planes <m>A\infty_y\infty_z</m>, <m>B\infty_x\infty_z</m>, <m>C\infty_x\infty_y</m> meet in a point <m>P</m> whose coördinates are <m>a</m>, <m>b</m>, <m>c</m>.
             Thus every point not on the singular plane of the coördinate system determines and is determined by three coördinates.
             The point <m>P</m> is then represented by the symbol <m>(a, b, c)</m>.
@@ -1810,8 +1810,8 @@
             <!-- page 192 (PDF 206) -->
             let that plane through <m>VW</m> be the plane <m>1_u</m>, which meets the <m>x</m>-axis in the point <m>-1_x</m>.
             Similarly, let the plane <m>1_v</m> meet the <m>y</m>-axis in the point <m>-1_y</m>; and let the plane <m>1_w</m> meet the <m>z</m>-axis in the point <m>-1_z</m>.
-            The <m>u</m>-scale, <m>v</m>-scale, and <m>w</m>-scale being now completely determined, any plane <m>\pi</m> not on the point <m>O</m> (which is called the <em>singular point</em> of this system of plane coördinates) meets the <m>x</m>-, <m>y</m>-, and <m>z</m>-axes in three points <m>L</m>, <m>M</m>, <m>N</m> which determine in the <m>u</m>-, <m>v</m>-, and <m>w</m>-scales planes whose coördinates, let us say, are <m>l</m>, <m>m</m>, <m>n</m>.
-            These three numbers are called the nonhomogeneous plane coördinates of <m>\pi</m>.
+            The <m>u</m>-scale, <m>v</m>-scale, and <m>w</m>-scale being now completely determined, any plane <m>\pi</m> not on the point <m>O</m> (which is called the <term>singular point</term> of this system of plane coördinates) meets the <m>x</m>-, <m>y</m>-, and <m>z</m>-axes in three points <m>L</m>, <m>M</m>, <m>N</m> which determine in the <m>u</m>-, <m>v</m>-, and <m>w</m>-scales planes whose coördinates, let us say, are <m>l</m>, <m>m</m>, <m>n</m>.
+            These three numbers are called the <term>nonhomogeneous plane coördinates</term> of <m>\pi</m>.
             They completely determine and are completely determined by the plane <m>\pi</m>.
             The plane <m>\pi</m> is then denoted by the symbol <m>[l, m, n]</m>.
         </p>
@@ -1888,7 +1888,7 @@
         <definition xml:id="ch7-definition-point-equation-plane">
             <statement>
                 <p>
-                    An equation which is satisfied by all the points <m>(x, y, z)</m> of a plane and by no other points is called the <em>point equation</em> of the plane.
+                    An equation which is satisfied by all the points <m>(x, y, z)</m> of a plane and by no other points is called the <term>point equation</term> of the plane.
                 </p>
             </statement>
         </definition>
@@ -1896,7 +1896,7 @@
         <definition xml:id="ch7-definition-plane-equation-point">
             <statement>
                 <p>
-                    An equation which is satisfied by all the planes <m>[u, v, w]</m> on a point and by no other planes is called the <em>plane equation</em> of the point.
+                    An equation which is satisfied by all the planes <m>[u, v, w]</m> on a point and by no other planes is called the <term>plane equation</term> of the point.
                 </p>
             </statement>
         </definition>
@@ -1938,7 +1938,7 @@
 
         <p>
             Assign to the vertices <m>O</m>, <m>U</m>, <m>V</m>, <m>W</m> of any tetrahedron of reference the symbols <m>(0, 0, 0, 1)</m>, <m>(1, 0, 0, 0)</m>, <m>(0, 1, 0, 0)</m>, <m>(0, 0, 1, 0)</m> respectively, and assign to any fifth point <m>T</m> not on a face of this tetrahedron the symbol <m>(1, 1, 1, 1)</m>.
-            The five points <m>O</m>, <m>U</m>, <m>V</m>, <m>W</m>, <m>T</m> are called the <em>frame of reference</em> of the system of homogeneous coördinates now to be described.
+            The five points <m>O</m>, <m>U</m>, <m>V</m>, <m>W</m>, <m>T</m> are called the <term>frame of reference</term> of the system of homogeneous coördinates now to be described.
             The four lines joining <m>T</m> to the points <m>O</m>, <m>U</m>, <m>V</m>, <m>W</m> meet the opposite faces in four points, which we denote respectively by <m>(1, 1, 1, 0)</m>, <m>(0, 1, 1, 1)</m>, <m>(1, 0, 1, 1)</m>, <m>(1, 1, 0, 1)</m>.
             The planar four-point <m>(0, 0, 0, 1)</m>, <m>(0, 0, 1, 0)</m>, <m>(0, 1, 0, 0)</m>, <m>(0, 1, 1, 1)</m> we regard as the frame of reference <m>(0, 0, 1)</m>, <m>(0, 1, 0)</m>, <m>(1, 0, 0)</m>, <m>(1, 1, 1)</m> of a system of homogeneous coördinates in the plane.
             To any point in this plane we assign the coördinates <m>(0, x_2, x_3, x_4)</m>, if its coördinates in the planar system just indicated are <m>(x_2, x_3, x_4)</m>.
@@ -1965,7 +1965,7 @@
                     If <m>P</m> is any point not on a face of the tetrahedron of reference, there exist four numbers <m>x_1</m>, <m>x_2</m>, <m>x_3</m>, <m>x_4</m>, all different from zero, such that the projections of <m>P</m> from the four vertices <m>(1, 0, 0, 0)</m>, <m>(0, 1, 0, 0)</m>, <m>(0, 0, 1, 0)</m>, <m>(0, 0, 0, 1)</m> respectively upon their
                     <!-- page 195 (PDF 209) -->
                     opposite faces are <m>(0, x_2, x_3, x_4)</m>, <m>(x_1, 0, x_3, x_4)</m>, <m>(x_1, x_2, 0, x_4)</m>, <m>(x_1, x_2, x_3, 0)</m>.
-                    These four numbers are called the <em>homogeneous coördinates</em> of <m>P</m> and <m>P</m> is denoted by <m>(x_1, x_2, x_3, x_4)</m>.
+                    These four numbers are called the <term>homogeneous coördinates</term> of <m>P</m> and <m>P</m> is denoted by <m>(x_1, x_2, x_3, x_4)</m>.
                     Any ordered set of four numbers, not all zero, determine uniquely a point in space whose coördinates they are.
                 </p>
             </statement>
@@ -1999,8 +1999,8 @@
 
         <p>
             Homogeneous plane coördinates in space arise by the dual of the above process.
-            The four faces of a <em>tetrahedron of reference</em> are denoted respectively by <m>[1, 0, 0, 0]</m>, <m>[0, 1, 0, 0]</m>, <m>[0, 0, 1, 0]</m>, and <m>[0, 0, 0, 1]</m>.
-            These, together with any plane <m>[1, 1, 1, 1]</m> not on a vertex of the tetrahedron, form the <em>frame of reference</em>.
+            The four faces of a <term>tetrahedron of reference</term> are denoted respectively by <m>[1, 0, 0, 0]</m>, <m>[0, 1, 0, 0]</m>, <m>[0, 0, 1, 0]</m>, and <m>[0, 0, 0, 1]</m>.
+            These, together with any plane <m>[1, 1, 1, 1]</m> not on a vertex of the tetrahedron, form the <term>frame of reference</term>.
             The four lines of intersection of the plane <m>[1, 1, 1, 1]</m> with the other four planes in the order
             <!-- page 196 (PDF 210) -->
             above are projected from the opposite vertices by planes which are denoted by <m>[0, 1, 1, 1]</m>, <m>[1, 0, 1, 1]</m>, <m>[1, 1, 0, 1]</m>, <m>[1, 1, 1, 0]</m> respectively.
@@ -2017,7 +2017,7 @@
             <statement>
                 <p>
                     If <m>\pi</m> is any plane not on a vertex of the tetrahedron of reference, there exist four numbers <m>u_1</m>, <m>u_2</m>, <m>u_3</m>, <m>u_4</m>, all different from zero, such that the traces of <m>\pi</m> on the four faces <m>[1, 0, 0, 0]</m>, <m>[0, 1, 0, 0]</m>, <m>[0, 0, 1, 0]</m>, <m>[0, 0, 0, 1]</m> respectively are projected from the opposite vertices by the planes <m>[0, u_2, u_3, u_4]</m>, <m>[u_1, 0, u_3, u_4]</m>, <m>[u_1, u_2, 0, u_4]</m>, <m>[u_1, u_2, u_3, 0]</m>.
-                    These four numbers are called the <em>homogeneous coördinates</em> of <m>\pi</m>, and <m>\pi</m> is denoted by <m>[u_1, u_2, u_3, u_4]</m><!-- The comma after u_2 has a speck above it, so that it looks like a semicolon. -->.
+                    These four numbers are called the <term>homogeneous coördinates</term> of <m>\pi</m>, and <m>\pi</m> is denoted by <m>[u_1, u_2, u_3, u_4]</m><!-- The comma after u_2 has a speck above it, so that it looks like a semicolon. -->.
                     Any ordered set of four numbers, not all zero, determine uniquely a plane whose coördinates they are.
                 </p>
             </statement>
@@ -2350,7 +2350,7 @@
 
         <p>
             In particular, we may also choose a <em>finite</em> field, i.e. one which contains only a finite number of elements.
-            The simplest of these are the <em>modular fields</em>, the modulus being any prime number <m>p</m>.<!-- Original: footnote * (runs on to the foot of page 202, PDF 216) --><fn>A modular field with modulus <m>p</m> is obtained as follows: Two integers <m>n</m>, <m>n'</m> (positive, negative, or zero) are said to be <em>congruent modulo <m>p</m></em>, written <m>n \equiv n'</m>, mod. <m>p</m>, if the difference <m>n - n'</m> is divisible by <m>p</m>. Every integer is then congruent to one and only one of the numbers <m>0, 1, 2, \cdots, p - 1</m>. <em>These numbers are taken as the elements of our field, and any number obtained from these by addition, subtraction, <!-- page 202 (PDF 216), footnote continued --> and multiplication, if not equal to one of these elements, is replaced by the element to which it is congruent.</em> The modular field with modulus 5, for example, consists of the elements 0, 1, 2, 3, 4, and we have as examples of addition, subtraction, and multiplication <m>1 + 3 = 4</m>, <m>2 + 3 = 0</m> (since <m>5 \equiv 0</m>, mod. 5), <m>1 - 4 = 2</m>, <m>2 \cdot 3 = 1</m>, etc. Furthermore, if <m>a</m>, <m>b</m> are any two elements of this field <m>(a \neq 0)</m>, there is a unique element <m>x</m> determined by the congruence <m>ax \equiv b</m>, mod. <m>p</m>; this element is defined as the <em>quotient</em> <m>b/a</m>. (For the proof of this proposition the reader may refer to any standard text on the theory of numbers.) In the example discussed we have, for example, <m>4/3 = 3</m><!-- The equals sign has a dot over its upper bar on the page, a speck; read as =. -->.</fn>
+            The simplest of these are the <term>modular fields</term>, the modulus being any prime number <m>p</m>.<!-- Original: footnote * (runs on to the foot of page 202, PDF 216) --><fn>A modular field with modulus <m>p</m> is obtained as follows: Two integers <m>n</m>, <m>n'</m> (positive, negative, or zero) are said to be <term>congruent modulo <m>p</m></term>, written <m>n \equiv n'</m>, mod. <m>p</m>, if the difference <m>n - n'</m> is divisible by <m>p</m>. Every integer is then congruent to one and only one of the numbers <m>0, 1, 2, \cdots, p - 1</m>. <em>These numbers are taken as the elements of our field, and any number obtained from these by addition, subtraction, <!-- page 202 (PDF 216), footnote continued --> and multiplication, if not equal to one of these elements, is replaced by the element to which it is congruent.</em> The modular field with modulus 5, for example, consists of the elements 0, 1, 2, 3, 4, and we have as examples of addition, subtraction, and multiplication <m>1 + 3 = 4</m>, <m>2 + 3 = 0</m> (since <m>5 \equiv 0</m>, mod. 5), <m>1 - 4 = 2</m>, <m>2 \cdot 3 = 1</m>, etc. Furthermore, if <m>a</m>, <m>b</m> are any two elements of this field <m>(a \neq 0)</m>, there is a unique element <m>x</m> determined by the congruence <m>ax \equiv b</m>, mod. <m>p</m>; this element is defined as the <term>quotient</term> <m>b/a</m>. (For the proof of this proposition the reader may refer to any standard text on the theory of numbers.) In the example discussed we have, for example, <m>4/3 = 3</m><!-- The equals sign has a dot over its upper bar on the page, a speck; read as =. -->.</fn>
             If we
             <!-- page 202 (PDF 216) -->
             consider, for example, the case <m>p = 2</m>, our number system contains only the elements 0 and 1.

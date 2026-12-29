@@ -9,13 +9,13 @@
         <title>The degree of a geometric problem</title>
 
         <p>
-            The specification of a line by two of its points may be regarded as a <em>geometric operation.</em><!-- Original: footnote * --><fn>An <em>operation</em> on one or more elements is defined as a correspondence whereby to the set of given elements corresponds an element of some sort (cf. <xref ref="ch6-sec-48" text="custom">§ 48</xref>). If the latter element is uniquely defined by the set of given elements (in general, the order of the given elements is an essential factor of this determination), the operation is said to be <em>one-valued.</em> The operation referred to in the text is then a one-valued operation defined for any two distinct points and associating with any such pair (the order of the points is in this case immaterial) a new element, viz. a line.</fn>
+            The specification of a line by two of its points may be regarded as a <em>geometric operation.</em><!-- Original: footnote * --><fn>An <em>operation</em> on one or more elements is defined as a correspondence whereby to the set of given elements corresponds an element of some sort (cf. <xref ref="ch6-sec-48" text="custom">§ 48</xref>). If the latter element is uniquely defined by the set of given elements (in general, the order of the given elements is an essential factor of this determination), the operation is said to be <term>one-valued.</term> The operation referred to in the text is then a one-valued operation defined for any two distinct points and associating with any such pair (the order of the points is in this case immaterial) a new element, viz. a line.</fn>
             The plane dual of this operation is the specification of a point by two lines.
             In space we have hitherto made use of the following geometric operations: the specification of a line by two planes (this is the space dual of the first operation mentioned above); the specification of a plane by two intersecting lines (the space dual of the second operation above); the specification of a plane by three of its points or by a point and a line; the specification of a point by three planes or by a plane and a line.
-            These operations are known as <em>linear</em> operations or operations of the <em>first degree,</em> and the elements determined by them from a set of given elements are said to be obtained by <em>linear constructions,</em> or by <em>constructions of the first degree.</em>
+            These operations are known as <term>linear</term> operations or operations of the <term>first degree,</term> and the elements determined by them from a set of given elements are said to be obtained by <term>linear constructions,</term> or by <term>constructions of the first degree.</term>
             The reason for this terminology is found in the corresponding analytic formulations.
             Indeed, it is at once clear that each of the two linear operations in a plane corresponds analytically to the solution of a pair of linear equations; and the linear operations in space clearly correspond to the solution of systems of three equations, each of the first degree.
-            Any problem which can be solved by a finite sequence of linear constructions is said to be a <em>linear problem</em> or a <em>problem of the first degree.</em>
+            Any problem which can be solved by a finite sequence of linear constructions is said to be a <term>linear problem</term> or a <term>problem of the first degree.</term>
             Any such problem has, if determinate, one and only one solution.
         </p>
 
@@ -51,7 +51,7 @@
             <md>
                 \mathsf{K} = [1, a, b, c, \cdots],
             </md>
-            which we will call <em>the domain of rationality defined by the data.</em><!-- Original: footnote † --><fn>A moment's consideration will show that the points whose coördinates are numbers of this domain are the points obtainable from the data by linear constructions. Geometrically, any domain of rationality on a line may be defined as any class of points on a line which is closed under harmonic constructions; i.e. such that if <m>A, B, C</m> are any three points of the class, the harmonic conjugate of <m>A</m> with respect to <m>B</m> and <m>C</m> is a point of the class.</fn>
+            which we will call <term>the domain of rationality defined by the data.</term><!-- Original: footnote † --><fn>A moment's consideration will show that the points whose coördinates are numbers of this domain are the points obtainable from the data by linear constructions. Geometrically, any domain of rationality on a line may be defined as any class of points on a line which is closed under harmonic constructions; i.e. such that if <m>A, B, C</m> are any three points of the class, the harmonic conjugate of <m>A</m> with respect to <m>B</m> and <m>C</m> is a point of the class.</fn>
             In addition to the coördinates of the known points (which, for the sake of simplicity, we will suppose given in nonhomogeneous form), the coördinates <m>(x, y)</m> of the point sought must be considered.
             The conditions of the problem then lead to certain analytic relations which these coördinates <m>x, y</m> and <m>a, b, c \cdots</m> must satisfy.
             Eliminating one of the variables, say <m>y</m>, we obtain two equations,
@@ -65,13 +65,13 @@
         <p>
             In view of this fact we may confine ourselves to the discussion of problems depending on a single equation with one unknown.
             Such problems may be classified according to the equation to which they give rise.
-            A problem is said to be <em>algebraic</em> if the equation on which its solution depends is algebraic, i.e. if this equation can be put in the form
+            A problem is said to be <term>algebraic</term> if the equation on which its solution depends is algebraic, i.e. if this equation can be put in the form
             <!-- Original: (1) -->
             <md>
                 <mrow xml:id="ch9-eq-83-1">x^n + a_1x^{n-1} + a_2x^{n-2} + \cdots + a_n = 0, \tag{1}</mrow>
             </md>
             in which the coefficients <m>a_1, a_2, \cdots, a_n</m> are numbers of the domain of rationality defined by the data.
-            Any problem which is not algebraic is said to be <em>transcendental.</em>
+            Any problem which is not algebraic is said to be <term>transcendental.</term>
             Algebraic problems (which alone will be considered) may in turn be classified according to the degree <m>n</m> of
             <!-- page 239 (PDF 253) -->
             the equation on which their solutions depend.
@@ -91,7 +91,7 @@
             </md>
             Then either it happens that one of these two equations, e.g. the first, furnishes all the solutions of the given problem, in which case <m>\phi_1</m> being assumed irreducible in <m>\mathsf{K}</m>, the problem is not of degree <m>n</m>, but of degree <m>n_1 \lt n</m>; or, both equations furnish solutions of the problem, in which case <m>\phi_2</m> also being assumed irreducible in <m>\mathsf{K}</m>, the problem reduces to two problems, one of degree <m>n_1</m> and one of degree <m>n_2</m>.
             In speaking of a problem of the <m>n</m>th degree we will therefore always assume that the associated equation of degree <m>n</m> is irreducible in the domain of rationality defined by the data.
-            Moreover, we have tacitly assumed throughout this discussion that equation <xref ref="ch9-eq-83-1" text="custom">(1)</xref> has a root; we shall see presently that this assumption can always be satisfied by the introduction, if necessary, of so-called <em>improper elements.</em>
+            Moreover, we have tacitly assumed throughout this discussion that equation <xref ref="ch9-eq-83-1" text="custom">(1)</xref> has a root; we shall see presently that this assumption can always be satisfied by the introduction, if necessary, of so-called <term>improper elements.</term>
             It is important to note, however, since our Assumptions A, E, P do not in any way limit the field of numbers to which the coördinates of all elements of our space belong, and since equations of degree greater than one do not always have a root in a given field when the coefficients of the equation belong to this field, there exist spaces in which problems of degree higher than the first may have no solutions.
             Thus in the ordinary real projective geometry a problem of the second degree will have a (real) solution only if the quadratic equation on which it depends has a (real) root.
         </p>
@@ -165,7 +165,7 @@
             We have called attention frequently to the fact that the nature of the field of points on a line is not completely determined by Assumptions A, E, P, under which we are working.
             We have seen in particular that this field may be finite or infinite.
             The example of an analytic space discussed in the <xref ref="introduction" text="custom">Introduction</xref> shows that the theory thus far developed applies equally well whether we assume the field of points on a line to consist of all the ordinary rational numbers, or of all the ordinary real numbers, or of all the ordinary complex numbers.
-            According to which of these cases we assume, our space may be said to be the <em>ordinary rational space,</em> or the <em>ordinary real space,</em> or the <em>ordinary complex space.</em>
+            According to which of these cases we assume, our space may be said to be the <term>ordinary rational space,</term> or the <term>ordinary real space,</term> or the <term>ordinary complex space.</term>
             Now, in the latter we know that every number has a square root.
             Moreover, each of the former spaces (the rational and the real) are clearly contained in the complex space as subspaces.
             Suppose now that our space <m>\mathsf{S}</m> is one in which not every number has a square root.
@@ -186,7 +186,7 @@
             <title><m>\mathrm{K}_2</m></title>
             <statement>
                 <p>
-                    If any finite number of involutions are given in a space <m>\mathsf{S}</m> satisfying Assumptions A, E, P, there exists a space <m>\mathsf{S}'</m> of which <m>\mathsf{S}</m> is a subspace,<!-- Original: footnote * --><fn>We use the word <em>subspace</em> to mean any space, every point of which is a point of the space of which it is a subspace. With this understanding the subspace may be identical with the space of which it is a subspace. The ordinary complex space then satisfies Proposition <m>\mathrm{K}_2</m>.</fn> such that all the given involutions have double points in <m>\mathsf{S}'</m>.
+                    If any finite number of involutions are given in a space <m>\mathsf{S}</m> satisfying Assumptions A, E, P, there exists a space <m>\mathsf{S}'</m> of which <m>\mathsf{S}</m> is a subspace,<!-- Original: footnote * --><fn>We use the word <term>subspace</term> to mean any space, every point of which is a point of the space of which it is a subspace. With this understanding the subspace may be identical with the space of which it is a subspace. The ordinary complex space then satisfies Proposition <m>\mathrm{K}_2</m>.</fn> such that all the given involutions have double points in <m>\mathsf{S}'</m>.
                 </p>
             </statement>
         </proposition>
@@ -194,9 +194,9 @@
         <p>
             A proof of this theorem will be found at the end of the chapter.
             The proposition is, from the analytic point of view, that the domain of rationality determined by a quadratic problem may be extended so as to include solutions of that problem.
-            The space <m>\mathsf{S}'</m> may be called an <em>extended space.</em>
-            The elements of <m>\mathsf{S}</m> may be called <em>proper elements,</em> and those of <m>\mathsf{S}'</m> which are not in <m>\mathsf{S}</m> may be called <em>improper.</em>
-            A projective transformation which changes every proper element into a proper element is likewise a <em>proper transformation;</em> one which transforms proper elements into improper elements, on the other hand, is called an <em>improper transformation.</em>
+            The space <m>\mathsf{S}'</m> may be called an <term>extended space.</term>
+            The elements of <m>\mathsf{S}</m> may be called <term>proper elements,</term> and those of <m>\mathsf{S}'</m> which are not in <m>\mathsf{S}</m> may be called <term>improper.</term>
+            A projective transformation which changes every proper element into a proper element is likewise a <term>proper transformation;</term> one which transforms proper elements into improper elements, on the other hand, is called an <term>improper transformation.</term>
             Taking Proposition <m>\mathrm{K}_2</m> for the present as an assumption like A, E, P, and <m>\mathrm{H}_0</m>, and noting that it is consistent with these other assumptions because they are all satisfied by the ordinary complex space, we proceed to derive some of its consequences.
         </p>
 
@@ -627,7 +627,7 @@
                 </md>
                 which is the condition for <m>CAB \persp A'B'C'</m>.
                 Hence, <em>if two triangles are in the relations <m>ABC \persp A'B'C'</m> and <m>BCA \persp A'B'C'</m>, they are also in the relation <m>CAB \persp A'B'C'</m>.</em>
-                Two triangles in this relation are said to be <em>triply perspective</em> (cf. <xref ref="ch4-exercise-36-2" text="custom">Ex. 2, p. 100</xref>).
+                Two triangles in this relation are said to be <term>triply perspective</term> (cf. <xref ref="ch4-exercise-36-2" text="custom">Ex. 2, p. 100</xref>).
                 The domain of rationality defined by the data of our problem is clearly
                 <md>
                     \mathsf{K} = [1].
@@ -841,7 +841,7 @@
                         Given in a plane two systems of five points <m>A_1A_2A_3A_4A_5</m> and <m>B_1B_2B_3B_4B_5</m>; given also a point <m>X</m> in the plane, determine a point <m>Y</m> such that we have <m>X(A_1A_2A_3A_4A_5) \barwedge Y(B_1B_2B_3B_4B_5)</m>.
                         In general, there is one and only one such point <m>Y</m>.
                         Under what condition is there more than one?
-                        (R. Sturm, <pubtitle>Mathematische Annalen</pubtitle>, Vol. I (1869), p. 533.<!-- Original: footnote * --><fn>This is a special case of the so-called problem of projectivity. For references and a systematic treatment see Sturm, <pubtitle>Die Lehre von den geometrischen Verwandtschaften</pubtitle>, Vol. I, p. 348.</fn>)
+                        (R. Sturm, <pubtitle>Mathematische Annalen</pubtitle>, Vol. I (1869), p. 533.<!-- Original: footnote * --><fn>This is a special case of the so-called <term>problem of projectivity</term>. For references and a systematic treatment see Sturm, <pubtitle>Die Lehre von den geometrischen Verwandtschaften</pubtitle>, Vol. I, p. 348.</fn>)
                     </p>
                 </statement>
             </exercise>
@@ -854,7 +854,7 @@
         <title>Invariants of linear and quadratic binary forms</title>
 
         <p>
-            An expression of the form <m>a_1x_1 + a_2x_2</m> is called a <em>linear binary form</em> in the two variables <m>x_1</m>, <m>x_2</m>.
+            An expression of the form <m>a_1x_1 + a_2x_2</m> is called a <term>linear binary form</term> in the two variables <m>x_1</m>, <m>x_2</m>.
             The word <em>linear</em> refers to the degree in the variables, the word <em>binary</em> to the number (two) of the variables.
             A convenient notation for such a form is <m>a_x</m>.
             The equation
@@ -905,7 +905,7 @@
                 \Delta' = \begin{vmatrix} \alpha \amp \beta \\ \gamma \amp \delta \end{vmatrix} \cdot \Delta.
             </md>
             The determinant <m>\Delta</m> is then a function of the coefficients of the forms <m>a_x</m>, <m>b_x</m>, with the property that, if the two forms are subjected to a linear homogeneous transformation of the variables (with nonvanishing determinant), the same function of the coefficients of the new forms is equal to the function of the coefficients of the old forms multiplied by an expression which is a function of the coefficients of the transformation only.
-            Such a function of the coefficients of two forms is called a (simultaneous) <em>invariant</em> of the forms.
+            Such a function of the coefficients of two forms is called a (simultaneous) <term>invariant</term> of the forms.
         </p>
 
         <p>
@@ -914,7 +914,7 @@
             <md>
                 a_x^2 = a_{11}x_1^2 + 2\, a_{12}x_1x_2 + a_{22}x_2^2.
             </md>
-            Any such form is called a <em>quadratic binary form.</em>
+            Any such form is called a <term>quadratic binary form.</term>
             Under Proposition <m>\mathrm{K}_2</m> every such form may be factored into two linear factors (proper or improper), and hence any such form represents two elements (proper or improper) of a one-dimensional form.
             These two elements will coincide, if and only if the discriminant <m>D_a = a_{12}^2 - a_{11} \cdot a_{22}</m> of the quadratic form vanishes.
             The condition <m>D_a = 0</m> therefore expresses a property which is invariant under any projectivity.
@@ -931,7 +931,7 @@
             <md>
                 D_{a'} = a_{12}'^2 - a_{11}'a_{22}' = \begin{vmatrix} \alpha \amp \beta \\ \gamma \amp \delta \end{vmatrix}^2 \cdot (a_{12}^2 - a_{11}a_{22}) = (\alpha\delta - \beta\gamma)^2 \cdot D_a.
             </md>
-            The discriminant <m>D_a</m> of a quadratic form <m>a_x^2</m> is therefore called an <em>invariant</em> of the form.
+            The discriminant <m>D_a</m> of a quadratic form <m>a_x^2</m> is therefore called an <term>invariant</term> of the form.
         </p>
 
         <!-- page 253 (PDF 267) -->
@@ -976,7 +976,7 @@
             <!-- page 254 (PDF 268) -->
             is entirely unchanged when the two forms are subjected to a projective transformation.
             If, therefore, this cross ratio be calculated in terms of the coefficients of the two forms, the resulting function of the coefficients must be exactly equal to the same function of the coefficients of the forms <m>a_x'</m>, <m>b_x'</m>; the power of the determinant referred to above is in this case zero.
-            Such an invariant is called an <em>absolute invariant;</em> for purposes of distinction the invariants which when transformed are multiplied by a power <m>\neq 0</m> of the determinant of the transformation are then called <em>relative invariants.</em>
+            Such an invariant is called an <term>absolute invariant;</term> for purposes of distinction the invariants which when transformed are multiplied by a power <m>\neq 0</m> of the determinant of the transformation are then called <term>relative invariants.</term>
         </p>
 
         <exercises xml:id="ch9-exercises-87">
@@ -1019,7 +1019,7 @@
             <md>
                 a_x^n = a_0x_1^n + na_1x_1^{n-1}x_2 + \frac{n(n - 1)}{2}\, a_2x_1^{n-2}x_2^2 + \cdots + na_{n-1}x_1x_2^{n-1} + a_nx_2^n.
             </md>
-            An expression of this form is called a <em>binary homogeneous form or quantic of the <m>n</m>th degree.</em>
+            An expression of this form is called a <term>binary homogeneous form or quantic of the <m>n</m>th degree.</term>
             If it is obtained as the product of <m>n</m> linear forms, it will represent a set of <m>n</m> points on a line (or a set of <m>n</m> elements of some one-dimensional form).
         </p>
 
@@ -1040,7 +1040,7 @@
         </proposition>
 
         <p>
-            As in <xref ref="ch9-sec-85" text="custom">§ 85</xref>, <m>\mathsf{S}'</m> is called an <em>extended space,</em> and elements in <m>\mathsf{S}'</m> but not in <m>\mathsf{S}</m> are called <em>improper elements.</em>
+            As in <xref ref="ch9-sec-85" text="custom">§ 85</xref>, <m>\mathsf{S}'</m> is called an <term>extended space,</term> and elements in <m>\mathsf{S}'</m> but not in <m>\mathsf{S}</m> are called <term>improper elements.</term>
             Proposition <m>\mathrm{K}_n</m> thus implies that an equation of the form <m>a_x^n = 0</m> can always be thought of as representing <m>n</m> (distinct or partly coinciding) improper points in an extended space in case it does not represent any proper points.
         </p>
 
@@ -1062,11 +1062,11 @@
         <definition xml:id="ch9-definition-derivative">
             <statement>
                 <p>
-                    Given a term <m>Ax_i^n</m> of any polynomial, the expression <m>nAx_i^{n-1}</m> is called the <em>derivative of <m>Ax_i^n</m> with respect to <m>x_i</m></em> in symbols
+                    Given a term <m>Ax_i^n</m> of any polynomial, the expression <m>nAx_i^{n-1}</m> is called the <term>derivative of <m>Ax_i^n</m> with respect to <m>x_i</m></term> in symbols
                     <md>
                         \frac{\partial}{\partial x_i}A\, x_i^n = nAx_i^{n-1}.
                     </md>
-                    The <em>derivative of a polynomial</em> with respect to <m>x_i</m> is, by definition, the sum of the derivatives of its respective terms.
+                    The <term>derivative of a polynomial</term> with respect to <m>x_i</m> is, by definition, the sum of the derivatives of its respective terms.
                 </p>
             </statement>
         </definition>
@@ -1094,7 +1094,7 @@
                 <mrow>\amp + \frac{\lambda^2}{2!}\left(y_1\frac{\partial}{\partial x_1} + y_2\frac{\partial}{\partial x_2}\right)^2 f(x_1, x_2)</mrow>
                 <mrow>\amp + \cdots + \frac{\lambda^n}{n!}\left(y_1\frac{\partial}{\partial x_1} + y_2\frac{\partial}{\partial x_2}\right)^n f(x_1, x_2).</mrow>
             </md>
-            Here the parentheses are <em>differential operators.</em>
+            Here the parentheses are <term>differential operators.</term>
             Thus
             <md>
                 \left(y_1\frac{\partial}{\partial x_1} + y_2\frac{\partial}{\partial x_2}\right)^2 f = y_1^2\frac{\partial^2 f}{\partial x_1^2} + 2\, y_1y_2\frac{\partial^2 f}{\partial x_2\partial x_1} + y_2^2\frac{\partial^2 f}{\partial x_2^2},
@@ -1110,8 +1110,8 @@
         <definition xml:id="ch9-definition-polar-form">
             <statement>
                 <p>
-                    The coefficient of <m>\lambda</m> in the above expansion, viz. <m>y_1\partial f/\partial x_1 + y_2\partial f/\partial x_2</m> is called the <em>first polar form of <m>(y_1, y_2)</m> with respect to <m>f(x_1, x_2)</m></em>; the coefficient of <m>\lambda^2</m> is called the <em>second;</em> the coefficient of <m>\lambda^n</m> is called the <em><m>n</m>th polar form of <m>(y_1, y_2)</m> with respect to the form <m>f</m>.</em>
-                    If any polar form be equated to 0, it represents a set of points which is called the <em>first, second, <m>\cdots</m>, <m>n</m>th polar of the point <m>(y_1, y_2)</m> with respect to the set of points represented by <m>f(x_1, x_2) = 0</m>.</em>
+                    The coefficient of <m>\lambda</m> in the above expansion, viz. <m>y_1\partial f/\partial x_1 + y_2\partial f/\partial x_2</m> is called the <term>first polar form of <m>(y_1, y_2)</m> with respect to <m>f(x_1, x_2)</m></term>; the coefficient of <m>\lambda^2</m> is called the <term>second;</term> the coefficient of <m>\lambda^n</m> is called the <term><m>n</m>th polar form of <m>(y_1, y_2)</m> with respect to the form <m>f</m>.</term>
+                    If any polar form be equated to 0, it represents a set of points which is called the <term>first, second, <m>\cdots</m>, <m>n</m>th polar of the point <m>(y_1, y_2)</m> with respect to the set of points represented by <m>f(x_1, x_2) = 0</m>.</term>
                 </p>
             </statement>
         </definition>
@@ -1179,7 +1179,7 @@
                     <md>
                         I(A_0, A_1, \cdots, A_n) = \phi(\alpha, \beta, \gamma, \delta) \cdot I(a_0, a_1, \cdots, a_n)
                     </md>
-                    is called an <em>invariant</em> of the form <m>a_x^n</m>.
+                    is called an <term>invariant</term> of the form <m>a_x^n</m>.
                     A function
                     <md>
                         C(a_0, a_1, \cdots, a_n;\ x_1, x_2)
@@ -1188,8 +1188,8 @@
                     <md>
                         C(A_0, A_1, \cdots, A_n;\ x_1', x_2') = \psi(\alpha, \beta, \gamma, \delta) \cdot C(a_0, a_1, \cdots, a_n;\ x_1, x_2)
                     </md>
-                    is called a <em>covariant</em> of the form <m>a_x^n</m>.
-                    The same terms apply to functions <m>I</m> and <m>C</m> of the coefficients and variables of any finite number of binary forms with the property that the same function of the coefficients and variables of the new forms is equal to the original function multiplied by a function of <m>\alpha, \beta, \gamma, \delta</m> only; they are then called <em>simultaneous invariants</em> or <em>covariants.</em>
+                    is called a <term>covariant</term> of the form <m>a_x^n</m>.
+                    The same terms apply to functions <m>I</m> and <m>C</m> of the coefficients and variables of any finite number of binary forms with the property that the same function of the coefficients and variables of the new forms is equal to the original function multiplied by a function of <m>\alpha, \beta, \gamma, \delta</m> only; they are then called <term>simultaneous invariants</term> or <term>covariants.</term>
                 </p>
             </statement>
         </definition>
@@ -1246,16 +1246,16 @@
 
         <p>
             The remarks which have been made above regarding binary forms can evidently be generalized.
-            A <em><m>p</m>-ary form of the <m>n</m>th degree</em> is a polynomial of the <m>n</m>th degree homogeneous in <m>p</m> variables.
-            When the number of variables is three or four, the form is called <em>ternary</em> or <em>quaternary</em> respectively.
+            A <term><m>p</m>-ary form of the <m>n</m>th degree</term> is a polynomial of the <m>n</m>th degree homogeneous in <m>p</m> variables.
+            When the number of variables is three or four, the form is called <term>ternary</term> or <term>quaternary</term> respectively.
             The general ternary form of the second degree when equated to zero has been shown to be the equation of a conic.
             In general, the set of points (proper and improper) in a plane which satisfy an equation
             <md>
                 a_x^n = a_1x_1^n + a_2x_2^n + a_3x_3^n + \cdots = 0
             </md>
             <!-- page 259 (PDF 273) -->
-            obtained by equating to zero a ternary form of the <m>n</m>th degree is called an <em>algebraic curve of the <m>n</m>th degree (order).</em>
-            Similarly, the set of points determined in space by a quaternary form of the <m>n</m>th degree equated to zero is called an <em>algebraic surface of the <m>n</m>th degree.</em>
+            obtained by equating to zero a ternary form of the <m>n</m>th degree is called an <term>algebraic curve of the <m>n</m>th degree (order).</term>
+            Similarly, the set of points determined in space by a quaternary form of the <m>n</m>th degree equated to zero is called an <term>algebraic surface of the <m>n</m>th degree.</term>
         </p>
 
         <p>
@@ -1348,14 +1348,14 @@
                 f(x) = q(x)\, \phi(x) + r(x),
             </md>
             where <m>q(x)</m> and <m>r(x)</m> are polynomials belonging to <m>\mathsf{F}</m>,<mdash/>i.e. with coefficients in <m>\mathsf{F}</m>,<mdash/>and where <m>r(x)</m> is of degree lower than the degree <m>n</m> of <m>\phi(x)</m>.
-            If two polynomials <m>f_1</m>, <m>f_2</m> belonging to <m>\mathsf{F}</m> are such that their difference is exactly divisible by <m>\phi(x)</m>, then they are said to be <em>congruent</em> modulo <m>\phi(x)</m>, in symbols <m>f_1 \equiv f_2</m>, mod. <m>\phi(x)</m>.
+            If two polynomials <m>f_1</m>, <m>f_2</m> belonging to <m>\mathsf{F}</m> are such that their difference is exactly divisible by <m>\phi(x)</m>, then they are said to be <term>congruent</term> modulo <m>\phi(x)</m>, in symbols <m>f_1 \equiv f_2</m>, mod. <m>\phi(x)</m>.
         </p>
 
         <p>
             <ol marker="1.">
                 <li>
                     <p>
-                        Two elements <m>f_1(j)</m>, <m>f_2(j)</m> of <m>\mathsf{F}_j</m> are said to be <em>equal,</em> if and only if <m>f_1(x)</m> and <m>f_2(x)</m> are congruent mod. <m>\phi(x)</m>.
+                        Two elements <m>f_1(j)</m>, <m>f_2(j)</m> of <m>\mathsf{F}_j</m> are said to be <term>equal,</term> if and only if <m>f_1(x)</m> and <m>f_2(x)</m> are congruent mod. <m>\phi(x)</m>.
                         By virtue of the theorem referred to above, every element <m>f(j)</m> of <m>\mathsf{F}_j</m> is equal to one and only one element <m>f'(j)</m> of degree less than <m>n</m>.
                         We need hence consider only those elements <m>f(j)</m> of degree less than <m>n</m>.
                         Further, it follows from this definition that <m>\phi(j) = 0</m>.
