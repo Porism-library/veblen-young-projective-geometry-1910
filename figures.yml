@@ -2146,10 +2146,10 @@ figures:
           where: both ovals; most visible at the top of C sub 1 squared near (320, 397), the top of C squared near (390, 316), and the right side of C squared near (520, 290), (555, 258) and (562, 228)
           what: "scan shows: Two smooth, evenly curved ovals with no corners anywhere. redraw shows: Both conics are drawn as visibly faceted outlines with corners at many of the spline's control points: a clear corner at the top of each oval, a corner where C squared meets x at the crossing, and a lumpy, angular right end of C squared around (555-562, 228-258). A reader sees bumpy polygons, not conics."
     match:
-      scan_ink_matched: 0.711
+      scan_ink_matched: 0.713
       redraw_ink_matched: 1.0
-      renderer: rsvg-convert
-    note: 'The redraw is faithful: every line, point and label is present and in place. The two conics touch a at A, cross on the line x, and are touched by x and x prime meeting at the point on a. The only differences are slight unevenness in the spline ovals, chiefly a shoulder at the top right of C squared, and a possible tiny overshoot of C sub 1 squared across x prime at the point where they touch.'
+      renderer: resvg
+    note: 'Every line, point and label is present and in place. The two conics touch a at A, cross on the line x, and are touched by x and x prime meeting at the point on a. On 2026-12-29 the uneven spline ovals the review had noted were replaced by ellipses fitted to the scan.'
   ch8-figure-88:
     entry: ch8
     original: Fig. 88
