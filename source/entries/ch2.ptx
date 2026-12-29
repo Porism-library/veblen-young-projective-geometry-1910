@@ -9,7 +9,7 @@
         <title>Projection, section, perspectivity</title>
 
         <p>
-            The point, line, and plane are the <em>simple elements</em> of space<!-- Original: footnote * --><fn>The word <em>space</em> is used in place of the three-space in which are all the elements considered.</fn>; we have seen in the preceding chapter that the relation expressed by the word <em>on</em> is a reciprocal relation that may exist between any two of these simple elements.
+            The point, line, and plane are the <term>simple elements</term> of space<!-- Original: footnote * --><fn>The word <em>space</em> is used in place of the three-space in which are all the elements considered.</fn>; we have seen in the preceding chapter that the relation expressed by the word <em>on</em> is a reciprocal relation that may exist between any two of these simple elements.
             In the sequel we shall have little occasion to return to the notion of a line as being a class of points, or to the definition of a plane; but shall regard these elements simply as entities for which the relation <q>on</q> has been defined.
             The theorems of the preceding chapter are to be regarded as expressing the fundamental properties of this relation.<!-- Original: footnote † --><fn>We shall not in future, however, confine ourselves to the <q>on</q> terminology, but shall also use the more common expressions.</fn>
             We proceed now to the study of certain sets of these elements, and begin with a series of definitions.
@@ -19,9 +19,9 @@
         <definition xml:id="ch2-definition-figure">
             <statement>
                 <p>
-                    A <em>figure</em> is any set of points, lines, and planes in space.
-                    A <em>plane figure</em> is any set of points and lines on the same plane.
-                    A <em>point figure</em> is any set of planes and lines on the same point.
+                    A <term>figure</term> is any set of points, lines, and planes in space.
+                    A <term>plane figure</term> is any set of points and lines on the same plane.
+                    A <term>point figure</term> is any set of planes and lines on the same point.
                 </p>
             </statement>
         </definition>
@@ -36,10 +36,10 @@
         <definition xml:id="ch2-definition-projection">
             <statement>
                 <p>
-                    Given a figure <m>\mathsf{F}</m> and a point <m>P</m>; every point of <m>\mathsf{F}</m> distinct from <m>P</m> determines with <m>P</m> a line, and every line of <m>\mathsf{F}</m> not on <m>P</m> determines with <m>P</m> a plane; the set of these lines and planes through <m>P</m> is called the <em>projection</em>
+                    Given a figure <m>\mathsf{F}</m> and a point <m>P</m>; every point of <m>\mathsf{F}</m> distinct from <m>P</m> determines with <m>P</m> a line, and every line of <m>\mathsf{F}</m> not on <m>P</m> determines with <m>P</m> a plane; the set of these lines and planes through <m>P</m> is called the <term>projection</term>
                     <!-- page 35 (PDF 49), left column -->
                     of <m>\mathsf{F}</m> from <m>P</m>.
-                    The individual lines and planes of the projection are also called the <em>projectors</em> of the respective points and lines of <m>\mathsf{F}</m>.
+                    The individual lines and planes of the projection are also called the <term>projectors</term> of the respective points and lines of <m>\mathsf{F}</m>.
                 </p>
             </statement>
         </definition>
@@ -47,10 +47,10 @@
         <definition xml:id="ch2-definition-section">
             <statement>
                 <p>
-                    Given a figure <m>\mathsf{F}</m> and a plane <m>\pi</m>; every plane of <m>\mathsf{F}</m> distinct from <m>\pi</m> determines with <m>\pi</m> a line, and every line of <m>\mathsf{F}</m> not on <m>\pi</m> determines with <m>\pi</m> a point; the set of these lines and points on <m>\pi</m> is called the <em>section</em><!-- Original: footnote ‡ --><fn>A section by a plane is often called a <em>plane section</em>.</fn> of <m>\mathsf{F}</m>
+                    Given a figure <m>\mathsf{F}</m> and a plane <m>\pi</m>; every plane of <m>\mathsf{F}</m> distinct from <m>\pi</m> determines with <m>\pi</m> a line, and every line of <m>\mathsf{F}</m> not on <m>\pi</m> determines with <m>\pi</m> a point; the set of these lines and points on <m>\pi</m> is called the <term>section</term><!-- Original: footnote ‡ --><fn>A section by a plane is often called a <term>plane section</term>.</fn> of <m>\mathsf{F}</m>
                     <!-- page 35 (PDF 49), right column -->
                     by <m>\pi</m>.
-                    The individual lines and points of the section are also called the <em>traces</em> of the respective planes and lines of <m>\mathsf{F}</m>.
+                    The individual lines and points of the section are also called the <term>traces</term> of the respective planes and lines of <m>\mathsf{F}</m>.
                 </p>
             </statement>
         </definition>
@@ -63,8 +63,8 @@
         <definition xml:id="ch2-definition-section-by-line">
             <statement>
                 <p>
-                    Given a plane figure <m>\mathsf{F}</m> and a line <m>l</m> in the plane of <m>\mathsf{F}</m>; the set of points in which the lines of <m>\mathsf{F}</m> distinct from <m>l</m> meet <m>l</m> is called the <em>section</em> of <m>\mathsf{F}</m> by <m>l</m>.
-                    The line <m>l</m> is called a <em>transversal</em>, and the points are called the <em>traces</em> of the respective lines of <m>\mathsf{F}</m>.
+                    Given a plane figure <m>\mathsf{F}</m> and a line <m>l</m> in the plane of <m>\mathsf{F}</m>; the set of points in which the lines of <m>\mathsf{F}</m> distinct from <m>l</m> meet <m>l</m> is called the <term>section</term> of <m>\mathsf{F}</m> by <m>l</m>.
+                    The line <m>l</m> is called a <term>transversal</term>, and the points are called the <term>traces</term> of the respective lines of <m>\mathsf{F}</m>.
                 </p>
             </statement>
         </definition>
@@ -79,9 +79,9 @@
         <definition xml:id="ch2-definition-correspondence">
             <statement>
                 <p>
-                    Two figures <m>\mathsf{F}_1</m>, <m>\mathsf{F}_2</m> are said to be <em>in</em> (1, 1) <em>correspondence</em> or to <em>correspond in a one-to-one reciprocal way</em>, if every element of <m>\mathsf{F}_1</m> corresponds (cf. <xref ref="introduction-fn-correspondence" text="custom">footnote, p. 5</xref>) to a unique element of <m>\mathsf{F}_2</m> in such a way that every element of <m>\mathsf{F}_2</m> is the correspondent of a unique element of <m>\mathsf{F}_1</m>.
-                    A figure is <em>in</em> (1, 1) <em>correspondence with itself</em>, if every element of the figure corresponds to a unique element of the same figure in such a way that every element of the figure is the correspondent of a unique element.
-                    Two elements that are associated in this way are said to be <em>corresponding or homologous</em> elements.
+                    Two figures <m>\mathsf{F}_1</m>, <m>\mathsf{F}_2</m> are said to be <em>in</em> (1, 1) <term>correspondence</term> or to <term>correspond in a one-to-one reciprocal way</term>, if every element of <m>\mathsf{F}_1</m> corresponds (cf. <xref ref="introduction-fn-correspondence" text="custom">footnote, p. 5</xref>) to a unique element of <m>\mathsf{F}_2</m> in such a way that every element of <m>\mathsf{F}_2</m> is the correspondent of a unique element of <m>\mathsf{F}_1</m>.
+                    A figure is <em>in</em> (1, 1) <term>correspondence with itself</term>, if every element of the figure corresponds to a unique element of the same figure in such a way that every element of the figure is the correspondent of a unique element.
+                    Two elements that are associated in this way are said to be <term>corresponding or homologous</term> elements.
                 </p>
             </statement>
         </definition>
@@ -96,8 +96,8 @@
                 <p>
                     If any two homologous elements of two corresponding figures have the same projector from a fixed point <m>O</m>, such that all the projectors are
                     <!-- page 36 (PDF 50), left column -->
-                    distinct, the figures are said to be <em>perspective</em> from <m>O</m>.
-                    The point <m>O</m> is called the <em>center of perspectivity</em>.
+                    distinct, the figures are said to be <term>perspective</term> from <m>O</m>.
+                    The point <m>O</m> is called the <term>center of perspectivity</term>.
                 </p>
             </statement>
         </definition>
@@ -107,8 +107,8 @@
                 <p>
                     If any two homologous elements of two corresponding figures have the same trace in a fixed plane <m>\omega</m>, such that all the traces of either
                     <!-- page 36 (PDF 50), right column -->
-                    figure are distinct, the figures are said to be <em>perspective from</em> <m>\omega</m>.
-                    The plane <m>\omega</m> is called the <em>plane of perspectivity</em>.
+                    figure are distinct, the figures are said to be <term>perspective from</term> <m>\omega</m>.
+                    The plane <m>\omega</m> is called the <term>plane of perspectivity</term>.
                 </p>
             </statement>
         </definition>
@@ -117,8 +117,8 @@
         <definition xml:id="ch2-definition-perspective-from-line">
             <statement>
                 <p>
-                    If any two homologous lines in two corresponding figures in the same plane have the same trace on a line <m>l</m>, such that all the traces of either figure are distinct, the figures are said to be <em>perspective from</em> <m>l</m>.
-                    The line <m>l</m> is called the <em>axis of perspectivity</em>.
+                    If any two homologous lines in two corresponding figures in the same plane have the same trace on a line <m>l</m>, such that all the traces of either figure are distinct, the figures are said to be <term>perspective from</term> <m>l</m>.
+                    The line <m>l</m> is called the <term>axis of perspectivity</term>.
                 </p>
             </statement>
         </definition>
@@ -132,8 +132,8 @@
         <definition xml:id="ch2-definition-project">
             <statement>
                 <p>
-                    <em>To project a figure in a plane <m>\alpha</m> from a point <m>O</m> onto a plane <m>\alpha'</m></em>, distinct from <m>\alpha</m>, is to form the section by <m>\alpha'</m> of the projection of the given figure from <m>O</m>.
-                    <em>To project a set of points of a line <m>l</m> from a point <m>O</m> onto a line <m>l'</m></em>, distinct from <m>l</m> but in the same plane with <m>l</m> and <m>O</m>, is to form the section by <m>l'</m> of the projection of the set of points from <m>O</m>.
+                    <em>To <term>project</term> a figure in a plane <m>\alpha</m> from a point <m>O</m> onto a plane <m>\alpha'</m></em>, distinct from <m>\alpha</m>, is to form the section by <m>\alpha'</m> of the projection of the given figure from <m>O</m>.
+                    <em>To <term>project</term> a set of points of a line <m>l</m> from a point <m>O</m> onto a line <m>l'</m></em>, distinct from <m>l</m> but in the same plane with <m>l</m> and <m>O</m>, is to form the section by <m>l'</m> of the projection of the set of points from <m>O</m>.
                 </p>
             </statement>
         </definition>
@@ -167,8 +167,8 @@
         <definition xml:id="ch2-definition-complete-space-n-point">
             <statement>
                 <p>
-                    A <em>complete <m>n</m>-point in space</em> or a <em>complete space <m>n</m>-point</em> is the figure formed by <m>n</m> points, no four of which lie in the same plane, together with the <m>n(n-1)/2</m> lines joining every pair of the points and the <m>n(n-1)(n-2)/6</m> planes joining every set of three of the points.
-                    The points, lines, and planes of this figure are called the <em>vertices</em>, <em>edges</em>, and <em>faces</em> respectively of the complete <m>n</m>-point.
+                    A <term>complete <m>n</m>-point in space</term> or a <term>complete space <m>n</m>-point</term> is the figure formed by <m>n</m> points, no four of which lie in the same plane, together with the <m>n(n-1)/2</m> lines joining every pair of the points and the <m>n(n-1)(n-2)/6</m> planes joining every set of three of the points.
+                    The points, lines, and planes of this figure are called the <term>vertices</term>, <term>edges</term>, and <term>faces</term> respectively of the complete <m>n</m>-point.
                 </p>
             </statement>
         </definition>
@@ -176,7 +176,7 @@
         <!-- page 37 (PDF 51) -->
         <p>
             The simplest complete <m>n</m>-point in space is the complete space four-point.
-            It consists of four vertices, six edges, and four faces, and is called a <em>tetrahedron</em>.
+            It consists of four vertices, six edges, and four faces, and is called a <term>tetrahedron</term>.
             It is a self-dual figure.
         </p>
 
@@ -186,7 +186,7 @@
             <statement>
                 <p>
                     Define the <em>complete <m>n</m>-plane in space</em> by dualizing the last definition.
-                    The planes, lines, and points of the complete <m>n</m>-plane are also called the <em>faces</em>, <em>edges</em>, and <em>vertices</em> of the <m>n</m>-plane.
+                    The planes, lines, and points of the complete <m>n</m>-plane are also called the <term>faces</term>, <term>edges</term>, and <term>vertices</term> of the <m>n</m>-plane.
                 </p>
             </statement>
         </exercise>
@@ -195,11 +195,11 @@
         <definition xml:id="ch2-definition-complete-plane-n-point">
             <statement>
                 <p>
-                    A <em>complete <m>n</m>-point in a plane</em> or a <em>complete plane <m>n</m>-point</em> is the figure formed by <m>n</m> points of a plane, no three of which are collinear, together with the <m>n(n-1)/2</m> lines joining every pair of the points.
-                    The points are called the <em>vertices</em> and the lines are called the <em>sides</em> of the <m>n</m>-point.
-                    The plane dual of a complete plane <m>n</m>-point is called a <em>complete plane <m>n</m>-line</em>.
+                    A <term>complete <m>n</m>-point in a plane</term> or a <term>complete plane <m>n</m>-point</term> is the figure formed by <m>n</m> points of a plane, no three of which are collinear, together with the <m>n(n-1)/2</m> lines joining every pair of the points.
+                    The points are called the <term>vertices</term> and the lines are called the <term>sides</term> of the <m>n</m>-point.
+                    The plane dual of a complete plane <m>n</m>-point is called a <term>complete plane <m>n</m>-line</term>.
                     It has <em><m>n</m> sides</em> and <em><m>n(n-1)/2</m> vertices</em>.
-                    The simplest complete plane <m>n</m>-point consists of three vertices and three sides and is called a <em>triangle</em>.
+                    The simplest complete plane <m>n</m>-point consists of three vertices and three sides and is called a <term>triangle</term>.
                 </p>
             </statement>
         </definition>
@@ -208,9 +208,9 @@
         <definition xml:id="ch2-definition-simple-space-n-point">
             <statement>
                 <p>
-                    A <em>simple space <m>n</m>-point</em> is a set of <m>n</m> points <m>P_1, P_2, P_3, \cdots, P_n</m> <em>taken in a certain order</em>, in which no four consecutive points are coplanar, together with the <m>n</m> lines <m>P_1P_2, P_2P_3, \cdots, P_nP_1</m> joining successive points and the <m>n</m> planes <m>P_1P_2P_3, \cdots, P_nP_1P_2</m> determined by successive lines.
-                    The points, lines, and planes are called the <em>vertices</em>, <em>edges</em>, and <em>faces</em> respectively of the figure.
-                    The space dual of a simple space <m>n</m>-point is a <em>simple space <m>n</m>-plane</em>.
+                    A <term>simple space <m>n</m>-point</term> is a set of <m>n</m> points <m>P_1, P_2, P_3, \cdots, P_n</m> <em>taken in a certain order</em>, in which no four consecutive points are coplanar, together with the <m>n</m> lines <m>P_1P_2, P_2P_3, \cdots, P_nP_1</m> joining successive points and the <m>n</m> planes <m>P_1P_2P_3, \cdots, P_nP_1P_2</m> determined by successive lines.
+                    The points, lines, and planes are called the <term>vertices</term>, <term>edges</term>, and <term>faces</term> respectively of the figure.
+                    The space dual of a simple space <m>n</m>-point is a <term>simple space <m>n</m>-plane</term>.
                 </p>
             </statement>
         </definition>
@@ -219,24 +219,24 @@
         <definition xml:id="ch2-definition-simple-plane-n-point">
             <statement>
                 <p>
-                    A <em>simple plane <m>n</m>-point</em> is a set of <m>n</m> points <m>P_1, P_2, P_3, \cdots P_n</m> of a plane <em>taken in a certain order</em> in which no three consecutive points are collinear, together with the <m>n</m> lines <m>P_1P_2, P_2P_3, \cdots, P_nP_1</m> joining successive points.
-                    The points and lines are called the <em>vertices</em> and <em>sides</em> respectively of the figure.
-                    The plane dual of a simple plane <m>n</m>-point is called a <em>simple plane <m>n</m>-line</em>.
+                    A <term>simple plane <m>n</m>-point</term> is a set of <m>n</m> points <m>P_1, P_2, P_3, \cdots P_n</m> of a plane <em>taken in a certain order</em> in which no three consecutive points are collinear, together with the <m>n</m> lines <m>P_1P_2, P_2P_3, \cdots, P_nP_1</m> joining successive points.
+                    The points and lines are called the <term>vertices</term> and <term>sides</term> respectively of the figure.
+                    The plane dual of a simple plane <m>n</m>-point is called a <term>simple plane <m>n</m>-line</term>.
                 </p>
             </statement>
         </definition>
 
         <p>
             Evidently the simple space <m>n</m>-point and the simple space <m>n</m>-plane are identical figures, as likewise the simple plane <m>n</m>-point and the simple plane <m>n</m>-line.
-            Two sides of a simple <m>n</m>-line which meet in one of its vertices are <em>adjacent</em>.
+            Two sides of a simple <m>n</m>-line which meet in one of its vertices are <term>adjacent</term>.
             Two vertices are adjacent if in the dual relation.
-            Two vertices of a simple <m>n</m>-point <m>P_1P_2 \cdots P_n</m> (<m>n</m> even) are <em>opposite</em> if, in the order <m>P_1P_2 \cdots P_n</m>, as many vertices follow one and precede the other as precede the one and follow the other.
+            Two vertices of a simple <m>n</m>-point <m>P_1P_2 \cdots P_n</m> (<m>n</m> even) are <term>opposite</term> if, in the order <m>P_1P_2 \cdots P_n</m>, as many vertices follow one and precede the other as precede the one and follow the other.
             If <m>n</m> is odd, a vertex and a side are opposite if, in the order <m>P_1P_2 \cdots P_n</m>, as many vertices follow the side and precede the vertex as follow the vertex and precede the side.
         </p>
 
         <!-- page 38 (PDF 52) -->
         <p>
-            The space duals of the complete plane <m>n</m>-point and the complete plane <m>n</m>-line are the <em>complete <m>n</m>-plane on a point</em> and the <em>complete <m>n</m>-line on a point</em> respectively.
+            The space duals of the complete plane <m>n</m>-point and the complete plane <m>n</m>-line are the <term>complete <m>n</m>-plane on a point</term> and the <term>complete <m>n</m>-line on a point</term> respectively.
             They are the projections from a point, of the plane <m>n</m>-line and the plane <m>n</m>-point respectively.
         </p>
     </section>
@@ -253,7 +253,7 @@
         <definition xml:id="ch2-definition-configuration">
             <statement>
                 <p>
-                    A figure is called a <em>configuration</em>, if it consists of a finite number of points, lines, and planes, with the property that each point is on the same number <m>a_{12}</m> of lines and also on the same number <m>a_{13}</m> of planes; each line is on the same number <m>a_{21}</m> of points and the same number <m>a_{23}</m> of planes; and each plane is on the same number <m>a_{31}</m> of points and the same number <m>a_{32}</m> of lines.
+                    A figure is called a <term>configuration</term>, if it consists of a finite number of points, lines, and planes, with the property that each point is on the same number <m>a_{12}</m> of lines and also on the same number <m>a_{13}</m> of planes; each line is on the same number <m>a_{21}</m> of points and the same number <m>a_{23}</m> of planes; and each plane is on the same number <m>a_{31}</m> of points and the same number <m>a_{32}</m> of lines.
                 </p>
             </statement>
         </definition>
@@ -272,7 +272,7 @@
             </md>
             In this notation, if we call a point an element of the first kind, a line an element of the second kind, and a plane one of the third kind, the number <m>a_{ij}</m> (<m>i \neq j</m>) gives the number of elements of the <m>j</m>th kind on every element of the <m>i</m>th kind.
             The numbers <m>a_{11}</m>, <m>a_{22}</m>, <m>a_{33}</m> give the total number of points, lines, and planes respectively.
-            Such a square matrix is called the <em>symbol</em> of the configuration.
+            Such a square matrix is called the <term>symbol</term> of the configuration.
         </p>
 
         <p>
@@ -347,7 +347,7 @@
 
         <p>
             We proceed to study in detail the properties of the configuration just obtained.
-            It is known as the <em>configuration of Desargues</em>.
+            It is known as the <term>configuration of Desargues</term>.
         </p>
 
         <p>
@@ -1025,11 +1025,11 @@
         <definition xml:id="ch2-definition-complete-quadrangle">
             <statement>
                 <p>
-                    A complete plane four-point is called a <em>complete quadrangle</em>.
+                    A complete plane four-point is called a <term>complete quadrangle</term>.
                     It consists of four vertices and six sides.
-                    Two sides not on the same vertex are called <em>opposite</em>.
-                    The intersection of two opposite sides is called a <em>diagonal point</em>.
-                    If the three diagonal points are not collinear, the triangle formed by them is called the <em>diagonal triangle</em> of the quadrangle.<!-- Original: footnote * --><fn>In general, the intersection of two sides of a complete plane <m>n</m>-point which do not have a vertex in common is called a <em>diagonal point</em> of the <m>n</m>-point, and the line joining two vertices of a complete plane <m>n</m>-line which do not lie on the same side is called a <em>diagonal line</em> of the <m>n</m>-line. A complete plane <m>n</m>-point (<m>n</m>-line) then has <m>n(n - 1)(n - 2)(n - 3)/8</m> diagonal points (lines). Diagonal points and lines are sometimes called <em>false vertices</em> and <em>false sides</em> respectively.</fn>
+                    Two sides not on the same vertex are called <term>opposite</term>.
+                    The intersection of two opposite sides is called a <term>diagonal point</term>.
+                    If the three diagonal points are not collinear, the triangle formed by them is called the <term>diagonal triangle</term> of the quadrangle.<!-- Original: footnote * --><fn>In general, the intersection of two sides of a complete plane <m>n</m>-point which do not have a vertex in common is called a <term>diagonal point</term> of the <m>n</m>-point, and the line joining two vertices of a complete plane <m>n</m>-line which do not lie on the same side is called a <term>diagonal line</term> of the <m>n</m>-line. A complete plane <m>n</m>-point (<m>n</m>-line) then has <m>n(n - 1)(n - 2)(n - 3)/8</m> diagonal points (lines). Diagonal points and lines are sometimes called <term>false vertices</term> and <term>false sides</term> respectively.</fn>
                 </p>
             </statement>
         </definition>
@@ -1037,11 +1037,11 @@
         <definition xml:id="ch2-definition-complete-quadrilateral">
             <statement>
                 <p>
-                    A complete plane four-line is called a <em>complete quadrilateral</em>.
+                    A complete plane four-line is called a <term>complete quadrilateral</term>.
                     It consists of four sides and six vertices.
-                    Two vertices not on the same side are called <em>opposite</em>.
-                    The line joining two opposite vertices is called a <em>diagonal line</em>.
-                    If the three diagonal lines are not concurrent, the triangle formed by them is called the <em>diagonal triangle</em> of the quadrilateral.<!-- The footnote mark * is printed here too, for the same footnote, which hangs on the mark in the other column. -->
+                    Two vertices not on the same side are called <term>opposite</term>.
+                    The line joining two opposite vertices is called a <term>diagonal line</term>.
+                    If the three diagonal lines are not concurrent, the triangle formed by them is called the <term>diagonal triangle</term> of the quadrilateral.<!-- The footnote mark * is printed here too, for the same footnote, which hangs on the mark in the other column. -->
                 </p>
             </statement>
         </definition>
@@ -1165,7 +1165,7 @@
 
         <p>
             The question now naturally arises as to placing the figures thus obtained in special relations.
-            As an application of the theorem of Desargues we will show how to construct<!-- Original: footnote † --><fn>To <em>construct</em> a figure is to determine its elements in terms of certain given elements.</fn> a quadrilateral which has the same diagonal triangle as a given quadrangle.
+            As an application of the theorem of Desargues we will show how to construct<!-- Original: footnote † --><fn>To <term>construct</term> a figure is to determine its elements in terms of certain given elements.</fn> a quadrilateral which has the same diagonal triangle as a given quadrangle.
             We will assume in our discussion that the diagonal points of any quadrangle form a triangle.
         </p>
 
@@ -1173,7 +1173,7 @@
         <p>
             Let <m>P_1</m>, <m>P_2</m>, <m>P_3</m>, <m>P_4</m> be the vertices of the given complete quadrangle, and let <m>D_{12}</m>, <m>D_{13}</m>, <m>D_{14}</m> be the vertices of the diagonal triangle, <m>D_{12}</m> being on the side <m>P_1P_2</m>, <m>D_{13}</m> on the side <m>P_1P_3</m>, and <m>D_{14}</m> on the side <m>P_1P_4</m> (<xref ref="ch2-figure-18" text="custom">fig. 18</xref>).
             We observe first that <em>the diagonal triangle is perspective with each of the four triangles formed by a set of three of the vertices of the quadrangle, the center of perspectivity being in each case the fourth vertex</em>.
-            This gives rise to four axes of perspectivity (<xref ref="ch2-theorem-1"/>), one corresponding to each vertex of the quadrangle.<!-- Original: footnote * --><fn>The line thus uniquely associated with a vertex is called the <em>polar</em> of the point with respect to the triangle formed by the remaining three vertices. The plane dual process leads to a point associated with any line. This point is called the <em>pole</em> of the line with respect to the triangle.</fn>
+            This gives rise to four axes of perspectivity (<xref ref="ch2-theorem-1"/>), one corresponding to each vertex of the quadrangle.<!-- Original: footnote * --><fn>The line thus uniquely associated with a vertex is called the <term>polar</term> of the point with respect to the triangle formed by the remaining three vertices. The plane dual process leads to a point associated with any line. This point is called the <term>pole</term> of the line with respect to the triangle.</fn>
             These four lines clearly form the sides of a complete quadrilateral whose diagonal triangle is <m>D_{12}</m>, <m>D_{13}</m>, <m>D_{14}</m>.
         </p>
 
@@ -1317,7 +1317,7 @@
 
         <p>
             It may readily be verified, by selecting two perspective triangles, that the figure just formed is, indeed, a Desargues configuration.
-            This special case of the Desargues configuration is called the <em>quadrangle-quadrilateral configuration</em>.<!-- Original: footnote † --><fn>A further discussion of this configuration and its generalizations will be found in the thesis of H. F. McNeish. Some of the results in this paper are indicated in the exercises.</fn>
+            This special case of the Desargues configuration is called the <term>quadrangle-quadrilateral configuration</term>.<!-- Original: footnote † --><fn>A further discussion of this configuration and its generalizations will be found in the thesis of H. F. McNeish. Some of the results in this paper are indicated in the exercises.</fn>
         </p>
 
         <exercises xml:id="ch2-exercises-18">
@@ -1331,7 +1331,7 @@
                         From this theorem it follows that the relation between the quadrangle and quadrilateral in this
                         <!-- page 47 (PDF 61) -->
                         configuration is mutual; that is, if either is given, the other is determined.
-                        For a reason which will be evident later, either is called a covariant of the other.
+                        For a reason which will be evident later, either is called a <term>covariant</term> of the other.
                     </p>
                 </statement>
             </exercise>
@@ -1350,9 +1350,9 @@
             <exercise xml:id="ch2-exercise-18-3">
                 <statement>
                     <p>
-                        If <m>P_1</m>, <m>P_2</m>, <m>P_3</m>, <m>P_4</m>, <m>P_5</m>, are vertices of a complete space 5-point, the ten points <m>D_{ij}</m>, in which an edge <m>p_{ij}</m> meets a face <m>P_kP_lP_m</m> (<m>i, j, k, l, m</m> all distinct), are called <em>diagonal points</em>.
+                        If <m>P_1</m>, <m>P_2</m>, <m>P_3</m>, <m>P_4</m>, <m>P_5</m>, are vertices of a complete space 5-point, the ten points <m>D_{ij}</m>, in which an edge <m>p_{ij}</m> meets a face <m>P_kP_lP_m</m> (<m>i, j, k, l, m</m> all distinct), are called <term>diagonal points</term>.
                         The tetrahedra <m>P_2P_3P_4P_5</m> and <m>D_{12}D_{13}D_{14}D_{15}</m> are perspective with <m>P_1</m> as center.
-                        Their plane of perspectivity, <m>\pi_1</m>, is called the <em>polar</em> of <m>P_1</m> with regard to the four vertices.
+                        Their plane of perspectivity, <m>\pi_1</m>, is called the <term>polar</term> of <m>P_1</m> with regard to the four vertices.
                         In like manner, the points <m>P_2</m>, <m>P_3</m>, <m>P_4</m>, <m>P_5</m> determine their polar planes <m>\pi_2</m>, <m>\pi_3</m>, <m>\pi_4</m>, <m>\pi_5</m>.
                         Prove that the 5-point and the polar 5-plane form the configuration of two perspective tetrahedra; that the plane section of the 5-point by any of the five planes is a quadrangle-quadrilateral configuration; and that the dual of the above construction applied to the 5-plane determines the original 5-point.
                     </p>
@@ -1572,14 +1572,14 @@
         <definition xml:id="ch2-definition-quadrangular-set">
             <statement>
                 <p>
-                    A set of points in which the sides of a complete quadrangle meet a line <m>l</m> is called <em>a quadrangular set</em> of points.
+                    A set of points in which the sides of a complete quadrangle meet a line <m>l</m> is called <term>a quadrangular set</term> of points.
                 </p>
             </statement>
         </definition>
 
         <p>
-            Any three sides of a quadrangle either form a triangle or meet in a vertex; in the former case they are said to form a <em>triangle triple</em>, in the latter a <em>point triple</em> of lines.
-            In a quadrangular set of points on a line <m>l</m> any three points in which the lines of a triangle triple meet <m>l</m> is called a <em>triangle triple of points</em> in the set; three points in which the lines of a point triple meet <m>l</m> are called a <em>point triple of points</em>.
+            Any three sides of a quadrangle either form a triangle or meet in a vertex; in the former case they are said to form a <term>triangle triple</term>, in the latter a <term>point triple</term> of lines.
+            In a quadrangular set of points on a line <m>l</m> any three points in which the lines of a triangle triple meet <m>l</m> is called a <term>triangle triple of points</term> in the set; three points in which the lines of a point triple meet <m>l</m> are called a <term>point triple of points</term>.
             A quadrangular set of points will be denoted by
             <md>
                 \mathsf{Q}(ABC,\, DEF),
@@ -1603,7 +1603,7 @@
                 <p>
                     When two quadrangles giving rise to the same quadrangular set are so related with reference to the set that to a triangle triple of one corresponds a triangle triple of the other, the
                     <!-- page 50 (PDF 64) -->
-                    quadrangles are said to be <em>similarly placed</em> (<xref ref="ch2-figure-20" text="custom">fig. 20</xref>); if a point triple of one corresponds to a triangle triple of the other, they are said to be <em>oppositely placed</em> (<xref ref="ch2-figure-21" text="custom">fig. 21</xref>).
+                    quadrangles are said to be <term>similarly placed</term> (<xref ref="ch2-figure-20" text="custom">fig. 20</xref>); if a point triple of one corresponds to a triangle triple of the other, they are said to be <term>oppositely placed</term> (<xref ref="ch2-figure-21" text="custom">fig. 21</xref>).
                 </p>
             </statement>
         </definition>
@@ -1983,7 +1983,7 @@
                 <statement>
                     <p>
                         If two sets of three points <m>A</m>, <m>B</m>, <m>C</m> and <m>A'</m>, <m>B'</m>, <m>C'</m> on two coplanar lines <m>l</m> and <m>l'</m> respectively are so related that the lines <m>AA'</m>, <m>BB'</m>, <m>CC'</m> are concurrent, then the points of intersection of the pairs of lines <m>AB'</m> and <m>BA'</m>, <m>BC'</m> and <m>CB'</m>, <m>CA'</m> and <m>AC'</m> are collinear with the point <m>ll'</m>.
-                        The line thus determined is called the <em>polar</em> of the point <m>(AA',\, BB')</m> with respect to <m>l</m> and <m>l'</m>.
+                        The line thus determined is called the <term>polar</term> of the point <m>(AA',\, BB')</m> with respect to <m>l</m> and <m>l'</m>.
                         Dualize.
                     </p>
                 </statement>

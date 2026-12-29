@@ -145,7 +145,7 @@
         <definition xml:id="ch8-definition-characteristic-throw">
             <statement>
                 <p>
-                    The throw <m>\mathsf{T}(MN,\, AA')</m>, consisting of the double points and a pair of homologous points of a projectivity, is called the <em>characteristic throw</em> of the projectivity; and the cross ratio of this throw is called the <em>characteristic cross ratio</em> of the projectivity.<!-- Original: footnote † --><fn>Since the double points enter symmetrically, the throws <m>\mathsf{T}(MN,\, AA')</m> and <m>\mathsf{T}(NM,\, AA')</m> may be used equally well for the characteristic throw. The corresponding cross ratios <m>\crossratio(MN,\, AA')</m> and <m>\crossratio(NM,\, AA')</m> are reciprocals of each other (cf. <xref ref="ch6-corollary-13-3" text="custom">Theorem 13, Cor. 3, Chap. VI</xref>).</fn>
+                    The throw <m>\mathsf{T}(MN,\, AA')</m>, consisting of the double points and a pair of homologous points of a projectivity, is called the <term>characteristic throw</term> of the projectivity; and the cross ratio of this throw is called the <term>characteristic cross ratio</term> of the projectivity.<!-- Original: footnote † --><fn>Since the double points enter symmetrically, the throws <m>\mathsf{T}(MN,\, AA')</m> and <m>\mathsf{T}(NM,\, AA')</m> may be used equally well for the characteristic throw. The corresponding cross ratios <m>\crossratio(MN,\, AA')</m> and <m>\crossratio(NM,\, AA')</m> are reciprocals of each other (cf. <xref ref="ch6-corollary-13-3" text="custom">Theorem 13, Cor. 3, Chap. VI</xref>).</fn>
                 </p>
             </statement>
         </definition>
@@ -280,7 +280,7 @@
         <definition xml:id="ch8-definition-characteristic-constant">
             <statement>
                 <p>
-                    The number <m>t</m> is called the <em>characteristic constant</em> of the projectivity <xref ref="ch8-eq-73-1" text="custom">(1)</xref>.
+                    The number <m>t</m> is called the <term>characteristic constant</term> of the projectivity <xref ref="ch8-eq-73-1" text="custom">(1)</xref>.
                 </p>
             </statement>
         </definition>
@@ -317,7 +317,7 @@
         <definition xml:id="ch8-definition-transform">
             <statement>
                 <p>
-                    The projectivity <m>\pi_1\pi\pi_1^{-1}</m> is called the <em>transform of <m>\pi</m> by <m>\pi_1</m>;</em> two projectivities are said to be <em>projective</em> or <em>conjugate</em> if one is a transform of the other by a projectivity.
+                    The projectivity <m>\pi_1\pi\pi_1^{-1}</m> is called the <term>transform of <m>\pi</m> by <m>\pi_1</m>;</term> two projectivities are said to be <term>projective</term> or <term>conjugate</term> if one is a transform of the other by a projectivity.
                 </p>
             </statement>
         </definition>
@@ -401,14 +401,14 @@
         <definition xml:id="ch8-definition-conjugate-groups">
             <statement>
                 <p>
-                    Two groups <m>\mathsf{G}</m> and <m>\mathsf{G}'</m> of projectivities on a line are said to be <em>conjugate</em> if there exists a projectivity <m>\pi_1</m> which transforms every projectivity of <m>\mathsf{G}</m> into a projectivity of <m>\mathsf{G}'</m>, and conversely.
-                    We may then write <m>\pi_1\mathsf{G}\pi_1^{-1} = \mathsf{G}'</m>; and <m>\mathsf{G}'</m> is said to be the <em>transform of <m>\mathsf{G}</m> by <m>\pi_1</m></em>.
+                    Two groups <m>\mathsf{G}</m> and <m>\mathsf{G}'</m> of projectivities on a line are said to be <term>conjugate</term> if there exists a projectivity <m>\pi_1</m> which transforms every projectivity of <m>\mathsf{G}</m> into a projectivity of <m>\mathsf{G}'</m>, and conversely.
+                    We may then write <m>\pi_1\mathsf{G}\pi_1^{-1} = \mathsf{G}'</m>; and <m>\mathsf{G}'</m> is said to be the <term>transform of <m>\mathsf{G}</m> by <m>\pi_1</m></term>.
                 </p>
             </statement>
         </definition>
 
         <p>
-            We have already seen (<xref ref="ch3-theorem-8" text="custom">Theorem 8, Chap. III</xref>) that the set of all projectivities on a line form a group, which is called the <em>general projective group on the line.</em>
+            We have already seen (<xref ref="ch3-theorem-8" text="custom">Theorem 8, Chap. III</xref>) that the set of all projectivities on a line form a group, which is called the <term>general projective group on the line.</term>
             The following are important subgroups:
         </p>
 
@@ -535,8 +535,8 @@
         <definition xml:id="ch8-definition-conjugate-subgroups">
             <statement>
                 <p>
-                    Two subgroups of a group <m>\mathsf{G}</m> are said to be <em>conjugate under</em> <m>\mathsf{G}</m> if there exists a transformation of <m>\mathsf{G}</m> which transforms one of the subgroups into the other.
-                    A subgroup of <m>\mathsf{G}</m> is said to be <em>self-conjugate</em> or <em>invariant under</em> <m>\mathsf{G}</m> if it is transformed into itself by every transformation of <m>\mathsf{G}</m>; i.e. if every transformation in <m>\mathsf{G}</m> transforms any transformation of the subgroup into another (or the same) transformation of the subgroup.
+                    Two subgroups of a group <m>\mathsf{G}</m> are said to be <term>conjugate under</term> <m>\mathsf{G}</m> if there exists a transformation of <m>\mathsf{G}</m> which transforms one of the subgroups into the other.
+                    A subgroup of <m>\mathsf{G}</m> is said to be <term>self-conjugate</term> or <term>invariant under</term> <m>\mathsf{G}</m> if it is transformed into itself by every transformation of <m>\mathsf{G}</m>; i.e. if every transformation in <m>\mathsf{G}</m> transforms any transformation of the subgroup into another (or the same) transformation of the subgroup.
                 </p>
             </statement>
         </definition>
@@ -623,8 +623,8 @@
             <exercise xml:id="ch8-exercise-75-6">
                 <statement>
                     <p>
-                        If by means of a suitably chosen transformation of a group any of the elements transformed may be transformed into any other element, the group is said to be <em>transitive.</em>
-                        If by a suitably chosen transformation of a group any set of <m>n</m> distinct elements may be transformed into any other set of <m>n</m> distinct elements, and if this is not true for all sets of <m>n + 1</m> distinct elements, the group is said to be <em><m>n</m>-ply transitive.</em>
+                        If by means of a suitably chosen transformation of a group any of the elements transformed may be transformed into any other element, the group is said to be <term>transitive.</term>
+                        If by a suitably chosen transformation of a group any set of <m>n</m> distinct elements may be transformed into any other set of <m>n</m> distinct elements, and if this is not true for all sets of <m>n + 1</m> distinct elements, the group is said to be <term><m>n</m>-ply transitive.</term>
                         Show that the general projective group on a line is triply transitive, and that of the subgroups listed in <xref ref="ch8-sec-75" text="custom">§ 75</xref> the first is doubly transitive and the other two are simply transitive.
                     </p>
                 </statement>
@@ -668,10 +668,10 @@
         <definition xml:id="ch8-definition-projective-conics">
             <statement>
                 <p>
-                    Two conics are said to be <em>projective</em> if to every point of one corresponds a point of the other, and to every tangent of one
+                    Two conics are said to be <term>projective</term> if to every point of one corresponds a point of the other, and to every tangent of one
                     <!-- page 213 (PDF 227) -->
                     corresponds a tangent of the other, in such a way that this correspondence may be brought about by a projective collineation between the planes of the conics.
-                    The projective collineation is then said to <em>generate</em> the projectivity between the conics.
+                    The projective collineation is then said to <term>generate</term> the projectivity between the conics.
                 </p>
             </statement>
         </definition>
@@ -934,8 +934,8 @@
         <definition xml:id="ch8-definition-perspective-point-conic">
             <statement>
                 <p>
-                    A point conic and a pencil of lines whose center is a point of the conic are said to be <em>perspective</em> if they correspond in such a way that every point of the conic is on the homologous line of the pencil.
-                    A point conic and a pencil of points are said to be <em>perspective</em> if every two homologous points are on the same line of a pencil of lines whose center is a point of the conic.
+                    A point conic and a pencil of lines whose center is a point of the conic are said to be <term>perspective</term> if they correspond in such a way that every point of the conic is on the homologous line of the pencil.
+                    A point conic and a pencil of points are said to be <term>perspective</term> if every two homologous points are on the same line of a pencil of lines whose center is a point of the conic.
                 </p>
             </statement>
         </definition>
@@ -944,8 +944,8 @@
         <definition xml:id="ch8-definition-perspective-line-conic">
             <statement>
                 <p>
-                    A line conic and a pencil of points whose axis is a line of the conic are said to be <em>perspective</em> if they correspond in such a way that every line of the conic passes through the homologous point of the pencil of points.
-                    A line conic and a pencil of lines are said to be <em>perspective</em> if every two homologous lines meet in a point of a pencil of points whose axis is a line of the conic.
+                    A line conic and a pencil of points whose axis is a line of the conic are said to be <term>perspective</term> if they correspond in such a way that every line of the conic passes through the homologous point of the pencil of points.
+                    A line conic and a pencil of lines are said to be <term>perspective</term> if every two homologous lines meet in a point of a pencil of points whose axis is a line of the conic.
                 </p>
             </statement>
         </definition>
@@ -1331,7 +1331,7 @@
         <definition xml:id="ch8-definition-axis-center">
             <statement>
                 <p>
-                    The line and the point determined by the above dual theorems are called the <em>axis</em> and the <em>center</em> of the projectivity respectively.
+                    The line and the point determined by the above dual theorems are called the <term>axis</term> and the <term>center</term> of the projectivity respectively.
                 </p>
             </statement>
         </definition>
@@ -1613,7 +1613,7 @@
         <theorem xml:id="ch8-theorem-15">
             <statement>
                 <p>
-                    The group of projective collineations in a plane leaving a nondegenerate conic invariant is simply isomorphic<!-- Original: footnote * --><fn>Two groups are said to be <em>simply isomorphic</em> if it is possible to establish a <m>(1, 1)</m> correspondence between the elements of the two groups such that to the product of any two elements of one of the groups corresponds the product of the two corresponding elements of the other.</fn> with the general projective group on a line.
+                    The group of projective collineations in a plane leaving a nondegenerate conic invariant is simply isomorphic<!-- Original: footnote * --><fn>Two groups are said to be <term>simply isomorphic</term> if it is possible to establish a <m>(1, 1)</m> correspondence between the elements of the two groups such that to the product of any two elements of one of the groups corresponds the product of the two corresponding elements of the other.</fn> with the general projective group on a line.
                 </p>
             </statement>
             <proof>
@@ -1637,7 +1637,7 @@
         <p>
             An involution was defined (<xref ref="ch4-definition-involution" text="custom">p. 102</xref>) as any projectivity in a one-dimensional form which is of period two, i.e. by the relation <m>\mathrm{I}^2 = \mathbf{1}\, (\mathrm{I} \neq \mathbf{1})</m>, where <m>\mathrm{I}</m> represents an involution.
             This relation is clearly equivalent to the other, <m>\mathrm{I} = \mathrm{I}^{-1} (\mathrm{I} \neq \mathbf{1})</m>, so that any projectivity (not the identity) in a one-dimensional form, which is identical with its inverse, is an involution.
-            It will be recalled that since an involution makes every pair of homologous elements correspond doubly, i.e. <m>A</m> to <m>A'</m> and <m>A'</m> to <m>A</m>, an involution may also be considered as a pairing of the elements of a one-dimensional form; any such pair is then called a <em>conjugate pair</em> of the involution.
+            It will be recalled that since an involution makes every pair of homologous elements correspond doubly, i.e. <m>A</m> to <m>A'</m> and <m>A'</m> to <m>A</m>, an involution may also be considered as a pairing of the elements of a one-dimensional form; any such pair is then called a <term>conjugate pair</term> of the involution.
             We propose now to consider this important class of projectivities more in detail.
             To this end it seems desirable to collect the fundamental properties of involutions which have been obtained in previous chapters.
             They are as follows:
@@ -1811,8 +1811,8 @@
 
         <p>
             Since this center of the involution is clearly not on the conic, the generating collineation of any involution of the conic is a homology, whose center <m>O</m> and axis <m>o</m> are pole and polar with respect to the conic.
-            A homology of period two is sometimes called a <em>harmonic homology</em>, since it transforms any point <m>P</m> of the plane into its harmonic conjugate with respect to <m>O</m> and the point in which <m>OP</m> meets the axis.
-            It is also called a <em>projective reflection</em> or a <em>point-line reflection.</em>
+            A homology of period two is sometimes called a <term>harmonic homology</term>, since it transforms any point <m>P</m> of the plane into its harmonic conjugate with respect to <m>O</m> and the point in which <m>OP</m> meets the axis.
+            It is also called a <term>projective reflection</term> or a <term>point-line reflection.</term>
             Clearly this is the only kind of homology that can leave a conic invariant.
         </p>
 
@@ -1911,7 +1911,7 @@
         <definition xml:id="ch8-definition-harmonic-involutions">
             <statement>
                 <p>
-                    Two involutions are said to be <em>harmonic</em> if their product is an involution.
+                    Two involutions are said to be <term>harmonic</term> if their product is an involution.
                 </p>
             </statement>
         </definition>
@@ -1949,7 +1949,7 @@
         <definition xml:id="ch8-definition-pencil-of-involutions">
             <statement>
                 <p>
-                    The set of involutions harmonic with a given involution is called a <em>pencil</em> of involutions.
+                    The set of involutions harmonic with a given involution is called a <term>pencil</term> of involutions.
                 </p>
             </statement>
         </definition>
@@ -2140,8 +2140,8 @@
         <definition xml:id="ch8-definition-involution-belonging">
             <statement>
                 <p>
-                    The involution commutative with a given nonparabolic noninvolutoric projectivity is called the <em>involution belonging to the given projectivity.</em>
-                    An involution <em>belongs to itself.</em>
+                    The involution commutative with a given nonparabolic noninvolutoric projectivity is called the <term>involution belonging to the given projectivity.</term>
+                    An involution <term>belongs to itself.</term>
                 </p>
             </statement>
         </definition>
@@ -2561,7 +2561,7 @@
         <definition xml:id="ch8-definition-harmonic-transformations">
             <statement>
                 <p>
-                    Two distinct transformations <m>\mathrm{A}</m> and <m>\mathrm{B}</m> are said to be <em>harmonic</em> if they satisfy the relation <m>(\mathrm{A}\mathrm{B}^{-1})^2 = \mathbf{1}</m> or the equivalent relation <m>(\mathrm{B}\mathrm{A}^{-1})^2 = \mathbf{1}</m>, provided that <m>\mathrm{A}\mathrm{B}^{-1} \neq \mathbf{1}</m>.
+                    Two distinct transformations <m>\mathrm{A}</m> and <m>\mathrm{B}</m> are said to be <term>harmonic</term> if they satisfy the relation <m>(\mathrm{A}\mathrm{B}^{-1})^2 = \mathbf{1}</m> or the equivalent relation <m>(\mathrm{B}\mathrm{A}^{-1})^2 = \mathbf{1}</m>, provided that <m>\mathrm{A}\mathrm{B}^{-1} \neq \mathbf{1}</m>.
                 </p>
             </statement>
         </definition>
@@ -2625,7 +2625,7 @@
             <exercise xml:id="ch8-exercise-80-6">
                 <statement>
                     <p>
-                        Let <m>O</m> be a fixed point of a line <m>l</m>, and let <m>C</m> be called the <em>mid-point</em> of a pair of points <m>A</m>, <m>B</m>, provided that <m>C</m> is the harmonic conjugate of <m>O</m> with respect to <m>A</m> and <m>B</m>.
+                        Let <m>O</m> be a fixed point of a line <m>l</m>, and let <m>C</m> be called the <term>mid-point</term> of a pair of points <m>A</m>, <m>B</m>, provided that <m>C</m> is the harmonic conjugate of <m>O</m> with respect to <m>A</m> and <m>B</m>.
                         If <m>A</m>, <m>B</m>, <m>C</m>, <m>A'</m>, <m>B'</m>, <m>C'</m> are any six points of <m>l</m> distinct from <m>O</m>, and <m>AB'</m> have the same mid-point as <m>A'B</m>, and <m>BC'</m> have the same mid-point as <m>B'C</m>, then <m>CA'</m> will have the same mid-point as <m>C'A</m>.
                     </p>
                 </statement>
@@ -2706,8 +2706,8 @@
         <definition xml:id="ch8-definition-sum-product-conic">
             <statement>
                 <p>
-                    The conjugate of 0 in the involution on the conic having <m>\infty</m> for a double point and <m>x</m>, <m>y</m> for a conjugate pair is called the <em>sum</em> of the two points <m>x</m>, <m>y</m> and is denoted by <m>x + y</m> (<xref ref="ch8-figure-94" text="custom">fig. 94</xref>, left).
-                    The conjugate of 1 in the involution determined on the conic by the conjugate pairs 0, <m>\infty</m> and <m>x</m>, <m>y</m> is called the <em>product</em> of the points <m>x</m>, <m>y</m> and is denoted by <m>x \cdot y</m> (<xref ref="ch8-figure-94" text="custom">fig. 94</xref>, right).
+                    The conjugate of 0 in the involution on the conic having <m>\infty</m> for a double point and <m>x</m>, <m>y</m> for a conjugate pair is called the <term>sum</term> of the two points <m>x</m>, <m>y</m> and is denoted by <m>x + y</m> (<xref ref="ch8-figure-94" text="custom">fig. 94</xref>, left).
+                    The conjugate of 1 in the involution determined on the conic by the conjugate pairs 0, <m>\infty</m> and <m>x</m>, <m>y</m> is called the <term>product</term> of the points <m>x</m>, <m>y</m> and is denoted by <m>x \cdot y</m> (<xref ref="ch8-figure-94" text="custom">fig. 94</xref>, right).
                 </p>
             </statement>
         </definition>
@@ -3282,7 +3282,7 @@
         </theorem>
 
         <p>
-            This is called a <em>parametric representation of a conic.</em>
+            This is called a <term>parametric representation of a conic.</term>
         </p>
 
         <exercises xml:id="ch8-exercises-82">

@@ -31,9 +31,9 @@
         </p>
 
         <p>
-            We understand the term <em>a mathematical science</em> to mean <em>any set of propositions arranged according to a sequence of logical deduction</em>.
+            We understand the term <term>a mathematical science</term> to mean <em>any set of propositions arranged according to a sequence of logical deduction</em>.
             From the point of view developed above such a science is purely <em>abstract</em>.
-            If any concrete system of things may be regarded as satisfying the fundamental assumptions, this system is a <em>concrete application</em> or <em>representation</em> of the abstract science.
+            If any concrete system of things may be regarded as satisfying the fundamental assumptions, this system is a <term>concrete application</term> or <term>representation</term> of the abstract science.
             The practical importance or triviality of such a science depends simply on the importance or triviality of its possible applications.
             These ideas will be illustrated and further discussed in the next section, where it will appear that an abstract treatment has many advantages quite apart from that of logical rigor.
         </p>
@@ -44,17 +44,17 @@
         <title>Consistency, categoricalness, independence. Example of a mathematical science</title>
 
         <p>
-            The notion of a <em>class</em><!-- Original: footnote * -->
-            <fn>Synonyms for <em>class</em> are <em>set</em>, <em>aggregate</em>, <em>assemblage</em>, <em>totality</em>; in German, <em>Menge</em>; in French, <em>ensemble</em>.</fn>
+            The notion of a <term>class</term><!-- Original: footnote * -->
+            <fn>Synonyms for <em>class</em> are <term>set</term>, <term>aggregate</term>, <term>assemblage</term>, <term>totality</term>; in German, <term>Menge</term>; in French, <term>ensemble</term>.</fn>
             of objects is fundamental in logic and therefore in any mathematical science.
-            The objects which make up the class are called the <em>elements</em> of the class.
+            The objects which make up the class are called the <term>elements</term> of the class.
             The notion of a class, moreover, and the relation of <em>belonging to a class</em> (being included in a class, being an element of a class, etc.) are primitive notions of logic, the meaning of which is not here called in question.<!-- Original: footnote † --><fn>Cf. B. Russell, <pubtitle>The Principles of Mathematics</pubtitle>, Cambridge, 1903; and L. Couturat, <pubtitle>Les principes des mathématiques</pubtitle>, Paris, 1905.</fn>
         </p>
 
         <p>
             The developments of the preceding section may now be illustrated and other important conceptions introduced by considering a simple example of a mathematical science.
             To this end let <m>\mathsf{S}</m> be a class, the elements of which we will denote by <m>A, B, C, \ldots</m>
-            Further, let there be certain undefined subclasses<!-- Original: footnote ‡ --><fn>A class <m>\mathsf{S}'</m> is said to be a <em>subclass</em> of another class <m>\mathsf{S}</m>, if every element of <m>\mathsf{S}'</m> is an element of <m>\mathsf{S}</m>.</fn> of <m>\mathsf{S}</m>, any one of which we will call an <em><m>m</m>-class</em>.
+            Further, let there be certain undefined subclasses<!-- Original: footnote ‡ --><fn>A class <m>\mathsf{S}'</m> is said to be a <term>subclass</term> of another class <m>\mathsf{S}</m>, if every element of <m>\mathsf{S}'</m> is an element of <m>\mathsf{S}</m>.</fn> of <m>\mathsf{S}</m>, any one of which we will call an <term><m>m</m>-class</term>.
             Concerning the elements of <m>\mathsf{S}</m> and the <m>m</m>-classes we now make the following
         </p>
 
@@ -129,7 +129,7 @@
         </p>
 
         <p>
-            Thus, in general, <em>a set of assumptions is said to be consistent if a single concrete representation of the assumptions can be given</em>.<!-- Original: footnote * --><fn>It will be noted that this test for the consistency of a set of assumptions merely shifts the difficulty from one domain to another. It is, however, at present the only test known. On the question as to the possibility of an absolute test of consistency, cf. Hilbert, <url href="https://porism-library.org/hilbert-grundlagen-1899/" visual=""><pubtitle>Grundlagen der Geometrie</pubtitle></url>, 2d ed., Leipzig (1903), p. 18, and <pubtitle>Verhandlungen d. III. intern. math. Kongresses zu Heidelberg</pubtitle>, Leipzig (1904), p. 174; Padoa, <pubtitle>L'Enseignement mathématique</pubtitle>, Vol. V (1903), p. 85.</fn>
+            Thus, in general, <em>a set of assumptions is said to be <term>consistent</term> if a single concrete representation of the assumptions can be given</em>.<!-- Original: footnote * --><fn>It will be noted that this test for the consistency of a set of assumptions merely shifts the difficulty from one domain to another. It is, however, at present the only test known. On the question as to the possibility of an absolute test of consistency, cf. Hilbert, <url href="https://porism-library.org/hilbert-grundlagen-1899/" visual=""><pubtitle>Grundlagen der Geometrie</pubtitle></url>, 2d ed., Leipzig (1903), p. 18, and <pubtitle>Verhandlungen d. III. intern. math. Kongresses zu Heidelberg</pubtitle>, Leipzig (1904), p. 174; Padoa, <pubtitle>L'Enseignement mathématique</pubtitle>, Vol. V (1903), p. 85.</fn>
         </p>
 
         <p>
@@ -313,7 +313,7 @@
             In other words, if <m>\mathsf{S}_1</m> and <m>\mathsf{S}_2</m> are two classes <m>\mathsf{S}</m> subject to these assumptions, every element of <m>\mathsf{S}_1</m> may be made to correspond<!-- Original: footnote * --><fn xml:id="introduction-fn-correspondence">The notion of <em>correspondence</em> is another primitive notion which we take over without discussion from the general logic of classes.</fn> to a unique element of <m>\mathsf{S}_2</m>, in such a way that every element of <m>\mathsf{S}_2</m> is the correspondent of a unique element of <m>\mathsf{S}_1</m>, and that to every <m>m</m>-class of <m>\mathsf{S}_1</m> there corresponds an <m>m</m>-class of <m>\mathsf{S}_2</m>.
             The two classes are
             <!-- page 6 (PDF 20) -->
-            then said to be in <em>one-to-one reciprocal correspondence</em>, or to be <em>simply isomorphic</em>.<!-- Original: footnote * --><fn>The isomorphism of Systems <xref ref="introduction-table-1"/> and <xref ref="introduction-table-1prime"/> is clearly exhibited in <xref ref="introduction-figure-1"/>, where each point is labeled both with a digit and with a letter. This isomorphism may, moreover, be established in <m>7\cdot 6\cdot 4</m> different ways.</fn>
+            then said to be in <term>one-to-one reciprocal correspondence</term>, or to be <term>simply isomorphic</term>.<!-- Original: footnote * --><fn>The isomorphism of Systems <xref ref="introduction-table-1"/> and <xref ref="introduction-table-1prime"/> is clearly exhibited in <xref ref="introduction-figure-1"/>, where each point is labeled both with a digit and with a letter. This isomorphism may, moreover, be established in <m>7\cdot 6\cdot 4</m> different ways.</fn>
             Two classes <m>\mathsf{S}</m> are then abstractly equivalent; i.e. there exists essentially only one class <m>\mathsf{S}</m> satisfying Assumptions <xref ref="introduction-assumption-1" text="title"/><ndash/><xref ref="introduction-assumption-7" text="title"/>.
             This leads to the following fundamental notion:
         </p>
@@ -322,7 +322,7 @@
         <definition xml:id="introduction-definition-categorical">
             <statement>
                 <p>
-                    A set of assumptions is said to be categorical, if there is essentially only one system for which the assumptions are valid; i.e. if any two such systems may be made simply isomorphic.
+                    A set of assumptions is said to be <term>categorical</term>, if there is essentially only one system for which the assumptions are valid; i.e. if any two such systems may be made simply isomorphic.
                 </p>
             </statement>
         </definition>
@@ -390,10 +390,10 @@
 
         <sidebyside widths="45% 45%" margins="5%">
             <p>
-                A point is <em>on</em> a line;
+                A point is <term>on</term> a line;
             </p>
             <p>
-                A line is <em>on</em> a point
+                A line is <term>on</term> a point
             </p>
         </sidebyside>
 
@@ -419,18 +419,18 @@
             The second, however, has an exception when the two lines are parallel.
             In view of the symmetry of these two propositions it would clearly add much to the symmetry and generality of all propositions derivable from these two, if we could regard them both as true without exception.
             This can be accomplished by <em>attributing to two parallel lines a point of intersection</em>.
-            Such a point is not, of course, a point in the ordinary sense; it is to be regarded as an <em>ideal point</em>, which we suppose two parallel lines to have in common.
+            Such a point is not, of course, a point in the ordinary sense; it is to be regarded as an <term>ideal point</term>, which we suppose two parallel lines to have in common.
             Its introduction amounts merely to a change in the ordinary terminology.
-            Such an ideal point we call a <em>point at infinity</em>; and we suppose one such point to exist on every line.<!-- Original: footnote † --><fn>It should be noted that (since we are taking the point of view of Euclid) we do not think of a line as containing more than one point at infinity; for the supposition that a line contains two such points would imply either that two parallels can be drawn through a given point to a given line, or that two distinct lines can have more than one point in common.</fn>
+            Such an ideal point we call a <term>point at infinity</term>; and we suppose one such point to exist on every line.<!-- Original: footnote † --><fn>It should be noted that (since we are taking the point of view of Euclid) we do not think of a line as containing more than one point at infinity; for the supposition that a line contains two such points would imply either that two parallels can be drawn through a given point to a given line, or that two distinct lines can have more than one point in common.</fn>
         </p>
 
         <p>
             The use of this new term leads to a change in the statement, though not in the meaning, of many familiar propositions, and makes us modify the way in which we think of points, lines, etc.
             Two <!-- "non-" / "parallel" at a line end; the entry prints no other instance of the word: joined, as "noncategorical" on p. 6. -->nonparallel lines cannot have in common a point at infinity without doing violence to propositions <xref ref="introduction-proposition-1" text="custom">1</xref> and <xref ref="introduction-proposition-1prime" text="custom">1<m>'</m></xref>; and since each of them has a point at infinity, there must be at least two such points.
             Proposition <xref ref="introduction-proposition-1" text="custom">1</xref>, then, requires that we attach a meaning to the notion of a line on two points at infinity.
-            Such a line we call a <em>line at infinity</em>, and think of it as consisting of all the points at infinity in a plane.
+            Such a line we call a <term>line at infinity</term>, and think of it as consisting of all the points at infinity in a plane.
             In like manner, if we do not confine ourselves to the points of a single plane, it is found desirable to introduce the notion of a plane through three points at infinity which are not all on the same line at infinity.
-            Such a plane we call a <em>plane at infinity</em>, and we think
+            Such a plane we call a <term>plane at infinity</term>, and we think
             <!-- page 9 (PDF 23) -->
             of it as consisting of all the points at infinity in space.
             Every ordinary plane is supposed to contain just one line at infinity; every system of parallel planes in space is supposed to have a line at infinity in common with the plane at infinity, etc.
@@ -459,14 +459,14 @@
         </p>
 
         <p>
-            A <em>plane</em> is the set of all points (number triads) which satisfy a single linear equation
+            A <term>plane</term> is the set of all points (number triads) which satisfy a single linear equation
             <md>
                 <mrow>ax + by + cz + d = 0.</mrow>
             </md>
         </p>
 
         <p>
-            A <em>line</em> is the set of all points which satisfy two linear equations,
+            A <term>line</term> is the set of all points which satisfy two linear equations,
             <md>
                 <mrow>a_1x + b_1y + c_1z + d_1 \amp = 0,</mrow>
                 <mrow>a_2x + b_2y + c_2z + d_2 \amp = 0,</mrow>
@@ -506,15 +506,15 @@
             <!-- page 11 (PDF 25) -->
             cosines <m>l, m, n</m>, so that its distance from the origin increases indefinitely, its coördinates also approach <m>(cl, cm, cn, 0)</m>.
             Furthermore, these values are approached, no matter in which of the two opposite directions the point moves away from the origin.
-            We now <em>define</em> <m>(x_1, x_2, x_3, 0)</m> as a <em>point at infinity</em> or an <em>ideal point</em>.
+            We now <em>define</em> <m>(x_1, x_2, x_3, 0)</m> as a <term>point at infinity</term> or an <term>ideal point</term>.
             We have thus associated with every set of four numbers <m>(x_1, x_2, x_3, x_4)</m> a point, ordinary or ideal, with the exception of the set <m>(0, 0, 0, 0)</m>, which we exclude entirely from the discussion.
             The ordinary points are those for which <m>x_4</m> is not zero; their ordinary Cartesian coördinates are given by the equations <xref ref="introduction-equation-cartesian"/>.
             The ideal points are those for which <m>x_4 = 0</m>.
-            The numbers <m>(x_1, x_2, x_3, x_4)</m> we call the <em>homogeneous</em> coördinates of the point.
+            The numbers <m>(x_1, x_2, x_3, x_4)</m> we call the <term>homogeneous</term> coördinates of the point.
         </p>
 
         <p>
-            We now define a <em>plane</em> to be the set of all points <m>(x_1, x_2, x_3, x_4)</m> which satisfy a linear homogeneous equation:
+            We now define a <term>plane</term> to be the set of all points <m>(x_1, x_2, x_3, x_4)</m> which satisfy a linear homogeneous equation:
             <md>
                 <mrow>ax_1 + bx_2 + cx_3 + dx_4 = 0.</mrow>
             </md>
@@ -523,7 +523,7 @@
         <p>
             It is at once clear from the preceding discussion that as far as all ordinary points are concerned, this definition is equivalent to the one given at the beginning of this section.
             However, according to this definition all the ideal points constitute a plane <m>x_4 = 0</m>.
-            This plane we call the <em>plane at infinity</em>.
+            This plane we call the <term>plane at infinity</term>.
             In like manner, we define a line to consist of all points <m>(x_1, x_2, x_3, x_4)</m> which satisfy two distinct linear homogeneous equations:
             <md>
                 <mrow>a_1x_1 + b_1x_2 + c_1x_3 + d_1x_4 \amp = 0,</mrow>
@@ -531,13 +531,13 @@
             </md>
             Since these expressions are to be distinct, the corresponding coefficients throughout must not be proportional.
             According to this definition the points common to any plane (not the plane at infinity) and the plane <m>x_4 = 0</m> constitute a line.
-            Such a line we call a <em>line at infinity</em>, and there is one such in every ordinary plane.
+            Such a line we call a <term>line at infinity</term>, and there is one such in every ordinary plane.
             Finally, the line defined above by two equations contains one and only one point with coördinates <m>(x_1, x_2, x_3, 0)</m>; that is, an ordinary line contains one and only one point at infinity.
             It is readily seen, moreover, that with the above definitions two parallel lines have their points at infinity in common.
         </p>
 
         <p>
-            Our discussion has now led us to an analytic definition of what may be called, for the present, an analytic <em>projective space</em> of three dimensions.
+            Our discussion has now led us to an analytic definition of what may be called, for the present, an analytic <term>projective space</term> of three dimensions.
             It may be defined, in a way which allows it to be either real or complex, as consisting of:
         </p>
 
@@ -581,11 +581,11 @@
             Confining ourselves first to the plane, let <m>m</m> and <m>m'</m> be two distinct lines, and <m>P</m> a point not on either of the two lines.
             Then the points of <m>m</m> may be made to correspond to the points of <m>m'</m> as follows: To every point <m>A</m> on <m>m</m> let correspond that point <m>A'</m> on <m>m'</m> in which <m>m'</m> meets the line joining <m>A</m> to <m>P</m> (<xref ref="introduction-figure-2"/>).
             In this way every point on either line is assigned a unique corresponding point on the other line.
-            This type of correspondence is called <em>perspective</em>, and the points on one line are said to be transformed into the points of the other by
+            This type of correspondence is called <term>perspective</term>, and the points on one line are said to be transformed into the points of the other by
             <!-- page 13 (PDF 27) -->
-            a <em>perspective transformation with center <m>P</m></em>.
+            a <term>perspective transformation with center <m>P</m></term>.
             If the points of a line <m>m</m> be transformed into the points of a line <m>m'</m> by a perspective transformation with center <m>P</m>, and then the points of <m>m'</m> be transformed into the points of a third line <m>m''</m> by a perspective transformation with a new center <m>Q</m>; and if this be continued any finite number of times, ultimately the points of the line <m>m</m> will have been brought into correspondence with the points of a line <m>m^{(n)}</m>, say, in such a way that every point of <m>m</m> corresponds to a unique point of <m>m^{(n)}</m>.
-            A correspondence obtained in this way is called <em>projective</em>, and the points of <m>m</m> are said to have been transformed into the points of <m>m^{(n)}</m> by a <em>projective transformation</em>.
+            A correspondence obtained in this way is called <term>projective</term>, and the points of <m>m</m> are said to have been transformed into the points of <m>m^{(n)}</m> by a <term>projective transformation</term>.
         </p>
 
         <!-- Original: Fig. 2 -->
@@ -690,9 +690,9 @@
 
         <p>
             Similarly, in three-dimensional space, if lines are drawn joining every point of a plane figure to a fixed point <m>P</m> not in the plane <m>\pi</m> of the figure, then the points in which this totality of lines meets another plane <m>\pi'</m> will form a new figure, such that to every point of <m>\pi</m> will correspond a unique point of <m>\pi'</m>, and to every line of <m>\pi</m> will correspond a unique line of <m>\pi'</m>.
-            We say that the figure in <m>\pi</m> has been transformed into the figure in <m>\pi'</m> by a <em>perspective transformation with center <m>P</m></em>.
+            We say that the figure in <m>\pi</m> has been transformed into the figure in <m>\pi'</m> by a <term>perspective transformation with center <m>P</m></term>.
             If a plane figure be subjected to a succession of such perspective transformations with different centers, the final figure will still be such that its points and lines correspond uniquely to the points and lines of the original figure.
-            Such a transformation is again called a <em>projective transformation</em>.
+            Such a transformation is again called a <term>projective transformation</term>.
             In projective geometry two figures that may be made to correspond to each other by means of a projective transformation are not regarded as different.
             In other words,
             <!-- page 14 (PDF 28) -->
@@ -704,7 +704,7 @@
             hence the term <em>projective</em>, to distinguish it from the ordinary geometry, which is almost exclusively concerned with properties involving the idea of measurement.
             In case of a plane figure, a perspective transformation is clearly equivalent to the change brought about in the aspect of a figure by looking at it from a different angle, the observer's eye being the center of the perspective transformation.
             The properties of the aspect of a figure that remain unaltered when the observer changes his position will then be properties with which projective geometry concerns itself.
-            For this reason von Staudt called this science <em>Geometrie der Lage</em>.
+            For this reason von Staudt called this science <term>Geometrie der Lage</term>.
         </p>
 
         <p>

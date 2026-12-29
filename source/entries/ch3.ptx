@@ -13,8 +13,8 @@
         <definition xml:id="ch3-definition-pencil-of-points">
             <statement>
                 <p>
-                    A <em>pencil of points</em> or a <em>range</em> is the figure formed by the set of all points on the same line.
-                    The line is called the <em>axis</em> of the pencil.
+                    A <term>pencil of points</term> or a <term>range</term> is the figure formed by the set of all points on the same line.
+                    The line is called the <term>axis</term> of the pencil.
                 </p>
             </statement>
         </definition>
@@ -22,8 +22,8 @@
         <definition xml:id="ch3-definition-pencil-of-planes">
             <statement>
                 <p>
-                    A <em>pencil of planes</em> or an <em>axial pencil</em><!-- Original: footnote * --><fn>The pencil of planes is also called by some writers a <em>sheaf</em>.</fn> is the figure formed by the set of all planes on the same line.
-                    The line is called the <em>axis</em> of the pencil.
+                    A <term>pencil of planes</term> or an <term>axial pencil</term><!-- Original: footnote * --><fn>The pencil of planes is also called by some writers a <term>sheaf</term>.</fn> is the figure formed by the set of all planes on the same line.
+                    The line is called the <term>axis</term> of the pencil.
                 </p>
             </statement>
         </definition>
@@ -36,34 +36,34 @@
         <definition xml:id="ch3-definition-pencil-of-lines">
             <statement>
                 <p>
-                    A <em>pencil of lines</em> or a <em>flat pencil</em> is the figure formed by the set of all lines which are at once on the same point and the same plane; the point is called the <em>vertex</em> or <em>center</em> of the pencil.
+                    A <term>pencil of lines</term> or a <term>flat pencil</term> is the figure formed by the set of all lines which are at once on the same point and the same plane; the point is called the <term>vertex</term> or <term>center</term> of the pencil.
                 </p>
             </statement>
         </definition>
 
         <p>
             The pencil of lines is clearly self-dual in space, while it is the plane dual of the pencil of points.
-            The pencil of points, the pencil of lines, and the pencil of planes are called the <em>primitive geometric forms of the first grade</em> or <em>of one dimension</em>.
+            The pencil of points, the pencil of lines, and the pencil of planes are called the <term>primitive geometric forms of the first grade</term> or <term>of one dimension</term>.
         </p>
 
         <!-- Original: unnumbered Definition, followed by two columns, page 55 (PDF 69) -->
         <definition xml:id="ch3-definition-forms-second-grade">
             <statement>
                 <p>
-                    The following are known as the <em>primitive geometric forms of the second grade</em> or <em>of two dimensions</em>:
+                    The following are known as the <term>primitive geometric forms of the second grade</term> or <term>of two dimensions</term>:
                 </p>
                 <sidebyside widths="48% 48%" margins="0%">
                     <p>
-                        The set of all points on a plane is called a <em>plane of points</em>.
-                        The set of all lines on a plane is called a <em>plane of lines</em>.
-                        The plane is called the <em>base</em> of the two forms.
-                        The figure composed of a plane of points and a plane of lines with the same base is called a <em>planar field</em>.
+                        The set of all points on a plane is called a <term>plane of points</term>.
+                        The set of all lines on a plane is called a <term>plane of lines</term>.
+                        The plane is called the <term>base</term> of the two forms.
+                        The figure composed of a plane of points and a plane of lines with the same base is called a <term>planar field</term>.
                     </p>
                     <p>
-                        The set of all planes on a point is called a <em>bundle of planes</em>.
-                        The set of all lines on a point is called a <em>bundle of lines</em>.
-                        The point is called the <em>center</em> of the bundles.
-                        The figure composed of a bundle of lines and a bundle of planes with the same center is called simply a <em>bundle</em>.
+                        The set of all planes on a point is called a <term>bundle of planes</term>.
+                        The set of all lines on a point is called a <term>bundle of lines</term>.
+                        The point is called the <term>center</term> of the bundles.
+                        The figure composed of a bundle of lines and a bundle of planes with the same center is called simply a <term>bundle</term>.
                     </p>
                 </sidebyside>
             </statement>
@@ -73,7 +73,7 @@
         <definition xml:id="ch3-definition-forms-third-grade">
             <statement>
                 <p>
-                    The set of all planes in space and the set of all points in space are called the <em>primitive geometric forms of the third grade</em> or <em>of three dimensions</em>.
+                    The set of all planes in space and the set of all points in space are called the <term>primitive geometric forms of the third grade</term> or <term>of three dimensions</term>.
                 </p>
             </statement>
         </definition>
@@ -106,10 +106,10 @@
         <definition xml:id="ch3-definition-perspective">
             <statement>
                 <p>
-                    Two one-dimensional primitive forms of different kinds, not having a common axis, are <em>perspective</em>, if and only if they correspond in such a <m>(1, 1)</m> way that each element of one is on its homologous element in the other; two one-dimensional primitive forms of the same kind are <em>perspective</em>, if and only if every two homologous elements are on an element of a third one-dimensional form not having an axis in common with one of the given forms.
+                    Two one-dimensional primitive forms of different kinds, not having a common axis, are <term>perspective</term>, if and only if they correspond in such a <m>(1, 1)</m> way that each element of one is on its homologous element in the other; two one-dimensional primitive forms of the same kind are <term>perspective</term>, if and only if every two homologous elements are on an element of a third one-dimensional form not having an axis in common with one of the given forms.
                     If the third form is a pencil of lines with vertex <m>P</m>, the perspectivity is said to be
                     <!-- page 57 (PDF 71) -->
-                    <em>central</em> with center <m>P</m>; if the third form is a pencil of points or a pencil of planes with axis <m>l</m>, the perspectivity is said to be <em>axial</em> with axis <m>l</m>.
+                    <term>central</term> with center <m>P</m>; if the third form is a pencil of points or a pencil of planes with axis <m>l</m>, the perspectivity is said to be <term>axial</term> with axis <m>l</m>.
                 </p>
             </statement>
         </definition>
@@ -160,12 +160,12 @@
         <definition xml:id="ch3-definition-projective">
             <statement>
                 <p>
-                    Two<!-- Original: footnote * on the heading DEFINITION --><fn>This is Poncelet's definition of a projectivity.</fn> one-dimensional primitive forms <m>[\sigma]</m> and <m>[\sigma']</m> (of the same or different kinds) are said to be <em>projective</em>, provided there exists a sequence of forms <m>[\tau]</m>, <m>[\tau']</m>, <m>\cdots</m>, <m>[\tau^{(n)}]</m> such that
+                    Two<!-- Original: footnote * on the heading DEFINITION --><fn>This is Poncelet's definition of a projectivity.</fn> one-dimensional primitive forms <m>[\sigma]</m> and <m>[\sigma']</m> (of the same or different kinds) are said to be <term>projective</term>, provided there exists a sequence of forms <m>[\tau]</m>, <m>[\tau']</m>, <m>\cdots</m>, <m>[\tau^{(n)}]</m> such that
                     <md>
                         [\sigma] \persp [\tau] \persp [\tau'] \persp \cdots \persp [\tau^{(n)}] \persp [\sigma'].
                     </md>
-                    The correspondence thus established between <m>[\sigma]</m> and <m>[\sigma']</m> is called a <em>projective correspondence</em> or <em>projectivity</em>, or also a <em>projective transformation</em>.
-                    Any element <m>\sigma</m> is said to be <em>projected into</em> its homologous element <m>\sigma'</m> by the sequence of perspectivities.
+                    The correspondence thus established between <m>[\sigma]</m> and <m>[\sigma']</m> is called a <term>projective correspondence</term> or <term>projectivity</term>, or also a <term>projective transformation</term>.
+                    Any element <m>\sigma</m> is said to be <term>projected into</term> its homologous element <m>\sigma'</m> by the sequence of perspectivities.
                 </p>
             </statement>
         </definition>
@@ -184,8 +184,8 @@
             </md>
             Projectivities we will, in general, denote by letters of the Greek alphabet, such as <m>\pi</m>.
             If a projectivity <m>\pi</m> makes an element <m>\sigma</m> of a form homologous with an element <m>\sigma'</m> of another or the same form, we will sometimes denote this by the relation <m>\pi(\sigma) = \sigma'</m>.
-            In this case we may say the projectivity <em>transforms</em> <m>\sigma</m> into <m>\sigma'</m>.
-            Here the symbol <m>\pi(\ )</m> is used as a functional symbol<!-- Original: footnote † --><fn>Just like <m>F(x)</m>, <m>\sin (x)</m>, <m>\log (x)</m>, etc.</fn> acting on the <em>variable</em><!-- Original: footnote ‡ --><fn>The definition of <em>variable</em> is <q>a symbol <m>x</m> which represents any one of a class of elements <m>[x]</m>.</q> It is in this sense that we speak of <q>a variable point.</q></fn> <m>\sigma</m>, which represents any one of the elements of a given form.
+            In this case we may say the projectivity <term>transforms</term> <m>\sigma</m> into <m>\sigma'</m>.
+            Here the symbol <m>\pi(\ )</m> is used as a functional symbol<!-- Original: footnote † --><fn>Just like <m>F(x)</m>, <m>\sin (x)</m>, <m>\log (x)</m>, etc.</fn> acting on the <em>variable</em><!-- Original: footnote ‡ --><fn>The definition of <term>variable</term> is <q>a symbol <m>x</m> which represents any one of a class of elements <m>[x]</m>.</q> It is in this sense that we speak of <q>a variable point.</q></fn> <m>\sigma</m>, which represents any one of the elements of a given form.
         </p>
     </section>
 
@@ -451,8 +451,8 @@
         <definition xml:id="ch3-definition-throw">
             <statement>
                 <p>
-                    Two ordered pairs of elements of any one-dimensional form are called a <em>throw</em>; if the pairs are <m>AB</m>, <m>CD</m>, this is denoted by <m>\mathsf{T}(AB, CD)</m>.
-                    Two throws are said to be <em>equal</em>, provided they are projective; in symbols, <m>\mathsf{T}(AB, CD) = \mathsf{T}(A'B', C'D')</m>, provided we have <m>ABCD \barwedge A'B'C'D'</m>.
+                    Two ordered pairs of elements of any one-dimensional form are called a <term>throw</term>; if the pairs are <m>AB</m>, <m>CD</m>, this is denoted by <m>\mathsf{T}(AB, CD)</m>.
+                    Two throws are said to be <term>equal</term>, provided they are projective; in symbols, <m>\mathsf{T}(AB, CD) = \mathsf{T}(A'B', C'D')</m>, provided we have <m>ABCD \barwedge A'B'C'D'</m>.
                 </p>
             </statement>
         </definition>
@@ -1006,14 +1006,14 @@
                 <li xml:id="ch3-correspondence-1">
                     <title>I</title>
                     <p>
-                        If two correspondences <m>\mathrm{A}</m>, <m>\mathrm{B}</m> are applied successively to a system <m>\mathsf{S}_1</m>, so that we have <m>\mathrm{A}(\mathsf{S}_1) = \mathsf{S}_2</m> and <m>\mathrm{B}(\mathsf{S}_2) = \mathsf{S}_3</m>, the single correspondence <m>\Gamma</m> which transforms <m>\mathsf{S}_1</m> into <m>\mathsf{S}_3</m> is called the <em>resultant</em> or <em>product</em> of <m>\mathrm{A}</m> by <m>\mathrm{B}</m>; in symbols <m>\mathsf{S}_3 = \mathrm{B}(\mathsf{S}_2) = \mathrm{B}(\mathrm{A}(\mathsf{S}_1)) = \mathrm{BA}(\mathsf{S}_1)</m>, or, more briefly, <m>\mathrm{BA} = \Gamma</m>.
+                        If two correspondences <m>\mathrm{A}</m>, <m>\mathrm{B}</m> are applied successively to a system <m>\mathsf{S}_1</m>, so that we have <m>\mathrm{A}(\mathsf{S}_1) = \mathsf{S}_2</m> and <m>\mathrm{B}(\mathsf{S}_2) = \mathsf{S}_3</m>, the single correspondence <m>\Gamma</m> which transforms <m>\mathsf{S}_1</m> into <m>\mathsf{S}_3</m> is called the <term>resultant</term> or <term>product</term> of <m>\mathrm{A}</m> by <m>\mathrm{B}</m>; in symbols <m>\mathsf{S}_3 = \mathrm{B}(\mathsf{S}_2) = \mathrm{B}(\mathrm{A}(\mathsf{S}_1)) = \mathrm{BA}(\mathsf{S}_1)</m>, or, more briefly, <m>\mathrm{BA} = \Gamma</m>.
                         Similarly, for a succession of more than two correspondences.
                     </p>
                 </li>
                 <li xml:id="ch3-correspondence-2">
                     <title>II</title>
                     <p>
-                        Two successions of correspondences <m>\mathrm{A}_m\mathrm{A}_{m-1} \cdots \mathrm{A}_1</m> and <m>\mathrm{B}_q\mathrm{B}_{q-1} \cdots \mathrm{B}_1</m> have the same resultant, or their products are <em>equal</em>, provided they transform <m>\mathsf{S}</m> into the same <m>\mathsf{S}'</m>; in symbols, from the relation
+                        Two successions of correspondences <m>\mathrm{A}_m\mathrm{A}_{m-1} \cdots \mathrm{A}_1</m> and <m>\mathrm{B}_q\mathrm{B}_{q-1} \cdots \mathrm{B}_1</m> have the same resultant, or their products are <term>equal</term>, provided they transform <m>\mathsf{S}</m> into the same <m>\mathsf{S}'</m>; in symbols, from the relation
                         <md>
                             \mathrm{A}_m\mathrm{A}_{m-1} \cdots \mathrm{A}_1(\mathsf{S}) = \mathrm{B}_q\mathrm{B}_{q-1} \cdots \mathrm{B}_1(\mathsf{S})
                         </md>
@@ -1026,7 +1026,7 @@
                 <li xml:id="ch3-correspondence-3">
                     <title>III</title>
                     <p>
-                        The correspondence which makes every element of the system correspond to itself is called the <em>identical correspondence</em> or simply the <em>identity</em>, and is denoted by the symbol <m>\mathbf{1}</m>.
+                        The correspondence which makes every element of the system correspond to itself is called the <term>identical correspondence</term> or simply the <term>identity</term>, and is denoted by the symbol <m>\mathbf{1}</m>.
                         It is then readily seen that for any correspondence <m>\mathrm{A}</m> we have the relations
                         <md>
                             \mathrm{A}\mathbf{1} = \mathbf{1}\mathrm{A} = \mathrm{A}.
@@ -1036,7 +1036,7 @@
                 <li xml:id="ch3-correspondence-4">
                     <title>IV</title>
                     <p>
-                        If a correspondence <m>\mathrm{A}</m> transforms a system <m>\mathsf{S}_1</m> into <m>\mathsf{S}_2</m>, the correspondence which transforms <m>\mathsf{S}_2</m> into <m>\mathsf{S}_1</m> is called the <em>inverse</em> of <m>\mathrm{A}</m> and is represented by <m>\mathrm{A}^{-1}</m>; i.e. if we have <m>\mathrm{A}(\mathsf{S}_1) = \mathsf{S}_2</m>, then also <m>\mathrm{A}^{-1}(\mathsf{S}_2) = \mathsf{S}_1</m>.
+                        If a correspondence <m>\mathrm{A}</m> transforms a system <m>\mathsf{S}_1</m> into <m>\mathsf{S}_2</m>, the correspondence which transforms <m>\mathsf{S}_2</m> into <m>\mathsf{S}_1</m> is called the <term>inverse</term> of <m>\mathrm{A}</m> and is represented by <m>\mathrm{A}^{-1}</m>; i.e. if we have <m>\mathrm{A}(\mathsf{S}_1) = \mathsf{S}_2</m>, then also <m>\mathrm{A}^{-1}(\mathsf{S}_2) = \mathsf{S}_1</m>.
                         The inverse of the inverse of <m>\mathrm{A}</m> is then clearly <m>\mathrm{A}</m>, and we evidently have also the relations
                         <md>
                             \mathrm{AA}^{-1} = \mathrm{A}^{-1}\mathrm{A} = \mathbf{1}.
@@ -1049,7 +1049,7 @@
                 <li xml:id="ch3-correspondence-5">
                     <title>V</title>
                     <p>
-                        <em>The product of three correspondences</em> <m>\mathrm{A}</m>, <m>\mathrm{B}</m>, <m>\Gamma</m> <em>always satisfies the relation</em> <m>(\Gamma\mathrm{B})\,\mathrm{A} = \Gamma\,(\mathrm{BA})</m> (<em>the associative law</em>).
+                        <em>The product of three correspondences</em> <m>\mathrm{A}</m>, <m>\mathrm{B}</m>, <m>\Gamma</m> <em>always satisfies the relation</em> <m>(\Gamma\mathrm{B})\,\mathrm{A} = \Gamma\,(\mathrm{BA})</m> (<term>the associative law</term>).
                         For from the relations <m>\mathrm{A}(\mathsf{S}_1) = \mathsf{S}_2</m>, <m>\mathrm{B}(\mathsf{S}_2) = \mathsf{S}_3</m>, <m>\Gamma(\mathsf{S}_3) = \mathsf{S}_4</m> follows at once <m>\mathrm{BA}(\mathsf{S}_1) = \mathsf{S}_3</m>, whence <m>\Gamma(\mathrm{BA})\,(\mathsf{S}_1) = \mathsf{S}_4</m>; and also <m>\Gamma\mathrm{B}(\mathsf{S}_2) = \mathsf{S}_4</m>, and hence <m>(\Gamma\mathrm{B})\,\mathrm{A}(\mathsf{S}_1) = \mathsf{S}_4</m>, which proves the relation in question.
                         More generally, in any product of correspondences any set of successive correspondences may be inclosed in parentheses (provided their order be left unchanged), or any pair of parentheses may be removed; in other words, in a product of correspondences any set of successive correspondences may be replaced by their resultant, or any correspondence may be replaced by a succession of which the given correspondence is the resultant.
                     </p>
@@ -1070,22 +1070,22 @@
                 <li xml:id="ch3-correspondence-8">
                     <title>VIII</title>
                     <p>
-                        Two correspondences <m>\mathrm{A}</m> and <m>\mathrm{B}</m> are said to be <em>commutative</em> if they satisfy the relation <m>\mathrm{BA} = \mathrm{AB}</m>.
+                        Two correspondences <m>\mathrm{A}</m> and <m>\mathrm{B}</m> are said to be <term>commutative</term> if they satisfy the relation <m>\mathrm{BA} = \mathrm{AB}</m>.
                     </p>
                 </li>
                 <li xml:id="ch3-correspondence-9">
                     <title>IX</title>
                     <p>
                         If a correspondence <m>\mathrm{A}</m> is repeated <m>n</m> times, the resultant is written <m>\mathrm{AAA} \cdots = \mathrm{A}^n</m>.
-                        A correspondence <m>\mathrm{A}</m> is said to be of <em>period <m>n</m></em>, if <m>n</m> is the smallest positive integer for which the relation <m>\mathrm{A}^n = \mathbf{1}</m> is satisfied.
-                        When no such integer exists, the correspondence has no period; when it does exist, the correspondence is said to be <em>periodic</em> or <em>cyclic</em>.
+                        A correspondence <m>\mathrm{A}</m> is said to be of <term>period <m>n</m></term>, if <m>n</m> is the smallest positive integer for which the relation <m>\mathrm{A}^n = \mathbf{1}</m> is satisfied.
+                        When no such integer exists, the correspondence has no period; when it does exist, the correspondence is said to be <term>periodic</term> or <term>cyclic</term>.
                     </p>
                 </li>
                 <li xml:id="ch3-correspondence-10">
                     <title>X</title>
                     <p>
                         The case <m>n = 2</m> is of particular importance.
-                        A correspondence of period two is called <em>involutoric</em> or <em>reflexive</em>.
+                        A correspondence of period two is called <term>involutoric</term> or <term>reflexive</term>.
                     </p>
                 </li>
             </dl>
@@ -1105,9 +1105,9 @@
         <definition xml:id="ch3-definition-group">
             <statement>
                 <p>
-                    A class <m>\mathsf{G}</m> of elements, which we denote by <m>a</m>, <m>b</m>, <m>c</m>, <m>\cdots</m>, is said to form a <em>group with respect to an operation or law of</em>
+                    A class <m>\mathsf{G}</m> of elements, which we denote by <m>a</m>, <m>b</m>, <m>c</m>, <m>\cdots</m>, is said to form a <term>group with respect to an operation or law of</term>
                     <!-- page 67 (PDF 81) -->
-                    <em>combination</em> <m>\circ</m>, acting on pairs of elements of <m>\mathsf{G}</m>, provided the following postulates are satisfied:
+                    <term>combination</term> <m>\circ</m>, acting on pairs of elements of <m>\mathsf{G}</m>, provided the following postulates are satisfied:
                     <dl width="narrow">
                         <li xml:id="ch3-postulate-g1">
                             <title>G 1</title>
@@ -1152,7 +1152,7 @@
         </theorem>
 
         <p>
-            An element <m>i</m> of <m>\mathsf{G}</m> is called an <em>identity element</em>, and an element <m>a'</m> satisfying the relation <m>a \circ a' = i</m> is called an <em>inverse element</em> of <m>a</m>.
+            An element <m>i</m> of <m>\mathsf{G}</m> is called an <term>identity element</term>, and an element <m>a'</m> satisfying the relation <m>a \circ a' = i</m> is called an <term>inverse element</term> of <m>a</m>.
         </p>
 
         <!-- Original: unnumbered italic statement (a theorem), page 67 (PDF 81) -->
@@ -1181,7 +1181,7 @@
         <definition xml:id="ch3-definition-commutative-group">
             <statement>
                 <p>
-                    A group which satisfies further the following postulate is said to be <em>commutative</em> (or <em>abelian</em>):
+                    A group which satisfies further the following postulate is said to be <term>commutative</term> (or <term>abelian</term>):
                     <dl width="narrow">
                         <li xml:id="ch3-postulate-g5">
                             <title>G 5</title>
@@ -1220,10 +1220,10 @@
         <definition xml:id="ch3-definition-invariant">
             <statement>
                 <p>
-                    If a correspondence <m>\mathrm{A}</m> transforms every element of a given figure <m>\mathsf{F}</m> into an element of the same figure, the figure <m>\mathsf{F}</m> is said to be <em>invariant under</em> <m>\mathrm{A}</m>, or to be left invariant by <m>\mathrm{A}</m>.
+                    If a correspondence <m>\mathrm{A}</m> transforms every element of a given figure <m>\mathsf{F}</m> into an element of the same figure, the figure <m>\mathsf{F}</m> is said to be <term>invariant under</term> <m>\mathrm{A}</m>, or to be <term>left invariant</term> by <m>\mathrm{A}</m>.
                     In particular,
                     <!-- page 68 (PDF 82) -->
-                    an element which is transformed into itself by <m>\mathrm{A}</m> is said to be an <em>invariant element</em> of <m>\mathrm{A}</m>; the latter is also sometimes called a <em>double element</em> or a <em>fixed element</em> (point, line, plane, etc.).
+                    an element which is transformed into itself by <m>\mathrm{A}</m> is said to be an <term>invariant element</term> of <m>\mathrm{A}</m>; the latter is also sometimes called a <term>double element</term> or a <term>fixed element</term> (point, line, plane, etc.).
                 </p>
             </statement>
         </definition>
@@ -1285,8 +1285,8 @@
 
         <p>
             If the number of points in such a pencil is unlimited, this group contains an unlimited number of projectivities.
-            It is called the <em>general projective group on the line.</em>
-            Likewise, the set of all projectivities on a line leaving the figure formed by three distinct points invariant forms a <em>subgroup</em> of the general group on the line.
+            It is called the <term>general projective group on the line.</term>
+            Likewise, the set of all projectivities on a line leaving the figure formed by three distinct points invariant forms a <term>subgroup</term> of the general group on the line.
             If we assume that each permutation (cf. <xref ref="ch3-theorem-1prime"/>) of the three points gives rise to only a single projectivity (the proof of which requires an additional assumption), this subgroup consists of six projectivities (including, of course, the identity).
             Again, the set of all projectivities on a line leaving each of two given distinct points invariant forms a subgroup of the general group.
         </p>
@@ -1435,7 +1435,7 @@
             <p>
                 It is to be noted that in this example the points <m>M</m> and <m>N</m> are <em>double points</em> of each projectivity in the group; and also that if <m>P</m>, <m>P'</m> and <m>Q</m>, <m>Q'</m> are any two pairs of homologous points of a projectivity we have <m>\mathsf{Q}(MPQ, NQ'P')</m>.
                 Moreover, it is clear that any projectivity of the group is uniquely determined by a pair of homologous elements, and that there exists a projectivity which will transform any point <m>A</m> of <m>l</m> into any other point <m>B</m> of <m>l</m>, provided only that <m>A</m> and <m>B</m> are distinct from <m>M</m> and <m>N</m>.
-                By virtue of the latter property the group is said to be <em>transitive.</em>
+                By virtue of the latter property the group is said to be <term>transitive.</term>
             </p>
         </example>
 
@@ -1577,7 +1577,7 @@
             <exercise xml:id="ch3-exercise-27-1">
                 <statement>
                     <p>
-                        Show that the set of all projectivities <m>\pi_i</m> of <xref ref="ch3-example-2"/> above forms a group, which is then a <em>commutative group</em>.
+                        Show that the set of all projectivities <m>\pi_i</m> of <xref ref="ch3-example-2"/> above forms a group, which is then a <term>commutative group</term>.
                     </p>
                 </statement>
             </exercise>
@@ -1644,7 +1644,7 @@
         <definition xml:id="ch3-definition-projective-transformation">
             <statement>
                 <p>
-                    A <em>projective transformation</em> between the elements of two two-dimensional or two three-dimensional forms is any one-to-one reciprocal correspondence between the elements of the two forms, such that to every one-dimensional form of one there corresponds a projective one-dimensional form of the other.
+                    A <term>projective transformation</term> between the elements of two two-dimensional or two three-dimensional forms is any one-to-one reciprocal correspondence between the elements of the two forms, such that to every one-dimensional form of one there corresponds a projective one-dimensional form of the other.
                 </p>
             </statement>
         </definition>
@@ -1653,8 +1653,8 @@
         <definition xml:id="ch3-definition-collineation">
             <statement>
                 <p>
-                    A <em>collineation</em> is any <m>(1, 1)</m> correspondence between two two-dimensional or two three-dimensional forms in which to every element of one of the forms corresponds an element of the same kind in the other form, and in which to every one-dimensional form of one corresponds a one-dimensional form of the other.
-                    A <em>projective collineation</em> is one in which this correspondence is projective.
+                    A <term>collineation</term> is any <m>(1, 1)</m> correspondence between two two-dimensional or two three-dimensional forms in which to every element of one of the forms corresponds an element of the same kind in the other form, and in which to every one-dimensional form of one corresponds a one-dimensional form of the other.
+                    A <term>projective collineation</term> is one in which this correspondence is projective.
                     Unless otherwise specified, the term <em>collineation</em> will, in the future, always denote a projective collineation.<!-- Original: footnote * --><fn>In how far a collineation must be projective will appear later.</fn>
                 </p>
             </statement>
@@ -1666,7 +1666,7 @@
         </p>
 
         <p>
-            The simplest correspondence between the elements of two distinct planes <m>\pi</m>, <m>\pi'</m> is a <em>perspective correspondence</em>, whereby any two homologous elements are on the same element of a bundle whose center <m>O</m> is on neither of the planes <m>\pi</m>, <m>\pi'</m>.
+            The simplest correspondence between the elements of two distinct planes <m>\pi</m>, <m>\pi'</m> is a <term>perspective correspondence</term>, whereby any two homologous elements are on the same element of a bundle whose center <m>O</m> is on neither of the planes <m>\pi</m>, <m>\pi'</m>.
             The simplest collineation in a plane,
             <!-- page 72 (PDF 86) -->
             i.e. which transforms every element of a plane into an element of the same plane, is the following:
@@ -1676,9 +1676,9 @@
         <definition xml:id="ch3-definition-perspective-collineation-plane">
             <statement>
                 <p>
-                    A <em>perspective collineation in a plane</em> is a projective collineation leaving invariant every point on a given line <m>o</m> and every line on a given point <m>O</m>.
-                    The line <m>o</m> and the point <m>O</m> are called the <em>axis</em> and <em>center</em> respectively of the perspective collineation.
-                    If the center and axis are not united, the collineation is called a <em>planar homology</em>; if they are united, a <em>planar elation</em>.
+                    A <term>perspective collineation in a plane</term> is a projective collineation leaving invariant every point on a given line <m>o</m> and every line on a given point <m>O</m>.
+                    The line <m>o</m> and the point <m>O</m> are called the <term>axis</term> and <term>center</term> respectively of the perspective collineation.
+                    If the center and axis are not united, the collineation is called a <term>planar homology</term>; if they are united, a <term>planar elation</term>.
                 </p>
             </statement>
         </definition>
@@ -2072,9 +2072,9 @@
         <definition xml:id="ch3-definition-perspective-collineation-space">
             <statement>
                 <p>
-                    A projective collineation in space which leaves invariant every point of a plane <m>\omega</m> and every plane on a point <m>O</m> is called a <em>perspective collineation.</em>
-                    The plane <m>\omega</m> is called the <em>plane of perspectivity;</em> the point <m>O</m> is called the <em>center.</em>
-                    If <m>O</m> is on <m>\omega</m>, the collineation is said to be an <em>elation</em> in space; otherwise, a <em>homology</em> in space.
+                    A projective collineation in space which leaves invariant every point of a plane <m>\omega</m> and every plane on a point <m>O</m> is called a <term>perspective collineation.</term>
+                    The plane <m>\omega</m> is called the <term>plane of perspectivity;</term> the point <m>O</m> is called the <term>center.</term>
+                    If <m>O</m> is on <m>\omega</m>, the collineation is said to be an <term>elation</term> in space; otherwise, a <term>homology</term> in space.
                 </p>
             </statement>
         </definition>

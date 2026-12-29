@@ -10,7 +10,7 @@
 
         <p>
             We return now to a more detailed discussion of the notion of quadrangular sets introduced at the end of <xref ref="ch2" text="custom">Chap. II</xref>.
-            We there defined a <em>quadrangular set of points</em> as the section by a transversal of the sides of a complete quadrangle; the plane dual of this figure we call a <em>quadrangular set of lines</em>;<!-- Original: footnote * --><fn>It would be more natural at this stage to call such a set a quadrilateral set of lines; the next theorem, however, justifies the term we have chosen, which has the advantage of uniformity.</fn> it consists of the projection of the vertices of a complete quadrilateral from a point which is in the plane of the quadrilateral, but not on any of its sides; the space dual of a quadrangular set of points we call a <em>quadrangular set of planes</em>; it is the figure formed by the projection from a point of the figure of a quadrangular set of lines.
+            We there defined a <em>quadrangular set of points</em> as the section by a transversal of the sides of a complete quadrangle; the plane dual of this figure we call a <term>quadrangular set of lines</term>;<!-- Original: footnote * --><fn>It would be more natural at this stage to call such a set a quadrilateral set of lines; the next theorem, however, justifies the term we have chosen, which has the advantage of uniformity.</fn> it consists of the projection of the vertices of a complete quadrilateral from a point which is in the plane of the quadrilateral, but not on any of its sides; the space dual of a quadrangular set of points we call a <term>quadrangular set of planes</term>; it is the figure formed by the projection from a point of the figure of a quadrangular set of lines.
             We may now prove the following important theorem:
         </p>
 
@@ -184,8 +184,8 @@
         <definition xml:id="ch4-definition-harmonic-set">
             <statement>
                 <p>
-                    A quadrangular set <m>\mathsf{Q}(123,\, 124)</m> is called a <em>harmonic set</em> and is denoted by <m>\mathsf{H}(12,\, 34)</m>.
-                    The elements 3, 4 are called <em>harmonic conjugates with respect to the elements</em> 1, 2; and 3 (or 4) is called the <em>harmonic conjugate of</em> 4 (<em>or</em> 3) <em>with respect to</em> 1 <em>and</em> 2.
+                    A quadrangular set <m>\mathsf{Q}(123,\, 124)</m> is called a <term>harmonic set</term> and is denoted by <m>\mathsf{H}(12,\, 34)</m>.
+                    The elements 3, 4 are called <term>harmonic conjugates with respect to the elements</term> 1, 2; and 3 (or 4) is called the <term>harmonic conjugate of</term> 4 (<em>or</em> 3) <em>with respect to</em> 1 <em>and</em> 2.
                 </p>
             </statement>
         </definition>
@@ -494,7 +494,7 @@
                 1234, \quad 1243, \quad 2134, \quad 2143, \quad 3412, \quad 3421, \quad 4312, \quad 4321.
             </md>
             <!-- Original: footnote * on the last permutation of the display; PreTeXt allows no footnote in a display, so it hangs on the end of the next sentence. -->
-            In other words, if we have <m>\mathsf{H}(12,\, 34)</m>, we have likewise <m>\mathsf{H}(12,\, 43)</m>, <m>\mathsf{H}(21,\, 34)</m>, <m>\mathsf{H}(21,\, 43)</m>, <m>\mathsf{H}(34,\, 12)</m>, <m>\mathsf{H}(34,\, 21)</m>, <m>\mathsf{H}(43,\, 12)</m>, <m>\mathsf{H}(43,\, 21)</m>.<!-- Original: footnote * (printed on the display above) --><fn>These transformations form the so-called <em>eight-group</em>.</fn>
+            In other words, if we have <m>\mathsf{H}(12,\, 34)</m>, we have likewise <m>\mathsf{H}(12,\, 43)</m>, <m>\mathsf{H}(21,\, 34)</m>, <m>\mathsf{H}(21,\, 43)</m>, <m>\mathsf{H}(34,\, 12)</m>, <m>\mathsf{H}(34,\, 21)</m>, <m>\mathsf{H}(43,\, 12)</m>, <m>\mathsf{H}(43,\, 21)</m>.<!-- Original: footnote * (printed on the display above) --><fn>These transformations form the so-called <term>eight-group</term>.</fn>
         </p>
 
         <!-- Original: Theorem 6 -->
@@ -660,7 +660,7 @@
             <exercise xml:id="ch4-exercise-31-7">
                 <statement>
                     <p>
-                        Defining the polar line of a point with respect to a pair of lines as the harmonic conjugate line of the point with regard to the pair of lines, prove that the three polar lines of a point as to the pairs of lines of a triangle form a triangle (called the cogredient triangle) perspective to the given triangle.
+                        Defining the polar line of a point with respect to a pair of lines as the harmonic conjugate line of the point with regard to the pair of lines, prove that the three polar lines of a point as to the pairs of lines of a triangle form a triangle (called the <term>cogredient triangle</term>) perspective to the given triangle.
                     </p>
                 </statement>
             </exercise>
@@ -715,8 +715,8 @@
                 <statement>
                     <p>
                         (Generalization of Exs. <xref ref="ch4-exercise-31-7" text="custom">7</xref>, <xref ref="ch4-exercise-31-10" text="custom">10</xref>.)
-                        The <m>n</m> polar lines of a point <m>P</m> as to the <m>n</m> <m>(n - 1)</m>-lines of an <m>n</m>-line in a plane form an <m>n</m>-line (the cogredient <m>n</m>-line) whose sides meet the corresponding sides of the given <m>n</m>-line in the points of a line <m>p</m>.
-                        The line <m>p</m> is called the polar of <m>P</m> as to the <m>n</m>-line.<!-- Original: footnote * --><fn>This is a definition by induction of the polar line of a point with respect to an <m>n</m>-line.</fn>
+                        The <m>n</m> polar lines of a point <m>P</m> as to the <m>n</m> <m>(n - 1)</m>-lines of an <m>n</m>-line in a plane form an <m>n</m>-line (the <term>cogredient <m>n</m>-line</term>) whose sides meet the corresponding sides of the given <m>n</m>-line in the points of a line <m>p</m>.
+                        The line <m>p</m> is called the <term>polar</term> of <m>P</m> as to the <m>n</m>-line.<!-- Original: footnote * --><fn>This is a definition by induction of the polar line of a point with respect to an <m>n</m>-line.</fn>
                     </p>
                 </statement>
             </exercise>
@@ -752,9 +752,9 @@
         <definition xml:id="ch4-definition-linear-net">
             <statement>
                 <p>
-                    A point <m>P</m> of a line is said to be <em>harmonically related to three given distinct points <m>A</m>, <m>B</m>, <m>C</m></em> of the line, provided <m>P</m> is one of a sequence of points <m>A, B, C, H_1, H_2, H_3, \cdots</m> of the line, finite in number, such that <m>H_1</m> is the harmonic conjugate of one of the points <m>A</m>, <m>B</m>, <m>C</m> with respect to the other two, and such that every other point <m>H_i</m> is harmonic with three of the set <m>A, B, C, H_1, H_2, \cdots, H_{i-1}</m>.
-                    The class of all points harmonically related to three distinct points <m>A</m>, <m>B</m>, <m>C</m> on a line is called the <em>one-dimensional net of rationality</em> defined by <m>A</m>, <m>B</m>, <m>C</m>; it is denoted by <m>\mathsf{R}(ABC)</m>.
-                    A net of rationality on a line is also called a <em>linear net</em>.
+                    A point <m>P</m> of a line is said to be <term>harmonically related to three given distinct points <m>A</m>, <m>B</m>, <m>C</m></term> of the line, provided <m>P</m> is one of a sequence of points <m>A, B, C, H_1, H_2, H_3, \cdots</m> of the line, finite in number, such that <m>H_1</m> is the harmonic conjugate of one of the points <m>A</m>, <m>B</m>, <m>C</m> with respect to the other two, and such that every other point <m>H_i</m> is harmonic with three of the set <m>A, B, C, H_1, H_2, \cdots, H_{i-1}</m>.
+                    The class of all points harmonically related to three distinct points <m>A</m>, <m>B</m>, <m>C</m> on a line is called the <term>one-dimensional net of rationality</term> defined by <m>A</m>, <m>B</m>, <m>C</m>; it is denoted by <m>\mathsf{R}(ABC)</m>.
+                    A net of rationality on a line is also called a <term>linear net</term>.
                 </p>
             </statement>
         </definition>
@@ -836,7 +836,7 @@
         <definition xml:id="ch4-definition-quadrangularly-related">
             <statement>
                 <p>
-                    A point <m>P</m> of a line is said to be <em>quadrangularly related to three given distinct points <m>A</m>, <m>B</m>, <m>C</m></em> of the line, provided
+                    A point <m>P</m> of a line is said to be <term>quadrangularly related to three given distinct points <m>A</m>, <m>B</m>, <m>C</m></term> of the line, provided
                     <!-- page 86 (PDF 100) -->
                     <m>P</m> is one of a sequence of points <m>A, B, C, H_1, H_2, H_3, \cdots</m> of the line, finite in number, such that <m>H_1</m> is the harmonic conjugate of one of the points <m>A</m>, <m>B</m>, <m>C</m> with respect to the other two, and such that every other point <m>H_i</m> is one of a quadrangular set of which the other five belong to the set <m>A, B, C, H_1, H_2, \cdots, H_{i-1}</m>.
                 </p>
@@ -976,9 +976,9 @@
         <definition xml:id="ch4-definition-planar-net">
             <statement>
                 <p>
-                    A point is said to be <em>rationally related</em> to two noncollinear nets of rationality <m>\mathsf{R}_1</m>, <m>\mathsf{R}_2</m> having a point in common, provided it is the intersection of two lines each of which joins a point of <m>\mathsf{R}_1</m> to a distinct point of <m>\mathsf{R}_2</m>.
-                    A line is said to be <em>rationally related</em> to <m>\mathsf{R}_1</m> and <m>\mathsf{R}_2</m>, provided it joins two points that are rationally related to them.
-                    The set of all points and lines rationally related to <m>\mathsf{R}_1</m>, <m>\mathsf{R}_2</m> is called the <em>net of rationality in a plane</em> (<em>or of two dimensions</em>) determined by <m>\mathsf{R}_1</m>, <m>\mathsf{R}_2</m>; it is also called the <em>planar net</em> defined by <m>\mathsf{R}_1</m>, <m>\mathsf{R}_2</m>.
+                    A point is said to be <term>rationally related</term> to two noncollinear nets of rationality <m>\mathsf{R}_1</m>, <m>\mathsf{R}_2</m> having a point in common, provided it is the intersection of two lines each of which joins a point of <m>\mathsf{R}_1</m> to a distinct point of <m>\mathsf{R}_2</m>.
+                    A line is said to be <term>rationally related</term> to <m>\mathsf{R}_1</m> and <m>\mathsf{R}_2</m>, provided it joins two points that are rationally related to them.
+                    The set of all points and lines rationally related to <m>\mathsf{R}_1</m>, <m>\mathsf{R}_2</m> is called the <term>net of rationality in a plane</term> (<term>or of two dimensions</term>) determined by <m>\mathsf{R}_1</m>, <m>\mathsf{R}_2</m>; it is also called the <term>planar net</term> defined by <m>\mathsf{R}_1</m>, <m>\mathsf{R}_2</m>.
                 </p>
             </statement>
         </definition>
@@ -1271,9 +1271,9 @@
         <definition xml:id="ch4-definition-spatial-net">
             <statement>
                 <p>
-                    A point is said to be <em>rationally related</em> to two planar nets <m>\mathsf{R}_1^2</m>, <m>\mathsf{R}_2^2</m> in different planes but having a linear net in common, provided it is the intersection of two lines each of which joins a point of <m>\mathsf{R}_1^2</m> to a distinct point of <m>\mathsf{R}_2^2</m>.
-                    A line is said to be <em>rationally related</em> to <m>\mathsf{R}_1^2</m>, <m>\mathsf{R}_2^2</m>, if it joins two, a plane if it joins three, points which are rationally related to them.
-                    The set of all points, lines, and planes rationally related to <m>\mathsf{R}_1^2</m>, <m>\mathsf{R}_2^2</m> is called the <em>net of rationality in space</em> (<em>or of three dimensions</em>) determined by <m>\mathsf{R}_1^2</m>, <m>\mathsf{R}_2^2</m>; it is also called the <em>spatial net</em> defined by <m>\mathsf{R}_1^2</m>, <m>\mathsf{R}_2^2</m>.
+                    A point is said to be <term>rationally related</term> to two planar nets <m>\mathsf{R}_1^2</m>, <m>\mathsf{R}_2^2</m> in different planes but having a linear net in common, provided it is the intersection of two lines each of which joins a point of <m>\mathsf{R}_1^2</m> to a distinct point of <m>\mathsf{R}_2^2</m>.
+                    A line is said to be <term>rationally related</term> to <m>\mathsf{R}_1^2</m>, <m>\mathsf{R}_2^2</m>, if it joins two, a plane if it joins three, points which are rationally related to them.
+                    The set of all points, lines, and planes rationally related to <m>\mathsf{R}_1^2</m>, <m>\mathsf{R}_2^2</m> is called the <term>net of rationality in space</term> (<term>or of three dimensions</term>) determined by <m>\mathsf{R}_1^2</m>, <m>\mathsf{R}_2^2</m>; it is also called the <term>spatial net</term> defined by <m>\mathsf{R}_1^2</m>, <m>\mathsf{R}_2^2</m>.
                 </p>
             </statement>
         </definition>
@@ -1998,7 +1998,7 @@
             It has
             <!-- page 95 (PDF 109) -->
             therefore seemed desirable to give some of the results of this theorem before giving its proof in terms of order and continuity.
-            To this end we introduce here the following <em>provisional assumption of projectivity</em>, which will later be proved a consequence of the order and continuity assumptions which will replace it.
+            To this end we introduce here the following <term>provisional assumption of projectivity</term>, which will later be proved a consequence of the order and continuity assumptions which will replace it.
             This provisional assumption may take any one of several forms.
             We choose the following as leading most directly to the desired theorem:
         </p>
@@ -2130,16 +2130,16 @@
             If it is desired to prove that certain three lines <m>l_1</m>, <m>l_2</m>, <m>l_3</m> pass through a point, find two other lines <m>m_1</m>, <m>m_2</m> such that the four points <m>m_1l_1</m>, <m>m_1l_2</m>, <m>m_1l_3</m>, <m>m_1m_2</m> may be shown to be projective with the four points <m>m_2l_1</m>, <m>m_2l_2</m>, <m>m_2l_3</m>, <m>m_2m_1</m> respectively.
             Then, since in this projectivity the point <m>m_1m_2</m> is self-corresponding, the three lines <m>l_1</m>, <m>l_2</m>, <m>l_3</m> joining corresponding points are concurrent (<xref ref="ch4-corollary-17" text="custom">Theorem 17, Cor.</xref>).
             The dual of this method appears when three points are to be shown collinear.
-            This method may be called the <em>principle of projectivity</em>, and takes its place beside the principle of duality as one of the most powerful instruments of projective geometry.
+            This method may be called the <term>principle of projectivity</term>, and takes its place beside the principle of duality as one of the most powerful instruments of projective geometry.
             The theorems of the next section may be regarded as illustrations of this principle.
             They are all propositions from which the principle of projectivity could be derived, i.e. they are propositions which might be chosen to replace <xref ref="ch4-assumption-P" text="custom">Assumption P</xref>.
         </p>
 
         <p>
             We have already said that ordinary real (or complex) space is a space in which Assumption P is valid.
-            Any such space we call a <em>properly projective space</em>.
+            Any such space we call a <term>properly projective space</term>.
             It will appear in <xref ref="ch6" text="custom">Chap. VI</xref> that there exist spaces in which this assumption is not valid.
-            Such a space, i.e. a space satisfying Assumptions A and E but not P, we will call an <em>improperly projective space</em>.
+            Such a space, i.e. a space satisfying Assumptions A and E but not P, we will call an <term>improperly projective space</term>.
         </p>
 
         <p>
@@ -2158,7 +2158,7 @@
         <p xml:id="ch4-p-rational-space">
             It should here be noted that if we added to our list of Assumptions A and E another assumption of closure, to the effect that all points of space belong to the same net of rationality, we should obtain a space in which all our previous theorems are valid, including the fundamental theorem (without using Assumption P).
             <!-- page 98 (PDF 112) -->
-            Such a space may be called a <em>rational space</em>.
+            Such a space may be called a <term>rational space</term>.
             In general, it is clear that any complete five-point in any properly or improperly projective space determines a subspace which is rational and therefore properly projective.
         </p>
     </section>
@@ -2309,9 +2309,9 @@
                 \begin{array}{|cc|} \hline 9 \amp 3 \\ 3 \amp 9 \\ \hline \end{array}
             </md>
             <!-- page 99 (PDF 113) -->
-            It is known as the <em>configuration of Pappus</em>.<!-- Original: footnote * --><fn>Pappus, of Alexandria, lived about 340 A.D. A special case of this theorem may be proved without the use of the fundamental theorem (cf. <xref ref="ch2-exercise-20-3" text="custom">Ex. 3, p. 52</xref>).</fn>
+            It is known as the <term>configuration of Pappus</term>.<!-- Original: footnote * --><fn>Pappus, of Alexandria, lived about 340 A.D. A special case of this theorem may be proved without the use of the fundamental theorem (cf. <xref ref="ch2-exercise-20-3" text="custom">Ex. 3, p. 52</xref>).</fn>
             It should also be noted that this configuration may be considered as a simple plane hexagon (six-point) inscribed in two intersecting lines.
-            If the sides of such a hexagon be denoted in order by 1, 2, 3, 4, 5, 6, and if we call the sides 1 and 4 opposite, likewise the sides 2 and 5, and the sides 3 and 6 (cf. <xref ref="ch2" text="custom">Chap. II</xref>, <xref ref="ch2-sec-14" text="custom">§ 14</xref>), the last theorem may be stated in the following form:
+            If the sides of such a hexagon be denoted in order by 1, 2, 3, 4, 5, 6, and if we call the sides 1 and 4 <term>opposite</term>, likewise the sides 2 and 5, and the sides 3 and 6 (cf. <xref ref="ch2" text="custom">Chap. II</xref>, <xref ref="ch2-sec-14" text="custom">§ 14</xref>), the last theorem may be stated in the following form:
         </p>
 
         <!-- Original: Corollary (of Theorem 21); no assumptions printed -->
@@ -2438,7 +2438,7 @@
                 <statement>
                     <p>
                         Given a triangle <m>ABC</m> and two distinct points <m>A'</m>, <m>B'</m>; determine a point <m>C'</m> such that the lines <m>AA'</m>, <m>BB'</m>, <m>CC'</m> are concurrent, and also the lines <m>AB'</m>, <m>BC'</m>, <m>CA'</m> are concurrent, i.e. such that the two triangles are perspective from two different points.
-                        The two triangles are then said to be doubly perspective.
+                        The two triangles are then said to be <term>doubly perspective</term>.
                     </p>
                 </statement>
             </exercise>
@@ -2620,7 +2620,7 @@
         <definition xml:id="ch4-definition-parabolic">
             <statement>
                 <p>
-                    A projectivity on a one-dimensional primitive form with a single double element is called <em>parabolic</em>.
+                    A projectivity on a one-dimensional primitive form with a single double element is called <term>parabolic</term>.
                     If the double element is <m>M</m>, and <m>AA'</m>, <m>BB'</m> are any two homologous pairs, the projectivity is completely determined and is conveniently represented by <m>MMAB \barwedge MMA'B'</m>.
                 </p>
             </statement>
@@ -2719,14 +2719,14 @@
         <definition xml:id="ch4-definition-involution">
             <statement>
                 <p>
-                    If a projectivity in a one-dimensional form is of period two, it is called an <em>involution</em>.
-                    Any pair of homologous points of an involution is called a <em>conjugate pair</em> of the involution or a <em>pair of conjugates</em>.
+                    If a projectivity in a one-dimensional form is of period two, it is called an <term>involution</term>.
+                    Any pair of homologous points of an involution is called a <term>conjugate pair</term> of the involution or a <term>pair of conjugates</term>.
                 </p>
             </statement>
         </definition>
 
         <p>
-            It is clear that if an involution transforms a point <m>A</m> into a point <m>A'</m>, then it also transforms <m>A'</m> into <m>A</m>; this is expressed by the phrase that the points <m>A</m>, <m>A'</m> <em>correspond to each other doubly</em>.
+            It is clear that if an involution transforms a point <m>A</m> into a point <m>A'</m>, then it also transforms <m>A'</m> into <m>A</m>; this is expressed by the phrase that the points <m>A</m>, <m>A'</m> <term>correspond to each other doubly</term>.
             The effect of an involution is then simply a pairing of the elements of a one-dimensional form such that each element of a pair corresponds to the other element of the pair.
             This justifies the expression <q>a conjugate pair</q> applied to an involution.
         </p>
@@ -2815,7 +2815,7 @@
         <corollary xml:id="ch4-corollary-27-3">
             <statement>
                 <p>
-                    If <m>M</m>, <m>N</m> are distinct double points of a projectivity<!-- The o of "projectivity" is damaged on the page and looks like a d. --> on a line, and <m>A</m>, <m>A'</m>; <m>B</m>, <m>B'</m> are any two pairs of homologous elements, the pairs <m>M</m>, <m>N</m>; <m>A</m>, <m>B'</m>; <m>A'</m>, <m>B</m> are conjugate pairs of an involution.<!-- Original: footnote * --><fn>This relation is sometimes expressed by saying, <q>The pairs of points are <em>in involution</em>.</q> From what precedes it is clear that any two pairs of elements of a one-dimensional form are in involution, but in general three pairs are not.</fn> (A, E, P)
+                    If <m>M</m>, <m>N</m> are distinct double points of a projectivity<!-- The o of "projectivity" is damaged on the page and looks like a d. --> on a line, and <m>A</m>, <m>A'</m>; <m>B</m>, <m>B'</m> are any two pairs of homologous elements, the pairs <m>M</m>, <m>N</m>; <m>A</m>, <m>B'</m>; <m>A'</m>, <m>B</m> are conjugate pairs of an involution.<!-- Original: footnote * --><fn>This relation is sometimes expressed by saying, <q>The pairs of points are <term>in involution</term>.</q> From what precedes it is clear that any two pairs of elements of a one-dimensional form are in involution, but in general three pairs are not.</fn> (A, E, P)
                 </p>
             </statement>
         </corollary>
@@ -2873,7 +2873,7 @@
         <definition xml:id="ch4-definition-axis-of-homology">
             <statement>
                 <p>
-                    The line <m>l</m> is called the <em>axis of homology</em> of the two pencils of points.
+                    The line <m>l</m> is called the <term>axis of homology</term> of the two pencils of points.
                 </p>
             </statement>
         </definition>
@@ -2882,7 +2882,7 @@
         <definition xml:id="ch4-definition-center-of-homology">
             <statement>
                 <p>
-                    The point <m>S</m> is called the <em>center of homology</em> of the pencils of lines.
+                    The point <m>S</m> is called the <term>center of homology</term> of the pencils of lines.
                 </p>
             </statement>
         </definition>
@@ -3188,7 +3188,7 @@
             </md>
             <!-- page 107 (PDF 121) -->
             It is also evident that no point not a vertex of the invariant triangle can be fixed unless <m>\Pi</m> reduces to a homology or to the identity.
-            Such a transformation <m>\Pi</m> when it is not a homology is said to be of <em>Type I</em>, and is denoted by Diagram <em>I</em> (<xref ref="ch4-figure-48" text="custom">fig. 48</xref>).
+            Such a transformation <m>\Pi</m> when it is not a homology is said to be of <term>Type I</term>, and is denoted by Diagram <em>I</em> (<xref ref="ch4-figure-48" text="custom">fig. 48</xref>).
         </p>
 
         <!-- Original: Fig. 48, printed in the middle of the first paragraph of the section, page 106 (PDF 120) -->
@@ -3345,7 +3345,7 @@
             </md>
             this fixes the transformation (with two distinct double lines) among the lines at <m>O_1</m>, and the parabolic transformation among the lines at <m>O_2</m>, and thus determines <m>\Pi</m> completely.
             Clearly if <m>\Pi</m> is not to reduce to a homology or an elation, the line <m>AB</m> must not pass through <m>O_1</m> or <m>O_2</m>.
-            Such a transformation <m>\Pi</m>, when it does not reduce to a homology or an elation or the identity, is said to be of <em>Type II</em> and is denoted by Diagram <em>II</em> (<xref ref="ch4-figure-48" text="custom">fig. 48</xref>).
+            Such a transformation <m>\Pi</m>, when it does not reduce to a homology or an elation or the identity, is said to be of <term>Type II</term> and is denoted by Diagram <em>II</em> (<xref ref="ch4-figure-48" text="custom">fig. 48</xref>).
         </p>
 
         <!-- Original: EXERCISE (one unnumbered exercise); the section continues after it, so it is an inline exercise, not an exercises division. -->
@@ -3362,7 +3362,7 @@
         <definition xml:id="ch4-definition-lineal-element">
             <statement>
                 <p>
-                    The figure of a point <m>O</m> and a line <m>o</m> on <m>O</m> is called a <em>lineal element <m>Oo</m></em>.
+                    The figure of a point <m>O</m> and a line <m>o</m> on <m>O</m> is called a <term>lineal element <m>Oo</m></term>.
                 </p>
             </statement>
         </definition>
@@ -3385,15 +3385,15 @@
         </p>
 
         <p>
-            A transformation having as invariant figure a lineal element and no other invariant point or line is said to be of <em>Type III</em>, and is denoted by Diagram <em>III</em> (<xref ref="ch4-figure-48" text="custom">fig. 48</xref>).
+            A transformation having as invariant figure a lineal element and no other invariant point or line is said to be of <term>Type III</term>, and is denoted by Diagram <em>III</em> (<xref ref="ch4-figure-48" text="custom">fig. 48</xref>).
         </p>
 
         <p>
-            A homology is said to be of <em>Type IV</em> and is denoted by Diagram <em>IV</em>.
+            A homology is said to be of <term>Type IV</term> and is denoted by Diagram <em>IV</em>.
         </p>
 
         <p>
-            An elation is said to be of <em>Type V</em> and is denoted by Diagram <em>V</em>.
+            An elation is said to be of <term>Type V</term> and is denoted by Diagram <em>V</em>.
         </p>
 
         <p>

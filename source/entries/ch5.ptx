@@ -13,11 +13,11 @@
         <definition xml:id="ch5-definition-point-conic">
             <statement>
                 <p>
-                    The<!-- Original: footnote * on the chapter heading --><fn>All the developments of this chapter are on the basis of Assumptions A, E, P, and <m>\mathrm{H}_0</m>.</fn> set of all points of intersection of homologous lines of two projective, nonperspective flat pencils which are on the same plane but not on the same point is called a <em>point conic</em> (<xref ref="ch5-figure-49"/>).
-                    The plane dual of a point conic is called a <em>line conic</em> (<xref ref="ch5-figure-50"/>).
-                    The space dual of a point conic is called a <em>cone of planes</em>; the space dual of a line conic is called a <em>cone of lines</em>.
-                    The point through which pass all the lines (or planes) of a cone of lines (or planes) is called the <em>vertex</em> of the cone.
-                    The point conic, line conic, cone of planes, and cone of lines are called <em>one-dimensional forms of the second degree</em>.<!-- Original: footnote † --><fn>A fifth one-dimensional form<mdash/>a self-dual form of lines in space called the <em>regulus</em><mdash/>will be defined in <xref ref="ch11" text="custom">Chap. XI</xref>. This definition of the first four one-dimensional forms of the second degree is due to Jacob Steiner (1796<ndash/>1863). Attention will be called to other methods of definition in the sequel.</fn>
+                    The<!-- Original: footnote * on the chapter heading --><fn>All the developments of this chapter are on the basis of Assumptions A, E, P, and <m>\mathrm{H}_0</m>.</fn> set of all points of intersection of homologous lines of two projective, nonperspective flat pencils which are on the same plane but not on the same point is called a <term>point conic</term> (<xref ref="ch5-figure-49"/>).
+                    The plane dual of a point conic is called a <term>line conic</term> (<xref ref="ch5-figure-50"/>).
+                    The space dual of a point conic is called a <term>cone of planes</term>; the space dual of a line conic is called a <term>cone of lines</term>.
+                    The point through which pass all the lines (or planes) of a cone of lines (or planes) is called the <term>vertex</term> of the cone.
+                    The point conic, line conic, cone of planes, and cone of lines are called <term>one-dimensional forms of the second degree</term>.<!-- Original: footnote † --><fn>A fifth one-dimensional form<mdash/>a self-dual form of lines in space called the <term>regulus</term><mdash/>will be defined in <xref ref="ch11" text="custom">Chap. XI</xref>. This definition of the first four one-dimensional forms of the second degree is due to Jacob Steiner (1796<ndash/>1863). Attention will be called to other methods of definition in the sequel.</fn>
                 </p>
             </statement>
         </definition>
@@ -372,7 +372,7 @@
             <title>Pascal's theorem</title>
             <statement>
                 <p>
-                    The<!-- Original: footnote * on the heading PASCAL'S THEOREM --><fn><xref ref="ch5-theorem-3" text="custom">Theorem 3</xref> was proved by B. Pascal in 1640 when only sixteen years of age. He proved it first for the circle and then obtained it for any conic by projection and section. This is one of the earliest applications of this method. <xref ref="ch5-theorem-3prime" text="custom">Theorem 3<prime/></xref> was first given by C. J. Brianchon in 1806 (<pubtitle>Journal de l'École Polytechnique</pubtitle>, Vol. VI, p. 301).</fn> necessary and sufficient condition that six points, no three of which are collinear, be points of the same conic is that the three pairs of opposite sides of a simple hexagon of which they are vertices shall meet in collinear points.<!-- Original: footnote † --><fn>The line thus determined by the intersections of the pairs of opposite sides of any simple hexagon whose vertices are points of a point conic is called the <em>Pascal line</em> of the hexagon. The dual construction gives rise to the <em>Brianchon point</em> of a hexagon whose sides belong to a line conic.</fn>
+                    The<!-- Original: footnote * on the heading PASCAL'S THEOREM --><fn><xref ref="ch5-theorem-3" text="custom">Theorem 3</xref> was proved by B. Pascal in 1640 when only sixteen years of age. He proved it first for the circle and then obtained it for any conic by projection and section. This is one of the earliest applications of this method. <xref ref="ch5-theorem-3prime" text="custom">Theorem 3<prime/></xref> was first given by C. J. Brianchon in 1806 (<pubtitle>Journal de l'École Polytechnique</pubtitle>, Vol. VI, p. 301).</fn> necessary and sufficient condition that six points, no three of which are collinear, be points of the same conic is that the three pairs of opposite sides of a simple hexagon of which they are vertices shall meet in collinear points.<!-- Original: footnote † --><fn>The line thus determined by the intersections of the pairs of opposite sides of any simple hexagon whose vertices are points of a point conic is called the <term>Pascal line</term> of the hexagon. The dual construction gives rise to the <term>Brianchon point</term> of a hexagon whose sides belong to a line conic.</fn>
                 </p>
             </statement>
         </theorem>
@@ -476,8 +476,8 @@
         <definition xml:id="ch5-definition-tangent">
             <statement>
                 <p>
-                    A line <m>p</m> in the plane of a point conic which meets the point conic in one and only one point <m>P</m> is called a <em>tangent</em> to the point conic at <m>P</m>.
-                    A point <m>P</m> in the plane of a line conic through which passes one and only one line <m>p</m> of the line conic is called a <em>point of contact</em> of the line conic on <m>p</m>.
+                    A line <m>p</m> in the plane of a point conic which meets the point conic in one and only one point <m>P</m> is called a <term>tangent</term> to the point conic at <m>P</m>.
+                    A point <m>P</m> in the plane of a line conic through which passes one and only one line <m>p</m> of the line conic is called a <term>point of contact</term> of the line conic on <m>p</m>.
                 </p>
             </statement>
         </definition>
@@ -1327,8 +1327,8 @@
         <definition xml:id="ch5-definition-conic">
             <statement>
                 <p>
-                    A <em>conic section</em> or a <em>conic</em> is the figure formed by a point conic and its tangents.
-                    A <em>cone</em> is the figure formed by a cone of lines and its tangent planes.
+                    A <term>conic section</term> or a <term>conic</term> is the figure formed by a point conic and its tangents.
+                    A <term>cone</term> is the figure formed by a cone of lines and its tangent planes.
                 </p>
             </statement>
         </definition>
@@ -1354,14 +1354,14 @@
 
         <p>
             It follows from the preceding discussion that in forming the plane duals of theorems concerning conics, the word <em>conic</em> is left unchanged, while the words <em>point</em> (of a conic) and <em>tangent</em> (of a conic) are interchanged.
-            We shall also, in the future, make use of the phrase a conic <em>passes through</em> a point <m>P</m>, and <m>P</m> <em>is on</em> the conic, when <m>P</m> is a point of a conic, etc.
+            We shall also, in the future, make use of the phrase a conic <term>passes through</term> a point <m>P</m>, and <m>P</m> <term>is on</term> the conic, when <m>P</m> is a point of a conic, etc.
         </p>
 
         <!-- Original: unnumbered Definition, page 118 (PDF 132) -->
         <definition xml:id="ch5-definition-inscribed">
             <statement>
                 <p>
-                    If the points of a plane figure are on a conic, the figure is said to be <em>inscribed</em> in the conic; if the lines of a plane figure are tangent to a conic, the figure is said to be <em>circumscribed</em> about the conic.
+                    If the points of a plane figure are on a conic, the figure is said to be <term>inscribed</term> in the conic; if the lines of a plane figure are tangent to a conic, the figure is said to be <term>circumscribed</term> about the conic.
                 </p>
             </statement>
         </definition>
@@ -1405,7 +1405,7 @@
                         <m>X</m>, <m>Y</m>, <m>Z</m> are the vertices of a variable triangle, such that <m>X</m>, <m>Y</m> are always on two given lines <m>a</m>, <m>b</m> respectively, while the sides <m>XY</m>, <m>ZX</m>, <m>ZY</m> always pass through three given points <m>P</m>, <m>A</m>, <m>B</m> respectively.
                         Show that the locus of the point <m>Z</m> is a point conic containing <m>A</m>, <m>B</m>, <m>D = (ab)</m>, <m>M = (AP)b</m>, and <m>N = (BP)a</m> (Maclaurin's theorem).
                         Dualize.
-                        (The plane dual of this theorem is known as the theorem of Braikenridge.)
+                        (The plane dual of this theorem is known as the <term>theorem of Braikenridge</term>.)
                     </p>
                 </statement>
             </exercise>
@@ -1663,8 +1663,8 @@
         <definition xml:id="ch5-definition-polar">
             <statement>
                 <p>
-                    The line thus associated with any point <m>P</m> in the plane of a conic, but not on the conic, is called the <em>polar</em> of <m>P</m> with respect to the conic.
-                    If <m>P</m> is a point on the conic, the <em>polar</em> is defined as the tangent at <m>P</m>.
+                    The line thus associated with any point <m>P</m> in the plane of a conic, but not on the conic, is called the <term>polar</term> of <m>P</m> with respect to the conic.
+                    If <m>P</m> is a point on the conic, the <term>polar</term> is defined as the tangent at <m>P</m>.
                 </p>
             </statement>
         </definition>
@@ -1672,8 +1672,8 @@
         <definition xml:id="ch5-definition-pole">
             <statement>
                 <p>
-                    The point thus associated with any line <m>p</m> in the plane of a conic, but not tangent to the conic, is called the <em>pole</em> of <m>p</m> with respect to the conic.
-                    If <m>p</m> is a tangent to the conic, the <em>pole</em> is defined as the point of contact of <m>p</m><fn xml:id="ch5-corrected-1">The original prints <m>P</m>, an apparent misprint. The tangent is the line <m>p</m>.</fn>.
+                    The point thus associated with any line <m>p</m> in the plane of a conic, but not tangent to the conic, is called the <term>pole</term> of <m>p</m> with respect to the conic.
+                    If <m>p</m> is a tangent to the conic, the <term>pole</term> is defined as the point of contact of <m>p</m><fn xml:id="ch5-corrected-1">The original prints <m>P</m>, an apparent misprint. The tangent is the line <m>p</m>.</fn>.
                 </p>
             </statement>
         </definition>
@@ -1855,11 +1855,11 @@
         <definition xml:id="ch5-definition-conjugate">
             <statement>
                 <p>
-                    Any point on the polar of a point <m>P</m> is said to be <em>conjugate</em> to <m>P</m> with regard to the conic; and any line on the pole
+                    Any point on the polar of a point <m>P</m> is said to be <term>conjugate</term> to <m>P</m> with regard to the conic; and any line on the pole
                     <!-- page 123 (PDF 137) -->
-                    of a line <m>p</m> is said to be conjugate to <m>p</m> with regard to the conic.
-                    The figure obtained from a given figure in the plane of a conic by constructing the polar of every point and the pole of every line of the given figure with regard to the conic is called the <em>polar</em> or <em>polar reciprocal</em> of the given figure with regard to the conic.<!-- Original: footnote * --><fn>It was by considering the polar reciprocal of Pascal's theorem that Brianchon derived the theorem named after him. This method was fully developed by Poncelet and Gergonne in the early part of the last century in connection with the principle of duality.</fn>
-                    A triangle, of which each vertex is the pole of the opposite side, is said to be <em>self-polar</em> or <em>self-conjugate</em> with regard to the conic.
+                    of a line <m>p</m> is said to be <term>conjugate</term> to <m>p</m> with regard to the conic.
+                    The figure obtained from a given figure in the plane of a conic by constructing the polar of every point and the pole of every line of the given figure with regard to the conic is called the <term>polar</term> or <term>polar reciprocal</term> of the given figure with regard to the conic.<!-- Original: footnote * --><fn>It was by considering the polar reciprocal of Pascal's theorem that Brianchon derived the theorem named after him. This method was fully developed by Poncelet and Gergonne in the early part of the last century in connection with the principle of duality.</fn>
+                    A triangle, of which each vertex is the pole of the opposite side, is said to be <term>self-polar</term> or <term>self-conjugate</term> with regard to the conic.
                 </p>
             </statement>
         </definition>
@@ -2003,7 +2003,7 @@
         <definition xml:id="ch5-definition-polar-system">
             <statement>
                 <p>
-                    The pairing of the points and lines of a plane brought about by associating with every point its polar and with every line its pole with respect to a given conic in the plane is called a <em>polar system</em>.
+                    The pairing of the points and lines of a plane brought about by associating with every point its polar and with every line its pole with respect to a given conic in the plane is called a <term>polar system</term>.
                 </p>
             </statement>
         </definition>
@@ -2352,7 +2352,7 @@
         <definition xml:id="ch5-definition-pencil-type-1">
             <statement>
                 <p>
-                    The set of all conics through the vertices of a complete quadrangle is called a <em>pencil of conics of Type I</em> (<xref ref="ch5-figure-61"/>).
+                    The set of all conics through the vertices of a complete quadrangle is called a <term>pencil of conics of Type I</term> (<xref ref="ch5-figure-61"/>).
                 </p>
             </statement>
         </definition>
@@ -2360,7 +2360,7 @@
         <definition xml:id="ch5-definition-range-type-1">
             <statement>
                 <p>
-                    The set of all conics tangent to the sides of a complete quadrilateral is called a <em>range of conics of Type I</em> (<xref ref="ch5-figure-62"/>).
+                    The set of all conics tangent to the sides of a complete quadrilateral is called a <term>range of conics of Type I</term> (<xref ref="ch5-figure-62"/>).
                 </p>
             </statement>
         </definition>
@@ -2734,7 +2734,7 @@
         <definition xml:id="ch5-definition-pencil-type-2">
             <statement>
                 <p>
-                    The set of all conics through the vertices of a triangle and tangent to a fixed line through one vertex is called a <em>pencil of conics of Type II</em> (<xref ref="ch5-figure-63"/>).
+                    The set of all conics through the vertices of a triangle and tangent to a fixed line through one vertex is called a <term>pencil of conics of Type II</term> (<xref ref="ch5-figure-63"/>).
                 </p>
             </statement>
         </definition>
@@ -2742,7 +2742,7 @@
         <definition xml:id="ch5-definition-range-type-2">
             <statement>
                 <p>
-                    The set of all conics tangent to the sides of a triangle and passing through a fixed point on one side is called a <em>range of conics of Type II</em> (<xref ref="ch5-figure-64"/>).
+                    The set of all conics tangent to the sides of a triangle and passing through a fixed point on one side is called a <term>range of conics of Type II</term> (<xref ref="ch5-figure-64"/>).
                 </p>
             </statement>
         </definition>
@@ -2793,7 +2793,7 @@
         <definition xml:id="ch5-definition-type-4">
             <statement>
                 <p>
-                    The set of all conics through two given points and tangent to two given lines through these points respectively is called a <em>pencil or range of conics of Type IV</em><!-- Original: footnote * --><fn>The classification of pencils and ranges of conics into types corresponds to the classification of the corresponding plane collineations (cf. Exs. <xref ref="ch5-exercise-47-2" text="custom">2</xref>, <xref ref="ch5-exercise-47-4" text="custom">4</xref>, <xref ref="ch5-exercise-47-7" text="custom">7</xref>, below).</fn> (<xref ref="ch5-figure-65"/>).
+                    The set of all conics through two given points and tangent to two given lines through these points respectively is called a <term>pencil or range of conics of Type IV</term><!-- Original: footnote * --><fn>The classification of pencils and ranges of conics into types corresponds to the classification of the corresponding plane collineations (cf. Exs. <xref ref="ch5-exercise-47-2" text="custom">2</xref>, <xref ref="ch5-exercise-47-4" text="custom">4</xref>, <xref ref="ch5-exercise-47-7" text="custom">7</xref>, below).</fn> (<xref ref="ch5-figure-65"/>).
                 </p>
             </statement>
         </definition>
@@ -3277,7 +3277,7 @@
         <definition xml:id="ch5-definition-pencil-type-3">
             <statement>
                 <p>
-                    The set of all conics through a point <m>Q</m> and tangent to a line <m>p_0</m> at a point <m>P_0</m>, and such that no point of <m>p_0</m> except <m>P_0</m> has the same polar with regard to two conics of the set, is called a <em>pencil of conics of Type III</em> (<xref ref="ch5-figure-68"/>).
+                    The set of all conics through a point <m>Q</m> and tangent to a line <m>p_0</m> at a point <m>P_0</m>, and such that no point of <m>p_0</m> except <m>P_0</m> has the same polar with regard to two conics of the set, is called a <term>pencil of conics of Type III</term> (<xref ref="ch5-figure-68"/>).
                 </p>
             </statement>
         </definition>
@@ -3285,7 +3285,7 @@
         <definition xml:id="ch5-definition-range-type-3">
             <statement>
                 <p>
-                    The set of all conics tangent to a line <m>q</m> and tangent to a line <m>p_0</m> at a point <m>P_0</m>, and such that no line on <m>P_0</m><fn xml:id="ch5-corrected-2">The original prints <m>P</m>, an apparent misprint. It is the point at which the conics touch <m>p_0</m>.</fn> except <m>p_0</m> has the same pole with regard to two conics of the set, is called a <em>range of conics of Type III</em> (<xref ref="ch5-figure-69"/>).
+                    The set of all conics tangent to a line <m>q</m> and tangent to a line <m>p_0</m> at a point <m>P_0</m>, and such that no line on <m>P_0</m><fn xml:id="ch5-corrected-2">The original prints <m>P</m>, an apparent misprint. It is the point at which the conics touch <m>p_0</m>.</fn> except <m>p_0</m> has the same pole with regard to two conics of the set, is called a <term>range of conics of Type III</term> (<xref ref="ch5-figure-69"/>).
                 </p>
             </statement>
         </definition>
@@ -3370,7 +3370,7 @@
         </figure>
 
         <p>
-            Two conics of such a pencil (range) are said to have <em>contact of the second order</em>, or to <em>osculate</em>, at <m>P_0</m>.
+            Two conics of such a pencil (range) are said to have <term>contact of the second order</term>, or to <term>osculate</term>, at <m>P_0</m>.
         </p>
 
         <p>
@@ -3602,8 +3602,8 @@
         <definition xml:id="ch5-definition-type-5">
             <statement>
                 <p>
-                    The set of all conics tangent to a given line <m>p_0</m> at a given point <m>P_0</m>, and such that each point on <m>p_0</m> has the same polar with regard to all conics of the set, is called a <em>pencil</em> or <em>range of conics of Type V</em>.
-                    Two conics of such a pencil are said to have <em>contact of the third order</em>, or to <em>hyperosculate</em> at <m>P_0</m>.
+                    The set of all conics tangent to a given line <m>p_0</m> at a given point <m>P_0</m>, and such that each point on <m>p_0</m> has the same polar with regard to all conics of the set, is called a <term>pencil</term> or <term>range of conics of Type V</term>.
+                    Two conics of such a pencil are said to have <term>contact of the third order</term>, or to <term>hyperosculate</term> at <m>P_0</m>.
                 </p>
             </statement>
         </definition>
@@ -3893,13 +3893,13 @@
                     Given six points on a conic.
                     By taking these in all possible orders 60 different simple hexagons inscribed in the conic are obtained.
                     Each of these simple hexagons gives rise to a Pascal line.
-                    The figure thus associated with any six points of a conic is called the <em>hexagrammum mysticum</em>.<!-- Original: footnote * --><fn>On the Pascal hexagram cf. Steiner-Schröter, <pubtitle>Vorlesungen über Synthetische Geometrie</pubtitle>, Vol. II, § 28; Salmon, <pubtitle>Conic Sections</pubtitle> in the Notes; Christine Ladd, <pubtitle>American Journal of Mathematics</pubtitle>, Vol. II (1879), p. 1.</fn>
+                    The figure thus associated with any six points of a conic is called the <term>hexagrammum mysticum</term>.<!-- Original: footnote * --><fn>On the Pascal hexagram cf. Steiner-Schröter, <pubtitle>Vorlesungen über Synthetische Geometrie</pubtitle>, Vol. II, § 28; Salmon, <pubtitle>Conic Sections</pubtitle> in the Notes; Christine Ladd, <pubtitle>American Journal of Mathematics</pubtitle>, Vol. II (1879), p. 1.</fn>
                     Prove the following properties of the hexagrammum mysticum:
                     <ol marker="i.">
                         <li>
                             <p>
                                 The Pascal lines of the three hexagons <m>P_1P_2P_3P_4P_5P_6</m>, <m>P_1P_4P_3P_6P_5P_2</m>, and <m>P_1P_6P_3P_2P_5P_4</m> are concurrent.
-                                The point thus associated with such a set of three hexagons is called a <em>Steiner point</em>.
+                                The point thus associated with such a set of three hexagons is called a <term>Steiner point</term>.
                             </p>
                         </li>
                         <li>
@@ -3911,13 +3911,13 @@
                             <!-- page 139 (PDF 153) -->
                             <p>
                                 From a given simple hexagon five others are obtained by permuting in all possible ways a set of three vertices no two of which are adjacent.
-                                The Pascal lines of these six hexagons pass through two Steiner points, which are called <em>conjugate</em> Steiner points.
+                                The Pascal lines of these six hexagons pass through two Steiner points, which are called <term>conjugate</term> Steiner points.
                                 The 20 Steiner points fall into ten pairs of conjugates.
                             </p>
                         </li>
                         <li>
                             <p>
-                                The 20 Steiner points lie by fours on 15 lines called <em>Steiner lines</em>.
+                                The 20 Steiner points lie by fours on 15 lines called <term>Steiner lines</term>.
                             </p>
                         </li>
                         <li>
@@ -3961,7 +3961,7 @@
                     All such conics which correspond to lines of the plane have in common a set of at most three points.
                     The polars of every such common point coincide, so that to each of them is made to correspond all the points of a line.
                     They form the exceptional elements of the correspondence.
-                    Dualize (Reye-Holgate, p. 110).<!-- Original: footnote * --><fn>The correspondences defined in Exs. <xref ref="ch5-exercise-misc-22" text="custom">22</xref> and <xref ref="ch5-exercise-misc-24" text="custom">24</xref> are examples of so-called <em>quadratic correspondences</em>.</fn>
+                    Dualize (Reye-Holgate, p. 110).<!-- Original: footnote * --><fn>The correspondences defined in Exs. <xref ref="ch5-exercise-misc-22" text="custom">22</xref> and <xref ref="ch5-exercise-misc-24" text="custom">24</xref> are examples of so-called <term>quadratic correspondences</term>.</fn>
                 </p>
             </statement>
         </exercise>

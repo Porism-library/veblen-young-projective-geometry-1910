@@ -220,8 +220,8 @@
         <definition xml:id="ch11-definition-regulus">
             <statement>
                 <p>
-                    If <m>l_1, l_2, l_3</m> are three lines no two of which are in the same plane, the set of all lines which meet each of the three given lines is called a <em>regulus</em>.
-                    The lines <m>l_1, l_2, l_3</m> are called <em>directrices</em> of this regulus.
+                    If <m>l_1, l_2, l_3</m> are three lines no two of which are in the same plane, the set of all lines which meet each of the three given lines is called a <term>regulus</term>.
+                    The lines <m>l_1, l_2, l_3</m> are called <term>directrices</term> of this regulus.
                 </p>
             </statement>
         </definition>
@@ -248,8 +248,8 @@
         <definition xml:id="ch11-definition-conjugate-reguli">
             <statement>
                 <p>
-                    Two reguli which are such that every line of one meets all the lines of the other are said to be <em>conjugate</em>.
-                    The lines of a regulus are called its <em>generators</em> or <em>rulers</em>; the lines of a conjugate regulus are called the <em>directrices</em> of the given regulus.
+                    Two reguli which are such that every line of one meets all the lines of the other are said to be <term>conjugate</term>.
+                    The lines of a regulus are called its <term>generators</term> or <term>rulers</term>; the lines of a conjugate regulus are called the <term>directrices</term> of the given regulus.
                 </p>
             </statement>
         </definition>
@@ -415,10 +415,10 @@
         <definition xml:id="ch11-definition-quadric-surface">
             <statement>
                 <p>
-                    The class of all points on the lines of a regulus is called a <em>surface of the second order</em> or a <em>quadric surface</em>.
-                    The planes on the lines of the regulus are called the <em>tangent planes</em> of the surface or of the regulus.
-                    The point of intersection of the two lines of the regulus and its conjugate in a tangent plane is called the <em>point of contact</em> of the plane.
-                    The lines through the point of contact in a tangent plane are called <em>tangent lines</em>, and the point of contact of the plane is also the <em>point of contact</em> of any tangent line.
+                    The class of all points on the lines of a regulus is called a <term>surface of the second order</term> or a <term>quadric surface</term>.
+                    The planes on the lines of the regulus are called the <term>tangent planes</term> of the surface or of the regulus.
+                    The point of intersection of the two lines of the regulus and its conjugate in a tangent plane is called the <term>point of contact</term> of the plane.
+                    The lines through the point of contact in a tangent plane are called <term>tangent lines</term>, and the point of contact of the plane is also the <em>point of contact</em> of any tangent line.
                 </p>
             </statement>
         </definition>
@@ -464,7 +464,7 @@
         <definition xml:id="ch11-definition-pole-polar">
             <statement>
                 <p>
-                    If a point <m>P</m> and a plane <m>\pi</m> are so related to a regulus that all the tangent planes to the regulus at points of its section by <m>\pi</m> pass through <m>P</m> (and hence all the points of contact of tangent planes through <m>P</m> are on <m>\pi</m>), then <m>P</m> is called the <em>pole</em> of <m>\pi</m> and <m>\pi</m> the <em>polar</em> of <m>P</m> with respect to the regulus.
+                    If a point <m>P</m> and a plane <m>\pi</m> are so related to a regulus that all the tangent planes to the regulus at points of its section by <m>\pi</m> pass through <m>P</m> (and hence all the points of contact of tangent planes through <m>P</m> are on <m>\pi</m>), then <m>P</m> is called the <term>pole</term> of <m>\pi</m> and <m>\pi</m> the <term>polar</term> of <m>P</m> with respect to the regulus.
                 </p>
             </statement>
         </definition>
@@ -544,12 +544,12 @@
         <definition xml:id="ch11-definition-polar-conjugate">
             <statement>
                 <p>
-                    A line <m>l'</m> is <em>polar</em> to a line <m>l</m> if the polar planes of the points of <m>l</m> meet on <m>l'</m>.
-                    A line is <em>conjugate</em> to <m>l</m> if it meets <m>l'</m>.
-                    A point <m>P'</m> is <em>conjugate</em> to a point <m>P</m> if it is on the polar of <m>P</m>.
-                    A line <m>p</m> is <em>conjugate</em> to <m>P</m> if it is on the polar of <m>P</m>.
-                    A plane <m>\pi'</m> is <em>conjugate</em> to a plane <m>\pi</m> if <m>\pi'</m> is on the pole of <m>\pi</m>.
-                    A line <m>p</m> is <em>conjugate</em> to <m>\pi</m> if it is on the pole of <m>\pi</m>.
+                    A line <m>l'</m> is <term>polar</term> to a line <m>l</m> if the polar planes of the points of <m>l</m> meet on <m>l'</m>.
+                    A line is <term>conjugate</term> to <m>l</m> if it meets <m>l'</m>.
+                    A point <m>P'</m> is <term>conjugate</term> to a point <m>P</m> if it is on the polar of <m>P</m>.
+                    A line <m>p</m> is <term>conjugate</term> to <m>P</m> if it is on the polar of <m>P</m>.
+                    A plane <m>\pi'</m> is <term>conjugate</term> to a plane <m>\pi</m> if <m>\pi'</m> is on the pole of <m>\pi</m>.
+                    A line <m>p</m> is <term>conjugate</term> to <m>\pi</m> if it is on the pole of <m>\pi</m>.
                 </p>
             </statement>
         </definition>
@@ -1296,9 +1296,9 @@
 
         <p>
             In case <m>A</m>, <m>B</m>, and <m>C</m> are collinear, there is a pencil of planes <m>\omega</m> which meet them.
-            There is thus determined a family of quadrics which is called a <em>pencil</em> and is analogous to a pencil of conics.
+            There is thus determined a family of quadrics which is called a <term>pencil</term> and is analogous to a pencil of conics.
             In case <m>A</m>, <m>B</m>, and <m>C</m> coincide, there is a bundle of possible planes <m>\omega</m> and a quadric is determined for each one.
-            This family of quadrics is called a <em>bundle</em>.
+            This family of quadrics is called a <term>bundle</term>.
             Without inquiring at present under what conditions on the points <m>1, 2, \cdots, 9</m> these cases can arise, we may state the following theorem:
         </p>
 
@@ -1357,11 +1357,11 @@
         <definition xml:id="ch11-definition-linear-dependence">
             <statement>
                 <p>
-                    If two lines are coplanar, the lines of the flat pencil containing them both are said to be <em>linearly dependent</em> on them.
+                    If two lines are coplanar, the lines of the flat pencil containing them both are said to be <term>linearly dependent</term> on them.
                     If two lines are skew, the only lines linearly dependent on them are the two lines themselves.
                     On three skew lines are <em>linearly dependent</em> the lines of the regulus, of which they are rulers.
-                    If <m>l_1, l_2, \cdots, l_n</m> are any number of lines and <m>m_1, m_2, \cdots, m_k</m> are lines such that <m>m_1</m> is linearly dependent on two or three of <m>l_1, l_2, \cdots, l_n</m>, and <m>m_2</m> is linearly dependent on two or three of <m>l_1, l_2, \cdots, l_n, m_1</m>, and so on, <m>m_k</m> being linearly dependent on two or three of <m>l_1, l_2, \cdots, l_n, m_1, m_2, \cdots, m_{k-1}</m>, then <m>m_k</m> is said to be <em>linearly dependent</em> on <m>l_1, l_2, \cdots, l_n</m>.
-                    A set of <m>n</m> lines no one of which is linearly dependent on the <m>n-1</m> others is said to be <em>linearly independent</em>.
+                    If <m>l_1, l_2, \cdots, l_n</m> are any number of lines and <m>m_1, m_2, \cdots, m_k</m> are lines such that <m>m_1</m> is linearly dependent on two or three of <m>l_1, l_2, \cdots, l_n</m>, and <m>m_2</m> is linearly dependent on two or three of <m>l_1, l_2, \cdots, l_n, m_1</m>, and so on, <m>m_k</m> being linearly dependent on two or three of <m>l_1, l_2, \cdots, l_n, m_1, m_2, \cdots, m_{k-1}</m>, then <m>m_k</m> is said to be <term>linearly dependent</term> on <m>l_1, l_2, \cdots, l_n</m>.
+                    A set of <m>n</m> lines no one of which is linearly dependent on the <m>n-1</m> others is said to be <term>linearly independent</term>.
                 </p>
             </statement>
         </definition>
@@ -1390,7 +1390,7 @@
             <statement>
                 <p>
                     The set of all lines linearly dependent on three linearly independent lines is either a regulus, or a bundle of lines, or a plane of lines, or two flat pencils having different centers and planes but a common line.
-                    The last three sets of lines are called degenerate reguli.
+                    The last three sets of lines are called <term>degenerate reguli</term>.
                 </p>
             </statement>
         </theorem>
@@ -1399,8 +1399,8 @@
         <definition xml:id="ch11-definition-congruence-complex">
             <statement>
                 <p>
-                    The set of all lines linearly dependent on four linearly independent lines is called a <em>linear congruence</em>.
-                    The set of all lines linearly dependent on five linearly independent lines is called a <em>linear complex</em>.<!-- Original: footnote * --><fn>The terms <em>congruence</em> and <em>complex</em> are general terms to denote <em>two- and three-parameter families</em> of lines respectively. For example, all lines meeting a curve or all tangents to a surface form a complex, while all lines meeting two curves or all common tangents of two surfaces are a congruence.<!-- The last word is printed with a broken n ("cor gruence"); read as "congruence". --></fn>
+                    The set of all lines linearly dependent on four linearly independent lines is called a <term>linear congruence</term>.
+                    The set of all lines linearly dependent on five linearly independent lines is called a <term>linear complex</term>.<!-- Original: footnote * --><fn>The terms <em>congruence</em> and <em>complex</em> are general terms to denote <em>two- and three-parameter families</em> of lines respectively. For example, all lines meeting a curve or all tangents to a surface form a complex, while all lines meeting two curves or all common tangents of two surfaces are a congruence.<!-- The last word is printed with a broken n ("cor gruence"); read as "congruence". --></fn>
                 </p>
             </statement>
         </definition>
@@ -1636,8 +1636,8 @@
         <definition xml:id="ch11-definition-kinds-of-congruence">
             <statement>
                 <p>
-                    A congruence of the first kind is called <em>elliptic</em>; of the second kind, <em>hyperbolic</em>; of the third kind, <em>parabolic</em>; of the fourth kind, <em>degenerate</em>.
-                    A line which has points in common with all lines of a congruence is called a <em>directrix</em> of the congruence.
+                    A congruence of the first kind is called <term>elliptic</term>; of the second kind, <term>hyperbolic</term>; of the third kind, <term>parabolic</term>; of the fourth kind, <term>degenerate</term>.
+                    A line which has points in common with all lines of a congruence is called a <term>directrix</term> of the congruence.
                 </p>
             </statement>
         </definition>
@@ -1855,7 +1855,7 @@
         <definition xml:id="ch11-definition-regulus-of-congruence">
             <statement>
                 <p>
-                    A regulus all of whose rulers are in a congruence is called a <em>regulus of the congruence</em> and is said <em>to be in</em> or <em>to be contained in</em> the congruence.
+                    A regulus all of whose rulers are in a congruence is called a <term>regulus of the congruence</term> and is said <term>to be in</term> or <term>to be contained in</term> the congruence.
                 </p>
             </statement>
         </definition>
@@ -1983,8 +1983,8 @@
                 <p>
                     There are two classes of complexes such that all complexes of either class are projectively equivalent.
                     A complex of one class consists of a line and all lines of space which meet it.
-                    These are called special complexes.
-                    A complex of the other class is called general.
+                    These are called <term>special complexes</term>.
+                    A complex of the other class is called <term>general</term>.
                     No four vertices of a pentagon which determines it are coplanar.
                 </p>
             </statement>
@@ -2354,8 +2354,8 @@
                 <p>
                     All the lines of a linear complex which pass through a point <m>P</m> lie in a plane <m>\pi</m>, and all the lines which lie in a plane <m>\pi</m> pass through a point <m>P</m>.
                     In case of a special complex, exception must be made of the points and planes on the directrix.
-                    The point <m>P</m> is called the null point of the plane <m>\pi</m> and <m>\pi</m> is called the null plane of <m>P</m> with regard to the complex.
-                    The correspondence between the points and planes of space thus established is called a null system or null polarity.
+                    The point <m>P</m> is called the <term>null point</term> of the plane <m>\pi</m> and <m>\pi</m> is called the <term>null plane</term> of <m>P</m> with regard to the complex.
+                    The correspondence between the points and planes of space thus established is called a <term>null system</term> or <term>null polarity</term>.
                 </p>
             </statement>
         </theorem>
@@ -2466,7 +2466,7 @@
         <definition xml:id="ch11-definition-polar-null-system">
             <statement>
                 <p>
-                    A line <m>l</m> is a <em>polar</em> to a line <m>l'</m> with regard to a complex or null system, if and only if <m>l</m> and <m>l'</m> are directrices of a congruence of lines of the complex.
+                    A line <m>l</m> is a <term>polar</term> to a line <m>l'</m> with regard to a complex or null system, if and only if <m>l</m> and <m>l'</m> are directrices of a congruence of lines of the complex.
                 </p>
             </statement>
         </definition>
@@ -2573,7 +2573,7 @@
                     <p>
                         Given any general complex and any tetrahedron whose faces are not null planes to its vertices.
                         The null planes of the vertices constitute a second tetrahedron whose vertices lie on the planes of the first tetrahedron.
-                        The two tetrahedra are mutually inscribed and circumscribed each to the other<!-- Original: footnote * --><fn>This configuration was discovered by Möbius, <pubtitle>Journal für Mathematik</pubtitle>, Vol. III (1828), p. 273. Two tetrahedra in this relation are known as <em>Möbius tetrahedra</em>.</fn> (cf. Ex. 6, p. 105<!-- XREF: page 105 (PDF 119), Ex. 6, in ch4 -->).
+                        The two tetrahedra are mutually inscribed and circumscribed each to the other<!-- Original: footnote * --><fn>This configuration was discovered by Möbius, <pubtitle>Journal für Mathematik</pubtitle>, Vol. III (1828), p. 273. Two tetrahedra in this relation are known as <term>Möbius tetrahedra</term>.</fn> (cf. Ex. 6, p. 105<!-- XREF: page 105 (PDF 119), Ex. 6, in ch4 -->).
                     </p>
                 </statement>
             </exercise>
@@ -2654,7 +2654,7 @@
                 <mrow>p_{12} = \begin{vmatrix} x_1 \amp x_2 \\ y_1 \amp y_2 \end{vmatrix}, \quad p_{13} = \begin{vmatrix} x_1 \amp x_3 \\ y_1 \amp y_3 \end{vmatrix}, \quad p_{14} = \begin{vmatrix} x_1 \amp x_4 \\ y_1 \amp y_4 \end{vmatrix},</mrow>
                 <mrow>p_{34} = \begin{vmatrix} x_3 \amp x_4 \\ y_3 \amp y_4 \end{vmatrix}, \quad p_{42} = \begin{vmatrix} x_4 \amp x_2 \\ y_4 \amp y_2 \end{vmatrix}, \quad p_{23} = \begin{vmatrix} x_2 \amp x_3 \\ y_2 \amp y_3 \end{vmatrix},</mrow>
             </md>
-            which are known as the <em>Plücker coördinates of the line</em>.
+            which are known as the <term>Plücker coördinates of the line</term>.
             Since the coördinates of the two points are homogeneous, the ratios only of the numbers <m>p_{ij}</m> are determined.
             Any other two points of the line determine the same set of line coördinates, since the ratios of the <m>p_{ij}</m>'s are evidently unchanged if <m>(x_1, x_2, x_3, x_4)</m> is replaced by <m>(x_1 + \lambda y_1, x_2 + \lambda y_2, x_3 + \lambda y_3, x_4 + \lambda y_4)</m>.
             The six numbers satisfy the equation<!-- Original: footnote * --><fn>Notice that in Equation <xref ref="ch11-eq-109-1" text="custom">(1)</xref> the number of inversions in the four subscripts of any term is always even.</fn>
@@ -2952,7 +2952,7 @@
         </p>
 
         <p>
-            Any point <m>(p'_{12}, p'_{13}, p'_{14}, p'_{34}, p'_{42}, p'_{23})</m> of <m>\mathsf{S}_5</m> has as its polar<!-- Original: footnote * --><fn>Equation <xref ref="ch11-eq-111-2" text="custom">(2)</xref> may be taken as the definition of a <em>polar</em> <m>\mathsf{S}_4</m> of a point with regard to <m>\mathsf{L}_4^2</m>. Two points are <em>conjugate with regard to</em> <m>\mathsf{L}_4^2</m> if the polar <m>\mathsf{S}_4</m> of one contains the other. The polar <m>\mathsf{S}_4</m>'s of the points of an <m>\mathsf{S}_i</m> <m>(i = 1, 2, 3, 4)</m> all have an <m>\mathsf{S}_{4-i}</m> in common which is called the <em>polar</em> <m>\mathsf{S}_{4-i}</m> of the <m>\mathsf{S}_i</m>. These and other obvious generalizations of the polar theory of a conic or a regulus we take for granted without further proof.</fn> <m>\mathsf{S}_4</m>, with regard to <m>\mathsf{L}_4^2</m>,
+            Any point <m>(p'_{12}, p'_{13}, p'_{14}, p'_{34}, p'_{42}, p'_{23})</m> of <m>\mathsf{S}_5</m> has as its polar<!-- Original: footnote * --><fn>Equation <xref ref="ch11-eq-111-2" text="custom">(2)</xref> may be taken as the definition of a <term>polar</term> <m>\mathsf{S}_4</m> of a point with regard to <m>\mathsf{L}_4^2</m>. Two points are <term>conjugate with regard to</term> <m>\mathsf{L}_4^2</m> if the polar <m>\mathsf{S}_4</m> of one contains the other. The polar <m>\mathsf{S}_4</m>'s of the points of an <m>\mathsf{S}_i</m> <m>(i = 1, 2, 3, 4)</m> all have an <m>\mathsf{S}_{4-i}</m> in common which is called the <term>polar</term> <m>\mathsf{S}_{4-i}</m> of the <m>\mathsf{S}_i</m>. These and other obvious generalizations of the polar theory of a conic or a regulus we take for granted without further proof.</fn> <m>\mathsf{S}_4</m>, with regard to <m>\mathsf{L}_4^2</m>,
             <!-- Original: (2) -->
             <md xml:id="ch11-eq-111-2">
                 p'_{34}p_{12} + p'_{42}p_{13} + p'_{23}p_{14} + p'_{12}p_{34} + p'_{13}p_{42} + p'_{14}p_{23} = 0, \tag{2}
@@ -2976,7 +2976,7 @@
         </p>
 
         <p>
-            A system of complexes, <m>a + \lambda b</m>, is called a <em>pencil of complexes</em>, and their common congruence is called its <em>base</em> or <em>basal congruence</em>.
+            A system of complexes, <m>a + \lambda b</m>, is called a <term>pencil of complexes</term>, and their common congruence is called its <term>base</term> or <term>basal congruence</term>.
             It evidently has the property that the null planes of any point with regard to the complexes of the pencil form an axial pencil whose axis is a line of the basal congruence.
             Dually, the null points of any plane with regard to the complexes of the pencil form a range of points on a line of the basal congruence.
         </p>
@@ -2996,7 +2996,7 @@
         </p>
 
         <p>
-            Two complexes <m>p</m>, <m>p'</m> whose representative points are conjugate with regard to <m>\mathsf{L}_4^2</m> are said to be <em>conjugate</em> or <em>in involution</em>.
+            Two complexes <m>p</m>, <m>p'</m> whose representative points are conjugate with regard to <m>\mathsf{L}_4^2</m> are said to be <term>conjugate</term> or <term>in involution</term>.
             They evidently satisfy Equation <xref ref="ch11-eq-111-2" text="custom">(2)</xref> and have the property that the null points of any plane with regard to them are harmonically conjugate with regard to the directrices of their common congruence.
             Any complex <m>a</m> is in involution with all the special complexes whose directrices are lines of <m>a</m>.
         </p>
@@ -3020,7 +3020,7 @@
                 x_1^2 + x_2^2 + x_3^2 + x_4^2 + x_5^2 + x_6^2 = 0.
             </md>
             <!-- The footnote mark * is printed at the end of the display, after the period; PreTeXt allows no footnote in a display, so the note follows it. -->
-            <!-- Original: footnote * --><fn>These are known as Klein's coördinates. Most of the ideas in the present section are to be found in F. Klein, <articletitle>Zur Theorie der Liniencomplexe des ersten und zweiten Grades</articletitle>, <pubtitle>Mathematische Annalen</pubtitle>, Vol. II (1870), p. 198.</fn>
+            <!-- Original: footnote * --><fn>These are known as <term>Klein's coördinates</term>. Most of the ideas in the present section are to be found in F. Klein, <articletitle>Zur Theorie der Liniencomplexe des ersten und zweiten Grades</articletitle>, <pubtitle>Mathematische Annalen</pubtitle>, Vol. II (1870), p. 198.</fn>
             In this case, the six-point of reference being self-polar with regard to <m>\mathsf{L}_4^2</m>, its vertices represent complexes which are two by two in involution.
         </p>
 
@@ -3079,7 +3079,7 @@
             <exercise xml:id="ch11-exercise-111-7">
                 <statement>
                     <p>
-                        If <m>C = 0</m>, <m>C' = 0</m>, <m>C'' = 0</m> are the equations of three linear complexes which do not have a congruence in common, the equation <m>C + \lambda C' + \mu C'' = 0</m> is said to represent a <em>bundle</em> of complexes.
+                        If <m>C = 0</m>, <m>C' = 0</m>, <m>C'' = 0</m> are the equations of three linear complexes which do not have a congruence in common, the equation <m>C + \lambda C' + \mu C'' = 0</m> is said to represent a <term>bundle</term> of complexes.
                         The lines common to the three fundamental complexes <m>C</m>, <m>C'</m>, <m>C''</m> of the bundle form a regulus, the conjugate regulus of which consists of all the directrices of the special complexes of the bundle.
                     </p>
                 </statement>
