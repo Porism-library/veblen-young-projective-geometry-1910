@@ -828,7 +828,7 @@
 
         <p>
             The argument applies equally well if <m>A'B'C'</m> are on the conic <m>C^2</m>, i.e. when the two conics <m>C^2</m>, <m>C_1^2</m> coincide.
-            In this case the projectivity is on the conic <m>C^2</m><fn xml:id="ch8-corrected-1">The original prints <m>C</m>, an apparent misprint. It is the conic <m>C^2</m> just spoken of.</fn>.
+            In this case the projectivity is on the conic <m>C^2</m><fn xml:id="ch8-corrected-1">The original prints <m>C</m>, an apparent misprint for <m>C^2</m>. It is the conic <m>C^2</m> just spoken of.</fn>.
             This gives
         </p>
 
@@ -2161,7 +2161,7 @@
         <p>
             It is to be noted that the involution <m>\mathrm{I}</m> belonging to a given projectivity <m>\Pi</m> transforms <m>\Pi</m> into itself, and is transformed into itself by <m>\Pi</m>.
             Indeed, from the relation <m>\Pi \cdot \mathrm{I} = \mathrm{I} \cdot \Pi</m> follow at once the relations <m>\mathrm{I} \cdot \Pi \cdot \mathrm{I} = \Pi</m> and <m>\Pi \cdot \mathrm{I} \cdot \Pi^{-1} = \mathrm{I}</m>.
-            Conversely, from the equation <m>\Pi \cdot \mathrm{I} \cdot \Pi^{-1} = \mathrm{I}</m><fn xml:id="ch8-corrected-2">The original prints the equation without its right-hand side, an apparent typo. It is the converse of the statement before it.</fn> follows <m>\Pi \cdot \mathrm{I} = \mathrm{I} \cdot \Pi</m>.
+            Conversely, from the equation <m>\Pi \cdot \mathrm{I} \cdot \Pi^{-1} = \mathrm{I}</m><fn xml:id="ch8-corrected-2">The original prints the equation without its right-hand side, an apparent typo: <m>= \mathrm{I}</m> is missing. It is the converse of the statement before it.</fn> follows <m>\Pi \cdot \mathrm{I} = \mathrm{I} \cdot \Pi</m>.
         </p>
 
         <!-- Original: Theorem 21 -->
