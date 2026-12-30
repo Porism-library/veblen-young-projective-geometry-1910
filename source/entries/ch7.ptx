@@ -2216,7 +2216,7 @@
             <exercise xml:id="ch7-exercise-70-11">
                 <statement>
                     <p>
-                        Derive nonhomogeneous and homogeneous systems of coördinates in a space of four dimensions.
+                        * Derive nonhomogeneous and homogeneous systems of coördinates in a space of four dimensions.
                     </p>
                 </statement>
             </exercise>
@@ -2552,7 +2552,7 @@
             <exercise xml:id="ch7-exercise-72-19">
                 <statement>
                     <p>
-                        Derive homogeneous and nonhomogeneous coördinate systems for a space of <m>n</m> dimensions, and establish the formulas for an <m>n</m>-dimensional projective collineation.
+                        * Derive homogeneous and nonhomogeneous coördinate systems for a space of <m>n</m> dimensions, and establish the formulas for an <m>n</m>-dimensional projective collineation.
                     </p>
                 </statement>
             </exercise>

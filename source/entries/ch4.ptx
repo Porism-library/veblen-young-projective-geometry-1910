@@ -1452,7 +1452,6 @@
                         In the planes are the small circles P sub 1 and P sub 1 prime, A sub 2 and B sub 2, A sub 2 prime and B sub 2 prime, and a further point on the right; lines run from A and from B down to A sub 2, B sub 2, A sub 2 prime and B sub 2 prime, continued by short dashed lines to P sub 1 and P sub 1 prime.
                         Lines join B sub 2 and B sub 2 prime to the point on the right.
                         The label of the upper left point, which the proof calls A sub 2 prime, shows no prime on the page and reads A sub 2.
-                        The crop also shows, at its top left, the end of the statement of Theorem 13, which is printed beside the drawing; the printed label Fig. 41 is inside the picture, below the drawing.
                     </p>
                 </description>
                 <prefigure xmlns="https://prefigure.org" label="ch4-figure-41-diagram">
@@ -2199,7 +2198,6 @@
                         A horizontal line l carries the points A, B, C, and a line l prime rising to the right carries A sub 1, A prime, B prime and C prime, at the upper right; the two lines meet at the far left.
                         The lines A B prime and A prime B, B C prime and B prime C, C A prime and C prime A are drawn; they meet in C double prime, A double prime and B double prime respectively, black dots on one horizontal line through A sub 1, lying from left to right in the order C double prime, B double prime, A double prime.
                         Small circles mark B sub 1, where A prime B meets A C prime, and B sub 1 prime, where A B prime meets A prime C; the point D is marked beside A double prime.
-                        The crop also shows, at its top left, the end of the statement of Theorem 21, which is printed beside the drawing; the printed label Fig. 44 is inside the picture, below the drawing.
                     </p>
                 </description>
                 <prefigure xmlns="https://prefigure.org" label="ch4-figure-44-diagram">
@@ -3111,7 +3109,7 @@
                 <task xml:id="ch4-exercise-39-10-a">
                     <statement>
                         <p>
-                            If <m>\pi</m> is a projectivity in a pencil of points <m>[A]</m> on a line <m>a</m> with invariant points <m>A_1</m>, <m>A_2</m>, and if <m>[L]</m>, <m>[M]</m> are the pencils of points on two lines <m>l</m>, <m>m</m> through <m>A_1</m>, <m>A_2</m> respectively, show by the methods of <xref ref="ch3" text="custom">Chap. III</xref> that there exist three points <m>S_1</m>, <m>S_2</m>, <m>S_3</m> such that we have
+                            * If <m>\pi</m> is a projectivity in a pencil of points <m>[A]</m> on a line <m>a</m> with invariant points <m>A_1</m>, <m>A_2</m>, and if <m>[L]</m>, <m>[M]</m> are the pencils of points on two lines <m>l</m>, <m>m</m> through <m>A_1</m>, <m>A_2</m> respectively, show by the methods of <xref ref="ch3" text="custom">Chap. III</xref> that there exist three points <m>S_1</m>, <m>S_2</m>, <m>S_3</m> such that we have
                             <md>
                                 [A] \overset{S_1}{\doublebarwedge} [L] \overset{S_2}{\doublebarwedge} [M] \overset{S_3}{\doublebarwedge} [A'],
                             </md>
@@ -3149,7 +3147,7 @@
             <exercise xml:id="ch4-exercise-39-11">
                 <statement>
                     <p>
-                        Show that <xref ref="ch4-assumption-P" text="custom">Assumption P</xref> could be replaced by the <xref ref="ch4-corollary-17" text="custom">corollary of Theorem 17</xref>.
+                        * Show that <xref ref="ch4-assumption-P" text="custom">Assumption P</xref> could be replaced by the <xref ref="ch4-corollary-17" text="custom">corollary of Theorem 17</xref>.
                     </p>
                 </statement>
             </exercise>
@@ -3158,7 +3156,7 @@
             <exercise xml:id="ch4-exercise-39-12">
                 <statement>
                     <p>
-                        Show that <xref ref="ch4-assumption-P" text="custom">Assumption P</xref> could be replaced by the following: If we have a projectivity in a pencil of points defined by the perspectivities
+                        * Show that <xref ref="ch4-assumption-P" text="custom">Assumption P</xref> could be replaced by the following: If we have a projectivity in a pencil of points defined by the perspectivities
                         <md>
                             [X] \overset{S_1}{\doublebarwedge} [L] \overset{S_2}{\doublebarwedge} [X'],
                         </md>

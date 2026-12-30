@@ -42,6 +42,8 @@ decisions:
     where: "§ 56 onward, the cross-ratio symbol \\crossratio"
     reviewers: [codex]
     severity: minor
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "The macro stays as it is: a plain script R is clear, and LaTeX and MathJax have no R with a struck leg."
     note: "The entry uses the book's \\crossratio macro consistently. The macro is defined read-only in source/main.ptx as \\mathcal{R}, while the page prints an upright R with a stroke through its leg (like ℞). Changing how the symbol is rendered is a book-wide decision about the macro, not a fix within this entry. A person must decide whether \\crossratio should expand to a closer form of the printed glyph."
 summary: "The reviewers' 31 reference findings are fixed: references into the transcribed Introduction and Chaps. II–IV are now xrefs. Also fixed are two wrong figure descriptions (Figs. 71, 76), the Hessenberg article title, and a paragraph split on PDF 169. The blurred subscript on PDF 161 is kept as z, with a comment. One question is left for a person: whether the book-wide \\crossratio macro (\\mathcal{R}) should render the printed stroked R."

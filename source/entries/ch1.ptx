@@ -2115,7 +2115,7 @@
             <exercise xml:id="ch1-exercise-12-3">
                 <statement>
                     <p>
-                        State<!-- Original: footnote * on the exercise number --><fn>Exercises marked * are of a more advanced or difficult character.</fn> the assumptions of extension by which to replace Assumption <xref ref="ch1-assumption-en" text="title"/> and <xref ref="ch1-assumption-enprime" text="title"/> for spaces of an infinite number of dimensions.
+                        * State<!-- Original: footnote * on the exercise number --><fn>Exercises marked * are of a more advanced or difficult character.</fn> the assumptions of extension by which to replace Assumption <xref ref="ch1-assumption-en" text="title"/> and <xref ref="ch1-assumption-enprime" text="title"/> for spaces of an infinite number of dimensions.
                         Make use of the transfinite numbers.
                     </p>
                 </statement>

@@ -1321,12 +1321,12 @@
                 <caption/>
                 <image width="95%">
                     <!-- Redrawn in PreFigure from the scan's crop, assets/ch3-figure-27.pdf, which stays beside it. -->
+                    <!-- The printed drawing labels B_2 and A_2 as B_3 and A_3, a slip: the points lie on lines through S_2, and the text calls them B_2 and A_2. -->
                     <description>
                         <p>
                             A horizontal line l carries, from left to right, the points M, B, B prime, B double prime, A, A prime, A double prime and N.
-                            The line m rises to the upper right from M and carries S sub 3, S sub 2, S sub 1 and S; the line n descends from the left to N and carries the points that the text calls B sub 1, B sub 2, A sub 1 and A sub 2 (the drawing prints B sub 3 and A sub 3).
+                            The line m rises to the upper right from M and carries S sub 3, S sub 2, S sub 1 and S; the line n descends from the left to N and carries the points that the text calls B sub 1, B sub 2, A sub 1 and A sub 2.
                             Lines from S, S sub 1, S sub 2 and S sub 3 to the points of l and n show the perspectivities of the construction.
-                            The crop also holds, at its upper left, the four short lines of text that the page sets beside the figure, and the printed label Fig. 27 is below the drawing; the short pencil strokes under M, B prime and A prime are a reader's marks.
                         </p>
                     </description>
                     <prefigure xmlns="https://prefigure.org" label="ch3-figure-27-diagram">
@@ -1449,7 +1449,6 @@
                         A horizontal line l carries, from left to right, the points M, A, A prime, A sub 1 prime and A double prime.
                         Two lines rise to the right from M: m, carrying S sub 2, S sub 1 and S, and m prime, carrying A sub 1, A sub 2 and A sub 2 prime.
                         Lines from S, S sub 1 and S sub 2 to the points of l and m prime show the perspectivities of the construction.
-                        The crop also holds, at its upper left, the lines of text that the page sets beside the figure, and the printed label Fig. 28 is below the drawing.
                     </p>
                 </description>
                 <prefigure xmlns="https://prefigure.org" label="ch3-figure-28-diagram">

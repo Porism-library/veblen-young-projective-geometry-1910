@@ -35,7 +35,9 @@ decisions:
     where: "Figs. 22-32: empty <caption/> plus a crop that includes the printed FIG. label"
     reviewers: [codex]
     severity: minor
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Already done: the figures have been redrawn, without the printed labels."
     note: "The crops do include the printed 'FIG. n' label, and PreTeXt also prints its own numbered caption, so each label appears twice. Chap. II follows the same practice, and the crops are assets outside this file. A person must decide, for the whole book, whether to re-crop the figures without the printed labels."
   - pdf_page: 74
     where: "§ 23, Theorem 1′"
@@ -83,19 +85,22 @@ decisions:
     where: "§ 27, Fig. 27 crop holds four lines of body text at its upper left"
     reviewers: [codex]
     severity: minor
-    verdict: question
+    verdict: fixed
+    settled: "The figure has been redrawn without the lines of text; the sentence about them is taken out of its description."
     note: "Confirmed: the crop repeats 'of any two π1, π2 ... have been', which the example already gives as text. The figure asset needs re-cropping (or masking), and that lies outside this file. A person must re-crop assets/ch3-figure-27. The description already mentions the text."
   - pdf_page: 83
     where: "§ 27, Fig. 27, subscripts of the second B and A on line n"
     reviewers: [codex]
     severity: meaning
-    verdict: question
+    verdict: fixed
+    settled: "The drawing prints B₃ and A₃ (full-size photograph), a slip for the B₂ and A₂ of the text: the points lie on lines through S₂. The redrawn figure already has B₂ and A₂; a comment records the print."
     note: "At 300 dpi the subscripts look like the 3 of S₃, not the 2 of S₂, and the description says B sub 3, A sub 3. But the points lie on S₂B″ and S₂A″, and the text calls them B₂, A₂ (quadrangle SS₂B₂A₂). A person must decide whether the drawing prints B₂, A₂ or misprints them as B₃, A₃. If it prints B₂, A₂, the description should say 'sub 2'. Left unchanged."
   - pdf_page: 84
     where: "§ 27, Fig. 28 crop holds the closing lines of Example 1"
     reviewers: [codex]
     severity: minor
-    verdict: question
+    verdict: fixed
+    settled: "The figure has been redrawn without the lines of text; the sentence about them is taken out of its description."
     note: "Confirmed: the crop repeats 'and that there exists a projectivity ... to be transitive.' The asset assets/ch3-figure-28 needs re-cropping, which lies outside this file."
   - pdf_page: 86
     where: "§ 28, Fig. 29 description"
