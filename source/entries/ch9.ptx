@@ -1388,7 +1388,7 @@
                 h(j) \cdot f(j) = 1,
             </md>
             so that every element <m>f(j)</m> distinct from 0 has a reciprocal.
-            The class <m>\mathsf{F}_j</m> is therefore a field with respect to the operations of addition and multiplication<fn xml:id="ch9-corrected-1">The original prints <q>mutiplication</q>, an apparent typo.</fn> defined above (cf. <xref ref="ch6-sec-52" text="custom">§ 52</xref>), such that <m>\phi(j) = 0</m>.
+            The class <m>\mathsf{F}_j</m> is therefore a field with respect to the operations of addition and multiplication<fn xml:id="ch9-corrected-1">The original prints <q>mutiplication</q>, an apparent typo for <q>multiplication</q>.</fn> defined above (cf. <xref ref="ch6-sec-52" text="custom">§ 52</xref>), such that <m>\phi(j) = 0</m>.
             It follows at once<!-- Original: footnote * --><fn>Fine, <pubtitle>College Algebra</pubtitle>, p. 169.</fn> that <m>x - j</m> is a factor of <m>\phi(x)</m> in the field <m>\mathsf{F}_j</m>, which is therefore the required field <m>\mathsf{F}'</m>.
             The quotient <m>\phi(x)/(x - j)</m> is either irreducible in <m>\mathsf{F}_j</m>, or, if reducible, has certain irreducible factors.
             If the degree of one of the latter is greater than unity, the above process may be repeated leading to a field <m>\mathsf{F}_{j, j'}</m>, <m>j'</m> being a zero of the factor in question.

@@ -769,7 +769,7 @@
                         The resulting collineation must, from this definition, be a homology.
                         Why?
                         Determine its center and its axis.
-                        By actual multiplication of the matrices verify<fn xml:id="ch10-corrected-1">The original prints <q>matrice</q>, an apparent typo.</fn> that its square is the identical collineation.
+                        By actual multiplication of the matrices verify<fn xml:id="ch10-corrected-1">The original prints <q>matrice</q>, an apparent typo for <q>matrices</q>.</fn> that its square is the identical collineation.
                     </p>
                 </statement>
             </exercise>
@@ -2027,7 +2027,7 @@
                 a_1x_1^2 + a_2x_2^2 + a_3x_3^2 = 0.
             </md>
             The condition that every point on <m>x_3 = 0</m> shall have the same polar with regard to this conic as with regard to <m>A^2</m> is <m>a_1 = -a_2</m>.
-            Hence <m>B^2</m> may be written<fn xml:id="ch10-corrected-2">The original prints <m>B</m>, an apparent misprint. It is the second conic.</fn>
+            Hence <m>B^2</m> may be written<fn xml:id="ch10-corrected-2">The original prints <m>B</m>, an apparent misprint for <m>B^2</m>. It is the second conic.</fn>
             <md>
                 x_1^2 - x_2^2 + \lambda x_3^2 = 0.
             </md>

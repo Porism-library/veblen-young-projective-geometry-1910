@@ -1958,7 +1958,7 @@
                     <em>d.</em> Let <m>r + 1</m> independent points of <m>\mathsf{S}_n</m> be <m>P_0, P_1, \cdots, P_r</m> and let <m>P_0</m> be not on <m>\mathsf{R}_{n-1}</m>.
                     Each of the lines <m>P_0P_k</m> <m>(k = 1, \cdots, r)</m> has a point <m>Q_k</m> in common with <m>\mathsf{R}_{n-1}</m> (by <xref ref="ch1-theorem-sn1" text="custom"><m>\mathsf{S}_n1\,b</m></xref>).
                     The points <m>Q_1, Q_2, \cdots, Q_r</m> are independent; for if not, they would all be on the same <m>\mathsf{S}_{r-2}</m>, which, together with <m>P_0</m>, would determine an <m>\mathsf{S}_{r-1}</m> containing all the points <m>P_k</m> (by <m>\mathsf{S}_{r-1}1\,b</m>).
-                    Hence, by <m>\mathsf{S}_{r-1}1\,a</m>, there is an <m>\mathsf{S}_{r-1}</m> on <m>Q_1, Q_2, \cdots, Q_r</m> which, by <em>c</em>, is on both <m>\mathsf{S}_r</m> and <m>\mathsf{R}_{n-1}</m><fn xml:id="ch1-corrected-1">The original prints <m>\mathsf{S}_n</m>, an apparent misprint. It is the statement to be proved, and the points <m>Q_k</m> are on <m>\mathsf{R}_{n-1}</m>.</fn>.
+                    Hence, by <m>\mathsf{S}_{r-1}1\,a</m>, there is an <m>\mathsf{S}_{r-1}</m> on <m>Q_1, Q_2, \cdots, Q_r</m> which, by <em>c</em>, is on both <m>\mathsf{S}_r</m> and <m>\mathsf{R}_{n-1}</m><fn xml:id="ch1-corrected-1">The original prints <m>\mathsf{S}_n</m>, an apparent misprint for <m>\mathsf{R}_{n-1}</m>. It is the statement to be proved, and the points <m>Q_k</m> are on <m>\mathsf{R}_{n-1}</m>.</fn>.
                 </p>
                 <p>
                     <em>e.</em> We will suppose, first, that one of the given points is <m>\mathsf{R}_0</m>.

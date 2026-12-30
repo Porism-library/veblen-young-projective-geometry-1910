@@ -330,7 +330,7 @@
         <p>
             We have just seen that the set of Assumptions <xref ref="introduction-assumption-1" text="title"/><ndash/><xref ref="introduction-assumption-7" text="title"/> is categorical.
             If, however, Assumption <xref ref="introduction-assumption-7" text="title"/> be omitted, the remaining set of six assumptions is not categorical.
-            We have already observed the possibility of satisfying Assumptions <xref ref="introduction-assumption-1" text="title"/><ndash/><xref ref="introduction-assumption-6" text="title"/> by ordinary plane geometry<fn xml:id="introduction-corrected-1">The original prints <q>geomtry</q>, an apparent typo.</fn>.
+            We have already observed the possibility of satisfying Assumptions <xref ref="introduction-assumption-1" text="title"/><ndash/><xref ref="introduction-assumption-6" text="title"/> by ordinary plane geometry<fn xml:id="introduction-corrected-1">The original prints <q>geomtry</q>, an apparent typo for <q>geometry</q>.</fn>.
             Since Assumption <xref ref="introduction-assumption-3" text="title"/>, however, occupies as yet a doubtful position in this interpretation, we give another, which, by virtue of its simplicity, is peculiarly adapted to make clear the distinction between categorical and noncategorical.
             The reader will find, namely, that each of the first six assumptions is satisfied by interpreting the class <m>\mathsf{S}</m> to consist of the digits <m>0, 1, 2, \cdots, 12</m>, arranged according to the following table of <m>m</m>-classes, every column constituting one <m>m</m>-class:
             <!-- Original: (2) -->
