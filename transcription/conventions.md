@@ -26,6 +26,9 @@ reference page.
   two `xref`s joined by `<ndash/>`. (pp. 2-3, PDF 16-17)
 - **Tables of symbols.** A numbered table of symbols, like Tables (1), (1') and (2), is an
   `md` holding an `array`. (p. 3, PDF 17)
+- **Starred exercises.** PreTeXt numbers the exercises itself, so the star that the book puts
+  before the number of a harder exercise stands at the start of its text: `* Show that ...`.
+  The note that explains the star is at Exercise 3 of § 12. (p. 53, PDF 68)
 
 ## Corrected misprints
 

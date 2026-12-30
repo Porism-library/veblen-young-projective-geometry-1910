@@ -36,7 +36,8 @@ decisions:
     where: "Fig. 41, crop includes 'R₁² and R₂². (A, E)'"
     reviewers: [codex]
     severity: minor
-    verdict: question
+    verdict: fixed
+    settled: "The figure has been redrawn without the lines of text; the sentence about them is taken out of its description."
     note: "Fig. 41 sits beside the end of Theorem 13's statement on the page, and the description says the crop takes in those words. The crop is in assets/, which this review cannot edit. Someone must decide whether to re-crop ch4-figure-41 tighter at the top left. The .ptx is unchanged for this."
   - pdf_page: 104
     pdf_pages: [104, 105]
@@ -68,7 +69,8 @@ decisions:
     where: "Fig. 44, crop includes the end of Theorem 21's statement"
     reviewers: [codex]
     severity: minor
-    verdict: question
+    verdict: fixed
+    settled: "The figure has been redrawn without the lines of text; the sentence about them is taken out of its description."
     note: "Same as Fig. 41: the description says the crop includes 'are collinear. (A, E, P)', which is printed beside the drawing. Re-cropping assets/ch4-figure-44 is outside this review's reach. Someone must decide whether to re-crop it. The .ptx is unchanged for this."
   - pdf_page: 112
     where: "Fig. 44, description of the three intersection points"

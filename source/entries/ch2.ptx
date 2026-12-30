@@ -2136,7 +2136,7 @@
             <exercise xml:id="ch2-exercise-20-19">
                 <statement>
                     <p>
-                        The <m>n</m>-space section of an <m>m</m>-point (<m>m \geqq n + 2</m>) in an <m>(n + 1)</m>-space can be considered in the <m>n</m>-space as <m>(m - k)</m> <m>k</m>-points (in <m>{}_mC_{m-k}</m> ways) perspective in pairs from the vertices of the <m>n</m>-space section of one <m>(m - k)</m>-point; the <m>r</m>-spaces of the <m>k</m>-point figures meet in <m>(r - 1)</m>-spaces (<m>r = 1, 2, \cdots, n - 1</m>) which form the <m>n</m>-space section of a <m>k</m>-point.
+                        * The <m>n</m>-space section of an <m>m</m>-point (<m>m \geqq n + 2</m>) in an <m>(n + 1)</m>-space can be considered in the <m>n</m>-space as <m>(m - k)</m> <m>k</m>-points (in <m>{}_mC_{m-k}</m> ways) perspective in pairs from the vertices of the <m>n</m>-space section of one <m>(m - k)</m>-point; the <m>r</m>-spaces of the <m>k</m>-point figures meet in <m>(r - 1)</m>-spaces (<m>r = 1, 2, \cdots, n - 1</m>) which form the <m>n</m>-space section of a <m>k</m>-point.
                     </p>
                 </statement>
             </exercise>
@@ -2145,7 +2145,7 @@
             <exercise xml:id="ch2-exercise-20-20">
                 <statement>
                     <p>
-                        The figure of two perspective <m>(n + 1)</m>-points in an <m>n</m>-space separates (in <m>n + 3</m> ways) into two dual figures, respectively an <m>(n + 2)</m>-point circumscribing the figure of <m>(n + 2)</m> <m>(n - 1)</m>-spaces.
+                        * The figure of two perspective <m>(n + 1)</m>-points in an <m>n</m>-space separates (in <m>n + 3</m> ways) into two dual figures, respectively an <m>(n + 2)</m>-point circumscribing the figure of <m>(n + 2)</m> <m>(n - 1)</m>-spaces.
                     </p>
                 </statement>
             </exercise>
@@ -2154,7 +2154,7 @@
             <exercise xml:id="ch2-exercise-20-21">
                 <statement>
                     <p>
-                        The section by a 3-space of an <m>n</m>-point in 4-space is a configuration
+                        * The section by a 3-space of an <m>n</m>-point in 4-space is a configuration
                         <md>
                             \begin{array}{|ccc|} \hline {}_nC_2 \amp n - 2 \amp {}_{n-2}C_2 \\ 3 \amp {}_nC_3 \amp n - 3 \\ 6 \amp 4 \amp {}_nC_4 \\ \hline \end{array}\;.
                         </md>
@@ -2191,7 +2191,7 @@
             <exercise xml:id="ch2-exercise-20-24">
                 <statement>
                     <p>
-                        Show that the configuration of the two perspective tetrahedra of <xref ref="ch2-theorem-2"/> can be obtained as the section by a 3-space of a complete 6-point in a 4-space.
+                        * Show that the configuration of the two perspective tetrahedra of <xref ref="ch2-theorem-2"/> can be obtained as the section by a 3-space of a complete 6-point in a 4-space.
                     </p>
                 </statement>
             </exercise>
@@ -2200,7 +2200,7 @@
             <exercise xml:id="ch2-exercise-20-25">
                 <statement>
                     <p>
-                        If two 5-points in a 4-space are perspective from a point, the corresponding edges meet in the vertices, the corresponding plane faces meet in the lines, and the corresponding 3-space faces in the planes of a complete 5-plane in a 3-space.
+                        * If two 5-points in a 4-space are perspective from a point, the corresponding edges meet in the vertices, the corresponding plane faces meet in the lines, and the corresponding 3-space faces in the planes of a complete 5-plane in a 3-space.
                     </p>
                 </statement>
             </exercise>
@@ -2209,7 +2209,7 @@
             <exercise xml:id="ch2-exercise-20-26">
                 <statement>
                     <p>
-                        If two <m>(n + 1)</m>-points in an <m>n</m>-space are perspective from a point, their corresponding <m>r</m>-spaces meet in <m>(r - 1)</m>-spaces which lie in the same <m>(n - 1)</m>-space (<m>r = 1, 2 \cdots, n - 1</m>) and form a complete configuration of <m>(n + 1)</m> <m>(n - 2)</m>-spaces in <m>(n - 1)</m>-space.
+                        * If two <m>(n + 1)</m>-points in an <m>n</m>-space are perspective from a point, their corresponding <m>r</m>-spaces meet in <m>(r - 1)</m>-spaces which lie in the same <m>(n - 1)</m>-space (<m>r = 1, 2 \cdots, n - 1</m>) and form a complete configuration of <m>(n + 1)</m> <m>(n - 2)</m>-spaces in <m>(n - 1)</m>-space.
                     </p>
                 </statement>
             </exercise>

@@ -11,7 +11,9 @@ decisions:
     where: "§ 13, correspondence definition, 'cf. footnote, p. 5'"
     reviewers: [codex]
     severity: minor
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Already done: the footnote has its id and the words link to it."
     note: "The Introduction is transcribed, but its correspondence footnote (introduction.ptx, § 2, page 5) has no xml:id, and this job cannot edit introduction.ptx. A person must add an id to that fn, for example introduction-fn-correspondence. Then the printed words become <xref ref=... text=\"custom\">footnote, p. 5</xref>. The XREF comment stays until then."
   - pdf_page: 50
     pdf_pages: [50, 51]
@@ -72,6 +74,7 @@ decisions:
     where: "§ 20, starred Exercises *19, *20, *21, *24, *25, *26"
     reviewers: [codex]
     severity: minor
-    verdict: question
+    verdict: fixed
+    settled: "The exercises with a printed star now begin with *, and the note in Chapter I that explains the star stands beside the first of them. Now a rule in conventions.md."
     note: "PreTeXt generates exercise numbers, so the asterisk cannot be printed on the label. At present it appears only in the Original comments. A person must make a book-wide decision on whether starred exercises should show a visible mark, such as a title '*' or a short note. Starred exercises recur in later chapters, so this needs a rule in conventions.md."
 summary: "I settled 12 decisions: 3 fixed, 7 rejected, 2 questions. Fixed: the vertex order in the Fig. 19 description (P2′, not P4′, at the top), the position of C3 in the Fig. 14 description, and the now-resolvable reference to Table (1) of the Introduction. Rejected: layout, factorial and footnote-placement points that the conventions settle or PreTeXt cannot express. Open: an xref to the Introduction footnote, which has no id, and a book-wide rule for starred exercises."
